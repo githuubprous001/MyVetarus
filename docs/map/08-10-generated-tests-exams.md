@@ -17,7 +17,7 @@
 | `reports/validate.json`, `reports/readiness.json` | `validate-content.mjs` / `readiness-gate.mjs` | گزارش |
 | `docs/map/index/*` (چهار ایندکس و `style-baseline.json`) | `scripts/make-index.mjs` (`make index`) | کهنه باشد `make test` قرمز است |
 
-CI (`.github/workflows/ci.yml`) بعد از `make build` این‌ها را با `git diff --exit-code` می‌سنجد: `data/content-manifest.js data/precache.json sw.js content-lock.json`.
+CI (`.github/workflows/ci.yml`) بعد از `make build` این‌ها را با `git diff --exit-code` می‌سنجد: `data/content-manifest.js data/precache.json sw.js content-lock.json core/version.js _headers`.
 `data/*.js` دیگر: ⚠️ تولیدی بودنشان تأیید نشد (سرآیند خوانده نشد)؛ دست نزن.
 
 ---

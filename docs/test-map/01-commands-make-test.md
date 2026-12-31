@@ -10,7 +10,7 @@
 
 ---
 
-## مبنای جاری `make test` (V6.5.4.71): ۳۷۵ ✓ / ۰ ✗
+## مبنای جاری `make test` (V6.5.4.81): ۳۹۴ ✓ / ۰ ✗
 
 | فایل | ✓ |
 |---|---|
@@ -20,7 +20,7 @@
 | `tests/run.mjs` | ۲۲ |
 | `tests/parser.mjs` | ۱۳ |
 | `tests/loader.mjs` | ۶ |
-| `tests/validate.mjs` | ۱۸ |
+| `tests/validate.mjs` | ۱۹ |
 | `tests/view-smoke.mjs` | ۱ |
 | `tests/worker.mjs` | ۲۹ |
 | `tests/agent.mjs` | ۱۸ |
@@ -29,6 +29,7 @@
 | `tests/v64.mjs` | ۱۷۹ |
 | `tests/lessons-json.mjs` | ۵۲ |
 | `tests/backup-full.mjs` | ۸ |
+| `tests/ux-phase5.mjs` | ۷ |
 | `scripts/make-index.mjs --check` | ۱ |
 | `scripts/style-check.mjs` | ۳ |
 
@@ -41,12 +42,12 @@
 | دستور | کار | یادداشت |
 |---|---|---|
 | `make build` | `build-all` ← `lessons check all` ← `build-manifest` ← `build-precache` | تولیدی‌ها را می‌سازد؛ در کپی موقت اجرا شد و هیچ فایلی تغییر نکرد ✅ |
-| `make test` | `content-lock check`، `verify-ui-coverage`، ۱۳ فایل تست Node، `index-check` و `style-check` (تفکیک: جدول بالا) | حدود ۵ ثانیه ✅ |
+| `make test` | `content-lock check`، `verify-ui-coverage`، ۱۵ فایل تست Node، `index-check` و `style-check` (تفکیک: جدول بالا) | حدود ۵ ثانیه ✅ |
 | `make style-check` | سه بررسی‌گر ظاهر (مرحله‌ی B): ۱) قواعد `styles/**` (به‌جز `styles/legacy/`) ۲) ratchet پنج CSS قدیمی با `style-baseline.json` ۳) `module-check` | هر کدام در حالت سبز یک ✓؛ در `make test` هم هست ✅ |
-| `make e2e` | ۲۴ فایل Playwright به‌ترتیب، با `&&` | **با اولین شکست متوقف می‌شود** ✅؛ زمان کل بیش از ۴۵ دقیقه (برآورد قدیمی با فایل‌های کمتر) |
-| `make e2e-all` | هر یک از همان ۲۴ فایل `make e2e` را **جدا** اجرا می‌کند، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL/crash/timeout را چاپ می‌کند (کد خروج ۱ اگر هرکدام ناموفق باشد). `make e2e-all E2E_ARGS="--only v6549,v65414"` فقط همان فایل‌ها؛ `--list`، `--timeout`، `--logdir` هم دارد. لاگ کامل هر فایل در پوشه‌ی موقت (`/tmp/vet-e2e-all`)، نه داخل پروژه | فایل: `tests/e2e/run_all.py`؛ فهرست فایل‌ها از target ‏`e2e:` خوانده می‌شود؛ `v6544.py` و `v6546.py` در آن نیستند ✅ اجرا شد (فاز ۲-ج) |
+| `make e2e` | ۲۹ فایل Playwright به‌ترتیب، با `&&` | **با اولین شکست متوقف می‌شود** ✅؛ فقط روی GitHub Actions |
+| `make e2e-all` | هر یک از همان ۲۹ فایل `make e2e` را **جدا** اجرا می‌کند، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL/crash/timeout را چاپ می‌کند (کد خروج ۱ اگر هرکدام ناموفق باشد). `make e2e-all E2E_ARGS="--only v6549,v65414"` فقط همان فایل‌ها؛ `--list`، `--timeout`، `--logdir` هم دارد. لاگ کامل هر فایل در پوشه‌ی موقت (`/tmp/vet-e2e-all`)، نه داخل پروژه | فایل: `tests/e2e/run_all.py`؛ فهرست فایل‌ها از target ‏`e2e:` خوانده می‌شود؛ `v6544.py` و `v6546.py` در آن نیستند ✅ اجرا شد (فاز ۲-ج) |
 | `make lint` | `lessons check all` + `validate-content` + `check-secrets` | بخشی از `make ci` |
-| `make ci` | `build lint test` | CI (`ci.yml`) از e2e فقط `smoke.py`، `v65453.py` و `v65454.py` را دارد |
+| `make ci` | `build lint eslint test` | CI (`ci.yml`): push فقط همین بررسی‌های سریع؛ تست مرورگری فقط `workflow_dispatch` |
 | `make lessons` | جدول وضعیت ۲۰ درس | فقط‌خواندنی |
 
 اجرای یک تست e2e: `python3 tests/e2e/<نام>.py` (فایل‌ها خودشان سرور استاتیک و Chromium را با `tests/e2e/harness.py` بالا می‌آورند). `v654522.py` متغیر `V654513_ROUTES=route1,route2` را برای محدودکردن مسیرها می‌شناسد ✅.

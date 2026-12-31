@@ -1,4 +1,4 @@
-# MAP.md — فهرست نقشه‌ی کد Vet-PWA (مبنا: V6.5.4.68)
+# MAP.md — فهرست نقشه‌ی کد Vet-PWA (مبنا: V6.5.4.81)
 
 > **این فایل فقط فهرست است (زیر ۱۲ کیلوبایت).** اول فقط همین را بخوان، بعد **فقط** فایل جزئیات لازم را از `docs/map/` باز کن (جدول ۴).
 > برچسب‌ها: ✅ تأییدشده · ⚠️ تأییدنشده. شماره‌خط دستی اینجا نمی‌آید؛ `app.js`، `facts-view.js` و CSS ← `docs/map/index/` (خودکار، `make index`). با جزئیات نخواند، کد درست است.
@@ -22,7 +22,10 @@
 | `content/` | `loader`، `lesson-json`، `catalog`، `topics`، `search` |
 | `ui/` | `home`، `stats`، `course-window`، `shared`، `back-to-links`، `overlay-back`، `a11y`، `markdown`، `svg-icons` |
 | `features/` | ۲۶ ماژول (جدول ۲) |
-| `data/` | `courses.js`، `lessons/<id>/`، `exams/<id>/{terms,facts}` (اسکلت خالی)؛ تولیدی: `content-manifest.js`، `precache.json` |
+| `data/` | `courses.js`، `lessons/<id>/`، `exams/<id>/{terms,facts}` (اسکلت خالی)، `general-dict.js`، `topics.js`، `daily-knowledge.js`؛ تولیدی: `content-manifest.js`، `precache.json` |
+| `AGENTS.md` / `CLAUDE.md` | روند کار و ترتیب خواندن (مرجع اصلی) / قوانین فنی دائمی |
+| `docs/HANDOFF.md`, `docs/TASKS.md` | وضعیت فعلی / فهرست کارها |
+| `.github/workflows/ci.yml` | push: build، lint، eslint، test · مرورگری فقط `workflow_dispatch` (`tests` / `full`) |
 | `scripts/` `tests/` `worker/` `docs/` | ساخت/لینت محتوا · تست Node + `e2e/` · Cloudflare Worker (پرامپت و ابزارها را از `core/ai-client.js` و `core/agent-tools.js` import می‌کند) · مستندات |
 
 ## ۲) ماژول‌های `features/` (الگوی `createX(ctx)`؛ بدنه عیناً جابه‌جا شده) ✅
