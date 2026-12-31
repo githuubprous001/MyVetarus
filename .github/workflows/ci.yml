@@ -13,6 +13,8 @@ on:
         description: "تست کامل مرورگری (e2e-all)؛ فقط با دستور صریح کاربر"
         type: boolean
         default: false
+permissions:
+  contents: read   # GITHUB_TOKEN فقط خواندن؛ آپلود artifact به دسترسی بیشتری نیاز ندارد
 jobs:
   build-test:
     # PR از شاخه‌ی work همین مخزن را push همان commit بررسی می‌کند (دو بار اجرا نشود)
