@@ -110,4 +110,33 @@ await t('مورد ۳۲: _headers تازه است؛ CSP فقط گزارشی و ه
   for (const x of scripts) assert.ok(h.includes(x));
   assert.ok(h.split('\n').every(l => l.length <= 2000), 'سقف طول خط Cloudflare Pages');
 });
+// ── اجراکننده‌ی e2e: انتخاب فایل‌ها (رفتاری؛ ‎--list تست مرورگری اجرا نمی‌کند) ──
+const runner = (...args) => {
+  const r = spawnSync('python3', [path.join(SRC, 'tests/e2e/run_all.py'), '--list', ...args], { encoding: 'utf8' });
+  return { code: r.status, files: r.stdout.split('\n').filter(Boolean).map(f => f.replace(/\.py$/, '')), err: r.stderr };
+};
+const ALL_E2E = fs.readdirSync(path.join(SRC, 'tests/e2e')).filter(f => f.endsWith('.py') && !['harness.py', 'run_all.py'].includes(f)).map(f => f.slice(0, -3)).sort();
+await t('e2e: فهرست کامل همه‌ی فایل‌های تست را دقیقاً یک بار دارد', () => {
+  const r = runner(); assert.equal(r.code, 0, r.err); assert.deepEqual([...r.files].sort(), ALL_E2E);
+});
+await t('e2e: فقط فایل‌های خواسته‌شده انتخاب می‌شوند (فاصله، .py و تکرار مجاز)', () => {
+  assert.deepEqual(runner('--only', 'smoke').files, ['smoke']);
+  assert.deepEqual(runner('--only', ' v65414 , v6549.py,v6549').files, ['v6549', 'v65414']);
+});
+await t('e2e: ورودی خالی، فاصله یا ویرگول خطاست (نه سبزِ کاذب)', () => {
+  for (const x of ['', '  ', ',', ' , ']) { const r = runner('--only', x); assert.notEqual(r.code, 0, JSON.stringify(x)); assert.deepEqual(r.files, []); }
+});
+await t('e2e: نام ناشناخته، حتی کنار نام درست، کل اجرا را رد می‌کند', () => {
+  const r = runner('--only', 'smoke,v0000'); assert.notEqual(r.code, 0); assert.match(r.err, /v0000/); assert.deepEqual(r.files, []);
+});
+await t('e2e: هر فایل در جدول TEST-MAP هست و هر نام جدول وجود دارد', () => {
+  const md = fs.readFileSync(path.join(SRC, 'docs/TEST-MAP.md'), 'utf8');
+  const section = md.split('## تست مرورگری')[1].split('\n## ')[0];
+  const names = new Set(section.split('\n').filter(l => l.startsWith('|')).flatMap(l => [...(l.split('|')[2] || '').matchAll(/`([^`]+)`/g)].flatMap(m => m[1].split(','))).filter(n => n !== 'tests'));
+  assert.deepEqual([...names].sort(), ALL_E2E);
+});
+await t('CI: push فقط روی work و لاگ e2e هنگام شکست آپلود می‌شود', () => {
+  assert.match(CI, /push:\n\s+branches: \[work\]/);
+  assert.match(CI, /if: failure\(\) \|\| cancelled\(\)\n\s+uses: actions\/upload-artifact@/);
+});
 console.log(`\n${pass} passed`);

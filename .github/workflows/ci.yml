@@ -1,6 +1,7 @@
 name: ci
 on:
   push:
+    branches: [work]   # main فقط fast-forward از work است؛ همان commit دوباره اجرا نشود
   pull_request:
   workflow_dispatch:
     inputs:
@@ -14,12 +15,12 @@ on:
         default: false
 jobs:
   build-test:
-    # PR از شاخه‌ی همین مخزن را push همان commit بررسی می‌کند (دو بار اجرا نشود)
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    # PR از شاخه‌ی work همین مخزن را push همان commit بررسی می‌کند (دو بار اجرا نشود)
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository || github.head_ref != 'work'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - name: "Build content (باید diff نسازد: خروجی‌های تولیدشده commit شده‌اند)"
         run: make build && git diff --exit-code -- data/content-manifest.js data/precache.json sw.js content-lock.json core/version.js _headers
@@ -36,10 +37,10 @@ jobs:
     needs: build-test
     timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 22 }        # v65453.py نسخه‌ی تازه را با node می‌سازد
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: '3.12' }
       - name: Playwright (نسخه‌ی ثابت) و Chromium
         run: pip install playwright==1.63.0 && playwright install --with-deps chromium
@@ -49,7 +50,14 @@ jobs:
           TESTS: ${{ inputs.tests }}
         run: |
           if [ "$FULL" = "true" ]; then
-            make e2e-all
+            make e2e-all E2E_ARGS="--logdir e2e-logs"
           else
-            python3 tests/e2e/run_all.py --only "$TESTS"
+            python3 tests/e2e/run_all.py --only "$TESTS" --logdir e2e-logs
           fi
+      - name: لاگ کامل تست‌ها (فقط هنگام شکست یا توقف)
+        if: failure() || cancelled()
+        uses: actions/upload-artifact@v7
+        with:
+          name: e2e-logs-${{ github.run_id }}-${{ github.run_attempt }}
+          path: e2e-logs/
+          if-no-files-found: warn

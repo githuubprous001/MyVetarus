@@ -17,7 +17,8 @@
 - به رفتار برنامه دست نمی‌زند و فقط تست‌های موجود را اجرا می‌کند.
 
 فایل‌هایی که اجرا می‌شوند همان فایل‌های target `e2e:` در Makefile‌اند (منبع واحد).
-v6544.py / v6546.py در Makefile نیستند و اینجا هم اجرا نمی‌شوند.
+هر فایل تست تازه باید هم در target ‏`e2e:` و هم در docs/TEST-MAP.md بیاید (در make test بررسی می‌شود).
+اگر ‎--only داده شود ولی هیچ فایلی انتخاب نشود (خالی، فاصله، ویرگول) اجرا با خطا تمام می‌شود.
 خروجی کامل هر فایل در پوشه‌ی لاگ ذخیره می‌شود (پیش‌فرض: پوشه‌ی موقت سیستم، نه داخل پروژه).
 """
 import argparse, os, re, subprocess, sys, tempfile, time
@@ -98,11 +99,13 @@ def main():
     ap.add_argument('--list', action='store_true', help='فقط فهرست فایل‌ها را چاپ کن')
     a = ap.parse_args()
     names = e2e_files()
-    if a.only:
+    if a.only is not None:
         want = [n.strip().removesuffix('.py') for n in a.only.split(',') if n.strip()]
+        if not want: sys.exit('هیچ فایلی انتخاب نشده است (‎--only خالی است)')
         unknown = [n for n in want if n not in names]
         if unknown: sys.exit('فایل ناشناخته (در target e2e نیست): ' + ', '.join(unknown))
         names = [n for n in names if n in want]
+    if not names: sys.exit('فهرست تست‌ها خالی است (target e2e: در Makefile)')
     if a.list: print('\n'.join(n + '.py' for n in names)); return 0
     os.makedirs(a.logdir, exist_ok=True)
     results = []
