@@ -1,13 +1,14 @@
 # CLAUDE.md — قوانین دائمی کار روی Vet-PWA
 
+قوانین فنی دائمی اینجاست. ترتیب خواندن، روند کار، Git و نسخه در `AGENTS.md` است؛ در تناقض، `AGENTS.md` برنده است.
+
 ## هدف
 فاز بازآرایی تمام شده؛ فاز بعد افزودن قابلیت‌های جدید است. رفتار موجود فقط طبق دستور کاربر تغییر کند. هیچ قابلیت، محتوا یا داده‌ی کاربر حذف یا ناقص نشود. قانون‌های ایمنی زیر (داده، شناسه‌ها، آفلاین، تست) پابرجا هستند.
 
-## شروع هر چت
-0. اول `AGENTS.md`، بعد `docs/HANDOFF.md` و بالای `docs/TASKS.md` را بخوان (کار نیمه‌تمام، شاخه‌ی `work` و روند commit/push).
-1. این فایل را بخوان؛ بعد **اول فقط `docs/MAP.md` (فهرست کوتاه) را بخوان و فقط فایل جزئیات لازم را از `docs/map/` باز کن** (جدول ۴ فهرست می‌گوید کِی). برای تست: فهرست `docs/TEST-MAP.md` و فقط فایل لازم از `docs/test-map/`؛ سابقه‌ی برنامه‌ی بازآرایی (تمام‌شده): `docs/REFACTOR-PLAN.md`. فایل‌های جزئیات را یک‌جا و کامل نخوان.
+## خواندن کم‌هزینه
+1. **اول فقط `docs/MAP.md` (فهرست کوتاه) را بخوان و فقط فایل جزئیات لازم را از `docs/map/` باز کن** (جدول ۴ فهرست می‌گوید کِی). برای تست: فهرست `docs/TEST-MAP.md` و فقط فایل لازم از `docs/test-map/`؛ سابقه‌ی برنامه‌ی بازآرایی (تمام‌شده): `docs/REFACTOR-PLAN.md`. فایل‌های جزئیات را یک‌جا و کامل نخوان.
 2. فایل‌های بزرگ را کامل نخوان؛ با `grep -n` و `sed -n 'a,bp'` بازه‌ی لازم را بخوان. متن فارسی را با Python (`encoding='utf-8'`) برش بزن، نه `cut -c`/`head -c`.
-   بزرگ‌ها (V6.5.4.68): `CHANGELOG-v6.md` (۱۰ KB؛ فقط ابتدای فایل)، `docs/history/CHANGELOG-v6-archive.md` (۳۰۰ KB؛ کامل خوانده نشود)، `tests/v64.mjs` (۲۱۱ KB)، `styles/legacy/theme-v64.css` (۱۶۰ KB)، `tests/e2e/v64.py` (۱۴۶ KB)، `features/facts-view.js` (۷۲ KB)، `app.js` (۶۵ KB)، `docs/map/index/css-index.md` (۴۰ KB)، `docs/map/index/css-tokens.md` (۲۹ KB)، `data/lessons/*/{terms,facts}/*.json`.
+   بزرگ‌ها (V6.5.4.81، تقریبی): `docs/history/CHANGELOG-v6-archive.md` (۳۰۰ KB؛ کامل خوانده نشود)، `tests/v64.mjs` (۲۱۵ KB)، `content-lock.json` (۲۱۰ KB)، `tests/fixtures/legacy-physio1/*.js`، `styles/legacy/theme-v64.css` (۱۶۰ KB)، `tests/e2e/v64.py` (۱۴۵ KB)، `docs/history/css-dead-decls-*.md`، `features/facts-view.js` (۷۲ KB)، `app.js` (۶۵ KB)، `reports/physio1.*`، `styles/legacy/styles.css` (۵۵ KB)، `scripts/make-index.mjs`، `docs/PROMPT-LESSON-JSON.md`، `styles/legacy/{theme-v646-light,theme-v62-complete}.css`، `docs/map/index/css-index.md` (۴۰ KB)، `docs/map/index/css-tokens.md` (۲۹ KB)، `data/lessons/*/{terms,facts}/*.json`.
 
 ## قوانین
 - یک مرحله = یک مسئولیت (JS یا CSS یا DB یا محتوا).
@@ -20,7 +21,7 @@
 - فایل‌های تولیدی دستی ویرایش نشوند: `data/content-manifest.js`، `data/precache.json`، بلوک `/*PRECACHE:START*/…/*PRECACHE:END*/` در `sw.js`، `content-lock.json`، `core/version.js`، `_headers` (تنها استثنای «فایل تازه در ریشه»؛ Cloudflare Pages آن را آنجا می‌خواهد)، `reports/*.json` (مسیر: `make build` یا اسکریپت تولیدکننده)؛ `docs/map/index/*` (چهار ایندکس + `style-baseline.json`) فقط با `make index`.
 - **قفل محتوا:** شناسه‌ی اصطلاح/چکیده جابه‌جا یا دوباره استفاده نشود. `make lock-approve` و `make lock-retire` فقط با دستور صریح کاربر (README ← «قفل محتوا»).
 - فایل JS جدید باید در precache باشد؛ بعد از افزودن: `make build`. ⚠️ `scripts/build-precache.mjs` فقط ریشه و `content/ core/ ui/` را یک‌سطحی می‌بیند؛ `features/` (بازگشتی، فقط `*.js`) از ۲-الف و `styles/` (بازگشتی، فقط `*.css`) از مرحله‌ی B دیده می‌شود.
-- تست قرمز = توقف؛ اول تشخیص، بعد اصلاح. مقایسه با **مبنای واقعی** (`docs/TEST-MAP.md` ← `docs/test-map/02-e2e-baselines.md`)، نه «همه سبز»: مبنا ۳۸۷ ✓ در `make test` (تفکیک: `docs/test-map/01-commands-make-test.md`) و در e2e (`make e2e-all`) ۰ FAIL و ۰ crash (از V6.5.4.54: `v65454.py` ۴ PASS؛ از V6.5.4.41: `v64.py` ۷۸۵ ✓، `v6549.py` ۸۴ ✓، `v6545.py` ۱۱۸ ✓؛ فقط `v65421.py` ناپایدار شناخته‌شده است). عددهای e2e از سوابق‌اند؛ اجرای کامل یک‌جای `e2e-all` بعد از اصلاح تست‌ها تأییدنشده است.
+- تست قرمز = توقف؛ اول تشخیص، بعد اصلاح. مقایسه با **مبنای واقعی** (`docs/TEST-MAP.md` ← `docs/test-map/02-e2e-baselines.md`)، نه «همه سبز»: مبنا ۳۹۴ ✓ در `make test` (تفکیک: `docs/test-map/01-commands-make-test.md`)؛ مبنای e2e از سوابق: ۰ FAIL و ۰ crash (از V6.5.4.54: `v65454.py` ۴ PASS؛ از V6.5.4.41: `v64.py` ۷۸۵ ✓، `v6549.py` ۸۴ ✓، `v6545.py` ۱۱۸ ✓؛ فقط `v65421.py` ناپایدار شناخته‌شده است). عددهای e2e از سوابق‌اند؛ اجرای کامل `e2e-all` روی فهرست فعلی (۲۹ فایل) تأییدنشده است.
 - `docs/history/` فقط سابقه است؛ مرجع وضعیت فعلی نیست.
 - تغییر خارج از دستور مرحله ممنوع؛ باگ دیده‌شده فقط گزارش شود.
 - حدس را واقعیت ننویس؛ با grep/اجرا تأیید کن یا بنویس «تأییدنشده».
@@ -41,18 +42,17 @@
 ## تست و تحویل (کاربر لازم نیست تکرار کند)
 هدف: برنامه باگ نداشته باشد و تست مرورگری در حداقل لازم بماند. خواسته‌ها دقیق و کامل انجام شوند؛ فقط همان‌ها.
 
-**هر تغییر (حالت پیش‌فرض، وقتی کاربر چیز دیگری نگفته):**
-- اگر فایلی تغییر کرد: `make build` و `make index`؛ سپس `make test`.
-- تست مرورگری (Chromium/e2e) فقط برای بخش تغییرکرده.
-- **استثنا:** اگر کد مشترک تغییر کرد (دیتابیس، `app.js`، مسیریابی، `sw.js`، `core/`، `ui/`، CSS مشترک یا `legacy`): همان نوبت `smoke` و e2e بخش‌هایی که از آن تغییر اثر می‌گیرند.
+**هر قدم:** `make build`، `make index`، `make test` در محیط خودت؛ هر سه سبز، بعد commit و push.
+
+**آخر هر تسک:** تست مرورگری بخش تغییرکرده، فقط روی GitHub Actions. **استثنا:** اگر کد مشترک تغییر کرد (دیتابیس، `app.js`، مسیریابی، `sw.js`، `core/`، `ui/`، CSS مشترک یا `legacy`): `smoke` و e2e بخش‌هایی که از آن تغییر اثر می‌گیرند. مجموعه‌ی هر نوع تغییر: `docs/TEST-MAP.md`.
 
 **تست نهایی (فقط وقتی کاربر بگوید «تست نهایی» یا «آخرین تغییر»):**
 1. برای تغییر آخر، همان تست‌های همیشگی بالا.
-2. `smoke` کامل و `make lint`، هر کدام یک بار.
-3. تست مرورگری بخشِ قبلاً تست‌شده **فقط** اگر بعد از تستش دوباره دست خورده باشد.
+2. `make lint` و `smoke` کامل، هر کدام یک بار (`smoke` در همان اجرای Actions بند ۱؛ دو بار اجرا نشود).
+3. تست مرورگری بخشِ قبلاً تست‌شده **فقط** اگر بعد از تستش دوباره دست خورده باشد (سابقه: `docs/HANDOFF.md` و ورودی‌های `CHANGELOG-v6.md`).
 4. **هیچ تست دیگری اجرا نشود؛ `e2e-all` و تست بخش‌های تغییرنکرده ممنوع** (مگر دستور صریح کاربر).
 
-**همیشه:** خروجی تست فقط خلاصه و شکست‌ها؛ تست اجرانشده صریح گزارش شود؛ در ورودی CHANGELOG فایل‌های تغییرکرده و تست‌های مرورگری اجراشده نوشته شود (مبنای تست نهایی در چت تازه)؛ تحویل با commit و push روی GitHub است (`AGENTS.md`)؛ ZIP ساخته نشود.
+**همیشه:** خروجی تست فقط خلاصه و شکست‌ها؛ تست اجرانشده صریح گزارش شود؛ فایل‌های تغییرکرده و تست‌های اجراشده در `docs/HANDOFF.md` و هنگام نسخه‌ی تازه در ورودی CHANGELOG نوشته شود؛ تحویل با GitHub است (`AGENTS.md`)؛ ZIP فقط با درخواست صریح کاربر.
 
 ## ایندکس‌ها
 - ایندکس‌های بزرگ (`css-index.md`، `css-tokens.md`) کامل خوانده نشوند؛ با `grep -n` (یا `make css-find CLASS=...`) فقط بخش لازم.
@@ -79,12 +79,12 @@
 - اگر بخش، ماژول هم‌نام در `features/` ندارد، استایلش منتقل نشود و درجا ویرایش شود.
 
 ## دستورها
-`make build` · `make test` (≈۵ ثانیه) · `make e2e` (۲۴ فایل؛ بیش از ۴۵ دقیقه؛ با `&&` بسته است و با اولین شکست متوقف می‌شود؛ هر دستور ابزار ≤ ۳۰۰s ← فایل‌ها را جدا اجرا کن: `python3 tests/e2e/<نام>.py`) · `make e2e-all` (همان ۲۴ فایل؛ بیش از ۴۵ دقیقه؛ هر فایل جدا، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL را چاپ می‌کند؛ زیرمجموعه: `make e2e-all E2E_ARGS="--only smoke,v6549"`؛ سقف ۳۰۰s ابزار ← در پس‌زمینه با `setsid nohup … &` اجرا کن) · `make lint` · `make eslint` · `make lessons` · `make ci` · `make index` (ایندکس‌های خودکار + `style-baseline.json` در `docs/map/index/`؛ بعد از تغییر CSS/`app.js`/`features/facts-view.js` اجرا شود؛ baseline را فقط پایین می‌آورد) · `make index-check` (در `make test` هست؛ کهنه = قرمز) · `make css-find CLASS=نام` (فایل و شماره‌خط قاعده‌های کلاس/پیشوند/متغیر) · `make style-check` (سه بررسی‌گر ظاهر؛ در `make test` هست) · `make vendor` (دریافت Dexie؛ بعدش `make build`) · `make release-check` (شرط‌های انتشار: lint سخت‌گیر و Readiness Gate) · `make release-status` (وضعیت انتشار، همراه smoke).
-قبل از اجرای e2e: Chromium + `playwright` (پایتون) لازم است. اجرا ← `tests/e2e/__pycache__/` می‌سازد؛ قبل از commit حذفش کن.
-`make e2e-all` ساخته شده (فاز ۲-ج)؛ دستورهای سریع دیگر (`test-quick`, `e2e-quiet`, `test-<feature>`) هنوز ساخته نشده‌اند.
+`make build` · `make test` (≈۵ ثانیه) · `make e2e` (۲۹ فایل؛ با `&&` بسته است و با اولین شکست متوقف می‌شود) · `make e2e-all` (همان ۲۹ فایل؛ هر فایل جدا، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL را چاپ می‌کند؛ زیرمجموعه: `make e2e-all E2E_ARGS="--only smoke,v6549"`) · `make lint` · `make eslint` · `make lessons` · `make ci` · `make index` (ایندکس‌های خودکار + `style-baseline.json` در `docs/map/index/`؛ بعد از تغییر CSS/`app.js`/`features/facts-view.js` اجرا شود؛ baseline را فقط پایین می‌آورد) · `make index-check` (در `make test` هست؛ کهنه = قرمز) · `make css-find CLASS=نام` (فایل و شماره‌خط قاعده‌های کلاس/پیشوند/متغیر) · `make style-check` (سه بررسی‌گر ظاهر؛ در `make test` هست) · `make vendor` (دریافت Dexie؛ بعدش `make build`) · `make release-check` (شرط‌های انتشار: lint سخت‌گیر و Readiness Gate) · `make release-status` (وضعیت انتشار؛ smoke هم اجرا می‌کند، پس محلی اجرا نشود).
+تست‌های مرورگری (`e2e`, `e2e-all`, `tests/e2e/*.py`) فقط روی GitHub Actions اجرا می‌شوند.
+دستورهای سریع دیگر (`test-quick`, `e2e-quiet`, `test-<feature>`) ساخته نشده‌اند.
 
 ## نسخه و تحویل
-- هر مرحله‌ی تغییردهنده‌ی کد نسخه‌ی جدید دارد و با git تحویل می‌شود؛ ZIP ساخته نشود. مرحله‌ی مستندات (فاز ۱) نسخه را عوض نمی‌کند.
+- زمان تغییر نسخه و به‌روزکردن `main`: `AGENTS.md` ← «نسخه و main».
 - نسخه فقط در `VERSION` عوض می‌شود؛ بعدش `make build` (فایل `core/version.js` را می‌سازد) و در ابتدای `CHANGELOG-v6.md` ورودی `## VX — تاریخ (عنوان)`. شماره‌ی نسخه را در فایل یا تست دیگری دستی ننویس.
 - فهرست `docs/MAP.md` (و در صورت لزوم فایل جزئیات مربوط در `docs/map/`) با هر تغییر ساختاری به‌روز شود؛ فهرست باید حدود ۱۲ KB یا کمتر بماند. شماره‌خط را دستی ننویس؛ به فهرست‌های خودکار `docs/map/index/` ارجاع بده.
 
