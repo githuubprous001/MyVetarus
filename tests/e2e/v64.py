@@ -1297,9 +1297,14 @@ for mobile, tag in ((True, 'mobile'), (False, 'desktop')):
         ok(abs(g['inp']-28.8)<.05 and abs(g['unit']-12.94)<.05, f'{T}: number box text (V6.5.4.12: typed 28.8; V6.5.4.18: unit 25% smaller → 12.94) {g["inp"]} {g["unit"]}')
         ok(g['sameRow'] and g['ph'] == 'تعداد' and g['aria'] == 'تعداد هدف', f'{T}: «تعداد» + unit on the same line (V6.5.4.12: unit absolute at the left edge) {g}')
         p.fill('[data-gf-input]', '12'); p.wait_for_timeout(250)
+        # حداکثر طول عدد ۴ رقم است (maxlength)؛ کادر باید با متن پهن شود و هر ۴ رقم کامل دیده شوند
+        p.fill('[data-gf-input]', '8888'); p.wait_for_timeout(250)
+        box = p.evaluate("""()=>{const i=document.querySelector('.gf-input'), c=getComputedStyle(i), x=document.createElement('canvas').getContext('2d');
+          x.font=`${c.fontWeight} ${c.fontSize} ${c.fontFamily}`; const r=document.querySelector('.gf-grow').getBoundingClientRect(), n=document.querySelector('.gf-numbox').getBoundingClientRect();
+          return {len:i.value.length, text:x.measureText(i.value).width, input:i.clientWidth, scroll:i.scrollWidth, inside:r.left>=n.left && r.right<=n.right}}""")
         unit = p.inner_text('[data-gf-unit]').strip()
-        box = p.evaluate("()=>{const e=document.querySelector('.gf-grow'), c=getComputedStyle(e); return {w:e.getBoundingClientRect().width, min:c.minWidth, font:c.fontSize, family:c.fontFamily.slice(0,30), v:e.dataset.v}}")
-        ok(unit != '' and box['w'] > 60, f'{T}: input box roomy (V6.5.4.12: room for 5 digits) unit={unit!r} {box}')
+        ok(unit != '' and box['len'] == 4 and box['text'] <= box['input'] + 1 and box['scroll'] <= box['input'] + 1 and box['inside'], f'{T}: input box roomy (all 4 digits fully visible) unit={unit!r} {box}')
+        p.fill('[data-gf-input]', '12'); p.wait_for_timeout(250)
         p.click('[data-gf-save]'); p.wait_for_timeout(2500)
         ok(p.query_selector('[data-gf-save].done') is not None, f'{T}: «هدف ذخیره شد» still shown at 2.5s')
         p.wait_for_timeout(1100)
