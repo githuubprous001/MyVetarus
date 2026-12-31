@@ -189,6 +189,12 @@ await t('e2e اجرا: لاگ هر فایل ذخیره می‌شود و اجرا
 await t('e2e اجرا: همه سالم ← کد خروج ۰', () => {
   const r = spawnSync('python3', FAKE.args('--only', 'f_last'), { encoding: 'utf8' }); assert.equal(r.status, 0, r.stdout + r.stderr);
 });
+await t('e2e اجرا: فقط در GitHub Actions خلاصه و لاگ شکست‌ها annotation می‌شود', () => {
+  const go = v => spawnSync('python3', FAKE.args('--only', 'f_fail,f_last'), { encoding: 'utf8', env: { ...process.env, GITHUB_ACTIONS: v } }).stdout;
+  const on = go('true'); assert.match(on, /^::notice title=e2e::f_fail FAIL PASS 1 FAIL 1 .*%0Af_last OK /m);
+  assert.match(on, /^::error title=f_fail\.py FAIL::two%0A.*PASS one%0AFAIL two/m); assert.doesNotMatch(on, /::error title=f_last/);
+  assert.doesNotMatch(go(''), /^::/m);
+});
 await t('e2e اجرا: هنگام timeout پردازش تست و فرزندش بسته می‌شوند', async () => {
   try { assert.equal(pidsOf(FAKE.d).length, 2); assert.ok(await until(() => !pidsOf(FAKE.d).some(alive), 5000)); } finally { killLeft(FAKE.d); }
 });

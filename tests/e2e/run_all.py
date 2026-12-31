@@ -21,6 +21,7 @@
 فایل‌هایی که اجرا می‌شوند همان فایل‌های target `e2e:` در Makefile‌اند (منبع واحد).
 هر فایل تست تازه باید هم در target ‏`e2e:` و هم در docs/TEST-MAP.md بیاید (در make test بررسی می‌شود).
 اگر ‎--only داده شود ولی هیچ فایلی انتخاب نشود (خالی، فاصله، ویرگول) اجرا با خطا تمام می‌شود.
+در GitHub Actions خلاصه و انتهای لاگ شکست‌ها به‌صورت annotation هم چاپ می‌شود.
 خروجی کامل هر فایل در پوشه‌ی لاگ ذخیره می‌شود (پیش‌فرض: پوشه‌ی موقت سیستم، نه داخل پروژه).
 """
 import argparse, os, re, signal, subprocess, sys, tempfile, time
@@ -106,6 +107,17 @@ def report(results, logdir):
     return 1 if bad else 0
 
 
+def annotate(results, logdir):
+    """فقط در GitHub Actions: خلاصه و انتهای لاگ شکست‌ها به‌صورت annotation (خواندنی بدون دانلود لاگ؛ سقف GitHub ده خطا در هر step)."""
+    esc = lambda s: s.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+    table = [f"{r['name']} {r['status']} PASS {r['passed']} FAIL {len(r['fails'])} {r['secs']:.0f}s" for r in results]
+    print('::notice title=e2e::' + esc('\n'.join(table)))
+    for r in [r for r in results if r['status'] != 'OK' or r['fails']][:10]:
+        with open(os.path.join(logdir, r['name'] + '.log'), 'rb') as f: tail = f.read().decode('utf-8', 'replace')[-2500:]
+        head = '\n'.join(r['fails'] + ([r['crash']] if r['crash'] else []))[:2500]
+        print(f"::error title={r['name']}.py {r['status']}::" + esc(head + '\n── انتهای لاگ ──\n' + tail))
+
+
 # ───────────── ۵) ورودی برنامه ─────────────
 def main():
     ap = argparse.ArgumentParser(description='اجرای جداگانه‌ی هر فایل e2e و ادامه بعد از شکست')
@@ -130,7 +142,9 @@ def main():
         print(f'[{i}/{len(names)}] {n}.py …', flush=True)
         r = run_one(n, a.timeout, a.logdir); results.append(r)
         print(f"    ← {r['status']}  PASS {r['passed']}  FAIL {len(r['fails'])}  ({r['secs']:.0f}s)", flush=True)
-    return report(results, a.logdir)
+    code = report(results, a.logdir)
+    if os.environ.get('GITHUB_ACTIONS') == 'true': annotate(results, a.logdir)
+    return code
 
 
 if __name__ == '__main__':
