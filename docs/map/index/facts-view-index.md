@@ -1,9 +1,9 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # facts-view-index — بخش‌ها و توابع features/facts-view.js
-> features/facts-view.js: 812 خط؛ `createFactsView(ctx)` در خط 36-812. بنر داخلی = `// ---------- عنوان ----------`؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر).
+> features/facts-view.js: 818 خط؛ `createFactsView(ctx)` در خط 36-818. بنر داخلی = `// ---------- عنوان ----------`؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر).
 > هر ردیف `نام a-b` یک تابع داخلیِ هم‌سطح است (function یا const با arrow)؛ «متغیر» = const/let هم‌سطحِ غیرتابع. تابع‌های تودرتو ثبت نمی‌شوند.
-> 8 بخش، 85 تابع داخلی.
+> 8 بخش، 86 تابع داخلی.
 
 ## سطح فایل (بیرون از createFactsView)
 
@@ -49,7 +49,7 @@
 ### 176-182 تب‌ها (برای سازگاری؛ رابط جدید از پنجره‌ی درس استفاده می‌کند)
 - tabs 177-181
 - renderTabsFor 182
-### 184-499 کارت
+### 184-505 کارت
 - list 185
 - srcText 186
 - chips 189-194
@@ -79,38 +79,39 @@
 - armHits 447-462
 - openFull 464-475
 - showFactInList 482-488
-- goTerm 492-499
+- showTerm 492-495
+- goTerm 498-505
   متغیر: FIT_MIN, fullEl, fullRel, fullPrev, HIT_DELAY, HIT_MS, hitsCleanup, EYE_SVG
-### 502-537 V6.5.4.21 (بند ۷): «بازگشت به پیوندها»
-- q1 504
-- takeSnapshot 505-514
-- armBack 515
-- nextRender 516-519
-- goBackToLinks 520-537
-### 539-603 Related Sheet (۶.۵)
-- crumbLabel 541
-- closeSheets 542-547
-- onSheetKey 548
-- popSheet 549
-- openSheet 550-556
-- sheetBody 557-573
-- paintSheet 574-603
+### 508-543 V6.5.4.21 (بند ۷): «بازگشت به پیوندها»
+- q1 510
+- takeSnapshot 511-520
+- armBack 521
+- nextRender 522-525
+- goBackToLinks 526-543
+### 545-609 Related Sheet (۶.۵)
+- crumbLabel 547
+- closeSheets 548-553
+- onSheetKey 554
+- popSheet 555
+- openSheet 556-562
+- sheetBody 563-579
+- paintSheet 580-609
   متغیر: sheetEl, sheetRelease, sheetOpener
-### 605-632 گزارش خطا (۹.۸)
-- report 606-632
-### 634-668 کشوی آیکون‌های پایین کارت (V6.4.6 بند ۱۶) — همان رفتار فلش‌کارت اصطلاحات
-- closePills 637-639
-- onPill 640-644
-- toggleHardFor 645-668
-### 670-812 عمل‌ها
-- grade 671-684
-- reveal 686-692
-- setFilter 693
-- finishIfDone 695-700
-- markReadCurrent 702-706
-- nextQ 707
-- prevQ 708
-- bindRowFit 712-721
-- bind 724-784
-- applyRoute 787-794
+### 611-638 گزارش خطا (۹.۸)
+- report 612-638
+### 640-674 کشوی آیکون‌های پایین کارت (V6.4.6 بند ۱۶) — همان رفتار فلش‌کارت اصطلاحات
+- closePills 643-645
+- onPill 646-650
+- toggleHardFor 651-674
+### 676-818 عمل‌ها
+- grade 677-690
+- reveal 692-698
+- setFilter 699
+- finishIfDone 701-706
+- markReadCurrent 708-712
+- nextQ 713
+- prevQ 714
+- bindRowFit 718-727
+- bind 730-790
+- applyRoute 793-800
   متغیر: fitRO, fitFontsBound, keyBound

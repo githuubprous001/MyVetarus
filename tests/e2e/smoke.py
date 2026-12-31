@@ -66,11 +66,12 @@ def _(s):
     # اولین چکیده‌ای که چیپ دارد
     p.fill('.fact-search', 'پمپ سدیم'); p.wait_for_timeout(400)
     p.click('.fact-row'); p.wait_for_selector('.term-chip')
-    # V6.4.7.34: چیپ ← لیست اصطلاحات + پنجره‌ی کارت؛ پنجره‌ی «مسیر» از دکمه‌ی «چکیده‌های مرتبط» همان کارت (کلیک اول کشو، دوم باز) می‌آید
+    # چیپ ← فقط پنجره‌ی کارت روی همان صفحه؛ پنجره‌ی «مسیر» از دکمه‌ی «چکیده‌های مرتبط» همان کارت (کلیک اول کشو، دوم باز) می‌آید
     p.click('.term-chip'); p.wait_for_selector('[data-sheet=term-full]', timeout=6000); p.wait_for_timeout(500)
+    assert '#/facts/' in p.url and p.query_selector('[data-sheet=full]'), p.url
     p.click('[data-sheet=term-full] .fc-related'); p.wait_for_timeout(450); p.click('[data-sheet=term-full] .fc-related')
     p.wait_for_selector('.sheet-overlay[data-sheet="1"]'); p.wait_for_timeout(300)
-    p.evaluate("()=>document.querySelector('[data-sheet=term-full]')?.remove()")
+    p.evaluate("()=>document.querySelectorAll('[data-sheet=term-full],[data-sheet=full]').forEach(e=>e.remove())")
     p.wait_for_selector('.sheet[role=dialog]')
     assert p.query_selector('.sheet-crumbs')
     assert 'چکیده‌های مرتبط' in p.inner_text('.sheet')

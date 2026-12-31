@@ -1,7 +1,7 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # app-index — بنرها و توابع سطح‌بالای app.js
-> app.js: 1157 خط. بنر = کامنت `// ==== عنوان ====` (`###`) و `// ---- عنوان ----` (`####`)؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر؛ خط‌های خالی پایانی کنار گذاشته شد).
+> app.js: 1158 خط. بنر = کامنت `// ==== عنوان ====` (`###`) و `// ---- عنوان ----` (`####`)؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر؛ خط‌های خالی پایانی کنار گذاشته شد).
 > هر ردیف `نام a-b` یک تابع سطح‌بالا (function یا const با arrow/function) است؛ `createX ⇒ { … }` = اتصال ماژول `features/`؛ «متغیر» = const/let سطح‌بالای غیرتابع. ورودی و دستورهای اجرایی ثبت نمی‌شوند.
 > 60 بنر، 86 تابع سطح‌بالا. بخش‌های استخراج‌شده (فقط بنر + یک خط createX) در همین فهرست می‌آیند؛ بدنه‌شان در features/ است.
 
@@ -57,7 +57,7 @@
 - fileExists 310-325
 - createJsonFetcher ⇒ { fetchJson } 327
   متغیر: fileExistsCache, contentDeps
-### 330-389 V6.4: مطالعه‌ی یکتا / مبحث‌ها (توابع lazy؛ پیش از init فراخوانی نمی‌شوند)
+### 330-390 V6.4: مطالعه‌ی یکتا / مبحث‌ها (توابع lazy؛ پیش از init فراخوانی نمی‌شوند)
 - getStudyState 334-339
 - invalidateStudy 340
 - allTopics 341
@@ -69,129 +69,129 @@
 - termSessionNum 348-352
 - numTermSessionsOf 354-358
 - sessLbl 360-365
-- createFactsView ⇒ { factsView } 367-389
+- createFactsView ⇒ { factsView } 367-390
   متغیر: studyCache, studyVer
-### 391-534 LESSON LOADING
-- findSub 393
-- shownCourses 394
+### 392-535 LESSON LOADING
+- findSub 394
+- shownCourses 395
   متغیر: DEV_MODE
-#### 396-534 V6.4: کاتالوگ محتوا + پروفایل + اهداف
-- createCatalog ⇒ { catalog } 397
-- getModels 398
-- getQuizSessions 399
-- getProfile 400-407
-- getGoals 408-415
-- saveGoals 416
-- createCourseWindow ⇒ { courseWindow } 418
-- createHome ⇒ { homeUi } 419
-- createStats ⇒ { statsUi } 420
-- loadLesson 422-450
-- currentTerms 452
-- currentStories 453
-- getNumSessions 455-457
-- currentTopicInfo 460-464
-- termsOfSession 466-481
-- getAllViewedTerms 483-491
-- afterStudyEvent 494-511
-- recordTermStudy 514-525
-- markCardStudied 527-534
+#### 397-535 V6.4: کاتالوگ محتوا + پروفایل + اهداف
+- createCatalog ⇒ { catalog } 398
+- getModels 399
+- getQuizSessions 400
+- getProfile 401-408
+- getGoals 409-416
+- saveGoals 417
+- createCourseWindow ⇒ { courseWindow } 419
+- createHome ⇒ { homeUi } 420
+- createStats ⇒ { statsUi } 421
+- loadLesson 423-451
+- currentTerms 453
+- currentStories 454
+- getNumSessions 456-458
+- currentTopicInfo 461-465
+- termsOfSession 467-482
+- getAllViewedTerms 484-492
+- afterStudyEvent 495-512
+- recordTermStudy 515-526
+- markCardStudied 528-535
   متغیر: termStudyInflight
-### 535-555 PROGRESS
-- computeLessonProgress 536-555
-### 557-587 STREAK (Phase 1: local date + study-only)
-- computeStreak 558-578
-- getActiveDays 580-587
-### 589-609 ACHIEVEMENTS
-- computeAchievements 602-609
+### 536-556 PROGRESS
+- computeLessonProgress 537-556
+### 558-588 STREAK (Phase 1: local date + study-only)
+- computeStreak 559-579
+- getActiveDays 581-588
+### 590-610 ACHIEVEMENTS
+- computeAchievements 603-610
   متغیر: ACHIEVEMENTS
-### 611-616 جستجوی یکپارچه (اصطلاح + چکیده)
-- searchFacts 612-616
-### 618-674 TOOLTIP
-- setActiveWord 623-627
-- showTipBox 628-651
-- hideTipBox 652
+### 612-617 جستجوی یکپارچه (اصطلاح + چکیده)
+- searchFacts 613-617
+### 619-675 TOOLTIP
+- setActiveWord 624-628
+- showTipBox 629-652
+- hideTipBox 653
   متغیر: tipHideTimer, TIP_GAP, TIP_GAP_FLASHCARD, activeWordEl
-### 676-822 WRAP
-- findTermMatches 678-694
-- termMeaningHtml 700-723
-- termExtrasHtml 726-738
-- wrapUsage 740-778
-- wrapStory 780-816
-- buildTermMap 818-822
-### 824-825 RENDER: Drawer (v5: no home, no progress, no close X)
-- createShellNav ⇒ { renderBottomNav, renderDrawer, renderTopbar } 825
-### 827-828 BOTTOM NAV (v5: home left, more right)
-### 830-831 PERSIAN CALENDAR
-- createPersianCalendar ⇒ { renderCalendar } 831
-### 833-834 HOME
-- createHomePage ⇒ { renderHome } 834
-### 836-837 ALL COURSES
-- createAllCourses ⇒ { renderAllCourses } 837
-### 840-841 PROGRESS
-- createProgressPage ⇒ { renderProgress } 841
-### 843-844 SESSION BAR
-- createSessionBar ⇒ { renderSessionBar, refreshSessionBar, bindSessionBarEvents } 844
-### 846-847 CARD
-- createCard ⇒ { renderCard } 847
-### 849-855 FLASHCARD
-- createTermFull ⇒ { openTermFull, closeTermFull, isTermFullFor } 853
-- createFlashcard ⇒ { setStudyMode, fcToolsHtml, closeFcPills, termHeadInner, showTermInList, openPendingTerm, renderStudy, bindFlashcardEvents, startReviewQueue, flipCurrentCard, nextCard, prevCard, toggleHardForCurrentCard } 855
-### 857-858 QUIZ
-### 860-861 V6.5.4.11: صفحه‌ی شروع آزمون — سه Dropdown اختصاصیِ زنجیره‌ای (درس ← مبحث ← جلسه)
-- createQuiz ⇒ { renderQuiz, updateQuizSessionStatus } 861
-### 863-864 STORIES
-- createStories ⇒ { renderStories } 864
-### 866-867 HARD / PROBLEM
-- createHardProblem ⇒ { renderHardOrProblem } 867
-### 869-870 SEARCH
-- createSearch ⇒ { renderSearch, runSearch, bindSearchInputs } 870
-### 872-873 CHARTS
-- createCharts ⇒ { renderCharts, drawCharts } 873
-### 875-877 AI CHAT — فراخوانی createAIChat
-- createAIChat ⇒ { apiBase, askModel, buildAIContext, currentAiMode, openChatPanel, sendPendingReports, testApiKey, toggleChatPanel, updateFab } 877
-### 879 SETTINGS
-### 880-881 حریم خصوصی و سلب مسئولیت (۱۴)
-- createSettings ⇒ { renderPrivacy, renderSettings } 881
-### 883-884 OFFLINE PREP
-- createDeveloper ⇒ { renderDeveloper, bindDeveloperEvents } 884
-### 886-887 DEVELOPER
-### 889-890 AI CHAT
-### 892-893 RENDER DISPATCHER
-### 895-896 SEARCH DEBOUNCE
-### 898-899 CARD ACTIONS
-### 901-906 ONLINE STATUS
-- updateOnlineStatus 902-906
-### 908-926 DRAWER HELPERS
-- setDrawerOpen 911-926
+### 677-823 WRAP
+- findTermMatches 679-695
+- termMeaningHtml 701-724
+- termExtrasHtml 727-739
+- wrapUsage 741-779
+- wrapStory 781-817
+- buildTermMap 819-823
+### 825-826 RENDER: Drawer (v5: no home, no progress, no close X)
+- createShellNav ⇒ { renderBottomNav, renderDrawer, renderTopbar } 826
+### 828-829 BOTTOM NAV (v5: home left, more right)
+### 831-832 PERSIAN CALENDAR
+- createPersianCalendar ⇒ { renderCalendar } 832
+### 834-835 HOME
+- createHomePage ⇒ { renderHome } 835
+### 837-838 ALL COURSES
+- createAllCourses ⇒ { renderAllCourses } 838
+### 841-842 PROGRESS
+- createProgressPage ⇒ { renderProgress } 842
+### 844-845 SESSION BAR
+- createSessionBar ⇒ { renderSessionBar, refreshSessionBar, bindSessionBarEvents } 845
+### 847-848 CARD
+- createCard ⇒ { renderCard } 848
+### 850-856 FLASHCARD
+- createTermFull ⇒ { openTermFull, closeTermFull, isTermFullFor } 854
+- createFlashcard ⇒ { setStudyMode, fcToolsHtml, closeFcPills, termHeadInner, showTermInList, openPendingTerm, renderStudy, bindFlashcardEvents, startReviewQueue, flipCurrentCard, nextCard, prevCard, toggleHardForCurrentCard } 856
+### 858-859 QUIZ
+### 861-862 V6.5.4.11: صفحه‌ی شروع آزمون — سه Dropdown اختصاصیِ زنجیره‌ای (درس ← مبحث ← جلسه)
+- createQuiz ⇒ { renderQuiz, updateQuizSessionStatus } 862
+### 864-865 STORIES
+- createStories ⇒ { renderStories } 865
+### 867-868 HARD / PROBLEM
+- createHardProblem ⇒ { renderHardOrProblem } 868
+### 870-871 SEARCH
+- createSearch ⇒ { renderSearch, runSearch, bindSearchInputs } 871
+### 873-874 CHARTS
+- createCharts ⇒ { renderCharts, drawCharts } 874
+### 876-878 AI CHAT — فراخوانی createAIChat
+- createAIChat ⇒ { apiBase, askModel, buildAIContext, currentAiMode, openChatPanel, sendPendingReports, testApiKey, toggleChatPanel, updateFab } 878
+### 880 SETTINGS
+### 881-882 حریم خصوصی و سلب مسئولیت (۱۴)
+- createSettings ⇒ { renderPrivacy, renderSettings } 882
+### 884-885 OFFLINE PREP
+- createDeveloper ⇒ { renderDeveloper, bindDeveloperEvents } 885
+### 887-888 DEVELOPER
+### 890-891 AI CHAT
+### 893-894 RENDER DISPATCHER
+### 896-897 SEARCH DEBOUNCE
+### 899-900 CARD ACTIONS
+### 902-907 ONLINE STATUS
+- updateOnlineStatus 903-907
+### 909-927 DRAWER HELPERS
+- setDrawerOpen 912-927
   متغیر: drawerTrapRelease
-### 928-944 MODAL HELPERS
-- openModalWithFocus 932-936
-- closeModal 938-944
+### 929-945 MODAL HELPERS
+- openModalWithFocus 933-937
+- closeModal 939-945
   متغیر: modalTrapRelease, modalOnClose
-### 946-947 SESSION HELPERS
-### 949-950 EVENTS
-### 952-954 QUIZ LOGIC
-- createQuizLogic ⇒ { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed } 954
-### 956-957 EXPORT / IMPORT
-- createExportImport ⇒ { exportJSON, exportXLSX, importJSON } 957
-### 959-960 CHAT PANEL
-### 962-963 COMMAND PALETTE
-- createCommandPalette ⇒ { openPalette, closePalette } 963
-### 965-966 ONBOARDING
-- createOnboarding ⇒ { checkOnboarding } 966
-### 968-969 HELP (راهنما)
-- createHelp ⇒ { showHelpModal } 969
-### 971-972 EVENTS — فراخوانی
-- createEvents ⇒ { bindEvents, openLesson, bindCardActions, backupBannerHtml, showStatus } 972
-### 974-976 ROUTE HANDLER
-- createProfile ⇒ { renderProfile } 975
-- createRenderer ⇒ { render, handleRouteChange } 976
-### 978-988 UPDATE BANNER
-- showUpdateBanner 979-985
-- hideUpdateBanner 986-988
-### 990-1015 GLOBAL KEYBOARD SHORTCUTS
-### 1017-1034 MIGRATION: کلید پایدار اصطلاح (B9)
-- prefillTermMaps 1018-1023
-- runTermMigration 1024-1034
-### 1036-1157 INIT
-- init 1037-1155
+### 947-948 SESSION HELPERS
+### 950-951 EVENTS
+### 953-955 QUIZ LOGIC
+- createQuizLogic ⇒ { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed } 955
+### 957-958 EXPORT / IMPORT
+- createExportImport ⇒ { exportJSON, exportXLSX, importJSON } 958
+### 960-961 CHAT PANEL
+### 963-964 COMMAND PALETTE
+- createCommandPalette ⇒ { openPalette, closePalette } 964
+### 966-967 ONBOARDING
+- createOnboarding ⇒ { checkOnboarding } 967
+### 969-970 HELP (راهنما)
+- createHelp ⇒ { showHelpModal } 970
+### 972-973 EVENTS — فراخوانی
+- createEvents ⇒ { bindEvents, openLesson, bindCardActions, backupBannerHtml, showStatus } 973
+### 975-977 ROUTE HANDLER
+- createProfile ⇒ { renderProfile } 976
+- createRenderer ⇒ { render, handleRouteChange } 977
+### 979-989 UPDATE BANNER
+- showUpdateBanner 980-986
+- hideUpdateBanner 987-989
+### 991-1016 GLOBAL KEYBOARD SHORTCUTS
+### 1018-1035 MIGRATION: کلید پایدار اصطلاح (B9)
+- prefillTermMaps 1019-1024
+- runTermMigration 1025-1035
+### 1037-1158 INIT
+- init 1038-1156

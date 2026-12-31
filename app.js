@@ -373,6 +373,7 @@ const factsView = createFactsView({
   termCardHtml: async id => { const t = appState.lesson?.lookups?.termsById.get(id); if (!t) return ''; return renderCard(t, await getState(appState.currentSub, t.en), { sheet: true }); },
   openTermCard: id => { const t = appState.lesson?.lookups?.termsById.get(id); return t ? openTermFull(t) : undefined; },   // V6.5.4.21 (بند ۷): «بازگشت به پیوندها» پنجره‌ی کارت اصطلاحِ زیرین را برمی‌گرداند
   closeTermCard: () => closeTermFull(),
+  openTermChip: id => { const t = appState.lesson?.lookups?.termsById.get(id); if (t) { openTermFull(t); return recordTermStudy(t, 'open'); } },
   showTermInList: id => showTermInList(id),   // V6.4.7.34: چیپ اصطلاحِ پایین چکیده ← لیست اصطلاحات + پنجره‌ی همان اصطلاح
   study: {
     getState: () => getStudyState(),

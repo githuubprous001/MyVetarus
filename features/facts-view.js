@@ -468,7 +468,7 @@ export function createFactsView(ctx) {
     const ov = document.createElement('div'); ov.className = 'sheet-overlay'; ov.dataset.sheet = 'full'; ov.dataset.fid = id;
     ov.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" tabindex="-1" aria-label="چکیده ${esc(f.id)}"><div class="sheet-body">${cardHtml(f, { revealed: true, state: S.cache?.states.get(f.id), tools: true })}</div></div>`;
     // V6.4.7.32 (بند ۹): دکمه‌ی «بستن» حذف شد؛ بستن با کلیک بیرون پنجره یا Esc (مثل پنجره‌ی کارت اصطلاح)
-    ov.addEventListener('click', e => { if (e.target === ov) closeFull(); const r = e.target.closest('[data-act="report"]'); if (r) report(r.dataset.id); const pl = e.target.closest('[data-act="pill"]'); if (pl) onPill(pl); const ch = e.target.closest('[data-act="term"]'); if (ch) goTerm(ch.dataset.term); });
+    ov.addEventListener('click', e => { if (e.target === ov) closeFull(); const r = e.target.closest('[data-act="report"]'); if (r) report(r.dataset.id); const pl = e.target.closest('[data-act="pill"]'); if (pl) onPill(pl); const ch = e.target.closest('[data-act="term"]'); if (ch) showTerm(ch.dataset.term); });
     document.body.appendChild(ov); fullEl = ov; document.addEventListener('keydown', onFullKey, true);
     fullRel = createFocusTrap(ov.querySelector('.sheet'), { initialFocus: () => ov.querySelector('.sheet') });
     if (S.tab === 'list' && S.q) armHits(wrapHits(ov.querySelector('.sheet-body'), S.q));   // V6.4.7.34
@@ -487,8 +487,14 @@ export function createFactsView(ctx) {
     openFull(id);   // V6.5.4.16 (بند ۱۳): پنجره‌ی کامل چکیده بلافاصله باز می‌شود و لیست در پس‌زمینه‌اش ساخته می‌شود (بعدش ردیف همان چکیده فقط ثبتِ «باز شده» را انجام می‌دهد)
   }
 
-  // V6.4.7.34: کلیک روی مستطیلِ اصطلاحِ مرتبطِ پایین هر چکیده ← صفحه‌ی اصطلاحاتِ همان مبحث، حالت «لیست»، و پنجره‌ی کارت همان اصطلاح (مثل کلیک روی ردیفش در لیست) باز می‌شود.
+  // V6.4.7.34: «مشاهده کامل اصطلاح» ← صفحه‌ی اصطلاحاتِ همان مبحث، حالت «لیست»، و پنجره‌ی کارت همان اصطلاح (مثل کلیک روی ردیفش در لیست) باز می‌شود.
   // اگر ctx.showTermInList نبود (مثلاً تست واحد)، همان پنجره‌ی قدیمیِ «مسیر» باز می‌شود. چیپ‌های داخل پنجره‌ی مسیر (چکیده‌های مرتبط) دست‌نخورده‌اند.
+  function showTerm(tid) {   // چیپ پایین چکیده: فقط پنجره‌ی کارت؛ صفحه‌ی پشت هیچ‌جا نمی‌رود
+    if (!termById(tid)) return;
+    return typeof ctx.openTermChip === 'function' ? ctx.openTermChip(tid) : openSheet('term', tid);
+  }
+
+  // «مشاهده کامل اصطلاح»
   function goTerm(tid) {
     if (!termById(tid)) return;
     if (typeof showTermInList !== 'function') return openSheet('term', tid);
@@ -746,7 +752,7 @@ export function createFactsView(ctx) {
         await refresh(false);
       }
       else if (a === 'course') navigate('course', { courseId: S.info.courseId, tab: 'facts' });
-      else if (a === 'term') goTerm(el.dataset.term);
+      else if (a === 'term') showTerm(el.dataset.term);
       else if (a === 'report') report(el.dataset.id);
     });
     root.addEventListener('change', async e => { if (e.target.dataset.act === 'hasTerms') await setFilter('hasTerms', e.target.checked); });

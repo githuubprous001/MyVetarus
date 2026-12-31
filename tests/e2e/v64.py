@@ -12,7 +12,7 @@ def chip_to_sheet(p, chip='.term-chip'):
     p.click(chip); p.wait_for_selector('[data-sheet=term-full]', timeout=6000); p.wait_for_timeout(500)
     p.click('[data-sheet=term-full] .fc-related'); p.wait_for_timeout(450); p.click('[data-sheet=term-full] .fc-related')
     p.wait_for_selector('.sheet-overlay[data-sheet="1"]'); p.wait_for_timeout(300)
-    p.evaluate("()=>document.querySelector('[data-sheet=term-full]')?.remove()")
+    p.evaluate("()=>document.querySelectorAll('[data-sheet=term-full],[data-sheet=full]').forEach(e=>e.remove())")
 def ok(c, m):
     print(('PASS ' if c else 'FAIL ') + m)
     if not c: _fails.append(m)
@@ -1073,9 +1073,9 @@ for mobile, tag in ((True, 'mobile'), (False, 'desktop')):
             # چیپ ← لیست اصطلاحات + پنجره‌ی کارت همان اصطلاح
             en = p.inner_text('[data-sheet=full] .term-chip').strip()
             p.click('[data-sheet=full] .term-chip'); p.wait_for_selector('[data-sheet=term-full]', timeout=6000); p.wait_for_timeout(500)
-            ok('#study/' in p.url and g("()=>localStorage.getItem('vet-study-mode')") == 'list', f'{T}: chip → study page in list mode ({p.url})')
+            ok('#/facts/' in p.url, f'{T}: chip → page behind stays on facts ({p.url})')
             ok(p.inner_text('[data-sheet=term-full] .term-en').strip() == en, f'{T}: that term window opened ({en})')
-            ok(g("()=>!!document.querySelector('.term-row')"), f'{T}: list rows are under the window')
+            ok(g("()=>!!document.querySelector('[data-sheet=full]') && !document.querySelector('.term-row')"), f'{T}: fact window is still under the term window')
             # برچسب سخت: تکی ← زیر نوع
             p.click('[data-sheet=term-full] [data-fc-pill=hard]'); p.wait_for_timeout(250); p.click('[data-sheet=term-full] [data-fc-pill=hard]'); p.wait_for_timeout(500)
             geo = g("""()=>{const bs=document.querySelector('[data-sheet=term-full] .card-badges');const t=bs.querySelector('.badge:not(.card-hard-under)').getBoundingClientRect();const h=bs.querySelector('.card-hard-under').getBoundingClientRect();return {tl:t.left,tr:t.right,tb:t.bottom,hl:h.left,hr:h.right,ht:h.top}}""")
@@ -1085,8 +1085,8 @@ for mobile, tag in ((True, 'mobile'), (False, 'desktop')):
             for k, v in rows['rows']: v['isProblem'] = True
             g("(r)=>localStorage.setItem('dexieShim:VetLearningDB:states', r)", json.dumps(rows))
             p.keyboard.press('Escape'); p.wait_for_timeout(300)
-            p.reload(); p.wait_for_selector('.term-row', timeout=8000); p.wait_for_timeout(500)
-            p.click('.term-row >> text=' + en); p.wait_for_selector('[data-sheet=term-full] .card-hard-under', timeout=6000); p.wait_for_timeout(400)
+            p.reload(); p.wait_for_selector('.fact-search', timeout=8000); p.fill('.fact-search', 'پمپ سدیم'); p.wait_for_timeout(400)
+            p.click('.fact-row'); p.click('[data-sheet=full] .term-chip'); p.wait_for_selector('[data-sheet=term-full] .card-hard-under', timeout=6000); p.wait_for_timeout(400)
             geo = g("""()=>{const bs=document.querySelector('[data-sheet=term-full] .card-badges');const all=[...bs.querySelectorAll('.badge:not(.card-hard-under)')].map(e=>e.getBoundingClientRect());const pr=all[all.length-1];const h=bs.querySelector('.card-hard-under').getBoundingClientRect();return {n:all.length,pl:pr.left,pr:pr.right,pb:pr.bottom,hl:h.left,hr:h.right,ht:h.top,order:[...bs.children].map(c=>c.className)}}""")
             ok(geo['n'] >= 2 and geo['ht'] < geo['pb'] and geo['hr'] <= geo['pl'] + 12, f'{T}: V6.5.4.14 with «مشکل‌دار» the hard badge stays in the same row {geo}')
             ok(not g("()=>document.documentElement.scrollWidth>document.documentElement.clientWidth"), f'{T}: no horizontal overflow')
