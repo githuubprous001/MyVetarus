@@ -1,5 +1,5 @@
 name: ci
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 jobs:
   build-test:
     runs-on: ubuntu-latest
@@ -32,3 +32,19 @@ jobs:
         run: python3 tests/e2e/v65453.py
       - name: ارتقای دیتابیس (versionchange و VersionError)
         run: python3 tests/e2e/v65454.py
+
+  e2e-full:                      # همه‌ی تست‌های مرورگری: فقط main یا اجرای دستی
+    if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    needs: build-test
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Playwright و Chromium
+        run: pip install playwright==1.63.0 && playwright install --with-deps chromium
+      - name: همه‌ی تست‌های e2e
+        run: make e2e-all
