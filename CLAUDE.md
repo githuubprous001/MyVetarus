@@ -21,7 +21,7 @@
 - فایل‌های تولیدی دستی ویرایش نشوند: `data/content-manifest.js`، `data/precache.json`، بلوک `/*PRECACHE:START*/…/*PRECACHE:END*/` در `sw.js`، `content-lock.json`، `core/version.js`، `_headers` (تنها استثنای «فایل تازه در ریشه»؛ Cloudflare Pages آن را آنجا می‌خواهد)، `reports/*.json` (مسیر: `make build` یا اسکریپت تولیدکننده)؛ `docs/map/index/*` (چهار ایندکس + `style-baseline.json`) فقط با `make index`.
 - **قفل محتوا:** شناسه‌ی اصطلاح/چکیده جابه‌جا یا دوباره استفاده نشود. `make lock-approve` و `make lock-retire` فقط با دستور صریح کاربر (README ← «قفل محتوا»).
 - فایل JS جدید باید در precache باشد؛ بعد از افزودن: `make build`. ⚠️ `scripts/build-precache.mjs` فقط ریشه و `content/ core/ ui/` را یک‌سطحی می‌بیند؛ `features/` (بازگشتی، فقط `*.js`) از ۲-الف و `styles/` (بازگشتی، فقط `*.css`) از مرحله‌ی B دیده می‌شود.
-- تست قرمز = توقف؛ اول تشخیص، بعد اصلاح. مقایسه با **مبنای واقعی** (`docs/TEST-MAP.md` ← `docs/test-map/02-e2e-baselines.md`)، نه «همه سبز»: مبنا ۳۹۴ ✓ در `make test` (تفکیک: `docs/test-map/01-commands-make-test.md`)؛ مبنای e2e از سوابق: ۰ FAIL و ۰ crash (از V6.5.4.54: `v65454.py` ۴ PASS؛ از V6.5.4.41: `v64.py` ۷۸۵ ✓، `v6549.py` ۸۴ ✓، `v6545.py` ۱۱۸ ✓؛ فقط `v65421.py` ناپایدار شناخته‌شده است). عددهای e2e از سوابق‌اند؛ اجرای کامل `e2e-all` روی فهرست فعلی (۲۹ فایل) تأییدنشده است.
+- تست قرمز = توقف؛ اول تشخیص، بعد اصلاح. مقایسه با **مبنای واقعی** (`docs/TEST-MAP.md` ← `docs/test-map/02-e2e-baselines.md`)، نه «همه سبز»: مبنا ۴۰۰ ✓ در `make test` (تفکیک: `docs/test-map/01-commands-make-test.md`)؛ مبنای e2e از سوابق: ۰ FAIL و ۰ crash (از V6.5.4.54: `v65454.py` ۴ PASS؛ از V6.5.4.41: `v64.py` ۷۸۵ ✓، `v6549.py` ۸۴ ✓، `v6545.py` ۱۱۸ ✓؛ فقط `v65421.py` ناپایدار شناخته‌شده است). عددهای e2e از سوابق‌اند؛ اجرای کامل `e2e-all` روی فهرست فعلی (۳۱ فایل) تأییدنشده است.
 - `docs/history/` فقط سابقه است؛ مرجع وضعیت فعلی نیست.
 - تغییر خارج از دستور مرحله ممنوع؛ باگ دیده‌شده فقط گزارش شود.
 - حدس را واقعیت ننویس؛ با grep/اجرا تأیید کن یا بنویس «تأییدنشده».
@@ -44,7 +44,7 @@
 
 **هر قدم:** `make build`، `make index`، `make test` در محیط خودت؛ هر سه سبز، بعد commit و push.
 
-**آخر هر تسک:** تست مرورگری بخش تغییرکرده، فقط روی GitHub Actions. **استثنا:** اگر کد مشترک تغییر کرد (دیتابیس، `app.js`، مسیریابی، `sw.js`، `core/`، `ui/`، CSS مشترک یا `legacy`): `smoke` و e2e بخش‌هایی که از آن تغییر اثر می‌گیرند. مجموعه‌ی هر نوع تغییر: `docs/TEST-MAP.md`.
+**آخر هر تسک (و هر تغییر خارج از تسک):** تست‌های مرورگریِ خودِ تغییر، تست‌های قدیمی همان بخش و بخش‌های مشترک، فقط روی GitHub Actions؛ قرمز = اصلاح و اجرای دوباره (`AGENTS.md` ← «تست»). **استثنا:** اگر کد مشترک تغییر کرد (دیتابیس، `app.js`، مسیریابی، `sw.js`، `core/`، `ui/`، CSS مشترک یا `legacy`): `smoke` و e2e بخش‌هایی که از آن تغییر اثر می‌گیرند. مجموعه‌ی هر نوع تغییر: `docs/TEST-MAP.md`.
 
 **تست نهایی (فقط وقتی کاربر بگوید «تست نهایی» یا «آخرین تغییر»):**
 1. برای تغییر آخر، همان تست‌های همیشگی بالا.
@@ -79,7 +79,7 @@
 - اگر بخش، ماژول هم‌نام در `features/` ندارد، استایلش منتقل نشود و درجا ویرایش شود.
 
 ## دستورها
-`make build` · `make test` (≈۵ ثانیه) · `make e2e` (۲۹ فایل؛ با `&&` بسته است و با اولین شکست متوقف می‌شود) · `make e2e-all` (همان ۲۹ فایل؛ هر فایل جدا، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL را چاپ می‌کند؛ زیرمجموعه: `make e2e-all E2E_ARGS="--only smoke,v6549"`) · `make lint` · `make eslint` · `make lessons` · `make ci` · `make index` (ایندکس‌های خودکار + `style-baseline.json` در `docs/map/index/`؛ بعد از تغییر CSS/`app.js`/`features/facts-view.js` اجرا شود؛ baseline را فقط پایین می‌آورد) · `make index-check` (در `make test` هست؛ کهنه = قرمز) · `make css-find CLASS=نام` (فایل و شماره‌خط قاعده‌های کلاس/پیشوند/متغیر) · `make style-check` (سه بررسی‌گر ظاهر؛ در `make test` هست) · `make vendor` (دریافت Dexie؛ بعدش `make build`) · `make release-check` (شرط‌های انتشار: lint سخت‌گیر و Readiness Gate) · `make release-status` (وضعیت انتشار؛ smoke هم اجرا می‌کند، پس محلی اجرا نشود).
+`make build` · `make test` (≈۵ ثانیه) · `make e2e` (۳۱ فایل؛ با `&&` بسته است و با اولین شکست متوقف می‌شود) · `make e2e-all` (همان ۳۱ فایل؛ هر فایل جدا، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL را چاپ می‌کند؛ زیرمجموعه: `make e2e-all E2E_ARGS="--only smoke,v6549"`) · `make lint` · `make eslint` · `make lessons` · `make ci` · `make index` (ایندکس‌های خودکار + `style-baseline.json` در `docs/map/index/`؛ بعد از تغییر CSS/`app.js`/`features/facts-view.js` اجرا شود؛ baseline را فقط پایین می‌آورد) · `make index-check` (در `make test` هست؛ کهنه = قرمز) · `make css-find CLASS=نام` (فایل و شماره‌خط قاعده‌های کلاس/پیشوند/متغیر) · `make style-check` (سه بررسی‌گر ظاهر؛ در `make test` هست) · `make vendor` (دریافت Dexie؛ بعدش `make build`) · `make release-check` (شرط‌های انتشار: lint سخت‌گیر و Readiness Gate) · `make release-status` (وضعیت انتشار؛ smoke هم اجرا می‌کند، پس محلی اجرا نشود).
 تست‌های مرورگری (`e2e`, `e2e-all`, `tests/e2e/*.py`) فقط روی GitHub Actions اجرا می‌شوند.
 دستورهای سریع دیگر (`test-quick`, `e2e-quiet`, `test-<feature>`) ساخته نشده‌اند.
 

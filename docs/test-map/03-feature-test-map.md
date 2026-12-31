@@ -32,8 +32,8 @@
 | «بدون پرش به بالا» + focus | `v64.mjs` (≈۷؛ `docs/RULES-NO-SCROLL-JUMP.md`) | `v654522.py` (همه‌ی مسیرها) | `python3 tests/e2e/v654522.py` |
 | ارقام فارسی | `v64.mjs` (≈۳)، `parser` | `v64.py` | |
 | CSS/تم تیره و روشن | `v64.mjs` (≈۱۳ + می‌خواند ۵ CSS)، `verify-ui-coverage` (فقط وجود کلاس) | همه‌ی e2eها در دو تم | |
-| منوی همبرگری | — | `v6546.py` (**در Makefile نیست**) | `python3 tests/e2e/v6546.py` |
-| صفحه‌های V6.5.4.4 (لیست چکیده + پنجره) | — | `v6544.py` (**در Makefile نیست**) | |
+| منوی همبرگری | — | `v6546.py` | `python3 tests/e2e/v6546.py` |
+| صفحه‌های V6.5.4.4 (لیست چکیده + پنجره) | — | `v6544.py` | |
 | رویدادها (`features/events.js`) | `v64.mjs` (`speakTextFor`) | همه‌ی e2eها | `make e2e-all` |
 | هماهنگی نسخه | `v64.mjs` خطوط ۴۸۳–۴۸۸ | — | |
 
