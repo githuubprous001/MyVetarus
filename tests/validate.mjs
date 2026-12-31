@@ -96,8 +96,10 @@ const CI = fs.readFileSync(path.join(SRC, '.github/workflows/ci.yml'), 'utf8');
 await t('CI: مقدار name/run که «: » دارد داخل گیومه است (وگرنه GitHub فایل را نمی‌خواند)', () => {
   const bad = CI.split('\n').filter(l => /^\s*(- )?(name|run): [^"'|>].*: /.test(l)); assert.deepEqual(bad, []);
 });
-await t('CI: smoke و Dexie/SW واقعی اجرا می‌شوند و نسخه‌ی Playwright ثابت است', () => {
-  for (const f of ['smoke', 'v65453', 'v65454']) assert.match(CI, new RegExp(`run: python3 tests/e2e/${f}\\.py`), f);
+await t('CI: تست مرورگری فقط دستی است (فهرست انتخابی یا کامل) و نسخه‌ی Playwright ثابت است', () => {
+  assert.match(CI, /if: github\.event_name == 'workflow_dispatch' && /);
+  assert.match(CI, /python3 tests\/e2e\/run_all\.py --only "\$TESTS"/);
+  assert.match(CI, /make e2e-all/);
   assert.match(CI, /pip install playwright==\d+\.\d+\.\d+ /);
 });
 await t('مورد ۳۲: _headers تازه است؛ CSP فقط گزارشی و هر اسکریپت درون‌خطی هش دارد', async () => {
