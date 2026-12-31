@@ -10,7 +10,7 @@
 
 ---
 
-## مبنای جاری `make test` (V6.5.4.81): ۴۰۰ ✓ / ۰ ✗
+## مبنای جاری `make test` (V6.5.4.81): ۴۰۷ ✓ / ۰ ✗
 
 | فایل | ✓ |
 |---|---|
@@ -20,7 +20,7 @@
 | `tests/run.mjs` | ۲۲ |
 | `tests/parser.mjs` | ۱۳ |
 | `tests/loader.mjs` | ۶ |
-| `tests/validate.mjs` | ۲۵ |
+| `tests/validate.mjs` | ۳۲ (۷ تای آخر: رفتار اجراکننده‌ی e2e با فایل‌های ساختگی) |
 | `tests/view-smoke.mjs` | ۱ |
 | `tests/worker.mjs` | ۲۹ |
 | `tests/agent.mjs` | ۱۸ |
@@ -45,7 +45,7 @@
 | `make test` | `content-lock check`، `verify-ui-coverage`، ۱۵ فایل تست Node، `index-check` و `style-check` (تفکیک: جدول بالا) | حدود ۵ ثانیه ✅ |
 | `make style-check` | سه بررسی‌گر ظاهر (مرحله‌ی B): ۱) قواعد `styles/**` (به‌جز `styles/legacy/`) ۲) ratchet پنج CSS قدیمی با `style-baseline.json` ۳) `module-check` | هر کدام در حالت سبز یک ✓؛ در `make test` هم هست ✅ |
 | `make e2e` | ۳۱ فایل Playwright به‌ترتیب، با `&&` | **با اولین شکست متوقف می‌شود** ✅؛ فقط روی GitHub Actions |
-| `make e2e-all` | هر یک از همان ۳۱ فایل `make e2e` را **جدا** اجرا می‌کند، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL/crash/timeout را چاپ می‌کند (کد خروج ۱ اگر هرکدام ناموفق باشد). `make e2e-all E2E_ARGS="--only v6549,v65414"` فقط همان فایل‌ها؛ `--list`، `--timeout`، `--logdir` هم دارد. لاگ کامل هر فایل در پوشه‌ی موقت (`/tmp/vet-e2e-all`)، نه داخل پروژه | فایل: `tests/e2e/run_all.py`؛ فهرست فایل‌ها از target ‏`e2e:` خوانده می‌شود؛ `v6544.py` و `v6546.py` هم در آن هستند ✅ اجرا شد (فاز ۲-ج) |
+| `make e2e-all` | هر یک از همان ۳۱ فایل `make e2e` را **جدا** اجرا می‌کند، بعد از شکست ادامه می‌دهد و در پایان فایل‌ها و تست‌های FAIL/crash/timeout را چاپ می‌کند (کد خروج ۱ اگر هرکدام ناموفق باشد). فایل بدون هیچ خط PASS/✓ یا FAIL/✗ (`NORESULT`) هم ناموفق است. لاگ هر فایل همان لحظه و بدون بافر نوشته می‌شود و هنگام timeout یا توقف می‌ماند. `make e2e-all E2E_ARGS="--only v6549,v65414"` فقط همان فایل‌ها؛ `--list`، `--timeout`، `--logdir` هم دارد. لاگ کامل هر فایل در پوشه‌ی موقت (`/tmp/vet-e2e-all`)، نه داخل پروژه | فایل: `tests/e2e/run_all.py`؛ فهرست فایل‌ها از target ‏`e2e:` خوانده می‌شود؛ `v6544.py` و `v6546.py` هم در آن هستند ✅ اجرا شد (فاز ۲-ج) |
 | `make lint` | `lessons check all` + `validate-content` + `check-secrets` | بخشی از `make ci` |
 | `make ci` | `build lint eslint test` | CI (`ci.yml`): push فقط همین بررسی‌های سریع؛ تست مرورگری فقط `workflow_dispatch` |
 | `make lessons` | جدول وضعیت ۲۰ درس | فقط‌خواندنی |

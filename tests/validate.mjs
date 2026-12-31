@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
-import { spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 let pass = 0; const t = async (n, f) => { try { await f(); pass++; console.log('  ✓', n); } catch (e) { console.error('  ✗', n, '\n   ', e.message); process.exitCode = 1; } };
 const SRC = path.resolve('.'); const SCRIPT = path.join(SRC, 'scripts/validate-content.mjs');
@@ -138,5 +138,69 @@ await t('e2e: هر فایل در جدول TEST-MAP هست و هر نام جدو�
 await t('CI: push فقط روی work و لاگ e2e هنگام شکست آپلود می‌شود', () => {
   assert.match(CI, /push:\n\s+branches: \[work\]/);
   assert.match(CI, /if: failure\(\) \|\| cancelled\(\)\n\s+uses: actions\/upload-artifact@/);
+});
+// ── اجراکننده‌ی e2e: رفتار اجرا (کپی run_all.py با فایل‌های ساختگی و سریع؛ مرورگر لازم نیست) ──
+const fakeRunner = files => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'ra-')); const dir = path.join(d, 'tests/e2e');
+  fs.mkdirSync(dir, { recursive: true });
+  fs.copyFileSync(path.join(SRC, 'tests/e2e/run_all.py'), path.join(dir, 'run_all.py'));
+  fs.writeFileSync(path.join(d, 'Makefile'), 'e2e:\n\t' + Object.keys(files).map(n => `python3 tests/e2e/${n}.py`).join(' && ') + '\n');
+  for (const [n, code] of Object.entries(files)) fs.writeFileSync(path.join(dir, n + '.py'), 'import os, subprocess, sys, time\n' + code + '\n');
+  const logdir = path.join(d, 'logs');
+  return { d, args: (...a) => [path.join(dir, 'run_all.py'), '--logdir', logdir, ...a], log: n => fs.readFileSync(path.join(logdir, n + '.log'), 'utf8') };
+};
+const statusOf = (out, n) => out.match(new RegExp(`^${n}\\.py\\s+(\\w+)\\s+PASS (\\d+)\\s+FAIL (\\d+)`, 'm'))?.slice(1).join(' ');
+const alive = pid => { try { return !/\) Z /.test(fs.readFileSync(`/proc/${pid}/stat`, 'utf8')); } catch { return false; } };
+const until = async (cond, ms = 10000) => { const end = Date.now() + ms; while (!cond()) { if (Date.now() > end) return false; await new Promise(r => setTimeout(r, 50)); } return true; };
+// چاپ بدون flush و بعد گیرکردن؛ یک پردازش فرزند هم می‌سازد (مثل مرورگر) تا بسته‌شدنش سنجیده شود
+const HANG = "print('PASS before hang')\nprint('stderr line', file=sys.stderr)\nchild = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)'])\nwith open('pids', 'w') as f: f.write(f'{os.getpid()} {child.pid}')\ntime.sleep(60)";
+const pidsOf = d => { try { return fs.readFileSync(path.join(d, 'pids'), 'utf8').split(' ').map(Number).filter(Boolean); } catch { return []; } };
+const killLeft = d => { for (const pid of pidsOf(d)) if (alive(pid)) process.kill(pid, 'SIGKILL'); };
+
+const FAKE = fakeRunner({
+  f_fail: "print('PASS one')\nprint('FAIL two')\nsys.exit(1)",
+  f_fail0: "print('PASS one')\nprint('  ✗ three')",
+  f_crash: "print('PASS before crash')\nraise RuntimeError('boom')",
+  f_hang: HANG,
+  f_silent: "print('just some text')",
+  f_summary: "print('PASS 0')",
+  f_exit: 'sys.exit(3)',
+  f_last: "print('  ✓ last')",
+});
+const run = spawnSync('python3', FAKE.args('--timeout', '3'), { encoding: 'utf8', timeout: 90000 });
+await t('e2e اجرا: خط FAIL (حتی با کد خروج ۰) و کد خروج غیرصفر شکست است', () => {
+  assert.equal(run.status, 1, run.stdout + run.stderr);
+  assert.equal(statusOf(run.stdout, 'f_fail'), 'FAIL 1 1'); assert.equal(statusOf(run.stdout, 'f_fail0'), 'FAIL 1 1');
+  assert.equal(statusOf(run.stdout, 'f_exit'), 'FAIL 0 0'); assert.match(run.stdout, /FAIL two/);
+});
+await t('e2e اجرا: crash و timeout گزارش می‌شوند', () => {
+  assert.equal(statusOf(run.stdout, 'f_crash'), 'CRASH 1 0'); assert.match(run.stdout, /RuntimeError: boom/);
+  assert.equal(statusOf(run.stdout, 'f_hang'), 'TIMEOUT 1 0');
+});
+await t('e2e اجرا: فایل بدون نتیجه‌ی PASS/FAIL، حتی با کد خروج ۰، شکست است (خط جمع‌بندی نتیجه نیست)', () => {
+  assert.equal(statusOf(run.stdout, 'f_silent'), 'NORESULT 0 0'); assert.equal(statusOf(run.stdout, 'f_summary'), 'NORESULT 0 0');
+  const only = spawnSync('python3', FAKE.args('--only', 'f_silent'), { encoding: 'utf8' }); assert.equal(only.status, 1, only.stdout);
+});
+await t('e2e اجرا: لاگ هر فایل ذخیره می‌شود و اجرای فایل‌های بعدی ادامه دارد', () => {
+  assert.match(FAKE.log('f_fail'), /FAIL two/); assert.match(FAKE.log('f_crash'), /Traceback[\s\S]*boom/);
+  assert.match(FAKE.log('f_hang'), /PASS before hang\nstderr line/); assert.match(FAKE.log('f_silent'), /just some text/);
+  assert.equal(statusOf(run.stdout, 'f_last'), 'OK 1 0'); assert.match(FAKE.log('f_last'), /last/);
+});
+await t('e2e اجرا: همه سالم ← کد خروج ۰', () => {
+  const r = spawnSync('python3', FAKE.args('--only', 'f_last'), { encoding: 'utf8' }); assert.equal(r.status, 0, r.stdout + r.stderr);
+});
+await t('e2e اجرا: هنگام timeout پردازش تست و فرزندش بسته می‌شوند', async () => {
+  try { assert.equal(pidsOf(FAKE.d).length, 2); assert.ok(await until(() => !pidsOf(FAKE.d).some(alive), 5000)); } finally { killLeft(FAKE.d); }
+});
+await t('e2e اجرا: لاگ همان لحظه نوشته می‌شود و با توقف اجراکننده می‌ماند و پردازش‌ها بسته می‌شوند', async () => {
+  const f = fakeRunner({ f_hang: HANG });
+  const p = spawn('python3', f.args(), { stdio: 'ignore' }); const done = new Promise(r => p.on('exit', r));
+  try {
+    const written = await until(() => { try { return pidsOf(f.d).length === 2 && /PASS before hang\nstderr line/.test(f.log('f_hang')); } catch { return false; } }, 8000);
+    assert.ok(written && p.exitCode === null, 'هنگام اجرای تست، لاگ باید خروجی را داشته باشد');
+    p.kill('SIGTERM'); await done;
+    assert.match(f.log('f_hang'), /PASS before hang/);
+    assert.ok(await until(() => !pidsOf(f.d).some(alive), 5000), 'پردازش تست یا فرزندش باز مانده');
+  } finally { p.kill('SIGKILL'); killLeft(f.d); }
 });
 console.log(`\n${pass} passed`);
