@@ -1,4 +1,4 @@
-# ساخت محتوا: md → facts.js + Lint + manifest + precache   (build/lint: node ≥ 18 | test: node ≥ 22 چون Worker با node:sqlite تست می‌شود | E2E: python3 + playwright)
+# ساخت محتوا: md → facts.js + Lint + manifest + precache   (build/lint: node ≥ 18 | eslint: node ≥ 20.19 یا 22.13 | test: node ≥ 22 چون Worker با node:sqlite تست می‌شود | E2E: python3 + playwright)
 .PHONY: build test lint e2e vendor release-check release-status ci lessons
 build:
 	node scripts/build-version.mjs
@@ -25,7 +25,7 @@ release-status:
 ci: build lint eslint test
 .PHONY: eslint
 eslint:                              # متغیر تعریف‌نشده (خطا) و بلااستفاده (هشدار؛ سقف فقط پایین می‌آید) ← اینترنت لازم است (npx)
-	npx --yes eslint@9.39.4 -c scripts/eslint.config.mjs --max-warnings 17 .
+	npx --yes eslint@10.17.0 -c scripts/eslint.config.mjs --max-warnings 17 .
 .PHONY: e2e-all
 e2e-all:                            # هر فایل e2e جدا اجرا می‌شود، بعد از شکست ادامه می‌دهد و در پایان FAILها را چاپ می‌کند (فهرست از همین target e2e: خوانده می‌شود) ← make e2e-all E2E_ARGS="--only v6549,v65414"
 	python3 tests/e2e/run_all.py $(E2E_ARGS)
