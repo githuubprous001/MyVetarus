@@ -61,4 +61,12 @@ await t('fetch-vendor: integrity نادرست رد می‌شود؛ درست قب
   assert.throws(() => verifyIntegrity(buf, {}), /integrity/);
 });
 
+await t('اصطلاح: مخفف شیء {short, full} به‌جای [object Object] «کوتاه — کامل» دیده می‌شود', () => {
+  const src = fs.readFileSync(new URL('../app.js', import.meta.url), 'utf8');
+  const fn = new Function('esc', src.match(/function termExtrasHtml[\s\S]*?\n}\n/)[0] + 'return termExtrasHtml;')(String);
+  const h = fn({ abbr: { short: 'LMN', full: 'lower motor neuron' } });
+  assert.ok(h.includes('LMN — lower motor neuron') && !h.includes('[object'), h);
+  assert.ok(fn({ abbr: 'ADH' }).includes('>ADH<'));
+});
+
 console.log(`\n${pass} passed`);

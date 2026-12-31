@@ -725,7 +725,8 @@ function termMeaningHtml(term, termMap, opts = {}) {
 // V6.5.0 (درس‌های JSON): فیلدهای اختیاری اصطلاح — مخفف، نام‌ها/معادل‌های دیگر، جمع، صورت‌ها و معنی‌های دیگر. فقط اگر در داده باشند.
 function termExtrasHtml(term) {
   const group = (label, vals, ltr = true) => {
-    const v = (Array.isArray(vals) ? vals : [vals]).filter(x => x != null && String(x).trim() !== '');
+    // مخفف می‌تواند شیء {short, full} باشد
+    const v = (Array.isArray(vals) ? vals : [vals]).map(x => (x?.short ? [x.short, x.full].filter(Boolean).join(' — ') : x)).filter(x => x != null && String(x).trim() !== '');
     return v.length ? `<span class="fc-x"><b>${label}</b> ${v.map(x => (ltr ? `<bdi dir="ltr" class="ltr-run">${esc(x)}</bdi>` : `<span>${esc(x)}</span>`)).join('، ')}</span>` : '';
   };
   const line = [
