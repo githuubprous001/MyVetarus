@@ -45,7 +45,7 @@ jobs:
       - uses: actions/setup-python@v7
         with: { python-version: '3.12' }
       - name: Playwright (نسخه‌ی ثابت) و Chromium
-        run: pip install playwright==1.63.0 && playwright install --with-deps chromium
+        run: pip install playwright==1.63.0 pillow==12.0.0 && playwright install --with-deps chromium
       - name: تست‌های مرورگری (انتخابی یا کامل)
         env:
           FULL: ${{ inputs.full }}
