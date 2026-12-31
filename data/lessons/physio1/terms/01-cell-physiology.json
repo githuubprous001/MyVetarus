@@ -1,0 +1,1793 @@
+{
+ "schema": 1,
+ "lesson": "physio1",
+ "topic": "physio1.s1",
+ "terms": [
+  {
+   "id": "PY1-T001",
+   "en": "Integral protein",
+   "fa": "پروتئین انتگرال",
+   "type": "semi",
+   "tier": 1,
+   "definition": "پروتئینی که در درون غشا فرو رفته یا از عرض آن می‌گذرد؛ بسیاری از کانال‌ها و پمپ‌ها از این نوع‌اند.",
+   "usage": "Many drugs target integral proteins in the cell membrane.",
+   "contextMeaning": "پروتئین انتگرال",
+   "mnemonic": "",
+   "dict": {
+    "many": "بسیاری از",
+    "drugs": "داروها",
+    "target": "هدف",
+    "integral": "انتگرال",
+    "proteins": "پروتئین‌ها",
+    "cell": "سلول",
+    "membrane": "غشا"
+   },
+   "factIds": [
+    "PY1-028"
+   ]
+  },
+  {
+   "id": "PY1-T002",
+   "en": "Peripheral protein",
+   "fa": "پروتئین محیطی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "پروتئینی که فقط به سطح داخلی یا خارجی غشا چسبیده و از عرض آن نمی‌گذرد.",
+   "usage": "A peripheral protein can be removed with a mild salt wash.",
+   "contextMeaning": "پروتئین محیطی",
+   "mnemonic": "",
+   "dict": {
+    "peripheral": "محیطی",
+    "protein": "پروتئین",
+    "removed": "برداشته شود",
+    "mild": "ملایم",
+    "salt": "نمک",
+    "wash": "شست‌وشو"
+   },
+   "factIds": [
+    "PY1-028"
+   ]
+  },
+  {
+   "id": "PY1-T003",
+   "en": "Glycocalyx",
+   "fa": "گلیکوکالیکس",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "لایه‌ی قندی روی سطح بیرونی غشا که در شناسایی سلولی و محافظت از سلول نقش دارد.",
+   "usage": "Damage to the glycocalyx increases the permeability of capillaries.",
+   "contextMeaning": "گلیکوکالیکس",
+   "mnemonic": "",
+   "dict": {
+    "damage": "آسیب",
+    "glycocalyx": "گلیکوکالیکس",
+    "increases": "افزایش می‌دهد",
+    "permeability": "نفوذپذیری",
+    "capillaries": "مویرگ‌ها"
+   },
+   "factIds": [
+    "PY1-013"
+   ]
+  },
+  {
+   "id": "PY1-T004",
+   "en": "Osmotic pressure",
+   "fa": "فشار اسمزی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فشاری که برای جلوگیری از ورود آب به یک محلول از راه غشای نیمه‌تراوا لازم است؛ فقط به تعداد ذرات بستگی دارد.",
+   "usage": "A sealed membrane bag swells in water because of osmotic pressure.",
+   "contextMeaning": "فشار اسمزی",
+   "mnemonic": "",
+   "dict": {
+    "sealed": "بسته",
+    "membrane": "غشا",
+    "bag": "کیسه",
+    "swells": "متورم می‌کند",
+    "water": "آب",
+    "because": "چون",
+    "osmotic": "اسمزی",
+    "pressure": "فشار"
+   },
+   "factIds": [
+    "PY1-004",
+    "PY1-058"
+   ]
+  },
+  {
+   "id": "PY1-T005",
+   "en": "Reflection coefficient",
+   "fa": "ضریب بازتاب",
+   "type": "semi",
+   "tier": 1,
+   "definition": "ضریبی که نشان می‌دهد غشا چه کسری از ذرات یک ماده‌ی حل‌شده را بازمی‌گرداند؛ هرچه بیشتر باشد، اثر اسمزی مؤثرتر است.",
+   "usage": "Urea has a low reflection coefficient, so it adds little tonicity.",
+   "contextMeaning": "ضریب بازتاب",
+   "mnemonic": "",
+   "aliases": [
+    "Staverman reflection coefficient"
+   ],
+   "dict": {
+    "urea": "اوره",
+    "has": "دارد",
+    "low": "کم",
+    "reflection": "بازتاب",
+    "coefficient": "ضریب",
+    "so": "پس",
+    "adds": "می‌افزاید",
+    "little": "اندک",
+    "tonicity": "تونسیته"
+   },
+   "factIds": [
+    "PY1-020",
+    "PY1-058"
+   ]
+  },
+  {
+   "id": "PY1-T006",
+   "en": "Tonicity",
+   "fa": "تونسیته",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "اثر یک محلول بر حجم سلول؛ فقط ذراتی که از غشا نمی‌گذرند در آن نقش دارند.",
+   "usage": "Urea raises osmolarity but does not change the tonicity for most cells.",
+   "contextMeaning": "تونسیته",
+   "mnemonic": "",
+   "dict": {
+    "urea": "اوره",
+    "raises": "بالا می‌برد",
+    "osmolarity": "اسمولاریته",
+    "but": "ولی",
+    "does": "می‌کند",
+    "change": "تغییر دادن",
+    "tonicity": "تونسیته",
+    "most": "بیشتر",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY1-005",
+    "PY1-020"
+   ]
+  },
+  {
+   "id": "PY1-T007",
+   "en": "Isotonic",
+   "fa": "ایزوتونیک",
+   "type": "semi",
+   "tier": 1,
+   "definition": "محلولی که سلول در آن نه آب می‌گیرد و نه آب از دست می‌دهد؛ تونسیته‌اش با سلول برابر است.",
+   "usage": "Normal saline is isotonic to blood plasma.",
+   "contextMeaning": "ایزوتونیک",
+   "mnemonic": "",
+   "senseLabel": "در تونسیته",
+   "moreSenses": [
+    {
+     "label": "در انقباض",
+     "fa": "ایزوتونیک",
+     "definition": "انقباضی که در آن طول عضله تغییر می‌کند ولی نیروی عضله تقریباً ثابت می‌ماند.",
+     "usage": "Lifting a light weight needs an isotonic contraction.",
+     "contextMeaning": "ایزوتونیک",
+     "dict": {
+      "lifting": "بلند کردن",
+      "light": "سبک",
+      "weight": "وزنه",
+      "needs": "نیاز دارد",
+      "isotonic": "ایزوتونیک",
+      "contraction": "انقباض"
+     }
+    }
+   ],
+   "dict": {
+    "normal": "طبیعی",
+    "saline": "سالین",
+    "isotonic": "ایزوتونیک",
+    "blood": "خون",
+    "plasma": "پلاسما"
+   },
+   "factIds": [
+    "PY1-005"
+   ]
+  },
+  {
+   "id": "PY1-T008",
+   "en": "Gibbs-Donnan effect",
+   "fa": "اثر گیبس-دانان",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "توزیع نابرابر یون‌های کوچک در دو سوی غشا که از وجود پروتئین‌های بزرگ باردار و غیرنفوذپذیر در یک سمت ناشی می‌شود.",
+   "usage": "The Gibbs-Donnan effect makes cells tend to swell slightly.",
+   "contextMeaning": "اثر گیبس-دانان",
+   "mnemonic": "",
+   "aliases": [
+    "Donnan effect"
+   ],
+   "dict": {
+    "gibbs-donnan": "گیبس-دانان",
+    "effect": "اثر",
+    "makes": "می‌کند",
+    "cells": "سلول‌ها",
+    "tend": "تمایل دارند",
+    "swell": "متورم می‌شوند",
+    "slightly": "کمی"
+   },
+   "factIds": [
+    "PY1-059"
+   ]
+  },
+  {
+   "id": "PY1-T009",
+   "en": "Facilitated diffusion",
+   "fa": "انتشار تسهیل‌شده",
+   "type": "semi",
+   "tier": 1,
+   "definition": "عبور ماده از غشا در جهت شیب غلظت با کمک پروتئین حامل؛ بدون مصرف انرژی ولی با سرعت اشباع‌پذیر.",
+   "usage": "Glucose uptake in many cells uses facilitated diffusion.",
+   "contextMeaning": "انتشار تسهیل‌شده",
+   "mnemonic": "",
+   "dict": {
+    "glucose": "گلوکز",
+    "uptake": "جذب",
+    "many": "بسیاری از",
+    "cells": "سلول‌ها",
+    "uses": "استفاده می‌کند",
+    "facilitated": "تسهیل‌شده",
+    "diffusion": "انتشار"
+   },
+   "factIds": [
+    "PY1-003",
+    "PY1-014"
+   ]
+  },
+  {
+   "id": "PY1-T010",
+   "en": "Fick's law",
+   "fa": "قانون فیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سرعت انتشار با سطح غشا و اختلاف غلظت رابطه‌ی مستقیم و با ضخامت غشا رابطه‌ی عکس دارد.",
+   "usage": "Microvilli speed up absorption, as Fick's law predicts.",
+   "contextMeaning": "قانون فیک",
+   "mnemonic": "",
+   "dict": {
+    "microvilli": "ریزپرزها",
+    "speed": "تند می‌کنند",
+    "up": "بالا",
+    "absorption": "جذب",
+    "fick's": "فیک",
+    "law": "قانون",
+    "predicts": "پیش‌بینی می‌کند"
+   },
+   "factIds": [
+    "PY1-027",
+    "PY1-040"
+   ]
+  },
+  {
+   "id": "PY1-T011",
+   "en": "Primary active transport",
+   "fa": "انتقال فعال اولیه",
+   "type": "semi",
+   "tier": 1,
+   "definition": "انتقال فعالی که انرژی خود را مستقیماً از شکستن ATP می‌گیرد، مثل پمپ سدیم-پتاسیم.",
+   "usage": "Primary active transport builds the ion gradients that later drive other transporters.",
+   "contextMeaning": "انتقال فعال اولیه",
+   "mnemonic": "",
+   "dict": {
+    "primary": "اولیه",
+    "active": "فعال",
+    "transport": "انتقال",
+    "builds": "می‌سازد",
+    "ion": "یون",
+    "gradients": "شیب‌ها",
+    "later": "دیرتر",
+    "drive": "به حرکت درمی‌آورند",
+    "other": "دیگر",
+    "transporters": "ناقل‌ها"
+   },
+   "factIds": [
+    "PY1-001",
+    "PY1-041"
+   ]
+  },
+  {
+   "id": "PY1-T012",
+   "en": "Secondary active transport",
+   "fa": "انتقال فعال ثانویه",
+   "type": "semi",
+   "tier": 1,
+   "definition": "انتقالی که انرژی خود را از شیب غلظت ماده‌ای دیگر، معمولاً سدیم، می‌گیرد و مستقیماً ATP مصرف نمی‌کند.",
+   "usage": "Without the sodium gradient, secondary active transport of glucose stops.",
+   "contextMeaning": "انتقال فعال ثانویه",
+   "mnemonic": "",
+   "dict": {
+    "without": "بدون",
+    "sodium": "سدیم",
+    "gradient": "شیب",
+    "secondary": "ثانویه",
+    "active": "فعال",
+    "transport": "انتقال",
+    "glucose": "گلوکز",
+    "stops": "متوقف می‌شود"
+   },
+   "factIds": [
+    "PY1-001",
+    "PY1-042",
+    "PY1-049"
+   ]
+  },
+  {
+   "id": "PY1-T013",
+   "en": "Symport",
+   "fa": "سیمپورت",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "انتقال هم‌زمان دو ماده در یک جهت با یک پروتئین حامل.",
+   "usage": "A symport carries sodium and glucose into the cell together.",
+   "contextMeaning": "سیمپورت",
+   "mnemonic": "",
+   "aliases": [
+    "cotransport"
+   ],
+   "dict": {
+    "symport": "سیمپورت",
+    "carries": "حمل می‌کند",
+    "sodium": "سدیم",
+    "glucose": "گلوکز",
+    "cell": "سلول",
+    "together": "با هم"
+   },
+   "factIds": [
+    "PY1-001",
+    "PY1-042"
+   ]
+  },
+  {
+   "id": "PY1-T014",
+   "en": "Antiport",
+   "fa": "آنتی‌پورت",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "انتقال هم‌زمان دو ماده در جهت‌های مخالف با یک پروتئین حامل.",
+   "usage": "An antiport exchanges sodium for calcium across the membrane.",
+   "contextMeaning": "آنتی‌پورت",
+   "mnemonic": "",
+   "aliases": [
+    "exchanger",
+    "countertransport"
+   ],
+   "dict": {
+    "antiport": "آنتی‌پورت",
+    "exchanges": "مبادله می‌کند",
+    "sodium": "سدیم",
+    "calcium": "کلسیم",
+    "across": "از عرض",
+    "membrane": "غشا"
+   },
+   "factIds": [
+    "PY1-042",
+    "PY1-049"
+   ]
+  },
+  {
+   "id": "PY1-T015",
+   "en": "Sodium-potassium pump",
+   "fa": "پمپ سدیم-پتاسیم",
+   "type": "semi",
+   "tier": 1,
+   "definition": "پروتئینی در غشا که با مصرف ATP سه سدیم را به بیرون و دو پتاسیم را به درون سلول می‌برد.",
+   "usage": "Blocking the sodium-potassium pump makes the cell swell.",
+   "contextMeaning": "پمپ سدیم-پتاسیم",
+   "mnemonic": "",
+   "aliases": [
+    "Na+/K+-ATPase",
+    "Na-K pump"
+   ],
+   "dict": {
+    "blocking": "مسدود کردن",
+    "sodium-potassium": "سدیم-پتاسیم",
+    "pump": "پمپ",
+    "makes": "می‌کند",
+    "cell": "سلول",
+    "swell": "متورم می‌شوند"
+   },
+   "factIds": [
+    "PY1-002",
+    "PY1-041",
+    "PY1-049"
+   ]
+  },
+  {
+   "id": "PY1-T016",
+   "en": "Leak channel",
+   "fa": "کانال نشتی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کانال یونی که تقریباً همیشه باز است و بیشتر پتاسیم را عبور می‌دهد؛ پتانسیل استراحت را شکل می‌دهد.",
+   "usage": "Mutations in leak channels can change the excitability of neurons.",
+   "contextMeaning": "کانال نشتی",
+   "mnemonic": "",
+   "dict": {
+    "mutations": "جهش‌ها",
+    "leak": "نشتی",
+    "channels": "کانال‌ها",
+    "change": "تغییر دادن",
+    "excitability": "تحریک‌پذیری",
+    "neurons": "نورون‌ها"
+   },
+   "factIds": [
+    "PY1-026"
+   ]
+  },
+  {
+   "id": "PY1-T017",
+   "en": "Voltage-gated channel",
+   "fa": "کانال دریچه‌دار ولتاژی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کانال یونی که با تغییر پتانسیل غشا باز یا بسته می‌شود.",
+   "usage": "Nerve and muscle excitability depends on voltage-gated channels.",
+   "contextMeaning": "کانال دریچه‌دار ولتاژی",
+   "mnemonic": "",
+   "dict": {
+    "nerve": "عصب",
+    "muscle": "عضله",
+    "excitability": "تحریک‌پذیری",
+    "depends": "بستگی دارد",
+    "voltage-gated": "دریچه‌دار ولتاژی",
+    "channels": "کانال‌ها"
+   },
+   "factIds": [
+    "PY1-045",
+    "PY1-166"
+   ]
+  },
+  {
+   "id": "PY1-T018",
+   "en": "CFTR channel",
+   "fa": "کانال CFTR",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کانال کلریدی اپی‌تلیوم که با فسفریلاسیون و اتصال ATP باز می‌شود؛ نقص آن بیماری فیبروز کیستیک می‌سازد.",
+   "usage": "The CFTR channel opens after PKA phosphorylation and ATP binding.",
+   "contextMeaning": "کانال CFTR",
+   "mnemonic": "",
+   "abbr": {
+    "short": "CFTR",
+    "full": "cystic fibrosis transmembrane conductance regulator"
+   },
+   "aliases": [
+    "ABCC7"
+   ],
+   "dict": {
+    "cftr": "CFTR",
+    "channel": "کانال",
+    "opens": "باز می‌شود",
+    "pka": "PKA",
+    "phosphorylation": "فسفریلاسیون",
+    "atp": "ATP",
+    "binding": "اتصال"
+   },
+   "factIds": [
+    "PY1-015",
+    "PY1-044"
+   ]
+  },
+  {
+   "id": "PY1-T019",
+   "en": "Mechanically gated channel",
+   "fa": "کانال دریچه‌دار مکانیکی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کانال یونی که با کشیده شدن یا تغییر شکل غشا باز می‌شود؛ پایه‌ی حس لمس و فشار است.",
+   "usage": "Hair cells of the inner ear contain mechanically gated channels.",
+   "contextMeaning": "کانال دریچه‌دار مکانیکی",
+   "mnemonic": "",
+   "dict": {
+    "hair": "مویی",
+    "cells": "سلول‌ها",
+    "inner": "داخلی",
+    "ear": "گوش",
+    "contain": "دارند",
+    "mechanically": "به‌صورت مکانیکی",
+    "gated": "دریچه‌دار",
+    "channels": "کانال‌ها"
+   },
+   "factIds": [
+    "PY1-045"
+   ]
+  },
+  {
+   "id": "PY1-T020",
+   "en": "Electrochemical gradient",
+   "fa": "شیب الکتروشیمیایی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نیروی محرک یک یون در عرض غشا که از مجموع اختلاف غلظت و اختلاف بار الکتریکی دو سوی غشا به دست می‌آید.",
+   "usage": "Sodium is driven into the cell by its electrochemical gradient.",
+   "contextMeaning": "شیب الکتروشیمیایی",
+   "mnemonic": "",
+   "dict": {
+    "sodium": "سدیم",
+    "driven": "رانده می‌شود",
+    "cell": "سلول",
+    "electrochemical": "الکتروشیمیایی",
+    "gradient": "شیب"
+   },
+   "factIds": [
+    "PY1-002",
+    "PY1-039"
+   ]
+  },
+  {
+   "id": "PY1-T021",
+   "en": "Equilibrium potential",
+   "fa": "پتانسیل تعادلی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پتانسیل غشایی که در آن نیروی شیب غلظت یک یون با نیروی الکتریکی برابر و مخالف می‌شود و حرکت خالص آن یون صفر است.",
+   "usage": "Potassium has a very negative equilibrium potential.",
+   "contextMeaning": "پتانسیل تعادلی",
+   "mnemonic": "",
+   "aliases": [
+    "Nernst potential"
+   ],
+   "dict": {
+    "potassium": "پتاسیم",
+    "has": "دارد",
+    "very": "بسیار",
+    "negative": "منفی",
+    "equilibrium": "تعادلی",
+    "potential": "پتانسیل"
+   },
+   "factIds": [
+    "PY1-039",
+    "PY1-057"
+   ]
+  },
+  {
+   "id": "PY1-T022",
+   "en": "Resting membrane potential",
+   "fa": "پتانسیل استراحت غشا",
+   "type": "semi",
+   "tier": 1,
+   "definition": "اختلاف پتانسیل ثابت دو سوی غشای سلول تحریک‌پذیر در حالت استراحت؛ داخل سلول نسبت به بیرون منفی است.",
+   "usage": "Raising extracellular potassium shifts the resting membrane potential toward zero.",
+   "contextMeaning": "پتانسیل استراحت غشا",
+   "mnemonic": "",
+   "abbr": {
+    "short": "RMP",
+    "full": "resting membrane potential"
+   },
+   "dict": {
+    "raising": "افزایش دادن",
+    "extracellular": "خارج سلولی",
+    "potassium": "پتاسیم",
+    "shifts": "جابه‌جا می‌کند",
+    "resting": "استراحت",
+    "membrane": "غشا",
+    "potential": "پتانسیل",
+    "toward": "به سمت",
+    "zero": "صفر"
+   },
+   "factIds": [
+    "PY1-026",
+    "PY1-057",
+    "PY1-120",
+    "PY1-121"
+   ]
+  },
+  {
+   "id": "PY1-T023",
+   "en": "Depolarization",
+   "fa": "دپلاریزاسیون",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کاهش اختلاف پتانسیل دو سوی غشا؛ داخل سلول نسبت به بیرون کمتر منفی می‌شود.",
+   "usage": "Sodium entry causes depolarization of the membrane.",
+   "contextMeaning": "دپلاریزاسیون",
+   "mnemonic": "",
+   "forms": [
+    "depolarize",
+    "depolarized",
+    "depolarizing"
+   ],
+   "variants": [
+    "depolarisation"
+   ],
+   "dict": {
+    "sodium": "سدیم",
+    "entry": "ورود",
+    "causes": "ایجاد می‌کند",
+    "depolarization": "دپلاریزاسیون",
+    "membrane": "غشا"
+   },
+   "factIds": [
+    "PY1-084",
+    "PY1-121",
+    "PY1-123",
+    "PY1-124",
+    "PY1-134",
+    "PY1-167",
+    "PY1-173",
+    "PY1-174"
+   ]
+  },
+  {
+   "id": "PY1-T024",
+   "en": "Repolarization",
+   "fa": "ریپلاریزاسیون",
+   "type": "semi",
+   "tier": 1,
+   "definition": "بازگشت پتانسیل غشا به مقدار استراحت پس از دپلاریزاسیون، معمولاً با خروج پتاسیم.",
+   "usage": "Repolarization follows depolarization within a millisecond in nerve fibers.",
+   "contextMeaning": "ریپلاریزاسیون",
+   "mnemonic": "",
+   "forms": [
+    "repolarize",
+    "repolarized",
+    "repolarizing"
+   ],
+   "variants": [
+    "repolarisation"
+   ],
+   "dict": {
+    "repolarization": "ریپلاریزاسیون",
+    "follows": "دنبال می‌کند",
+    "depolarization": "دپلاریزاسیون",
+    "within": "در عرض",
+    "millisecond": "میلی‌ثانیه",
+    "nerve": "عصب",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-123",
+    "PY1-166",
+    "PY1-167"
+   ]
+  },
+  {
+   "id": "PY1-T025",
+   "en": "Hyperpolarization",
+   "fa": "هایپرپلاریزاسیون",
+   "type": "semi",
+   "tier": 1,
+   "definition": "منفی‌تر شدن پتانسیل غشا نسبت به حالت استراحت؛ سلول دیرتر به آستانه می‌رسد.",
+   "usage": "Chloride entry causes hyperpolarization of the neuron.",
+   "contextMeaning": "هایپرپلاریزاسیون",
+   "mnemonic": "",
+   "forms": [
+    "hyperpolarize",
+    "hyperpolarized",
+    "hyperpolarizing"
+   ],
+   "variants": [
+    "hyperpolarisation"
+   ],
+   "dict": {
+    "chloride": "کلر",
+    "entry": "ورود",
+    "causes": "ایجاد می‌کند",
+    "hyperpolarization": "هایپرپلاریزاسیون",
+    "neuron": "نورون"
+   },
+   "factIds": [
+    "PY1-121",
+    "PY1-134",
+    "PY1-172"
+   ]
+  },
+  {
+   "id": "PY1-T026",
+   "en": "Action potential",
+   "fa": "پتانسیل عمل",
+   "type": "semi",
+   "tier": 1,
+   "definition": "تغییر ناگهانی و گذرای پتانسیل غشا که پیام عصبی یا ماهیچه‌ای را در طول سلول منتقل می‌کند.",
+   "usage": "A nerve fiber conducts an action potential along its length.",
+   "contextMeaning": "پتانسیل عمل",
+   "mnemonic": "",
+   "aliases": [
+    "nerve impulse"
+   ],
+   "dict": {
+    "nerve": "عصب",
+    "fiber": "فیبر",
+    "conducts": "هدایت می‌کند",
+    "action": "عمل",
+    "potential": "پتانسیل",
+    "along": "در طول",
+    "length": "طول"
+   },
+   "factIds": [
+    "PY1-122",
+    "PY1-124",
+    "PY1-125"
+   ]
+  },
+  {
+   "id": "PY1-T027",
+   "en": "Gap junction",
+   "fa": "اتصال شکافی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "اتصال بین دو سلول مجاور با منفذهای پروتئینی که یون‌ها و پیام الکتریکی را مستقیم از سلولی به سلول دیگر می‌رسانند.",
+   "usage": "Gap junctions let a drop of dye spread between neighboring cells.",
+   "contextMeaning": "اتصال شکافی",
+   "mnemonic": "",
+   "dict": {
+    "gap": "شکافی",
+    "junctions": "اتصال‌ها",
+    "let": "اجازه دادن",
+    "drop": "قطره",
+    "dye": "رنگ",
+    "spread": "پخش شود",
+    "neighboring": "مجاور",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY1-018",
+    "PY1-043",
+    "PY1-052",
+    "PY1-089",
+    "PY1-111",
+    "PY1-130"
+   ]
+  },
+  {
+   "id": "PY1-T028",
+   "en": "G protein",
+   "fa": "پروتئین G",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئین متصل به GTP که پس از فعال شدن گیرنده، آنزیم یا کانال هدف را روشن یا خاموش می‌کند.",
+   "usage": "The receptor activates a G protein inside the membrane.",
+   "contextMeaning": "پروتئین G",
+   "mnemonic": "",
+   "dict": {
+    "receptor": "گیرنده",
+    "activates": "فعال می‌کند",
+    "g": "G",
+    "protein": "پروتئین",
+    "inside": "درون",
+    "membrane": "غشا"
+   },
+   "factIds": [
+    "PY1-016",
+    "PY1-086",
+    "PY1-175"
+   ]
+  },
+  {
+   "id": "PY1-T029",
+   "en": "Adenylyl cyclase",
+   "fa": "آدنیلیل سیکلاز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آنزیمی در غشای سلول که ATP را به AMP حلقوی (cAMP) تبدیل می‌کند؛ پروتئین Gs آن را فعال و Gi مهار می‌کند.",
+   "usage": "Gs activates adenylyl cyclase, while Gi inhibits it.",
+   "contextMeaning": "آدنیلیل سیکلاز",
+   "mnemonic": "",
+   "aliases": [
+    "adenylate cyclase"
+   ],
+   "faAliases": [
+    "آدنیلات سیکلاز"
+   ],
+   "dict": {
+    "gs": "Gs",
+    "activates": "فعال می‌کند",
+    "adenylyl": "آدنیلیل",
+    "cyclase": "سیکلاز",
+    "gi": "Gi",
+    "inhibits": "مهار می‌کند"
+   },
+   "factIds": [
+    "PY1-015",
+    "PY1-016",
+    "PY1-177"
+   ]
+  },
+  {
+   "id": "PY1-T030",
+   "en": "cAMP",
+   "fa": "AMP حلقوی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پیام‌رسان دوم مهمی که آنزیم آدنیلات سیکلاز می‌سازد و پروتئین کیناز A را فعال می‌کند.",
+   "usage": "Adrenaline raises cAMP in heart muscle cells.",
+   "contextMeaning": "AMP حلقوی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "cAMP",
+    "full": "cyclic adenosine monophosphate"
+   },
+   "dict": {
+    "adrenaline": "آدرنالین",
+    "raises": "بالا می‌برد",
+    "camp": "AMP حلقوی",
+    "heart": "قلب",
+    "muscle": "عضله",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY1-015",
+    "PY1-050",
+    "PY1-177"
+   ]
+  },
+  {
+   "id": "PY1-T101",
+   "en": "Fluid mosaic model",
+   "fa": "مدل موزاییکی سیال",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مدلی که غشا را دولایه‌ی چربی سیال می‌داند و پروتئین‌ها را مانند قطعات موزاییک در آن شناور و متحرک می‌بیند.",
+   "usage": "The fluid mosaic model explains why membrane proteins can move sideways.",
+   "contextMeaning": "مدل موزاییکی سیال",
+   "mnemonic": "",
+   "dict": {
+    "fluid": "مایع",
+    "mosaic": "موزاییکی",
+    "model": "مدل",
+    "explains": "توضیح می‌دهد",
+    "why": "چرا",
+    "membrane": "غشا",
+    "proteins": "پروتئین‌ها",
+    "move": "جابه‌جا کردن",
+    "sideways": "به پهلو"
+   },
+   "factIds": [
+    "PY1-012",
+    "PY1-028"
+   ]
+  },
+  {
+   "id": "PY1-T102",
+   "en": "Amphipathic",
+   "fa": "آمفی‌پاتیک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مولکولی که یک سر آب‌دوست و یک سر آب‌گریز دارد، مانند فسفولیپیدهای غشا.",
+   "usage": "An amphipathic molecule orients itself at the boundary between oil and water.",
+   "contextMeaning": "آمفی‌پاتیک",
+   "mnemonic": "",
+   "dict": {
+    "amphipathic": "آمفی‌پاتیک",
+    "molecule": "مولکول",
+    "orients": "جهت می‌گیرد",
+    "itself": "خود",
+    "boundary": "مرز",
+    "oil": "روغن",
+    "water": "آب"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T103",
+   "en": "Membrane fluidity",
+   "fa": "سیالیت غشا",
+   "type": "semi",
+   "tier": 2,
+   "definition": "میزان روان‌بودن لایه‌های چربی غشا که با دما، مقدار کلسترول و اشباع‌نبودن زنجیره‌ها تغییر می‌کند.",
+   "usage": "Cold temperature reduces membrane fluidity.",
+   "contextMeaning": "سیالیت غشا",
+   "mnemonic": "",
+   "dict": {
+    "cold": "سرد",
+    "temperature": "دما",
+    "reduces": "کاهش می‌دهد",
+    "membrane": "غشا",
+    "fluidity": "سیالیت"
+   },
+   "factIds": [
+    "PY1-012"
+   ]
+  },
+  {
+   "id": "PY1-T104",
+   "en": "Lipid raft",
+   "fa": "رفت لیپیدی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ناحیه‌ی کوچک و منظم غشا که غنی از کلسترول و اسفنگولیپید است و پروتئین‌های پیام‌رسان را کنار هم جمع می‌کند.",
+   "usage": "Cholesterol depletion disrupts lipid rafts in cultured cells.",
+   "contextMeaning": "رفت لیپیدی",
+   "mnemonic": "",
+   "dict": {
+    "cholesterol": "کلسترول",
+    "depletion": "تخلیه",
+    "disrupts": "مختل می‌کند",
+    "lipid": "لیپیدی",
+    "rafts": "رفت‌ها",
+    "cultured": "کشت‌شده",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY1-012"
+   ]
+  },
+  {
+   "id": "PY1-T105",
+   "en": "Semipermeable membrane",
+   "fa": "غشای نیمه‌تراوا",
+   "type": "semi",
+   "tier": 2,
+   "definition": "غشایی که آب را عبور می‌دهد ولی از عبور برخی مواد حل‌شده جلوگیری می‌کند.",
+   "usage": "A dialysis bag acts as a semipermeable membrane.",
+   "contextMeaning": "غشای نیمه‌تراوا",
+   "mnemonic": "",
+   "dict": {
+    "dialysis": "دیالیز",
+    "bag": "کیسه",
+    "acts": "اثر می‌کند",
+    "semipermeable": "نیمه‌تراوا",
+    "membrane": "غشا"
+   },
+   "factIds": [
+    "PY1-004"
+   ]
+  },
+  {
+   "id": "PY1-T106",
+   "en": "Colligative property",
+   "fa": "خاصیت کولیگاتیو",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ویژگی محلول که فقط به تعداد ذرات حل‌شده بستگی دارد نه نوع آن‌ها؛ فشار اسمزی نمونه‌ای از آن است.",
+   "usage": "Boiling point elevation and osmotic pressure are colligative properties.",
+   "contextMeaning": "خاصیت کولیگاتیو",
+   "mnemonic": "",
+   "dict": {
+    "boiling": "جوش",
+    "point": "نقطه",
+    "elevation": "افزایش",
+    "osmotic": "اسمزی",
+    "pressure": "فشار",
+    "colligative": "کولیگاتیو",
+    "properties": "ویژگی‌ها"
+   },
+   "factIds": [
+    "PY1-058"
+   ]
+  },
+  {
+   "id": "PY1-T107",
+   "en": "Milliosmole",
+   "fa": "میلی‌اسمول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "یک‌هزارم اسمول؛ واحد شمارش ذرات مؤثر اسمزی در مایعات بدن.",
+   "usage": "Plasma contains about three hundred milliosmoles per liter.",
+   "contextMeaning": "میلی‌اسمول",
+   "mnemonic": "",
+   "aliases": [
+    "mOsm"
+   ],
+   "dict": {
+    "plasma": "پلاسما",
+    "contains": "دارد",
+    "about": "حدود",
+    "three": "سه",
+    "hundred": "صد",
+    "milliosmoles": "میلی‌اسمول‌ها",
+    "per": "در هر",
+    "liter": "لیتر"
+   },
+   "factIds": [
+    "PY1-058"
+   ]
+  },
+  {
+   "id": "PY1-T108",
+   "en": "Crenation",
+   "fa": "کرنیشن",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "چروکیده شدن گلبول قرمز در محلول هایپرتونیک که آب از دست می‌دهد و لبه‌های دندانه‌دار پیدا می‌کند.",
+   "usage": "Red cells show crenation when placed in concentrated saline.",
+   "contextMeaning": "کرنیشن",
+   "mnemonic": "",
+   "dict": {
+    "red": "قرمز",
+    "cells": "سلول‌ها",
+    "show": "نشان می‌دهند",
+    "crenation": "کرنیشن",
+    "placed": "قرار داده شوند",
+    "concentrated": "غلیظ",
+    "saline": "سالین"
+   },
+   "factIds": [
+    "PY1-024"
+   ]
+  },
+  {
+   "id": "PY1-T109",
+   "en": "Regulatory volume decrease",
+   "fa": "کاهش تنظیمی حجم سلول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پاسخ سلول متورم که با خروج یون‌ها و آب، حجم خود را به حالت طبیعی برمی‌گرداند.",
+   "usage": "Swollen cells use regulatory volume decrease to avoid bursting.",
+   "contextMeaning": "کاهش تنظیمی حجم سلول",
+   "mnemonic": "",
+   "abbr": {
+    "short": "RVD",
+    "full": "regulatory volume decrease"
+   },
+   "dict": {
+    "swollen": "متورم",
+    "cells": "سلول‌ها",
+    "use": "استفاده می‌کند",
+    "regulatory": "تنظیمی",
+    "volume": "حجم",
+    "decrease": "کاهش",
+    "avoid": "اجتناب از",
+    "bursting": "ترکیدن"
+   },
+   "factIds": [
+    "PY1-047"
+   ]
+  },
+  {
+   "id": "PY1-T110",
+   "en": "Regulatory volume increase",
+   "fa": "افزایش تنظیمی حجم سلول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پاسخ سلول چروکیده که با ورود یون‌ها و آب، حجم خود را بازمی‌یابد.",
+   "usage": "Regulatory volume increase depends on ion uptake across the membrane.",
+   "contextMeaning": "افزایش تنظیمی حجم سلول",
+   "mnemonic": "",
+   "abbr": {
+    "short": "RVI",
+    "full": "regulatory volume increase"
+   },
+   "dict": {
+    "regulatory": "تنظیمی",
+    "volume": "حجم",
+    "increase": "افزایش دادن",
+    "depends": "بستگی دارد",
+    "ion": "یون",
+    "uptake": "جذب",
+    "across": "از عرض",
+    "membrane": "غشا"
+   },
+   "factIds": [
+    "PY1-047"
+   ]
+  },
+  {
+   "id": "PY1-T111",
+   "en": "Uniporter",
+   "fa": "یونی‌پورت",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین حاملی که فقط یک ماده را در یک جهت و بدون همراهی ماده‌ی دیگر عبور می‌دهد.",
+   "usage": "GLUT carriers work as uniporters for glucose.",
+   "contextMeaning": "یونی‌پورت",
+   "mnemonic": "",
+   "aliases": [
+    "uniport"
+   ],
+   "dict": {
+    "glut": "GLUT",
+    "carriers": "حامل‌ها",
+    "work": "کار می‌کنند",
+    "uniporters": "یونی‌پورت‌ها",
+    "glucose": "گلوکز"
+   },
+   "factIds": [
+    "PY1-003"
+   ]
+  },
+  {
+   "id": "PY1-T112",
+   "en": "Selectivity filter",
+   "fa": "فیلتر انتخابی کانال",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بخش باریک کانال که بر اساس اندازه و بار یون تعیین می‌کند چه یونی از آن بگذرد.",
+   "usage": "The selectivity filter of the potassium channel excludes sodium.",
+   "contextMeaning": "فیلتر انتخابی کانال",
+   "mnemonic": "",
+   "dict": {
+    "selectivity": "انتخابی‌بودن",
+    "filter": "فیلتر",
+    "potassium": "پتاسیم",
+    "channel": "کانال",
+    "excludes": "حذف می‌کند",
+    "sodium": "سدیم"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T113",
+   "en": "Channel gating",
+   "fa": "دریچه‌داری کانال",
+   "type": "semi",
+   "tier": 2,
+   "definition": "باز و بسته شدن کانال یونی بر اثر یک محرک مثل ولتاژ، لیگاند یا کشش.",
+   "usage": "Fast gating allows single channels to flicker between open and closed states.",
+   "contextMeaning": "دریچه‌داری کانال",
+   "mnemonic": "",
+   "dict": {
+    "fast": "سریع",
+    "gating": "دریچه‌داری",
+    "allows": "اجازه می‌دهد",
+    "single": "تک",
+    "channels": "کانال‌ها",
+    "flicker": "سوسو زدن",
+    "open": "باز شدن",
+    "closed": "بسته",
+    "states": "حالت‌ها"
+   },
+   "factIds": [
+    "PY1-045",
+    "PY1-166"
+   ]
+  },
+  {
+   "id": "PY1-T114",
+   "en": "P-type ATPase",
+   "fa": "ATPase نوع P",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "خانواده‌ی پمپ‌هایی که هنگام کار فسفات را موقتاً به خود می‌گیرند؛ مانند پمپ Na-K و SERCA.",
+   "usage": "P-type ATPases are inhibited by vanadate.",
+   "contextMeaning": "ATPase نوع P",
+   "mnemonic": "",
+   "dict": {
+    "p-type": "نوع P",
+    "atpases": "ATPaseها",
+    "inhibited": "مهار می‌شوند",
+    "vanadate": "وانادات"
+   },
+   "factIds": [
+    "PY1-029",
+    "PY1-041"
+   ]
+  },
+  {
+   "id": "PY1-T115",
+   "en": "Electrogenic pump",
+   "fa": "پمپ الکتروژنیک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پمپی که بارهای نابرابر جابه‌جا می‌کند و خودش مستقیماً به منفی‌تر شدن داخل سلول کمک می‌کند.",
+   "usage": "The electrogenic pump contributes directly to the resting potential.",
+   "contextMeaning": "پمپ الکتروژنیک",
+   "mnemonic": "",
+   "dict": {
+    "electrogenic": "الکتروژنیک",
+    "pump": "پمپ",
+    "contributes": "کمک می‌کند",
+    "directly": "مستقیم",
+    "resting": "استراحت",
+    "potential": "پتانسیل"
+   },
+   "factIds": [
+    "PY1-041"
+   ]
+  },
+  {
+   "id": "PY1-T116",
+   "en": "SERCA",
+   "fa": "پمپ کلسیمی SERCA",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پمپ کلسیمی شبکه‌ی سارکوپلاسمی و آندوپلاسمی که با مصرف ATP کلسیم را از سیتوزول به درون ذخیره می‌برد.",
+   "usage": "Muscle relaxation needs SERCA to remove calcium from the cytosol.",
+   "contextMeaning": "پمپ کلسیمی SERCA",
+   "mnemonic": "",
+   "abbr": {
+    "short": "SERCA",
+    "full": "sarco/endoplasmic reticulum Ca2+-ATPase"
+   },
+   "dict": {
+    "muscle": "عضله",
+    "relaxation": "شل‌شدن",
+    "needs": "نیاز دارد",
+    "serca": "SERCA",
+    "remove": "برداشتن",
+    "calcium": "کلسیم",
+    "cytosol": "سیتوزول"
+   },
+   "factIds": [
+    "PY1-029",
+    "PY1-066",
+    "PY1-101"
+   ],
+   "proposedFactIds": [
+    "PY1-066"
+   ]
+  },
+  {
+   "id": "PY1-T117",
+   "en": "Plasma membrane calcium ATPase",
+   "fa": "پمپ کلسیمی غشای پلاسمایی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پمپ کلسیمی غشای سلول که کلسیم را به بیرون سلول می‌راند و غلظت آن را در سیتوزول بسیار کم نگه می‌دارد.",
+   "usage": "PMCA keeps cytosolic calcium extremely low at rest.",
+   "contextMeaning": "پمپ کلسیمی غشای پلاسمایی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "PMCA",
+    "full": "plasma membrane calcium ATPase"
+   },
+   "dict": {
+    "pmca": "PMCA",
+    "keeps": "نگه می‌دارد",
+    "cytosolic": "سیتوزولی",
+    "calcium": "کلسیم",
+    "extremely": "بسیار",
+    "low": "پایین",
+    "rest": "استراحت"
+   },
+   "factIds": [
+    "PY1-029"
+   ]
+  },
+  {
+   "id": "PY1-T118",
+   "en": "ABC transporter",
+   "fa": "ناقل ABC",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "خانواده‌ای از پمپ‌های غشایی وابسته به ATP که مواد مختلف را از سلول به بیرون می‌رانند.",
+   "usage": "Overexpression of an ABC transporter can make cells resistant to drugs.",
+   "contextMeaning": "ناقل ABC",
+   "mnemonic": "",
+   "dict": {
+    "overexpression": "افزایش بیان",
+    "abc": "ABC",
+    "transporter": "ناقل",
+    "make": "می‌کنند",
+    "cells": "سلول‌ها",
+    "resistant": "مقاوم",
+    "drugs": "داروها"
+   },
+   "factIds": [
+    "PY1-044"
+   ]
+  },
+  {
+   "id": "PY1-T119",
+   "en": "Ouabain",
+   "fa": "اوابائین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مهارکننده‌ی اختصاصی پمپ سدیم-پتاسیم که در پژوهش‌های فیزیولوژی برای بررسی نقش پمپ به کار می‌رود.",
+   "usage": "Ouabain binds the outer face of the sodium-potassium pump.",
+   "contextMeaning": "اوابائین",
+   "mnemonic": "",
+   "dict": {
+    "ouabain": "اوابائین",
+    "binds": "متصل می‌شود",
+    "outer": "بیرونی",
+    "face": "سطح",
+    "sodium-potassium": "سدیم-پتاسیم",
+    "pump": "پمپ"
+   },
+   "factIds": [
+    "PY1-002"
+   ]
+  },
+  {
+   "id": "PY1-T120",
+   "en": "Goldman equation",
+   "fa": "معادله‌ی گلدمن",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "معادله‌ای که پتانسیل غشا را از غلظت و نفوذپذیری چند یون هم‌زمان حساب می‌کند؛ تعمیم معادله‌ی نرنست.",
+   "usage": "Changing the permeability to potassium shifts the value given by the Goldman equation.",
+   "contextMeaning": "معادله‌ی گلدمن",
+   "mnemonic": "",
+   "dict": {
+    "changing": "تغییر دادن",
+    "permeability": "نفوذپذیری",
+    "potassium": "پتاسیم",
+    "shifts": "جابه‌جا می‌کند",
+    "value": "مقدار",
+    "given": "داده‌شده",
+    "goldman": "گلدمن",
+    "equation": "معادله"
+   },
+   "factIds": [
+    "PY1-039",
+    "PY1-057",
+    "PY1-120"
+   ]
+  },
+  {
+   "id": "PY1-T121",
+   "en": "Connexin",
+   "fa": "کانکسین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئینی که شش واحد آن کنار هم یک کونکسون می‌سازند و کانال اتصال شکافی را شکل می‌دهند.",
+   "usage": "Mutations in connexin genes can impair conduction between cells.",
+   "contextMeaning": "کانکسین",
+   "mnemonic": "",
+   "dict": {
+    "mutations": "جهش‌ها",
+    "connexin": "کانکسین",
+    "genes": "ژن‌ها",
+    "impair": "مختل کنند",
+    "conduction": "هدایت",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY1-052"
+   ]
+  },
+  {
+   "id": "PY1-T122",
+   "en": "Claudin",
+   "fa": "کلادین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین اصلی رشته‌های اتصال محکم که تعیین می‌کند کدام یون‌ها از بین سلول‌ها بگذرند.",
+   "usage": "Different claudins make epithelia tight or leaky.",
+   "contextMeaning": "کلادین",
+   "mnemonic": "",
+   "dict": {
+    "different": "متفاوت",
+    "claudins": "کلادین‌ها",
+    "make": "می‌کنند",
+    "epithelia": "اپیتلیوم‌ها",
+    "tight": "محکم",
+    "leaky": "نشتی‌دار"
+   },
+   "factIds": [
+    "PY1-053"
+   ]
+  },
+  {
+   "id": "PY1-T123",
+   "en": "Pinocytosis",
+   "fa": "پینوسیتوز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نوعی اندوسیتوز که در آن سلول قطره‌های کوچک مایع و مواد محلول را می‌بلعد.",
+   "usage": "Pinocytosis continues all the time, even in resting cells.",
+   "contextMeaning": "پینوسیتوز",
+   "mnemonic": "فاگو = خوردن؛ پینو = نوشیدن",
+   "dict": {
+    "pinocytosis": "پینوسیتوز",
+    "continues": "ادامه دارد",
+    "all": "همه",
+    "time": "زمان",
+    "even": "حتی",
+    "resting": "استراحت",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY1-032"
+   ]
+  },
+  {
+   "id": "PY1-T124",
+   "en": "Receptor-mediated endocytosis",
+   "fa": "اندوسیتوز با واسطه‌ی گیرنده",
+   "type": "semi",
+   "tier": 2,
+   "definition": "ورود اختصاصی یک ماده به سلول پس از اتصال به گیرنده‌ی غشا و فرو رفتن آن بخش از غشا.",
+   "usage": "Cells take up iron by receptor-mediated endocytosis.",
+   "contextMeaning": "اندوسیتوز با واسطه‌ی گیرنده",
+   "mnemonic": "",
+   "dict": {
+    "cells": "سلول‌ها",
+    "take": "برداشتن",
+    "up": "بالا",
+    "iron": "آهن",
+    "receptor-mediated": "با واسطه‌ی گیرنده",
+    "endocytosis": "اندوسیتوز"
+   },
+   "factIds": [
+    "PY1-033"
+   ]
+  },
+  {
+   "id": "PY1-T125",
+   "en": "Clathrin",
+   "fa": "کلاترین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئینی که روی سطح داخلی غشا شبکه‌ای شش‌ضلعی می‌سازد و فرو رفتن غشا را برای تشکیل وزیکول پوشش‌دار هدایت می‌کند.",
+   "usage": "Clathrin-coated pits concentrate receptors before the membrane buds off.",
+   "contextMeaning": "کلاترین",
+   "mnemonic": "",
+   "dict": {
+    "clathrin-coated": "پوشیده با کلاترین",
+    "pits": "گودال‌ها",
+    "concentrate": "متمرکز می‌کنند",
+    "receptors": "گیرنده‌ها",
+    "membrane": "غشا",
+    "buds": "جوانه می‌زند (جدا می‌شود)",
+    "off": "خاموش"
+   },
+   "factIds": [
+    "PY1-033"
+   ]
+  },
+  {
+   "id": "PY1-T126",
+   "en": "Transcytosis",
+   "fa": "ترانسسیتوز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "عبور ماده از میان یک سلول با اندوسیتوز در یک سو و اگزوسیتوز در سوی دیگر.",
+   "usage": "Antibodies cross epithelial cells by transcytosis.",
+   "contextMeaning": "ترانسسیتوز",
+   "mnemonic": "",
+   "dict": {
+    "antibodies": "آنتی‌بادی‌ها",
+    "cross": "عبور کردن",
+    "epithelial": "اپیتلیال",
+    "cells": "سلول‌ها",
+    "transcytosis": "ترانسسیتوز"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T127",
+   "en": "Regulated exocytosis",
+   "fa": "اگزوسیتوز تنظیم‌شده",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آزاد شدن محتوای وزیکول‌ها که فقط با یک سیگنال، معمولاً افزایش کلسیم، انجام می‌شود.",
+   "usage": "Neurotransmitters leave the cell by regulated exocytosis.",
+   "contextMeaning": "اگزوسیتوز تنظیم‌شده",
+   "mnemonic": "",
+   "dict": {
+    "neurotransmitters": "ناقل‌های عصبی",
+    "leave": "خارج می‌شوند",
+    "cell": "سلول",
+    "regulated": "تنظیم‌شده",
+    "exocytosis": "اگزوسیتوز"
+   },
+   "factIds": [
+    "PY1-030"
+   ]
+  },
+  {
+   "id": "PY1-T128",
+   "en": "Ubiquitin",
+   "fa": "یوبی‌کوئیتین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین کوچکی که به پروتئین‌های معیوب یا زائد می‌چسبد و آن‌ها را برای تخریب در پروتئازوم نشان‌گذاری می‌کند.",
+   "usage": "Proteins tagged with ubiquitin chains are degraded by the proteasome.",
+   "contextMeaning": "یوبی‌کوئیتین",
+   "mnemonic": "",
+   "faAliases": [
+    "یوبیکویتین"
+   ],
+   "forms": [
+    "ubiquitinated",
+    "ubiquitination"
+   ],
+   "dict": {
+    "proteins": "پروتئین‌ها",
+    "tagged": "نشان‌گذاری‌شده",
+    "ubiquitin": "یوبی‌کوئیتین",
+    "chains": "زنجیره‌ها",
+    "degraded": "تجزیه می‌شوند",
+    "proteasome": "پروتئازوم"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T129",
+   "en": "Autophagy",
+   "fa": "اتوفاژی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "فرایندی که در آن سلول بخش‌های آسیب‌دیده‌ی خود را به لیزوزوم می‌رساند و بازیافت می‌کند.",
+   "usage": "Starvation strongly activates autophagy.",
+   "contextMeaning": "اتوفاژی",
+   "mnemonic": "",
+   "forms": [
+    "autophagic"
+   ],
+   "dict": {
+    "starvation": "گرسنگی",
+    "strongly": "به‌شدت",
+    "activates": "فعال می‌کند",
+    "autophagy": "اتوفاژی"
+   },
+   "factIds": [
+    "PY1-034"
+   ]
+  },
+  {
+   "id": "PY1-T130",
+   "en": "Unfolded protein response",
+   "fa": "پاسخ پروتئین تاخورده‌نشده",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پاسخ سلول به انباشته شدن پروتئین‌های نادرست تاخورده در شبکه‌ی آندوپلاسمی؛ سنتز را کم و ظرفیت تاخوردن را زیاد می‌کند.",
+   "usage": "Prolonged activation of the unfolded protein response can lead to cell death.",
+   "contextMeaning": "پاسخ پروتئین تاخورده‌نشده",
+   "mnemonic": "",
+   "abbr": {
+    "short": "UPR",
+    "full": "unfolded protein response"
+   },
+   "dict": {
+    "prolonged": "طولانی‌مدت",
+    "activation": "فعال‌شدن",
+    "unfolded": "تاخورده‌نشده",
+    "protein": "پروتئین",
+    "response": "پاسخ",
+    "lead": "منجر شدن",
+    "cell": "سلول",
+    "death": "مرگ"
+   },
+   "factIds": [
+    "PY1-056"
+   ]
+  },
+  {
+   "id": "PY1-T131",
+   "en": "Protein kinase A",
+   "fa": "پروتئین کیناز A",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیمی که با AMP حلقوی (cAMP) فعال می‌شود و با فسفریله کردن پروتئین‌های هدف، اثر این پیام‌رسان را اجرا می‌کند.",
+   "usage": "Glucagon raises cAMP and activates PKA in liver cells.",
+   "contextMeaning": "پروتئین کیناز A",
+   "mnemonic": "PKA = cAMP",
+   "abbr": {
+    "short": "PKA",
+    "full": "protein kinase A"
+   },
+   "aliases": [
+    "cAMP-dependent protein kinase"
+   ],
+   "dict": {
+    "glucagon": "گلوکاگون",
+    "raises": "بالا می‌برد",
+    "camp": "AMP حلقوی",
+    "activates": "فعال می‌کند",
+    "pka": "پروتئین کیناز A",
+    "liver": "کبد",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY1-015",
+    "PY1-016"
+   ]
+  },
+  {
+   "id": "PY1-T132",
+   "en": "Phospholipase C",
+   "fa": "فسفولیپاز C",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیمی که فسفولیپید غشا را می‌شکافد و IP3 و DAG می‌سازد.",
+   "usage": "Activation of phospholipase C raises intracellular calcium.",
+   "contextMeaning": "فسفولیپاز C",
+   "mnemonic": "",
+   "dict": {
+    "activation": "فعال‌شدن",
+    "phospholipase": "فسفولیپاز",
+    "c": "C",
+    "raises": "بالا می‌برد",
+    "intracellular": "داخل سلولی",
+    "calcium": "کلسیم"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T133",
+   "en": "Inositol trisphosphate",
+   "fa": "اینوزیتول تری‌فسفات",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پیام‌رسان دومی که با باز کردن کانال‌های شبکه‌ی آندوپلاسمی، کلسیم را به درون سلول آزاد می‌کند.",
+   "usage": "Inositol trisphosphate binds a receptor channel on the endoplasmic reticulum.",
+   "contextMeaning": "اینوزیتول تری‌فسفات",
+   "mnemonic": "",
+   "abbr": {
+    "short": "IP3",
+    "full": "inositol trisphosphate"
+   },
+   "variants": [
+    "inositol triphosphate"
+   ],
+   "dict": {
+    "inositol": "اینوزیتول",
+    "trisphosphate": "تری‌فسفات",
+    "binds": "متصل می‌شود",
+    "receptor": "گیرنده",
+    "channel": "کانال",
+    "endoplasmic": "آندوپلاسمی",
+    "reticulum": "شبکه"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T134",
+   "en": "Diacylglycerol",
+   "fa": "دی‌آسیل‌گلیسرول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پیام‌رسان دوم چربی‌دار که در غشا می‌ماند و پروتئین کیناز C را فعال می‌کند.",
+   "usage": "Phorbol esters mimic diacylglycerol in experiments.",
+   "contextMeaning": "دی‌آسیل‌گلیسرول",
+   "mnemonic": "",
+   "abbr": {
+    "short": "DAG",
+    "full": "diacylglycerol"
+   },
+   "dict": {
+    "phorbol": "فوربول",
+    "esters": "استرها",
+    "mimic": "تقلید می‌کنند",
+    "diacylglycerol": "دی‌آسیل‌گلیسرول",
+    "experiments": "آزمایش‌ها"
+   },
+   "factIds": [
+    "PY1-110"
+   ]
+  },
+  {
+   "id": "PY1-T135",
+   "en": "Receptor tyrosine kinase",
+   "fa": "گیرنده‌ی تیروزین کیناز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گیرنده‌ای که با اتصال لیگاند خودش را فسفریله می‌کند و مسیرهای رشد و تکثیر سلول را فعال می‌کند.",
+   "usage": "Growth factors act through a receptor tyrosine kinase.",
+   "contextMeaning": "گیرنده‌ی تیروزین کیناز",
+   "mnemonic": "",
+   "abbr": {
+    "short": "RTK",
+    "full": "receptor tyrosine kinase"
+   },
+   "dict": {
+    "growth": "رشد",
+    "factors": "فاکتورها",
+    "act": "عمل می‌کنند",
+    "through": "از طریق",
+    "receptor": "گیرنده",
+    "tyrosine": "تیروزین",
+    "kinase": "کیناز"
+   },
+   "factIds": [
+    "PY1-017"
+   ]
+  },
+  {
+   "id": "PY1-T136",
+   "en": "Protein kinase C",
+   "fa": "پروتئین کیناز C",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیمی که با دی‌آسیل‌گلیسرول (DAG) و در بیشتر ایزوفرم‌ها با کلسیم فعال می‌شود و پروتئین‌های هدف را فسفریله می‌کند.",
+   "usage": "Diacylglycerol activates PKC, which raises calcium sensitivity in vascular smooth muscle.",
+   "contextMeaning": "پروتئین کیناز C",
+   "mnemonic": "PKC = DAG + Ca",
+   "abbr": {
+    "short": "PKC",
+    "full": "protein kinase C"
+   },
+   "dict": {
+    "diacylglycerol": "دی‌آسیل‌گلیسرول",
+    "activates": "فعال می‌کند",
+    "pkc": "پروتئین کیناز C",
+    "raises": "افزایش می‌دهد",
+    "calcium": "کلسیم",
+    "sensitivity": "حساسیت",
+    "vascular": "عروقی",
+    "smooth": "صاف",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY1-110"
+   ]
+  },
+  {
+   "id": "PY1-T137",
+   "en": "Cyclic GMP",
+   "fa": "GMP حلقوی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پیام‌رسان دومی که آنزیم گوانیلات سیکلاز می‌سازد و پروتئین کیناز G را فعال می‌کند؛ مسیر اثر NO.",
+   "usage": "Nitric oxide raises cyclic GMP in smooth muscle.",
+   "contextMeaning": "GMP حلقوی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "cGMP",
+    "full": "cyclic guanosine monophosphate"
+   },
+   "dict": {
+    "nitric": "نیتریک",
+    "oxide": "اکسید",
+    "raises": "بالا می‌برد",
+    "cyclic": "حلقوی",
+    "gmp": "GMP",
+    "smooth": "صاف",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY1-050",
+    "PY1-051"
+   ]
+  },
+  {
+   "id": "PY1-T138",
+   "en": "Heat shock protein",
+   "fa": "پروتئین شوک حرارتی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین چاپرونی که هنگام استرس، مثل گرما، به تاخوردن درست پروتئین‌ها کمک و از آن‌ها محافظت می‌کند.",
+   "usage": "Heat shock proteins are strongly induced during fever and exercise.",
+   "contextMeaning": "پروتئین شوک حرارتی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "HSP",
+    "full": "heat shock protein"
+   },
+   "dict": {
+    "heat": "گرما",
+    "shock": "شوک",
+    "proteins": "پروتئین‌ها",
+    "strongly": "به‌شدت",
+    "induced": "القا می‌شوند",
+    "fever": "تب",
+    "exercise": "ورزش"
+   },
+   "factIds": [
+    "PY1-056"
+   ]
+  },
+  {
+   "id": "PY1-T139",
+   "en": "Telomere",
+   "fa": "تلومر",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "توالی تکراری در انتهای کروموزوم که با هر تقسیم کوتاه می‌شود و در پیری سلولی نقش دارد.",
+   "usage": "Telomerase can rebuild a telomere after cell division.",
+   "contextMeaning": "تلومر",
+   "mnemonic": "",
+   "dict": {
+    "telomerase": "تلومراز",
+    "rebuild": "بازسازی کند",
+    "telomere": "تلومر",
+    "cell": "سلول",
+    "division": "تقسیم"
+   },
+   "factIds": [
+    "PY1-055"
+   ]
+  },
+  {
+   "id": "PY1-T140",
+   "en": "Cell-cycle checkpoint",
+   "fa": "نقطه‌ی کنترل چرخه‌ی سلولی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نقطه‌ی بازرسی در چرخه‌ی سلولی که پیش از ادامه‌ی تقسیم، سلامت DNA و شرایط سلول را بررسی می‌کند.",
+   "usage": "A cell with damaged DNA stops at a checkpoint.",
+   "contextMeaning": "نقطه‌ی کنترل چرخه‌ی سلولی",
+   "mnemonic": "",
+   "variants": [
+    "cell cycle checkpoint"
+   ],
+   "dict": {
+    "cell": "سلول",
+    "damaged": "آسیب‌دیده",
+    "dna": "DNA",
+    "stops": "متوقف می‌شود",
+    "checkpoint": "نقطه‌ی کنترل"
+   },
+   "factIds": [
+    "PY1-054"
+   ]
+  }
+ ]
+}

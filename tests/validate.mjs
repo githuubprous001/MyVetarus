@@ -1,0 +1,111 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { pathToFileURL } from 'node:url';
+let pass = 0; const t = async (n, f) => { try { await f(); pass++; console.log('  ✓', n); } catch (e) { console.error('  ✗', n, '\n   ', e.message); process.exitCode = 1; } };
+const SRC = path.resolve('.'); const SCRIPT = path.join(SRC, 'scripts/validate-content.mjs');
+
+const { PHYSIO1_FACTS: FIXED } = await import(pathToFileURL(path.join(SRC, 'tests/fixtures/legacy-physio1/physio1.facts.js')).href);
+const FIXTURE_LOCK = Object.fromEntries(FIXED.facts.map(f => [f.id, { hash: f.contentHash, rev: f.rev, ...(f.hashAliases?.length ? { aliases: f.hashAliases } : {}) }]));
+
+function sandbox(mutate) {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'vc-'));
+  fs.mkdirSync(path.join(d, 'data')); fs.mkdirSync(path.join(d, 'content'));
+  fs.copyFileSync(path.join(SRC, 'data/courses.js'), path.join(d, 'data/courses.js'));
+  for (const f of ['physio1.js', 'physio1.facts.js']) fs.copyFileSync(path.join(SRC, 'tests/fixtures/legacy-physio1', f), path.join(d, 'data', f));
+  // قالب قدیمی md→js فقط در این sandbox
+  edit(d, 'data/courses.js', s => s.replace("termIds:'legacy', content:{ dir:'./data/lessons/physio1/' }", "content:{ dir:'./data/lessons/physio1/', terms:'./data/physio1.js', facts:'./data/physio1.facts.js' }"));
+  // قفل آزمایشی از همان نسخه‌ی ثابت ساخته می‌شود (نه از چکیده‌های زنده)؛ تا اصلاح تأییدشده‌ی محتوای فعلی این تست را قرمز نکند
+  const lock = JSON.parse(fs.readFileSync(path.join(SRC, 'content-lock.json'), 'utf8'));
+  lock.courses.physio1.facts = FIXTURE_LOCK;
+  fs.writeFileSync(path.join(d, 'content-lock.json'), JSON.stringify(lock, null, 1));
+  fs.cpSync(path.join(SRC, 'data/lessons'), path.join(d, 'data/lessons'), { recursive: true });   // درس‌های JSON (فیزیولوژی ۲ و ۳ و …)
+  fs.writeFileSync(path.join(d, 'package.json'), '{"type":"module"}');
+  mutate?.(d);
+  const r = spawnSync('node', [SCRIPT, ...(mutate?.args || [])], { cwd: d, encoding: 'utf8' });
+  return { r, out: r.stdout, rep: JSON.parse(fs.readFileSync(path.join(d, 'reports/validate.json'), 'utf8')), d };
+}
+const codes = x => x.rep.findings.filter(f => f.sev === 'E').map(f => f.code);
+const edit = (d, f, fn) => { const p = path.join(d, f); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
+
+console.log('validate-content');
+await t('محتوای فعلی: ۰ خطا و سطح R3', () => { const x = sandbox(); assert.equal(x.r.status, 0, x.out); assert.equal(x.rep.summary.find(s => s.id === 'physio1').level, 3); });
+await t('L06: terms به ID ناموجود', () => { const x = sandbox(d => edit(d, 'data/physio1.facts.js', s => s.replace(/"PY1-T0\d\d"/, '"PY1-T999"'))); assert.ok(codes(x).includes('L06')); assert.equal(x.r.status, 1); });
+await t('L07: ID اصطلاح تکراری', () => { const x = sandbox(d => edit(d, 'data/physio1.js', s => s.replace("id:'PY1-T002'", "id:'PY1-T001'"))); assert.ok(codes(x).includes('L07')); });
+await t('L11: فایل مانیفست ناموجود', () => { const x = sandbox(d => fs.unlinkSync(path.join(d, 'data/physio1.facts.js'))); assert.ok(codes(x).includes('L11')); });
+await t('L13: reviewStatus نامعتبر', () => { const x = sandbox(d => edit(d, 'data/physio1.facts.js', s => s.replace('"level": "basic",', '"level": "basic", "reviewStatus": "bogus",'))); assert.ok(codes(x).includes('L13')); });
+await t('L16: سؤال تکراری', () => {
+  const x = sandbox(d => edit(d, 'data/physio1.facts.js', s => { const m = s.match(/"q": "[^"]+"/g); return s.replace(m[1], m[0]); }));
+  assert.ok(codes(x).includes('L16'));
+});
+await t('L36/L10: ready بدون سطح کافی (اصطلاح‌ها و داستان حذف شود)', () => {
+  const x = sandbox(d => edit(d, 'data/courses.js', s => s.replace("terms:'./data/physio1.js', ", '')));
+  assert.ok(codes(x).includes('L36'), x.out);
+});
+await t('L14: ناهمخوانی با content-lock', () => {
+  const x = sandbox(d => edit(d, 'content-lock.json', s => s.replace(/"hash": "[^"]+"/, '"hash": "deadbeef"')));
+  assert.ok(codes(x).includes('L14'));
+});
+await t('--release: L08 هشدار می‌ماند (الزامی نیست)', () => {
+  const mut = d => {}; mut.args = ['--release'];
+  const x = sandbox(mut); assert.ok(!codes(x).includes('L08')); assert.ok(x.rep.findings.some(f => f.code === 'L08' && f.sev === 'W'));
+});
+
+console.log('review-sample');
+for (const sub of ['physio1', 'physio2', 'physio3']) await t(`برگه‌ی بازبینی ${sub} از درس JSON ساخته می‌شود`, () => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'rs-'));
+  fs.cpSync(path.join(SRC, 'data/lessons'), path.join(d, 'data/lessons'), { recursive: true });
+  const r = spawnSync('node', [path.join(SRC, 'scripts/review-sample.mjs'), sub], { cwd: d, encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  const md = fs.readFileSync(path.join(d, `reports/${sub}.review-sample.md`), 'utf8');
+  assert.ok((md.match(/^### /gm) || []).length >= 30);
+  assert.doesNotMatch(md, /undefined|\[object Object\]/);
+  assert.match(md, /\*\*منبع:\*\* \S/);
+});
+console.log(`\n${pass} passed`);
+
+console.log('readiness-gate');
+const GATE = path.join(SRC, 'scripts/readiness-gate.mjs'), VALID = SCRIPT;
+function gateBox(mutate) {
+  const x = sandbox(); const d = x.d;
+  fs.mkdirSync(path.join(d, 'reports'), { recursive: true }); fs.mkdirSync(path.join(d, 'content/physio1'), { recursive: true }); fs.mkdirSync(path.join(d, 'scripts'));
+  fs.copyFileSync(path.join(SRC, 'data/precache.json'), path.join(d, 'data/precache.json'));
+  edit(d, 'data/precache.json', s => { const pc = JSON.parse(s); pc.data.push('./data/physio1.js', './data/physio1.facts.js'); return JSON.stringify(pc); });
+  fs.writeFileSync(path.join(d, 'reports/physio1.lint.json'), JSON.stringify({ warnings: [], errors: [] }));
+  mutate?.(d);
+  const r = spawnSync('node', [GATE, '--sub', 'physio1', ...(mutate?.args || [])], { cwd: d, encoding: 'utf8' });
+  return { r, d, out: r.stdout };
+}
+// اصطلاح‌های بی‌چکیده از خودِ محتوای فعلی خوانده می‌شوند (نه فهرست ثابت) تا با عوض‌شدن چکیده‌ها یا اصطلاح‌ها این تست خراب نشود
+const { PHYSIO1: P1 } = await import(pathToFileURL(path.join(SRC, 'tests/fixtures/legacy-physio1/physio1.js')).href);
+const { PHYSIO1_FACTS: F1 } = await import(pathToFileURL(path.join(SRC, 'tests/fixtures/legacy-physio1/physio1.facts.js')).href);
+const linkedTerms = new Set(F1.facts.flatMap(f => f.terms || []));
+const UNCOVERED = P1.terms.map(x => x.id).filter(id => !linkedTerms.has(id));
+const resolveAll = d => { if (UNCOVERED.length) edit(d, 'data/physio1.js', s => s.replace(new RegExp(`(\\{ id:'(?:${UNCOVERED.join('|')})',)`, 'g'), "$1 curriculumRole:'extended',")); };
+const attest = (d, o = {}) => fs.writeFileSync(path.join(d, 'content/physio1/READINESS.json'), JSON.stringify({ sample30: { done: true, errorsFound: 2, errorsFixed: 2 }, sensitive: { mode: 'self_reviewed' }, manualSession10: true, lessonSpecific: true, ...o }));
+await t('gate: وضعیت فعلی (بدون گواهی انسانی) رد می‌شود؛ اصطلاح بی‌چکیده مانع نیست', () => { const g = gateBox(); assert.equal(g.r.status, 1); assert.match(g.out, /READINESS\.json/); assert.doesNotMatch(g.out, /L08/); });
+await t('gate: همه‌ی شرایط برقرار → عبور؛ --promote فقط status را عوض می‌کند', () => {
+  const m = d => { resolveAll(d); attest(d); }; m.args = ['--promote'];
+  const g = gateBox(m); assert.equal(g.r.status, 0, g.out); assert.match(fs.readFileSync(path.join(g.d, 'data/courses.js'), 'utf8'), /id:'physio1'.*status:'ready'/);
+});
+await t('gate: خطای نمونه‌ی ۳۰تایی اصلاح‌نشده → رد', () => { const m = d => { resolveAll(d); attest(d, { sample30: { done: true, errorsFound: 3, errorsFixed: 1 } }); }; assert.equal(gateBox(m).r.status, 1); });
+await t('gate: هشدار منبع L04 → رد', () => {
+  const m = d => { resolveAll(d); attest(d); fs.writeFileSync(path.join(d, 'reports/physio1.lint.json'), JSON.stringify({ warnings: [{ code: 'L04' }] })); }; assert.equal(gateBox(m).r.status, 1);
+});
+const CI = fs.readFileSync(path.join(SRC, '.github/workflows/ci.yml'), 'utf8');
+await t('CI: مقدار name/run که «: » دارد داخل گیومه است (وگرنه GitHub فایل را نمی‌خواند)', () => {
+  const bad = CI.split('\n').filter(l => /^\s*(- )?(name|run): [^"'|>].*: /.test(l)); assert.deepEqual(bad, []);
+});
+await t('CI: smoke و Dexie/SW واقعی اجرا می‌شوند و نسخه‌ی Playwright ثابت است', () => {
+  for (const f of ['smoke', 'v65453', 'v65454']) assert.match(CI, new RegExp(`run: python3 tests/e2e/${f}\\.py`), f);
+  assert.match(CI, /pip install playwright==\d+\.\d+\.\d+ /);
+});
+await t('مورد ۳۲: _headers تازه است؛ CSP فقط گزارشی و هر اسکریپت درون‌خطی هش دارد', async () => {
+  const { buildHeaders, inlineScriptHashes, PAGES } = await import('../scripts/build-headers.mjs');
+  const h = fs.readFileSync('_headers', 'utf8'); assert.equal(h, buildHeaders(), 'make build لازم است');
+  assert.match(h, /Content-Security-Policy-Report-Only: /); assert.doesNotMatch(h, /Content-Security-Policy:/);
+  const scripts = PAGES.flatMap(f => inlineScriptHashes(fs.readFileSync(f, 'utf8'))); assert.equal(scripts.length, 4);
+  for (const x of scripts) assert.ok(h.includes(x));
+  assert.ok(h.split('\n').every(l => l.length <= 2000), 'سقف طول خط Cloudflare Pages');
+});
+console.log(`\n${pass} passed`);

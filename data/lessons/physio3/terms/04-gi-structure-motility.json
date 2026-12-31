@@ -1,0 +1,699 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s4",
+ "terms": [
+  {
+   "id": "T-PY3-031",
+   "en": "Enteric nervous system",
+   "fa": "دستگاه عصبی روده‌ای",
+   "type": "semi",
+   "tier": 1,
+   "definition": "شبکه‌ی نورونی درون دیواره‌ی گوارش، شامل میرنتریک و ساب‌میکوزال، که رفلکس‌های موضعی حرکت و ترشح را هماهنگ می‌کند.",
+   "usage": "Cutting the vagus nerve does not abolish gut motility because the enteric system persists.",
+   "dict": {
+    "cutting": "قطع کردن",
+    "vagus": "واگ",
+    "nerve": "عصب",
+    "does": "می‌کند",
+    "abolish": "از بین ببرد",
+    "gut": "روده",
+    "motility": "حرکت",
+    "because": "چون",
+    "enteric": "روده‌ای",
+    "system": "دستگاه",
+    "persists": "باقی می‌ماند"
+   },
+   "factIds": [
+    "PY3-064"
+   ],
+   "abbr": "ENS",
+   "audit": {
+    "rank": 9,
+    "why": "مغز دوم روده؛ پایه‌ی کنترل عصبی گوارش",
+    "sources": [
+     "Guyton 13th ch.63",
+     "Ganong 25th ch.25**",
+     "Cunningham ch.27*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-032",
+   "en": "Myenteric plexus",
+   "fa": "شبکه‌ی عصبی میرنتریک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "شبکه‌ی عصبی بین لایه‌های ماهیچه‌ای حلقوی و طولی که بیشتر حرکات گوارشی، مانند پرستالسیس، را هماهنگ می‌کند.",
+   "usage": "Loss of myenteric neurons leaves a segment of bowel unable to propel food.",
+   "dict": {
+    "loss": "از دست رفتن",
+    "myenteric": "میرنتریک",
+    "neurons": "نورون‌ها",
+    "leaves": "وامی‌گذارد",
+    "segment": "قطعه",
+    "bowel": "روده",
+    "unable": "ناتوان",
+    "propel": "براند",
+    "food": "غذا"
+   },
+   "factIds": [
+    "PY3-064"
+   ],
+   "aliases": [
+    "Auerbach's plexus"
+   ],
+   "faAliases": [
+    "شبکه‌ی عصبی میانتریک"
+   ],
+   "audit": {
+    "rank": 48,
+    "why": "شبکه‌ی کنترل حرکت؛ فکت دو شبکه‌ی روده",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-031"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-033",
+   "en": "Submucosal plexus",
+   "fa": "شبکه‌ی عصبی ساب‌میکوزال",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "شبکه‌ی عصبی زیر مخاط که ترشح، جذب و جریان خون موضعی روده را کنترل می‌کند.",
+   "usage": "Neurons of the submucosal plexus adjust secretion in response to luminal stimuli.",
+   "dict": {
+    "neurons": "نورون‌ها",
+    "submucosal": "ساب‌میکوزال",
+    "plexus": "شبکه",
+    "adjust": "تنظیم می‌کنند",
+    "secretion": "ترشح",
+    "response": "پاسخ",
+    "luminal": "مجرایی",
+    "stimuli": "محرک‌ها"
+   },
+   "factIds": [
+    "PY3-064"
+   ],
+   "aliases": [
+    "Meissner's plexus"
+   ],
+   "audit": {
+    "rank": 49,
+    "why": "شبکه‌ی کنترل ترشح؛ فکت دو شبکه‌ی روده",
+    "sources": [
+     "Guyton 13th ch.63",
+     "Ganong 25th ch.25**",
+     "Cunningham ch.27*"
+    ],
+    "prereq": [
+     "T-PY3-032"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-034",
+   "en": "Interstitial cell of Cajal",
+   "fa": "سلول بینابینی کجال",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول ضربان‌ساز ماهیچه‌ی صاف گوارش که امواج آهسته‌ی الکتریکی تولید می‌کند و آهنگ انقباض را تعیین می‌کند.",
+   "usage": "Fewer interstitial cells of Cajal can lead to delayed gastric emptying.",
+   "dict": {
+    "fewer": "کمتر",
+    "interstitial": "بینابینی",
+    "cells": "سلول‌ها",
+    "cajal": "کجال",
+    "lead": "منجر شود",
+    "delayed": "تأخیری",
+    "gastric": "معده‌ای",
+    "emptying": "تخلیه"
+   },
+   "factIds": [
+    "PY3-065"
+   ],
+   "abbr": "ICC",
+   "faAliases": [
+    "سلول کجال"
+   ],
+   "audit": {
+    "rank": 50,
+    "why": "پیس‌میکر روده؛ فکت سلول‌های کجال",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-033"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-035",
+   "en": "Slow wave",
+   "fa": "موج آهسته",
+   "type": "semi",
+   "tier": 1,
+   "definition": "نوسان ریتمیک پتانسیل غشای ماهیچه‌ی صاف گوارش که خودش انقباض نمی‌دهد ولی زمان رخ‌دادن اسپایک‌ها را تعیین می‌کند.",
+   "usage": "Contractions occur only when spikes ride on top of a slow wave.",
+   "dict": {
+    "contractions": "انقباض‌ها",
+    "occur": "رخ می‌دهند",
+    "only": "فقط",
+    "spikes": "اسپایک‌ها",
+    "ride": "سوار می‌شوند",
+    "top": "بالا",
+    "slow": "آهسته",
+    "wave": "موج"
+   },
+   "factIds": [
+    "PY3-065"
+   ],
+   "aliases": [
+    "basic electrical rhythm"
+   ],
+   "audit": {
+    "rank": 38,
+    "why": "الگوی ضربان پایه‌ی گوارش؛ پیوند با سلول‌های کجال",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-034"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-038",
+   "en": "Migrating motor complex",
+   "fa": "کمپلکس حرکتی مهاجر",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "الگوی چرخه‌ای انقباض در ناشتایی که از معده تا روده‌ی کوچک می‌گذرد و باقی‌مانده‌ی غذا و باکتری‌ها را می‌روبد.",
+   "usage": "Eating abolishes the migrating motor complex and starts the fed pattern.",
+   "dict": {
+    "eating": "خوردن",
+    "abolishes": "از بین می‌برد",
+    "migrating": "مهاجر",
+    "motor": "حرکتی",
+    "complex": "کمپلکس",
+    "starts": "آغاز می‌کند",
+    "fed": "حالت تغذیه",
+    "pattern": "الگو"
+   },
+   "factIds": [
+    "PY3-108"
+   ],
+   "abbr": "MMC",
+   "audit": {
+    "rank": 39,
+    "why": "نگهبان روده در ناشتایی؛ فکت MMC",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-035"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-037",
+   "en": "Vagovagal reflex",
+   "fa": "رفلکس واگوواگال",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رفلکسی که مسیر آوران و وابران هر دو در عصب واگ است و حرکت و ترشح معده و پانکراس را از راه مغز تنظیم می‌کند.",
+   "usage": "Distension of the stomach triggers a vagovagal reflex that stimulates acid secretion.",
+   "dict": {
+    "distension": "اتساع",
+    "stomach": "معده",
+    "triggers": "برمی‌انگیزد",
+    "vagovagal": "واگوواگال",
+    "reflex": "رفلکس",
+    "stimulates": "تحریک می‌کند",
+    "acid": "اسید",
+    "secretion": "ترشح"
+   },
+   "factIds": [
+    "PY3-089",
+    "PY3-090"
+   ],
+   "audit": {
+    "rank": 51,
+    "why": "قوس رفلکسی واگ؛ فکت مرحله‌ی سفالیک و معده‌ای",
+    "sources": [
+     "Guyton 13th ch.63",
+     "Ganong 25th ch.25**",
+     "Cunningham ch.27*"
+    ],
+    "prereq": [
+     "T-PY3-031"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-036",
+   "en": "Receptive relaxation",
+   "fa": "شل‌شدن پذیرا",
+   "type": "semi",
+   "tier": 1,
+   "definition": "شل‌شدن رفلکسی بخش ابتدایی معده هنگام بلع، با واسطه‌ی واگ، که غذای تازه را بدون افزایش فشار در خود جا می‌دهد.",
+   "usage": "Vagotomy impairs receptive relaxation and makes the stomach fill under higher pressure.",
+   "dict": {
+    "vagotomy": "قطع واگ",
+    "impairs": "مختل می‌کند",
+    "receptive": "پذیرا",
+    "relaxation": "شل‌شدن",
+    "makes": "وامی‌دارد",
+    "stomach": "معده",
+    "fill": "پر شود",
+    "under": "تحت",
+    "higher": "بیشتر",
+    "pressure": "فشار"
+   },
+   "factIds": [],
+   "aliases": [
+    "gastric accommodation"
+   ],
+   "audit": {
+    "rank": 78,
+    "why": "سازگاری معده با غذا؛ مدخل کنترل واگی",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-035"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    },
+    "review": "⚠️ بازبینی: معادل فارسی رایج تأیید نشد (گاهی «شل‌شدگی پذیرا» یا «استراحت پذیرنده» دیده می‌شود)."
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-039",
+   "en": "Gastrocolic reflex",
+   "fa": "رفلکس معده‌ای-کولونی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "افزایش حرکت کولون با ورود غذا به معده که باعث می‌شود پس از وعده‌ی غذایی میل به دفع پدید آید.",
+   "usage": "Puppies often defecate soon after a meal because of the gastrocolic reflex.",
+   "dict": {
+    "puppies": "توله‌سگ‌ها",
+    "often": "اغلب",
+    "defecate": "دفع می‌کنند",
+    "soon": "به‌زودی",
+    "meal": "وعده‌ی غذایی",
+    "because": "به‌علت",
+    "gastrocolic": "معده‌ای-کولونی",
+    "reflex": "رفلکس"
+   },
+   "factIds": [],
+   "faAliases": [
+    "رفلکس گاستروکولیک"
+   ],
+   "audit": {
+    "rank": 115,
+    "why": "رفلکس پس از غذا؛ ارتباط معده و کولون",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-040",
+   "en": "Haustration",
+   "fa": "هاوسترا",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کیسه‌کیسه‌شدن دیواره‌ی کولون با انقباض‌های حلقوی کند که محتوا را به‌آرامی مخلوط و در معرض مخاط جذب‌کننده قرار می‌دهد.",
+   "usage": "Horses show prominent haustration in the large colon and cecum.",
+   "dict": {
+    "horses": "اسب‌ها",
+    "show": "نشان می‌دهند",
+    "prominent": "برجسته",
+    "haustration": "هاوسترا",
+    "large": "بزرگ",
+    "colon": "کولون",
+    "cecum": "سکوم"
+   },
+   "factIds": [],
+   "forms": [
+    "haustral"
+   ],
+   "audit": {
+    "rank": 132,
+    "why": "الگوی اختلاط کولون؛ ویژه‌ی کولون",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-038"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-135",
+   "en": "Segmentation",
+   "fa": "حرکت سگمنتال",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انقباض‌های حلقوی موضعی روده‌ی کوچک که محتوا را مخلوط می‌کنند و بدون پیشروی زیاد با شیره‌های گوارشی می‌آمیزند.",
+   "usage": "Segmentation increases the contact between chyme and the absorptive surface.",
+   "dict": {
+    "segmentation": "سگمنتال",
+    "increases": "افزایش می‌دهد",
+    "contact": "تماس",
+    "chyme": "کیم",
+    "absorptive": "جذبی",
+    "surface": "سطح"
+   },
+   "factIds": [
+    "PY3-066"
+   ],
+   "aliases": [
+    "segmental contraction"
+   ],
+   "faAliases": [
+    "سگمنتال",
+    "سگمنتاسیون"
+   ],
+   "audit": {
+    "rank": 111,
+    "why": "الگوی اختلاط روده؛ تقابل با پرستالسیس",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 21
+    }
+   }
+  },
+  {
+   "id": "T-PY3-134",
+   "en": "Mass movement",
+   "fa": "حرکت توده‌ای",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انقباض قوی و پیش‌رونده‌ی کولون، چند بار در روز، که توده‌ی مدفوع را به سمت راست‌روده می‌راند.",
+   "usage": "A mass movement in the colon often follows the first meal of the day.",
+   "dict": {
+    "mass": "توده‌ای",
+    "movement": "حرکت",
+    "colon": "کولون",
+    "often": "اغلب",
+    "follows": "به دنبال می‌آید",
+    "first": "نخستین",
+    "meal": "وعده‌ی غذایی",
+    "day": "روز"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 119,
+    "why": "حرکت دفعی کولون",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-040"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-131",
+   "en": "Enterogastric reflex",
+   "fa": "رفلکس رودهای-معده‌ای",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "رفلکس عصبی از دوازدهه به معده که با اسید، چربی یا فشار اسمزی زیاد تخلیه و ترشح معده را کند می‌کند.",
+   "usage": "Hyperosmotic chyme in the duodenum quickly triggers the enterogastric reflex.",
+   "dict": {
+    "hyperosmotic": "پراسمول",
+    "chyme": "کیم",
+    "duodenum": "دوازدهه",
+    "quickly": "به‌سرعت",
+    "triggers": "برمی‌انگیزد",
+    "enterogastric": "رودهای-معده‌ای",
+    "reflex": "رفلکس"
+   },
+   "factIds": [
+    "PY3-089"
+   ],
+   "faAliases": [
+    "رفلکس انتروگاستریک"
+   ],
+   "audit": {
+    "rank": 151,
+    "why": "ترمز عصبی معده؛ فکت تنظیم تخلیه‌ی معده",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-133",
+   "en": "Retropulsion",
+   "fa": "عقب‌رانی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پس‌زدن محتوای معده به سمت بالا هنگام رسیدن موج انقباضی به پیلور بسته که غذا را خرد و مخلوط می‌کند.",
+   "usage": "Retropulsion grinds particles against the closed pylorus before they leave the stomach.",
+   "dict": {
+    "retropulsion": "عقب‌رانی",
+    "grinds": "خرد می‌کند",
+    "particles": "ذرات",
+    "against": "در برابر",
+    "closed": "بسته",
+    "pylorus": "پیلور",
+    "they": "آن‌ها",
+    "leave": "ترک کنند",
+    "stomach": "معده"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 152,
+    "why": "مکانیسم خردکردن غذا در معده",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-136",
+   "en": "Motilin",
+   "fa": "موتیلین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون پپتیدی دوازدهه که در ناشتایی به‌صورت دوره‌ای ترشح می‌شود و فاز III کمپلکس حرکتی مهاجر را راه می‌اندازد.",
+   "usage": "Erythromycin acts on motilin receptors to stimulate gastric motility.",
+   "dict": {
+    "erythromycin": "اریترومایسین",
+    "acts": "اثر می‌کند",
+    "motilin": "موتیلین",
+    "receptors": "گیرنده‌ها",
+    "stimulate": "تحریک کند",
+    "gastric": "معده‌ای",
+    "motility": "حرکت"
+   },
+   "factIds": [
+    "PY3-108"
+   ],
+   "audit": {
+    "rank": 153,
+    "why": "هورمون محرک MMC؛ فکت MMC",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-038"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-132",
+   "en": "Gastroileal reflex",
+   "fa": "رفلکس معده‌ای-ایلئومی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "افزایش حرکت ایلئوم پس از ورود غذا به معده که محتوای روده‌ی کوچک را به سوی سکوم می‌راند.",
+   "usage": "The gastroileal reflex moves chyme through the ileocecal valve after a meal.",
+   "dict": {
+    "gastroileal": "معده‌ای-ایلئومی",
+    "reflex": "رفلکس",
+    "moves": "می‌راند",
+    "chyme": "کیم",
+    "through": "از طریق",
+    "ileocecal": "ایلئوسکومی",
+    "valve": "دریچه",
+    "meal": "وعده‌ی غذایی"
+   },
+   "factIds": [],
+   "faAliases": [
+    "رفلکس گاستروایلئال"
+   ],
+   "audit": {
+    "rank": 190,
+    "why": "رفلکس پس از غذا؛ ارتباط معده و ایلئوم",
+    "sources": [
+     "Guyton 13th ch.64",
+     "Ganong 25th ch.27**",
+     "Cunningham ch.28*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 17
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

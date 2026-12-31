@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s5",
+ "terms": [
+  {
+   "id": "T-PY2-016",
+   "en": "Preload",
+   "fa": "پیش‌بار",
+   "type": "semi",
+   "tier": 1,
+   "definition": "میزان کشش دیواره‌ی بطن در پایان دیاستول که از حجم خونِ بازگشتی به قلب ناشی می‌شود.",
+   "usage": "Greater venous return raises preload in the ventricle.",
+   "dict": {
+    "greater": "بیشتر",
+    "venous": "وریدی",
+    "return": "بازگشت",
+    "raises": "بالا می‌برد",
+    "preload": "پیش‌بار",
+    "ventricle": "بطن"
+   },
+   "factIds": [
+    "PY2-068",
+    "PY2-072",
+    "PY2-037",
+    "PY2-046"
+   ],
+   "mnemonic": "پیش‌بار: کشش پیش از شروع انقباض",
+   "audit": {
+    "rank": 7,
+    "why": "مفهوم محوری مکانیک قلب و نارسایی قلب",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-013"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-032",
+   "en": "Atrial natriuretic peptide",
+   "fa": "پپتید ناتریورتیک دهلیزی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمونی که دهلیزهای کشیده ترشح می‌کنند و با افزایش دفع سدیم و آب، فشار خون و حجم را کم می‌کند.",
+   "usage": "Atrial natriuretic peptide lowers blood pressure by increasing sodium excretion.",
+   "dict": {
+    "atrial": "دهلیزی",
+    "natriuretic": "ناتریورتیک",
+    "peptide": "پپتید",
+    "lowers": "کاهش می‌دهد",
+    "blood": "خون",
+    "pressure": "فشار",
+    "increasing": "افزایش",
+    "sodium": "سدیم",
+    "excretion": "دفع"
+   },
+   "factIds": [
+    "PY2-065"
+   ],
+   "abbr": "ANP",
+   "audit": {
+    "rank": 74,
+    "why": "ضد RAAS؛ نشانگر نارسایی قلب (BNP)",
+    "sources": [
+     "Cunningham 5th ch.25 (تأییدشده)",
+     "Ganong 25th ch.32 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  }
+ ]
+}

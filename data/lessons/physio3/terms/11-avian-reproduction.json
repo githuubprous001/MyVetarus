@@ -1,0 +1,230 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s11",
+ "terms": [
+  {
+   "id": "T-PY3-181",
+   "en": "Photorefractoriness",
+   "fa": "فتورفراکتوری (مقاومت نوری)",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "حالتی که دستگاه تولیدمثل پس از مواجهه‌ی طولانی با یک طول روز، دیگر به آن پاسخ نمی‌دهد و فصل تولیدمثل پایان می‌یابد.",
+   "usage": "Photorefractoriness ends the breeding season even when day length stays long.",
+   "dict": {
+    "photorefractoriness": "فتورفراکتوری",
+    "ends": "پایان می‌دهد",
+    "breeding": "تولیدمثل",
+    "season": "فصل",
+    "even": "حتی",
+    "day": "روز",
+    "length": "طول",
+    "stays": "می‌ماند",
+    "long": "بلند"
+   },
+   "factIds": [
+    "PY3-154",
+    "PY3-012",
+    "PY3-153"
+   ],
+   "faAliases": [
+    "فتورفراکتوری",
+    "مقاومت نوری"
+   ],
+   "forms": [
+    "photorefractory"
+   ],
+   "audit": {
+    "rank": 176,
+    "why": "پایان خودبه‌خود فصل تولیدمثل؛ فکت نور و ملاتونین در گوسفند، اسب و پرندگان",
+    "sources": [
+     "Cunningham ch.37*",
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.22"
+    ],
+    "prereq": [
+     "T-PY3-180"
+    ],
+    "learnedEarlier": [
+     "T-PY3-128"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-197",
+   "en": "Vitellogenesis",
+   "fa": "زرده‌سازی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ساخت پیش‌سازهای زرده، مانند ویتلوژنین، در کبد مرغ با تحریک استروژن و انتقال آن‌ها به فولیکول‌های درحال‌رشد.",
+   "usage": "Hens in lay show elevated blood lipids because of vitellogenesis.",
+   "dict": {
+    "hens": "مرغ‌ها",
+    "lay": "تخم‌گذاری",
+    "show": "نشان می‌دهند",
+    "elevated": "بالا",
+    "blood": "خون",
+    "lipids": "چربی‌ها",
+    "because": "به‌علت",
+    "vitellogenesis": "زرده‌سازی"
+   },
+   "factIds": [
+    "PY3-182"
+   ],
+   "audit": {
+    "rank": 196,
+    "why": "نقش استروژن در پرندگان؛ فکت زرده‌سازی",
+    "sources": [
+     "Cunningham (فکت‌ها؛ فصل مشخص نشد)",
+     "Guyton 13th ch.82"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 17
+    }
+   }
+  },
+  {
+   "id": "T-PY3-198",
+   "en": "Follicular hierarchy",
+   "fa": "سلسله‌مراتب فولیکولی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "ردیف فولیکول‌های زرده‌دار تخمدان مرغ به ترتیب اندازه؛ فقط بزرگ‌ترین آن‌ها هر بار تخمک‌گذاری می‌کند.",
+   "usage": "In a laying hen, the follicular hierarchy lets one follicle ovulate daily.",
+   "dict": {
+    "laying": "تخم‌گذار",
+    "hen": "مرغ",
+    "follicular": "فولیکولی",
+    "hierarchy": "سلسله‌مراتب",
+    "lets": "اجازه می‌دهد",
+    "one": "یک",
+    "follicle": "فولیکول",
+    "ovulate": "تخمک‌گذاری می‌کند",
+    "daily": "روزانه"
+   },
+   "factIds": [
+    "PY3-182",
+    "PY3-128"
+   ],
+   "audit": {
+    "rank": 186,
+    "why": "ترتیب تخمک‌گذاری مرغ؛ فکت‌های تخمدان پرندگان و زرده‌سازی",
+    "sources": [
+     "Cunningham (فکت‌ها؛ فصل مشخص نشد)",
+     "Guyton 13th ch.82"
+    ],
+    "prereq": [
+     "T-PY3-197"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-200",
+   "en": "Postovulatory follicle",
+   "fa": "فولیکول پس از تخمک‌ریزی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "پوسته‌ی خالی‌شده‌ی فولیکول پس از خروج تخمک در پرندگان که برخلاف جسم زرد پستانداران به‌زودی پسرفت می‌کند.",
+   "usage": "Unlike a corpus luteum, the postovulatory follicle of a hen soon regresses.",
+   "dict": {
+    "unlike": "برخلاف",
+    "corpus": "جسم",
+    "luteum": "زرد",
+    "postovulatory": "پس از تخمک‌ریزی",
+    "follicle": "فولیکول",
+    "hen": "مرغ",
+    "soon": "به‌زودی",
+    "regresses": "پسرفت می‌کند"
+   },
+   "factIds": [
+    "PY3-128",
+    "PY3-132"
+   ],
+   "abbr": "POF",
+   "audit": {
+    "rank": 187,
+    "why": "تقابل با جسم زرد پستانداران؛ فکت‌های تخمدان پرندگان و جسم زرد",
+    "sources": [
+     "Cunningham (فکت‌ها؛ فصل مشخص نشد)",
+     "Guyton 13th ch.82"
+    ],
+    "prereq": [
+     "T-PY3-198"
+    ],
+    "learnedEarlier": [
+     "T-PY3-176"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-199",
+   "en": "Immunoglobulin Y",
+   "fa": "ایمونوگلوبولین Y",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنتی‌بادی اصلی پرندگان و خزندگان که مادر در زرده‌ی تخم می‌گذارد و معادل IgG پستانداران است.",
+   "usage": "Chicks hatch with maternal IgY absorbed from the yolk.",
+   "dict": {
+    "chicks": "جوجه‌ها",
+    "hatch": "سر از تخم درمی‌آورند",
+    "maternal": "مادری",
+    "igy": "IgY",
+    "absorbed": "جذب‌شده",
+    "yolk": "زرده"
+   },
+   "factIds": [
+    "PY3-155",
+    "PY3-183"
+   ],
+   "abbr": "IgY",
+   "audit": {
+    "rank": 197,
+    "why": "ایمنی جوجه؛ فکت تفاوت ایمنی نوزاد",
+    "sources": [
+     "Cunningham (فکت‌ها؛ فصل مشخص نشد)",
+     "Guyton 13th ch.82"
+    ],
+    "prereq": [
+     "T-PY3-191"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 17
+    }
+   }
+  }
+ ]
+}

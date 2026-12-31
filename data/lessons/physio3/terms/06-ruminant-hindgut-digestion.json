@@ -1,0 +1,982 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s6",
+ "terms": [
+  {
+   "id": "T-PY3-053",
+   "en": "Reticulorumen",
+   "fa": "نگاری-شکمبه",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "حفره‌ی مشترک شکمبه و نگاری که با انقباض‌های دوره‌ای خوراک را مخلوط می‌کند و مخزن اصلی گوارش میکروبی است.",
+   "usage": "Contractions of the reticulorumen mix the ingesta and move gas toward the cardia.",
+   "dict": {
+    "contractions": "انقباض‌ها",
+    "reticulorumen": "نگاری-شکمبه",
+    "mix": "مخلوط می‌کنند",
+    "ingesta": "خوراک بلع‌شده",
+    "move": "حرکت می‌دهند",
+    "gas": "گاز",
+    "toward": "به سمت",
+    "cardia": "کاردیا"
+   },
+   "factIds": [
+    "PY3-091",
+    "PY3-097"
+   ],
+   "faAliases": [
+    "شکمبه و نگاری"
+   ],
+   "audit": {
+    "rank": 14,
+    "why": "واحد عملکردی معده‌ی نشخوارکننده؛ فکت شکمبه و نگاری",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.28*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-056",
+   "en": "Volatile fatty acids",
+   "fa": "اسیدهای چرب فرار",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فراورده‌های تخمیر میکروبی (استات، پروپیونات، بوتیرات) که از دیواره‌ی شکمبه جذب می‌شوند و انرژی اصلی‌اند.",
+   "usage": "Feeding more grain shifts the mix of volatile fatty acids toward propionate.",
+   "dict": {
+    "feeding": "خوراندن",
+    "more": "بیشتر",
+    "grain": "دانه",
+    "shifts": "جابه‌جا می‌کند",
+    "mix": "ترکیب",
+    "volatile": "فرار",
+    "fatty": "چرب",
+    "acids": "اسیدها",
+    "toward": "به سمت",
+    "propionate": "پروپیونات"
+   },
+   "factIds": [
+    "PY3-086",
+    "PY3-087",
+    "PY3-105",
+    "PY3-106",
+    "PY3-118"
+   ],
+   "abbr": "VFA",
+   "aliases": [
+    "short-chain fatty acids"
+   ],
+   "audit": {
+    "rank": 15,
+    "why": "منبع انرژی نشخوارکننده؛ فکت‌های VFA",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "prereq": [
+     "T-PY3-053"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-054",
+   "en": "Rumination",
+   "fa": "نشخوار",
+   "type": "semi",
+   "tier": 1,
+   "definition": "چرخه‌ی برگشت لقمه از شکمبه به دهان، جویدن دوباره و بلع آن که ذرات را ریز و بزاق را به شکمبه زیاد می‌کند.",
+   "usage": "Rumination slows or stops in sick cows, which alerts clinicians.",
+   "dict": {
+    "rumination": "نشخوار",
+    "slows": "کند می‌شود",
+    "stops": "متوقف می‌شود",
+    "sick": "بیمار",
+    "cows": "گاوها",
+    "alerts": "هشدار می‌دهد",
+    "clinicians": "بالین‌گران"
+   },
+   "factIds": [
+    "PY3-093",
+    "PY3-097"
+   ],
+   "forms": [
+    "ruminate",
+    "ruminating"
+   ],
+   "audit": {
+    "rank": 42,
+    "why": "رفتار شاخص نشخوارکنندگان؛ فکت نشخوار",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-053"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-055",
+   "en": "Eructation",
+   "fa": "اروکتیشن",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "دفع گازهای تخمیر (دی‌اکسیدکربن و متان) از شکمبه از راه مری، با انقباض شکمبه و باز‌شدن کاردیا.",
+   "usage": "Eructation fails when froth or an obstruction blocks the esophagus.",
+   "dict": {
+    "eructation": "اروکتیشن",
+    "fails": "ناکام می‌ماند",
+    "froth": "کف",
+    "obstruction": "انسداد",
+    "blocks": "مسدود می‌کند",
+    "esophagus": "مری"
+   },
+   "factIds": [
+    "PY3-088",
+    "PY3-093",
+    "PY3-094"
+   ],
+   "aliases": [
+    "belching"
+   ],
+   "faAliases": [
+    "آروغ"
+   ],
+   "audit": {
+    "rank": 43,
+    "why": "مکانیسم دفع گاز؛ پایه‌ی نفخ",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-054"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-057",
+   "en": "Esophageal groove reflex",
+   "fa": "رفلکس شیار مری",
+   "type": "semi",
+   "tier": 1,
+   "definition": "رفلکس بسته‌شدن شیار مری هنگام مکیدن گوساله‌ی شیرخوار که شیر را مستقیم به شیردان می‌رساند و از شکمبه می‌گذراند.",
+   "usage": "Milk delivered by bottle can spill into the rumen when this reflex fails.",
+   "dict": {
+    "milk": "شیر",
+    "delivered": "داده‌شده",
+    "bottle": "بطری",
+    "spill": "سرریز کند",
+    "rumen": "شکمبه",
+    "reflex": "رفلکس",
+    "fails": "از کار بیفتد"
+   },
+   "factIds": [
+    "PY3-110"
+   ],
+   "variants": [
+    "oesophageal groove reflex"
+   ],
+   "audit": {
+    "rank": 54,
+    "why": "ویژه‌ی نشخوارکننده‌ی شیرخوار؛ فکت رفلکس شیار",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.28*"
+    ],
+    "prereq": [
+     "T-PY3-053"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-058",
+   "en": "Methanogenesis",
+   "fa": "متان‌زایی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ساخت متان از دی‌اکسیدکربن و هیدروژن توسط آرکی‌های شکمبه؛ هیدروژن را می‌گیرد تا تخمیر ادامه یابد.",
+   "usage": "Methanogenesis wastes feed energy and contributes to greenhouse gas emissions.",
+   "dict": {
+    "methanogenesis": "متان‌زایی",
+    "wastes": "هدر می‌دهد",
+    "feed": "خوراک",
+    "energy": "انرژی",
+    "contributes": "سهم دارد",
+    "greenhouse": "گلخانه‌ای",
+    "gas": "گاز",
+    "emissions": "انتشار"
+   },
+   "factIds": [
+    "PY3-088",
+    "PY3-093"
+   ],
+   "audit": {
+    "rank": 63,
+    "why": "مسیر تولید متان؛ پیوند با اروکتیشن",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "prereq": [
+     "T-PY3-055"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-059",
+   "en": "Cellulolytic bacteria",
+   "fa": "باکتری‌های سلولولیتیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "باکتری‌هایی که با آنزیم سلولاز الیاف گیاه را می‌شکنند؛ به pH پایین حساس‌اند و در اسیدوز کم می‌شوند.",
+   "usage": "Cellulolytic bacteria decline quickly when ruminal pH falls below about 6.",
+   "dict": {
+    "cellulolytic": "سلولولیتیک",
+    "bacteria": "باکتری‌ها",
+    "decline": "کاهش می‌یابند",
+    "quickly": "به‌سرعت",
+    "ruminal": "شکمبه‌ای",
+    "ph": "pH",
+    "falls": "افت می‌کند",
+    "below": "زیر",
+    "about": "حدود"
+   },
+   "factIds": [
+    "PY3-086",
+    "PY3-092",
+    "PY3-096"
+   ],
+   "audit": {
+    "rank": 64,
+    "why": "میکروب‌های تخمیرکننده‌ی الیاف؛ فکت میکروب‌های شکمبه",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "prereq": [
+     "T-PY3-053"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-060",
+   "en": "Urea recycling",
+   "fa": "بازچرخش اوره",
+   "type": "semi",
+   "tier": 1,
+   "definition": "بازگشت بخشی از اوره‌ی خون به شکمبه از راه بزاق و دیواره که میکروب‌ها از آن آمونیاک و پروتئین می‌سازند.",
+   "usage": "Urea recycling lets ruminants maintain microbial growth on low-protein diets.",
+   "dict": {
+    "urea": "اوره",
+    "recycling": "بازچرخش",
+    "lets": "اجازه می‌دهد",
+    "ruminants": "نشخوارکنندگان",
+    "maintain": "حفظ کنند",
+    "microbial": "میکروبی",
+    "growth": "رشد",
+    "low-protein": "کم‌پروتئین",
+    "diets": "جیره‌ها"
+   },
+   "factIds": [
+    "PY3-114"
+   ],
+   "audit": {
+    "rank": 65,
+    "why": "چرخه‌ی نیتروژن؛ فکت اوره",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "prereq": [
+     "T-PY3-059"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-152",
+   "en": "Acetate",
+   "fa": "استات",
+   "type": "semi",
+   "tier": 2,
+   "definition": "اسید چرب فرار دوکربنه و فراوان‌ترین فراورده‌ی تخمیر الیاف که پیش‌ساز چربی شیر است.",
+   "usage": "Forage-rich diets raise the acetate share and milk fat percentage.",
+   "dict": {
+    "forage-rich": "پرعلوفه",
+    "diets": "جیره‌ها",
+    "raise": "بالا می‌برند",
+    "acetate": "استات",
+    "share": "سهم",
+    "milk": "شیر",
+    "fat": "چربی",
+    "percentage": "درصد"
+   },
+   "factIds": [
+    "PY3-087",
+    "PY3-105",
+    "PY3-106",
+    "PY3-118"
+   ],
+   "audit": {
+    "rank": 101,
+    "why": "VFA غالب؛ فکت نسبت VFA",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-056"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-153",
+   "en": "Propionate",
+   "fa": "پروپیونات",
+   "type": "semi",
+   "tier": 2,
+   "definition": "اسید چرب فرار سه‌کربنه حاصل تخمیر نشاسته که کبد آن را به گلوکز تبدیل می‌کند؛ پیش‌ساز اصلی گلوکز نشخوارکننده.",
+   "usage": "Propionate supply limits glucose production in early lactation.",
+   "dict": {
+    "propionate": "پروپیونات",
+    "supply": "عرضه",
+    "limits": "محدود می‌کند",
+    "glucose": "گلوکز",
+    "production": "تولید",
+    "early": "آغاز",
+    "lactation": "شیردهی"
+   },
+   "factIds": [
+    "PY3-087",
+    "PY3-105",
+    "PY3-106",
+    "PY3-118",
+    "PY3-119"
+   ],
+   "audit": {
+    "rank": 102,
+    "why": "پیش‌ساز گلوکز؛ فکت پروپیونات",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "prereq": [
+     "T-PY3-152"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-155",
+   "en": "Frothy bloat",
+   "fa": "نفخ کفی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نفخی که در آن گاز در کف پایدار شکمبه به دام می‌افتد و خارج نمی‌شود؛ معمولاً با علوفه‌ی تازه‌ی حبوبات.",
+   "usage": "Lush legume pasture often causes frothy bloat in cattle.",
+   "dict": {
+    "lush": "سرسبز",
+    "legume": "حبوبات",
+    "pasture": "مرتع",
+    "often": "اغلب",
+    "causes": "ایجاد می‌کند",
+    "frothy": "کفی",
+    "bloat": "نفخ",
+    "cattle": "گاو"
+   },
+   "factIds": [
+    "PY3-094"
+   ],
+   "audit": {
+    "rank": 103,
+    "why": "نوع شایع نفخ؛ فکت نفخ شکمبه",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*",
+     "Guyton 13th ch.67"
+    ],
+    "learnedEarlier": [
+     "T-PY3-055"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-158",
+   "en": "Hindgut fermentation",
+   "fa": "تخمیر پس‌معده",
+   "type": "semi",
+   "tier": 2,
+   "definition": "تخمیر میکروبی در سکوم و کولون، مانند اسب و خرگوش، که پس از هضم آنزیمی در روده‌ی کوچک انجام می‌شود.",
+   "usage": "Horses rely on hindgut fermentation to digest fibrous forage.",
+   "dict": {
+    "horses": "اسب‌ها",
+    "rely": "تکیه می‌کنند",
+    "hindgut": "پس‌معده",
+    "fermentation": "تخمیر",
+    "digest": "هضم کنند",
+    "fibrous": "الیافی",
+    "forage": "علوفه"
+   },
+   "factIds": [
+    "PY3-101",
+    "PY3-116"
+   ],
+   "audit": {
+    "rank": 104,
+    "why": "تقابل با تخمیر پیش‌معده؛ فکت تخمیر پس‌معده",
+    "sources": [
+     "Cunningham ch.31*",
+     "Guyton 13th ch.67"
+    ],
+    "learnedEarlier": [
+     "T-PY3-056"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-150",
+   "en": "Abomasal emptying",
+   "fa": "تخلیه‌ی شیردان",
+   "type": "semi",
+   "tier": 2,
+   "definition": "عبور تدریجی محتویات شیردان به دوازدهه که با واگ و گاسترین تحریک و با سکرتین، CCK و اسید دوازدهه مهار می‌شود.",
+   "usage": "Slow abomasal emptying predisposes a fresh dairy cow to displacement.",
+   "dict": {
+    "slow": "کند",
+    "abomasal": "شیردانی",
+    "emptying": "تخلیه",
+    "predisposes": "مستعد می‌کند",
+    "fresh": "تازه‌زا",
+    "dairy": "شیری",
+    "cow": "گاو",
+    "displacement": "جابه‌جایی"
+   },
+   "factIds": [
+    "PY3-097",
+    "PY3-098",
+    "PY3-089"
+   ],
+   "audit": {
+    "rank": 112,
+    "why": "تنظیم گذر شیرابه به دوازدهه؛ فکت‌های تخلیه‌ی معده، شیردان و جابه‌جایی شیردان",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.28*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-131"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 1,
+     "weighted": 21
+    }
+   }
+  },
+  {
+   "id": "T-PY3-156",
+   "en": "D-lactic acid",
+   "fa": "دی‌لاکتات",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ایزومر اسید لاکتیک که در زیادخواری غلات در شکمبه جمع می‌شود و چون به‌کندی متابولیزه می‌شود، اسیدوز را تشدید می‌کند.",
+   "usage": "D-lactic acid accumulates in the rumen of a cow after grain overload.",
+   "dict": {
+    "d-lactic": "دی‌لاکتیک",
+    "acid": "اسید",
+    "accumulates": "تجمع می‌یابد",
+    "rumen": "شکمبه",
+    "cow": "گاو",
+    "grain": "غله",
+    "overload": "زیادخواری"
+   },
+   "factIds": [
+    "PY3-115"
+   ],
+   "aliases": [
+    "D-lactate"
+   ],
+   "faAliases": [
+    "اسید دی‌لاکتیک"
+   ],
+   "audit": {
+    "rank": 113,
+    "why": "عامل تشدید اسیدوز حاد دانه؛ فکت‌های اسیدوز و SARA",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*",
+     "Guyton 13th ch.67"
+    ],
+    "learnedEarlier": [
+     "T-PY3-056"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 1,
+     "weighted": 21
+    }
+   }
+  },
+  {
+   "id": "T-PY3-157",
+   "en": "Butyrate",
+   "fa": "بوتیرات",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "اسید چرب فرار چهارکربنه‌ی شکمبه که هنگام جذب به کتون‌بادی تبدیل می‌شود و انرژی اپی‌تلیوم شکمبه را تأمین می‌کند.",
+   "usage": "Rumen epithelial cells convert butyrate into beta-hydroxybutyrate during absorption.",
+   "dict": {
+    "rumen": "شکمبه",
+    "epithelial": "اپیتلیال",
+    "cells": "سلول‌ها",
+    "convert": "تبدیل می‌کنند",
+    "butyrate": "بوتیرات",
+    "beta-hydroxybutyrate": "بتا-هیدروکسی‌بوتیرات",
+    "absorption": "جذب"
+   },
+   "factIds": [
+    "PY3-087",
+    "PY3-105",
+    "PY3-118"
+   ],
+   "aliases": [
+    "butyric acid"
+   ],
+   "audit": {
+    "rank": 126,
+    "why": "سومین اسید چرب فرار اصلی؛ فکت‌های جذب VFA، نسبت VFA و VFA در شیر",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-056",
+     "T-PY3-152",
+     "T-PY3-153"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY3-196",
+   "en": "Alpha-lactalbumin",
+   "fa": "آلفا-لاکتالبومین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین شیر که با آنزیم گالاکتوزیل‌ترانسفراز، لاکتوز سنتاز را می‌سازد و سرعت ساخت لاکتوز را تعیین می‌کند.",
+   "usage": "Alpha-lactalbumin allows lactose synthesis in the Golgi of mammary cells.",
+   "dict": {
+    "alpha-lactalbumin": "آلفا-لاکتالبومین",
+    "allows": "امکان می‌دهد",
+    "lactose": "لاکتوز",
+    "synthesis": "ساخت",
+    "golgi": "گلژی",
+    "mammary": "پستانی",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY3-105",
+    "PY3-148"
+   ],
+   "faAliases": [
+    "لاکتوآلبومین"
+   ],
+   "variants": [
+    "α-lactalbumin",
+    "alpha lactalbumin"
+   ],
+   "audit": {
+    "rank": 128,
+    "why": "تنظیم‌کننده‌ی ساخت لاکتوز؛ فکت ترکیب شیر و VFA در شیر",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY3-147",
+   "en": "Cobalamin",
+   "fa": "کوبالامین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ویتامین B12 دارای کبالت که با فاکتور داخلی در ایلئوم جذب می‌شود و نشخوارکنندگان آن را از کبالت جیره می‌سازند.",
+   "usage": "Cobalt-deficient sheep develop cobalamin deficiency despite eating normally.",
+   "dict": {
+    "cobalt-deficient": "کم‌کبالت",
+    "sheep": "گوسفندان",
+    "develop": "دچار می‌شوند",
+    "cobalamin": "کوبالامین",
+    "deficiency": "کمبود",
+    "despite": "با وجود",
+    "eating": "خوردن",
+    "normally": "به‌طور طبیعی"
+   },
+   "factIds": [
+    "PY3-114",
+    "PY3-117",
+    "PY3-111"
+   ],
+   "aliases": [
+    "vitamin B12"
+   ],
+   "faAliases": [
+    "B12",
+    "ویتامین B12"
+   ],
+   "audit": {
+    "rank": 157,
+    "why": "ویتامین وابسته به کبالت؛ فکت B12",
+    "sources": [
+     "Guyton 13th ch.66",
+     "Ganong 25th ch.26**",
+     "Cunningham ch.30*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-044"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-149",
+   "en": "Biphasic reticular contraction",
+   "fa": "انقباض دوفازی نگاری",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انقباض دومرحله‌ای نگاری، یک انقباض ضعیف و سپس قوی، که چرخه‌ی حرکتی پیش‌معده را آغاز می‌کند.",
+   "usage": "A biphasic reticular contraction precedes each ruminal mixing wave.",
+   "dict": {
+    "biphasic": "دوفازی",
+    "reticular": "نگاری",
+    "contraction": "انقباض",
+    "precedes": "پیش از ... می‌آید",
+    "ruminal": "شکمبه‌ای",
+    "mixing": "اختلاط",
+    "wave": "موج"
+   },
+   "factIds": [
+    "PY3-093",
+    "PY3-097"
+   ],
+   "audit": {
+    "rank": 158,
+    "why": "آغازگر چرخه‌ی حرکتی پیش‌معده؛ فکت‌های نگاری و نشخوار",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.28*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-053"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-151",
+   "en": "Rumen papilla",
+   "fa": "پرز شکمبه",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "برآمدگی‌های ریز دیواره‌ی شکمبه که سطح جذب VFA را زیاد می‌کنند و با بوتیرات و پروپیونات رشد می‌کنند.",
+   "usage": "Grain feeding in calves promotes rumen papilla growth.",
+   "dict": {
+    "grain": "دانه",
+    "feeding": "خوراندن",
+    "calves": "گوساله‌ها",
+    "promotes": "تقویت می‌کند",
+    "rumen": "شکمبه",
+    "papilla": "پرز",
+    "growth": "رشد"
+   },
+   "factIds": [
+    "PY3-118"
+   ],
+   "plural": "rumen papillae",
+   "audit": {
+    "rank": 159,
+    "why": "ساختار جذب شکمبه؛ فکت جذب VFA",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.28*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-056"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-154",
+   "en": "Ruminal protozoa",
+   "fa": "آغازیان شکمبه",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "تک‌یاخته‌های مژه‌دار شکمبه که نشاسته را کند می‌شکنند، pH را تعدیل می‌کنند و باکتری‌ها را می‌خورند.",
+   "usage": "Ruminal protozoa slow starch fermentation and so buffer pH swings.",
+   "dict": {
+    "ruminal": "شکمبه‌ای",
+    "protozoa": "آغازیان",
+    "slow": "کند می‌کنند",
+    "starch": "نشاسته",
+    "fermentation": "تخمیر",
+    "so": "در نتیجه",
+    "buffer": "تعدیل می‌کنند",
+    "ph": "pH",
+    "swings": "نوسان‌ها"
+   },
+   "factIds": [
+    "PY3-092"
+   ],
+   "forms": [
+    "protozoan"
+   ],
+   "audit": {
+    "rank": 160,
+    "why": "میکروب‌های شکمبه؛ فکت پروتوزوآ",
+    "sources": [
+     "Cunningham ch.31*",
+     "Cunningham ch.32*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-059"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-159",
+   "en": "Cecotrophy",
+   "fa": "سکوتروفی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "خوردن مدفوع نرم شبانه‌ی غنی از B12، VFA و پروتئین میکروبی (سکوتروف) توسط خرگوش.",
+   "usage": "Rabbits that cannot practice cecotrophy lose important nutrients.",
+   "dict": {
+    "rabbits": "خرگوش‌ها",
+    "cannot": "نمی‌توانند",
+    "practice": "انجام دهند",
+    "cecotrophy": "سکوتروفی",
+    "lose": "از دست می‌دهند",
+    "important": "مهم",
+    "nutrients": "مواد مغذی"
+   },
+   "factIds": [
+    "PY3-117"
+   ],
+   "variants": [
+    "caecotrophy"
+   ],
+   "audit": {
+    "rank": 161,
+    "why": "ویژه‌ی خرگوش؛ فکت سکوتروفی",
+    "sources": [
+     "Cunningham ch.31*",
+     "Guyton 13th ch.67"
+    ],
+    "prereq": [
+     "T-PY3-158"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-160",
+   "en": "Colonic separation mechanism",
+   "fa": "سازوکار جداسازی کولونی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "سازوکار کولون خرگوش که ذرات درشت الیافی را دفع می‌کند و ذرات ریز و مایع را برای تخمیر به سکوم برمی‌گرداند.",
+   "usage": "The colonic separation mechanism lets rabbits eat fiber yet keep a fast gut transit.",
+   "dict": {
+    "colonic": "کولونی",
+    "separation": "جداسازی",
+    "mechanism": "سازوکار",
+    "lets": "اجازه می‌دهد",
+    "rabbits": "خرگوش‌ها",
+    "eat": "بخورند",
+    "fiber": "الیاف",
+    "yet": "با این حال",
+    "keep": "نگه دارند",
+    "fast": "سریع",
+    "gut": "روده",
+    "transit": "عبور"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 191,
+    "why": "پایه‌ی سکوتروفی خرگوش",
+    "sources": [
+     "Cunningham ch.31*",
+     "Guyton 13th ch.67"
+    ],
+    "prereq": [
+     "T-PY3-159"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 17
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

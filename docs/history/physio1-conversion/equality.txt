@@ -1,0 +1,54 @@
+مجموعه.فیلد | برابر | متفاوت
+✓ term: شناسه و ترتیب (200)
+term.id | 200 | 0
+term.en | 200 | 0
+term.fa | 200 | 0
+term.type | 200 | 0
+term.tier | 200 | 0
+term.section | 0 | 200 (پیش‌بینی‌شده)
+term.definition | 200 | 0
+term.usage | 200 | 0
+term.contextMeaning | 200 | 0
+term.mnemonic | 200 | 0
+term.dict | 200 | 0
+term.aliases | 200 | 0
+term.senseLabel | 200 | 0
+term.moreSenses | 200 | 0
+term.abbr | 200 | 0
+term.forms | 200 | 0
+term.variants | 200 | 0
+term.faAliases | 200 | 0
+term.plural | 200 | 0
+term.factIds | 0 | 200 (پیش‌بینی‌شده)
+term.topicId | 0 | 200 (پیش‌بینی‌شده)
+term.topicN | 0 | 200 (پیش‌بینی‌شده)
+term.proposedFactIds | 197 | 3 (پیش‌بینی‌شده)
+✓ fact: شناسه و ترتیب (191)
+fact.id | 191 | 0
+fact.level | 191 | 0
+fact.section | 191 | 0
+fact.sectionIndex | 191 | 0
+fact.q | 191 | 0
+fact.a | 191 | 0
+fact.anchor | 191 | 0
+fact.sources | 191 | 0
+fact.contrast | 191 | 0
+fact.similar | 191 | 0
+fact.children | 191 | 0
+fact.clinical | 191 | 0
+fact.exception | 191 | 0
+fact.terms | 191 | 0
+fact.termsApproved | 191 | 0
+fact.termsProposed | 191 | 0
+fact.species | 191 | 0
+fact.contentHash | 191 | 0
+fact.metaHash | 191 | 0
+fact.rev | 191 | 0
+fact.hashAliases | 191 | 0
+✓ داستان‌ها
+✓ پیوند اصطلاح ← چکیده (328)
+✓ پیوندهای تأییدشده
+✓ factsMeta (شمارش‌ها)
+✓ مبحث‌ها (9)
+✓ جلسه‌ها: کلید و اعضا (physio1: 41)
+✓ بدون فرقِ پیش‌بینی‌نشده

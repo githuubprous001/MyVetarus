@@ -1,0 +1,698 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s10",
+ "terms": [
+  {
+   "id": "T-PY2-071",
+   "en": "Glomerular filtration barrier",
+   "fa": "سد فیلتراسیون گلومرولی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سه‌لایه‌ی اندوتلیوم، غشای پایه و پودوسیت که آب و املاح را عبور می‌دهد ولی آلبومین و سلول‌ها را نگه می‌دارد.",
+   "usage": "Albumin normally cannot cross the glomerular filtration barrier.",
+   "dict": {
+    "albumin": "آلبومین",
+    "normally": "به‌طور طبیعی",
+    "cannot": "نمی‌تواند",
+    "cross": "عبور کند",
+    "glomerular": "گلومرولی",
+    "filtration": "فیلتراسیون",
+    "barrier": "سد"
+   },
+   "factIds": [
+    "PY2-138",
+    "PY2-186"
+   ],
+   "contextMeaning": "سد فیلتراسیون",
+   "audit": {
+    "rank": 21,
+    "why": "پایه‌ی پروتئینوری و آلبومینوری",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-072",
+   "en": "Glomerular filtration rate",
+   "fa": "سرعت فیلتراسیون گلومرولی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "حجم پلاسمایی که در هر دقیقه از همه‌ی گلومرول‌ها صاف می‌شود؛ مهم‌ترین شاخص عملکرد کلیه.",
+   "usage": "Glomerular filtration rate falls in chronic kidney disease.",
+   "dict": {
+    "glomerular": "گلومرولی",
+    "filtration": "فیلتراسیون",
+    "rate": "سرعت",
+    "falls": "کاهش می‌یابد",
+    "chronic": "مزمن",
+    "kidney": "کلیه",
+    "disease": "بیماری"
+   },
+   "factIds": [
+    "PY2-139",
+    "PY2-153",
+    "PY2-169",
+    "PY2-171",
+    "PY2-172",
+    "PY2-173"
+   ],
+   "abbr": "GFR",
+   "audit": {
+    "rank": 2,
+    "why": "شاخص اصلی عملکرد کلیه در همه‌ی منابع",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-071"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 3,
+     "weighted": 30
+    }
+   }
+  },
+  {
+   "id": "T-PY2-073",
+   "en": "Net filtration pressure",
+   "fa": "فشار خالص فیلتراسیون",
+   "type": "semi",
+   "tier": 1,
+   "definition": "برآیند نیروهای فشاری گلومرول (فشار هیدرواستاتیک منهای فشار انکوتیک و فشار کپسول) که فیلتراسیون را ممکن می‌کند.",
+   "usage": "Low blood pressure reduces net filtration pressure in the glomerulus.",
+   "dict": {
+    "low": "کم",
+    "blood": "خون",
+    "pressure": "فشار",
+    "reduces": "کاهش می‌دهد",
+    "net": "خالص",
+    "filtration": "فیلتراسیون",
+    "glomerulus": "گلومرول"
+   },
+   "factIds": [
+    "PY2-140"
+   ],
+   "audit": {
+    "rank": 46,
+    "why": "کاربرد نیروهای استارلینگ در گلومرول",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-072"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-075",
+   "en": "Filtered load",
+   "fa": "بار فیلتره‌شده",
+   "type": "semi",
+   "tier": 1,
+   "definition": "مقدار هر ماده که در واحد زمان از گلومرول صاف می‌شود؛ حاصل‌ضرب GFR در غلظت پلاسمایی آن ماده.",
+   "usage": "Glucose appears in urine when its filtered load exceeds the tubular maximum.",
+   "dict": {
+    "glucose": "گلوکز",
+    "appears": "ظاهر می‌شود",
+    "urine": "ادرار",
+    "filtered": "فیلتره‌شده",
+    "load": "بار",
+    "exceeds": "بیشتر می‌شود از",
+    "tubular": "توبولی",
+    "maximum": "حداکثر"
+   },
+   "factIds": [
+    "PY2-139",
+    "PY2-141"
+   ],
+   "audit": {
+    "rank": 68,
+    "why": "پایه‌ی محاسبه‌ی بازجذب و دفع؛ فکت‌های ۱۳۹ و ۱۴۱",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-072"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-078",
+   "en": "Creatinine clearance",
+   "fa": "کلیرانس کراتینین",
+   "type": "semi",
+   "tier": 1,
+   "definition": "حجم پلاسمایی که در واحد زمان از کراتینین پاک می‌شود؛ برآوردی عملی از GFR.",
+   "usage": "Creatinine clearance gives a practical estimate of glomerular filtration rate.",
+   "dict": {
+    "creatinine": "کراتینین",
+    "clearance": "کلیرانس",
+    "gives": "می‌دهد",
+    "practical": "کاربردی",
+    "estimate": "برآورد",
+    "glomerular": "گلومرولی",
+    "filtration": "فیلتراسیون",
+    "rate": "سرعت"
+   },
+   "factIds": [
+    "PY2-153",
+    "PY2-189"
+   ],
+   "audit": {
+    "rank": 69,
+    "why": "ارزیابی GFR؛ فکت‌های ۱۵۳ و ۱۸۹",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-075"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-074",
+   "en": "Filtration fraction",
+   "fa": "کسر فیلتراسیون",
+   "type": "semi",
+   "tier": 1,
+   "definition": "نسبت GFR به جریان پلاسمای کلیه؛ نشان می‌دهد چه کسری از پلاسمای ورودی به گلومرول صاف می‌شود.",
+   "usage": "Efferent constriction raises the filtration fraction.",
+   "dict": {
+    "efferent": "وابران",
+    "constriction": "تنگی",
+    "raises": "بالا می‌برد",
+    "filtration": "فیلتراسیون",
+    "fraction": "کسر"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 81,
+    "why": "Guyton ch.27؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-072"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-079",
+   "en": "Juxtaglomerular apparatus",
+   "fa": "دستگاه کنارگلومرولی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ساختاری در مجاورت گلومرول شامل سلول‌های ترشح‌کننده‌ی رنین و ماکولا دنزا که فشار و غلظت نمک را حس می‌کند.",
+   "usage": "The juxtaglomerular apparatus releases renin when pressure falls.",
+   "dict": {
+    "juxtaglomerular": "کنارگلومرولی",
+    "apparatus": "دستگاه",
+    "releases": "ترشح می‌کند",
+    "renin": "رنین",
+    "pressure": "فشار",
+    "falls": "افت می‌کند"
+   },
+   "factIds": [
+    "PY2-172",
+    "PY2-149"
+   ],
+   "abbr": "JGA",
+   "aliases": [
+    "JG apparatus"
+   ],
+   "audit": {
+    "rank": 82,
+    "why": "محل ترشح رنین و تنظیم GFR (فکت‌های ۱۴۹ و ۱۷۳)",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-080",
+   "en": "Macula densa",
+   "fa": "ماکولا دنزا",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول‌های ویژه‌ی دیواره‌ی توبول دیستال که غلظت کلرید سدیم مایع توبولی را حس و به گلومرول بازخورد می‌دهند.",
+   "usage": "The macula densa senses sodium chloride in tubular fluid.",
+   "dict": {
+    "macula": "ماکولا",
+    "densa": "دنزا",
+    "senses": "حس می‌کند",
+    "sodium": "سدیم",
+    "chloride": "کلرید",
+    "tubular": "توبولی",
+    "fluid": "مایع"
+   },
+   "factIds": [
+    "PY2-172"
+   ],
+   "audit": {
+    "rank": 97,
+    "why": "بخش حسگر بازخورد توبولی-گلومرولی",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-079"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-081",
+   "en": "Tubuloglomerular feedback",
+   "fa": "بازخورد توبولی-گلومرولی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سازوکاری که در آن ماکولا دنزا با حس تغییر جریان توبولی، مقاومت سرخرگ آوران و در نتیجه GFR را تنظیم می‌کند.",
+   "usage": "Tubuloglomerular feedback keeps filtration rate steady.",
+   "dict": {
+    "tubuloglomerular": "توبولی-گلومرولی",
+    "feedback": "بازخورد",
+    "keeps": "نگه می‌دارد",
+    "filtration": "فیلتراسیون",
+    "rate": "سرعت",
+    "steady": "ثابت"
+   },
+   "factIds": [
+    "PY2-171",
+    "PY2-172"
+   ],
+   "abbr": "TGF",
+   "audit": {
+    "rank": 83,
+    "why": "فکت‌های ۱۷۱ و ۱۷۲؛ خودتنظیمی کلیوی",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-080"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-076",
+   "en": "Inulin",
+   "fa": "اینولین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "قندی که آزادانه فیلتر می‌شود و در توبول نه ترشح و نه بازجذب می‌شود؛ کلیرانس آن برابر GFR است.",
+   "usage": "Inulin clearance measures glomerular filtration rate accurately.",
+   "dict": {
+    "inulin": "اینولین",
+    "clearance": "کلیرانس",
+    "measures": "اندازه می‌گیرد",
+    "glomerular": "گلومرولی",
+    "filtration": "فیلتراسیون",
+    "rate": "سرعت",
+    "accurately": "دقیق"
+   },
+   "factIds": [
+    "PY2-169"
+   ],
+   "audit": {
+    "rank": 95,
+    "why": "معیار طلایی GFR؛ فکت ۱۶۹",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-075"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-077",
+   "en": "Para-aminohippuric acid",
+   "fa": "پاراآمینوهیپوریک اسید",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ماده‌ای که تقریباً به‌طور کامل از خون پاک می‌شود؛ کلیرانس آن جریان پلاسمای کلیه را برآورد می‌کند.",
+   "usage": "Para-aminohippuric acid clearance estimates renal plasma flow.",
+   "dict": {
+    "para-aminohippuric": "پاراآمینوهیپوریک",
+    "acid": "اسید",
+    "clearance": "کلیرانس",
+    "estimates": "برآورد می‌کند",
+    "renal": "کلیوی",
+    "plasma": "پلاسما",
+    "flow": "جریان"
+   },
+   "factIds": [
+    "PY2-169"
+   ],
+   "abbr": "PAH",
+   "audit": {
+    "rank": 96,
+    "why": "جفت اینولین؛ فکت ۱۶۹",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-076"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-196",
+   "en": "Symmetric dimethylarginine",
+   "fa": "دی‌متیل‌آرژینین متقارن",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "شاخص آزمایشگاهی که با کاهش GFR زودتر از کراتینین بالا می‌رود و در سگ و گربه به تشخیص زودرس نارسایی کلیه کمک می‌کند.",
+   "usage": "Symmetric dimethylarginine rises early in kidney disease.",
+   "dict": {
+    "symmetric": "متقارن",
+    "dimethylarginine": "دی‌متیل‌آرژینین",
+    "rises": "بالا می‌رود",
+    "early": "زود",
+    "kidney": "کلیه",
+    "disease": "بیماری"
+   },
+   "factIds": [
+    "PY2-154"
+   ],
+   "abbr": "SDMA",
+   "audit": {
+    "rank": 130,
+    "why": "نشانگر نوین دامپزشکی؛ فکت ۱۵۴",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.26 (تأییدشده: The Urinary System)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-197",
+   "en": "Albuminuria",
+   "fa": "آلبومینوری",
+   "type": "semi",
+   "tier": 2,
+   "definition": "ظاهر شدن آلبومین در ادرار که نشانه‌ی آسیب سد فیلتراسیون گلومرول است و از پروتئینوری کلی اختصاصی‌تر است.",
+   "usage": "Persistent albuminuria suggests injury to the glomerular filter.",
+   "dict": {
+    "persistent": "پایدار",
+    "albuminuria": "آلبومینوری",
+    "suggests": "نشان می‌دهد",
+    "injury": "آسیب",
+    "glomerular": "گلومرولی",
+    "filter": "صافی"
+   },
+   "factIds": [
+    "PY2-186"
+   ],
+   "audit": {
+    "rank": 131,
+    "why": "فکت ۱۸۶",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-166",
+   "en": "Renal plasma flow",
+   "fa": "جریان پلاسمای کلیه",
+   "type": "semi",
+   "tier": 2,
+   "definition": "حجم پلاسمایی که در هر دقیقه از کلیه می‌گذرد؛ با کلیرانس PAH برآورد می‌شود.",
+   "usage": "Renal plasma flow is estimated with PAH clearance.",
+   "dict": {
+    "renal": "کلیوی",
+    "plasma": "پلاسما",
+    "flow": "جریان",
+    "estimated": "برآورد می‌شود",
+    "pah": "PAH",
+    "clearance": "کلیرانس"
+   },
+   "factIds": [
+    "PY2-169"
+   ],
+   "abbr": "RPF",
+   "audit": {
+    "rank": 153,
+    "why": "فکت ۱۶۹",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-168",
+   "en": "Podocyte",
+   "fa": "پودوسیت",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "سلول پایه‌دار اپیتلیوم گلومرول که با شکاف‌های فیلتراسیون خود لایه‌ی بیرونی سد فیلتراسیون را می‌سازد.",
+   "usage": "A damaged podocyte lets protein leak into the filtrate.",
+   "dict": {
+    "damaged": "آسیب‌دیده",
+    "podocyte": "پودوسیت",
+    "lets": "می‌گذارد",
+    "protein": "پروتئین",
+    "leak": "نشت کند",
+    "into": "به",
+    "filtrate": "فیلترا"
+   },
+   "factIds": [
+    "PY2-186"
+   ],
+   "audit": {
+    "rank": 155,
+    "why": "فکت ۱۸۶",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-172",
+   "en": "Fractional excretion",
+   "fa": "کسر دفعی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "درصدی از مقدار فیلترشده‌ی یک ماده که در ادرار ظاهر می‌شود؛ دفع الکترولیت‌ها را مستقل از GFR نشان می‌دهد.",
+   "usage": "Fractional excretion of sodium helps locate the cause of kidney dysfunction.",
+   "dict": {
+    "fractional": "کسری",
+    "excretion": "دفع",
+    "sodium": "سدیم",
+    "helps": "کمک می‌کند",
+    "locate": "پیدا کند",
+    "cause": "علت",
+    "kidney": "کلیه",
+    "dysfunction": "اختلال"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 158,
+    "why": "Guyton ch.28؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.42 (تأییدشده)",
+     "Ganong 25th ch.37–38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.28 (تأییدشده: Tubular Reabsorption and Secretion)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-198",
+   "en": "Urine protein-to-creatinine ratio",
+   "fa": "نسبت پروتئین به کراتینین ادرار",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "شاخص کمی پروتئینوری که از تقسیم پروتئین ادرار بر کراتینین آن به‌دست می‌آید و به تغلیظ ادرار وابسته نیست.",
+   "usage": "A high urine protein-to-creatinine ratio indicates significant proteinuria.",
+   "dict": {
+    "high": "بالا",
+    "urine": "ادرار",
+    "protein-to-creatinine": "پروتئین به کراتینین",
+    "ratio": "نسبت",
+    "indicates": "نشان می‌دهد",
+    "significant": "قابل‌توجه",
+    "proteinuria": "پروتئینوری"
+   },
+   "factIds": [
+    "PY2-187"
+   ],
+   "abbr": "UPC",
+   "audit": {
+    "rank": 163,
+    "why": "فکت ۱۸۷ (UPC)",
+    "sources": [
+     "Cunningham 5th ch.41 (تأییدشده)",
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
+    ],
+    "prereq": [
+     "T-PY2-197"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  }
+ ]
+}

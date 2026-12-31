@@ -1,0 +1,648 @@
+/* ============================================================
+   وِت V6.4.6 — Clinical Light (حالت روشن)
+   بازطراحی کامل رنگ‌بندی حالت روشن. فقط رنگ/سطح/سایه؛ هیچ چیدمان، اندازه یا منطقی تغییر نکرده.
+   حالت تاریک دست‌نخورده است: همه‌ی قاعده‌های این فایل زیر [data-theme="light"] هستند و آخرین فایل بارگذاری‌شده‌اند.
+
+   اصول:
+   ۱) یک خانواده‌ی رنگی: بنفش عمیق (accent) + آبی-سبز (cyan) فقط برای اعداد/نشانه‌ها؛ هر رنگِ متن کنتراست ≥ ۴٫۵ دارد.
+   ۲) سه سطح: زمینه‌ی صفحه (--bg) → کارت سفید (--bg-2) → فیلد/ردیف درون کارت (--bg-3). بدون لکه و گرادیان‌های رنگی روی سطح‌ها.
+   ۳) رنگ‌های معنایی (موفق/هشدار/خطا) در حالت روشن تیره‌تر می‌شوند تا هم‌خوان با متن روی زمینه‌ی روشن باشند.
+   ۴) کارت‌های «ویترینی» (بنر خانه، کارت ادامه، گروه‌های رنگی) تیره می‌مانند و عمداً هم‌پالت با حالت تاریک هستند.
+   ============================================================ */
+
+/* ---------- ۱) توکن‌ها ---------- */
+:root[data-theme="light"] {
+  --bg: #f4f5fb;
+  --bg-rgb: 244, 245, 251;
+  --bg-2: #ffffff;
+  --bg-3: #eceef8;
+  --bg-4: #dee1f0;
+  --bg-elev: #ffffff;
+  --border: rgba(38, 36, 102, .11);
+  --border-strong: rgba(38, 36, 102, .22);
+
+  --text: #14122e;
+  --text-2: #3a385c;
+  --text-3: #5a5879;
+
+  --accent: #5b30d6;
+  --accent-hover: #4a22b8;
+  --accent-2: #0a6c9e;
+  --accent-soft: rgba(91, 48, 214, .09);
+  --accent-border: rgba(91, 48, 214, .30);
+  --accent-glow: 0 6px 18px rgba(91, 48, 214, .16);
+  --grad-accent: linear-gradient(112deg, #4b24d1 0%, #6232dc 55%, #7a36d8 100%);
+
+  --success: #0b7a5a;  --success-soft: rgba(11, 122, 90, .10);  --success-border: rgba(11, 122, 90, .34);
+  --warning: #8a5200;  --warning-soft: rgba(217, 119, 6, .12);  --warning-border: rgba(170, 96, 0, .40);
+  --danger:  #bf1d46;  --danger-soft:  rgba(191, 29, 70, .08);  --danger-border:  rgba(191, 29, 70, .34);
+  --info:    #1b5fc4;  --info-soft:    rgba(27, 95, 196, .09);  --info-border:    rgba(27, 95, 196, .32);
+
+  --shadow-sm: 0 1px 2px rgba(28, 26, 84, .05), 0 3px 10px rgba(28, 26, 84, .05);
+  --shadow-md: 0 2px 4px rgba(28, 26, 84, .05), 0 10px 26px rgba(28, 26, 84, .08);
+  --shadow-lg: 0 4px 10px rgba(28, 26, 84, .06), 0 18px 42px rgba(28, 26, 84, .12);
+  --shadow-xl: 0 8px 18px rgba(28, 26, 84, .08), 0 28px 64px rgba(28, 26, 84, .16);
+
+  /* طیف Aurora (متن/آیکون) — نسخه‌ی تیره‌شده برای زمینه‌ی روشن */
+  --aurora-surface: #ffffff;
+  --aurora-surface-2: #f7f7fc;
+  --aurora-surface-3: #eef0fa;
+  --aurora-field: #ffffff;
+  --aurora-line: rgba(38, 36, 102, .12);
+  --aurora-line-strong: rgba(38, 36, 102, .24);
+  --aurora-violet: #5b30d6;
+  --aurora-cyan: #0a6a96;
+  --aurora-mint: #0b7a62;
+  --aurora-pink: #b3267f;
+  --aurora-shadow: 0 1px 2px rgba(28, 26, 84, .05), 0 6px 20px rgba(28, 26, 84, .06);
+  --aurora-glow: 0 6px 18px rgba(91, 48, 214, .14);
+
+  /* V6.4 */
+  --v64-glass: #ffffff;
+  --v64-glass-border: rgba(38, 36, 102, .16);
+  --ring-track: rgba(38, 36, 102, .13);
+  --liquid-grad: linear-gradient(to left, #9c1a22 0.00%, #9c1a22 2.50%, #9e1d1f 5.00%, #a12217 7.50%, #a62b02 10.00%, #a63f00 12.50%, #a65200 15.00%, #a86400 17.50%, #a97500 20.00%, #a98600 22.50%, #a79700 25.00%, #a1a600 27.50%, #98b300 30.00%, #8fbc2a 32.50%, #89c139 35.00%, #86c43f 37.50%, #86c440 40.00%, #7bc750 42.50%, #5ecc72 45.00%, #31d19a 47.50%, #00d3c0 50.00%, #2fd1dd 52.50%, #58cdee 55.00%, #70caf6 57.50%, #79c9f8 60.00%, #6fc2f7 62.50%, #66bbf7 65.00%, #5db3f6 67.50%, #56abf6 70.00%, #50a3f5 72.50%, #4b9bf4 75.00%, #4892f3 77.50%, #4689f1 80.00%, #4680ef 82.50%, #4776ee 85.00%, #486deb 87.50%, #4a62e9 90.00%, #4d57e6 92.50%, #4f4ce2 95.00%, #523fde 97.50%, #5430da 100.00%);
+
+  /* پالت داخلی این فایل */
+  --lt-hover: #f1effd;
+  --lt-row: #f7f7fc;
+  --lt-ph: #6c6a8e;
+}
+
+/* ---------- ۲) بوم صفحه ---------- */
+:root[data-theme="light"] html { background: var(--bg); }
+:root[data-theme="light"] body {
+  background:
+    radial-gradient(ellipse 70% 38% at 100% 0%, rgba(91, 48, 214, .055), transparent 70%),
+    radial-gradient(ellipse 60% 34% at 0% 0%, rgba(10, 108, 158, .04), transparent 70%),
+    var(--bg);
+  color: var(--text);
+}
+:root[data-theme="light"] body::before { display: none; }
+:root[data-theme="light"] ::selection { color: #fff; background: rgba(91, 48, 214, .72); }
+:root[data-theme="light"] .content { scrollbar-color: rgba(60, 50, 150, .30) transparent; }
+:root[data-theme="light"] ::placeholder { color: var(--lt-ph); opacity: 1; }
+
+/* ---------- ۳) قاب برنامه: نوار بالا، منو، تب‌های پایین ---------- */
+:root[data-theme="light"] .topbar {
+  background: rgba(255, 255, 255, .90);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 0 rgba(28, 26, 84, .03), 0 6px 18px rgba(28, 26, 84, .04);
+}
+:root[data-theme="light"] .topbar-title { color: var(--text); }
+:root[data-theme="light"] .topbar-btn { background: #fff; border: 1px solid var(--aurora-line); color: var(--text-2); box-shadow: 0 1px 2px rgba(28, 26, 84, .05); }
+:root[data-theme="light"] .topbar-btn:hover,
+:root[data-theme="light"] .topbar-btn.active { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); box-shadow: none; }
+:root[data-theme="light"] .offline-badge { background: var(--danger-soft); border-color: var(--danger-border); color: var(--danger); }
+
+:root[data-theme="light"] .drawer { background: #fff; border-color: var(--border); box-shadow: var(--shadow-xl); }
+:root[data-theme="light"] .drawer-overlay,
+:root[data-theme="light"] .palette-overlay { background: rgba(26, 24, 72, .42); }
+:root[data-theme="light"] .drawer-header,
+:root[data-theme="light"] .drawer-footer { border-color: var(--border); }
+:root[data-theme="light"] .drawer-logo { background: linear-gradient(140deg, #4b24d1, #7a36d8); box-shadow: 0 4px 12px rgba(91, 48, 214, .28); }
+:root[data-theme="light"] .drawer-title { color: var(--text); }
+:root[data-theme="light"] .drawer-sub { color: var(--text-3); }
+:root[data-theme="light"] .accordion.open { background: rgba(91, 48, 214, .04); border-color: var(--aurora-line); }
+:root[data-theme="light"] .accordion-header { color: var(--text-2); }
+:root[data-theme="light"] .accordion-header:hover,
+:root[data-theme="light"] .drawer-link:hover:not(.disabled) { background: var(--lt-hover); color: var(--text); }
+:root[data-theme="light"] .drawer-link { color: var(--text-2); }
+:root[data-theme="light"] .drawer-link .icon,
+:root[data-theme="light"] .accordion-header .icon { color: #6a58c4; }
+:root[data-theme="light"] .drawer-link.active { background: var(--accent-soft); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent-border); }
+:root[data-theme="light"] .drawer-link.active .icon { color: var(--accent); }
+
+:root[data-theme="light"] .bottom-tabs {
+  background: rgba(255, 255, 255, .95);
+  border: 1px solid var(--aurora-line-strong);
+  box-shadow: 0 10px 30px rgba(28, 26, 84, .14), 0 2px 6px rgba(28, 26, 84, .06);
+}
+:root[data-theme="light"] .bottom-tabs__item { color: var(--text-3); }
+:root[data-theme="light"] .bottom-tabs__item .icon { color: inherit; }
+:root[data-theme="light"] .bottom-tabs__item.active { color: var(--accent); background: var(--accent-soft); }
+:root[data-theme="light"] .bottom-tabs__item.active .icon { color: var(--accent); filter: none; }
+
+:root[data-theme="light"] .chat-fab { background: linear-gradient(140deg, #4b24d1, #7a36d8); border: 1px solid rgba(255, 255, 255, .55); box-shadow: 0 8px 22px rgba(75, 36, 209, .34); }
+
+/* ---------- ۴) سطح‌های کارتی (یک قاعده برای همه) ---------- */
+:root[data-theme="light"] .card,
+:root[data-theme="light"] .widget,
+:root[data-theme="light"] .stat-card,
+:root[data-theme="light"] .calendar-widget,
+:root[data-theme="light"] .achievements-widget,
+:root[data-theme="light"] .ai-summary-card,
+:root[data-theme="light"] .chart-container,
+:root[data-theme="light"] .settings-group,
+:root[data-theme="light"] .story-view,
+:root[data-theme="light"] .course-card,
+:root[data-theme="light"] .recent-course-card,
+:root[data-theme="light"] .daily-goal-card,
+:root[data-theme="light"] .fact-card,
+:root[data-theme="light"] .term-card,
+:root[data-theme="light"] .quiz-view,
+:root[data-theme="light"] .gate,
+:root[data-theme="light"] .due-queue-card,
+:root[data-theme="light"] .session-complete-card,
+:root[data-theme="light"] .mastery-overview,
+:root[data-theme="light"] .empty-state,
+:root[data-theme="light"] .gate-adv-wrap,
+:root[data-theme="light"] .option-row,
+:root[data-theme="light"] .home-goal-card,
+:root[data-theme="light"] .home-review-card,
+:root[data-theme="light"] .home-shortcut,
+:root[data-theme="light"] .home-metric,
+:root[data-theme="light"] .quiz-question,
+:root[data-theme="light"] .question-card,
+:root[data-theme="light"] .rs-card,
+:root[data-theme="light"] .profile-card,
+:root[data-theme="light"] .stat6-card,
+:root[data-theme="light"] .admin-panel,
+:root[data-theme="light"] .dependency-alert,
+:root[data-theme="light"] .filter-grid,
+:root[data-theme="light"] .fact-filters,
+:root[data-theme="light"] .mastery-summary,
+:root[data-theme="light"] .onboarding-step {
+  background: var(--bg-2);
+  border: 1px solid var(--aurora-line);
+  box-shadow: var(--aurora-shadow);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+:root[data-theme="light"] .course-card:hover,
+:root[data-theme="light"] .term-card:hover,
+:root[data-theme="light"] .home-shortcut:hover,
+:root[data-theme="light"] .recent-course-card:hover {
+  border-color: var(--accent-border); box-shadow: var(--shadow-md);
+}
+:root[data-theme="light"] .empty-state,
+:root[data-theme="light"] .gate-adv-wrap { box-shadow: none; }
+:root[data-theme="light"] .empty-state { background: transparent; border-style: dashed; border-color: var(--aurora-line-strong); }
+:root[data-theme="light"] .fact-filters,
+:root[data-theme="light"] .filter-grid { background: var(--lt-row); box-shadow: none; }
+:root[data-theme="light"] .quiz-question { background: var(--lt-row); box-shadow: none; }
+:root[data-theme="light"] .mastery-summary { background: var(--lt-row); box-shadow: none; }
+
+:root[data-theme="light"] .progress-explainer { background: #f1edfd; border: 1px solid var(--aurora-line); border-right: 3px solid var(--accent); color: var(--text-2); }
+:root[data-theme="light"] .section-title,
+:root[data-theme="light"] .progress-block h2,
+:root[data-theme="light"] .chart-title,
+:root[data-theme="light"] .settings-title { color: var(--text); }
+:root[data-theme="light"] .section-title .icon,
+:root[data-theme="light"] .section-title > .icon,
+:root[data-theme="light"] .progress-block h2 .icon,
+:root[data-theme="light"] .settings-title .icon { color: var(--accent); }
+:root[data-theme="light"] .stat-value,
+:root[data-theme="light"] .widget-value,
+:root[data-theme="light"] .summary-item-value { color: var(--aurora-cyan); }
+:root[data-theme="light"] .stat-label,
+:root[data-theme="light"] .widget-label,
+:root[data-theme="light"] .summary-item-label { color: var(--text-3); }
+
+/* ---------- ۵) دکمه‌ها و فیلدها ---------- */
+:root[data-theme="light"] .btn {
+  background: #fff; color: var(--text);
+  border: 1px solid var(--aurora-line-strong);
+  box-shadow: 0 1px 2px rgba(28, 26, 84, .06);
+}
+:root[data-theme="light"] .btn:hover:not(:disabled) { background: var(--lt-hover); border-color: var(--accent-border); box-shadow: var(--shadow-sm); }
+:root[data-theme="light"] .btn.primary {
+  background: linear-gradient(112deg, #4b24d1 0%, #6232dc 55%, #7a36d8 100%);
+  border-color: rgba(75, 36, 209, .55); color: #fff;
+  box-shadow: 0 6px 16px rgba(75, 36, 209, .26), inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+:root[data-theme="light"] .btn.primary:hover:not(:disabled) { background: linear-gradient(112deg, #4220bd 0%, #5628cb 55%, #6c2fc6 100%); box-shadow: 0 9px 22px rgba(75, 36, 209, .32); filter: none; }
+:root[data-theme="light"] .btn.ghost { background: transparent; border-color: transparent; box-shadow: none; color: var(--text-2); }
+:root[data-theme="light"] .btn.ghost:hover:not(:disabled) { background: var(--lt-hover); color: var(--text); }
+:root[data-theme="light"] .btn.danger { background: var(--danger-soft); color: var(--danger); border-color: var(--danger-border); }
+:root[data-theme="light"] .btn.warning { background: var(--warning-soft); color: var(--warning); border-color: var(--warning-border); }
+:root[data-theme="light"] .btn.danger:hover:not(:disabled) { background: var(--danger); color: #fff; border-color: var(--danger); }
+:root[data-theme="light"] .btn.warning:hover:not(:disabled) { background: #a86300; color: #fff; border-color: #a86300; }
+:root[data-theme="light"] .btn:disabled,
+:root[data-theme="light"] .btn.primary:disabled {
+  opacity: 1; filter: none; box-shadow: none; cursor: not-allowed;
+  background: var(--bg-3); color: #6a6888; border-color: var(--border);
+}
+:root[data-theme="light"] .modal-select,
+:root[data-theme="light"] .modal-input,
+:root[data-theme="light"] .filter-input,
+:root[data-theme="light"] .filter-select,
+:root[data-theme="light"] .quiz-input,
+:root[data-theme="light"] .fact-search,
+:root[data-theme="light"] .api-key-row input,
+:root[data-theme="light"] .chat-input-area input,
+:root[data-theme="light"] .fact-filters .modal-select {
+  background: #fff; color: var(--text); border: 1px solid var(--aurora-line-strong);
+  box-shadow: inset 0 1px 2px rgba(28, 26, 84, .05);
+}
+:root[data-theme="light"] .modal-select:focus,
+:root[data-theme="light"] .modal-input:focus,
+:root[data-theme="light"] .filter-input:focus,
+:root[data-theme="light"] .filter-select:focus,
+:root[data-theme="light"] .quiz-input:focus,
+:root[data-theme="light"] .fact-search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(91, 48, 214, .16); }
+:root[data-theme="light"] .modal-label { color: var(--text-2); }
+:root[data-theme="light"] .api-key-row button { background: var(--bg-3); color: var(--text-2); border-color: var(--aurora-line); }
+:root[data-theme="light"] .fact-check input,
+:root[data-theme="light"] .chat-toggle-row input { accent-color: var(--accent); }
+:root[data-theme="light"] button:focus-visible,
+:root[data-theme="light"] a:focus-visible,
+:root[data-theme="light"] input:focus-visible,
+:root[data-theme="light"] select:focus-visible,
+:root[data-theme="light"] textarea:focus-visible { outline-color: var(--accent); }
+:root[data-theme="light"] kbd { background: var(--bg-3); border-color: var(--aurora-line-strong); color: var(--text-2); }
+:root[data-theme="light"] .btn.primary kbd { background: rgba(20, 8, 90, .30); border-color: rgba(255, 255, 255, .38); color: #fff; }
+
+/* نشان‌ها (badge) */
+:root[data-theme="light"] .badge { background: var(--bg-3); color: var(--text-2); border-color: var(--aurora-line); }
+:root[data-theme="light"] .badge.transparent { color: #0a5f8f; background: rgba(10, 108, 158, .09); border-color: rgba(10, 108, 158, .26); }
+:root[data-theme="light"] .badge.semi { color: var(--accent); background: var(--accent-soft); border-color: var(--accent-border); }
+:root[data-theme="light"] .badge.opaque,
+:root[data-theme="light"] .badge.hard { color: var(--warning); background: var(--warning-soft); border-color: var(--warning-border); }
+:root[data-theme="light"] .badge.problem { color: var(--danger); background: var(--danger-soft); border-color: var(--danger-border); }
+:root[data-theme="light"] .badge.consolidated { color: var(--success); background: var(--success-soft); border-color: var(--success-border); }
+
+/* ---------- ۶) صفحه‌ی اصلی ---------- */
+/* بنر و کارت «ادامه» عمداً تیره‌اند (ویترین)؛ فقط سایه‌شان با زمینه‌ی روشن هماهنگ می‌شود */
+:root[data-theme="light"] .home-hero { border-color: rgba(120, 100, 230, .45); box-shadow: 0 14px 34px rgba(40, 30, 140, .22); }
+:root[data-theme="light"] .continue-card { box-shadow: 0 10px 26px rgba(40, 30, 140, .20); }
+:root[data-theme="light"] .hero-avatar,
+:root[data-theme="light"] .continue-ic { background: linear-gradient(135deg, #5b30d6, #0a79b0); }
+
+:root[data-theme="light"] .home-search .hs-box { background: #fff; border-color: var(--aurora-line-strong); box-shadow: var(--shadow-sm); }
+:root[data-theme="light"] .hs-input { color: var(--text); }
+:root[data-theme="light"] .hs-ic { color: var(--text-2); }
+:root[data-theme="light"] .ac-box,
+:root[data-theme="light"] .vdd-list { background: #fff; border-color: var(--aurora-line-strong); box-shadow: var(--shadow-lg); }
+:root[data-theme="light"] .ac-item { border-bottom-color: var(--border); }
+:root[data-theme="light"] .ac-item:hover,
+:root[data-theme="light"] .ac-item.on { background: var(--lt-hover); }
+:root[data-theme="light"] .ac-type { background: var(--accent-soft); color: var(--accent); }
+:root[data-theme="light"] .ac-type.t-term { background: var(--success-soft); color: var(--success); }
+:root[data-theme="light"] .ac-type.t-note { background: var(--warning-soft); color: var(--warning); }
+:root[data-theme="light"] mark { background: rgba(250, 204, 21, .50); color: inherit; }
+
+:root[data-theme="light"] .home-section-kicker { color: var(--accent); }
+:root[data-theme="light"] .home-text-action { color: var(--accent); }
+
+
+
+
+:root[data-theme="light"] .home-goal-top h3 { color: var(--text); }
+:root[data-theme="light"] .home-goal-top > strong { color: var(--accent); }
+:root[data-theme="light"] .home-goal-card .daily-goal-bar,
+:root[data-theme="light"] .daily-goal-bar,
+:root[data-theme="light"] .course-card-progress,
+:root[data-theme="light"] .flashcard-progress-bar,
+:root[data-theme="light"] .quiz-progress-bar { background: #e1e3f2; }
+:root[data-theme="light"] .hg-row { color: var(--text-2); }
+
+:root[data-theme="light"] .home-review-card { background: #f5f2ff; border-color: var(--accent-border); }
+:root[data-theme="light"] .home-review-card .due-queue-title { color: var(--text); }
+:root[data-theme="light"] .home-review-card .due-queue-sub { color: var(--text-2); }
+:root[data-theme="light"] .home-review-action { color: var(--accent); background: #fff; border-color: var(--accent-border); }
+:root[data-theme="light"] .home-review-action.fact { color: #0a5f8f; background: #fff; border-color: rgba(10, 108, 158, .35); }
+:root[data-theme="light"] .due-queue-title { color: var(--text); }
+
+
+/* ---------- ۷) درس، جلسه‌ها، فلش‌کارت، چکیده ---------- */
+:root[data-theme="light"] .lesson-tabs,
+:root[data-theme="light"] .study-mode-toggle,
+:root[data-theme="light"] .fact-mode,
+:root[data-theme="light"] .fact-level {
+  background: var(--bg-3); border-color: var(--aurora-line); box-shadow: none;
+}
+:root[data-theme="light"] .lesson-tab,
+:root[data-theme="light"] .study-mode-toggle button,
+:root[data-theme="light"] .fact-mode .btn,
+:root[data-theme="light"] .fact-level .btn {
+  color: var(--text-3); background: transparent; border-color: transparent; box-shadow: none;
+}
+:root[data-theme="light"] .lesson-tab:hover,
+:root[data-theme="light"] .study-mode-toggle button:hover,
+:root[data-theme="light"] .fact-mode .btn:hover:not(:disabled),
+:root[data-theme="light"] .fact-level .btn:hover:not(:disabled) { color: var(--text); background: rgba(91, 48, 214, .07); }
+:root[data-theme="light"] .lesson-tab.active,
+:root[data-theme="light"] .study-mode-toggle button.active,
+:root[data-theme="light"] .fact-mode .btn.primary,
+:root[data-theme="light"] .fact-level .btn.primary {
+  color: #fff; background: linear-gradient(110deg, #4b24d1, #6c36dc); border-color: rgba(75, 36, 209, .5);
+  box-shadow: 0 3px 10px rgba(75, 36, 209, .26);
+}
+:root[data-theme="light"] .session-circle { background: #fff; border-color: var(--aurora-line-strong); }
+:root[data-theme="light"] .session-circle.active { background: var(--accent-soft); border-color: var(--accent); box-shadow: 0 0 0 3px rgba(91, 48, 214, .12); }
+:root[data-theme="light"] .session-circle .session-num { color: var(--text-2); }
+:root[data-theme="light"] .session-circle.active .session-num { color: var(--accent); }
+:root[data-theme="light"] .session-ring { opacity: 1; }
+:root[data-theme="light"] .gate-chip { background: color-mix(in srgb, var(--gc, #888) 10%, #fff); color: var(--text); }
+:root[data-theme="light"] .gate-chip .gc-name { color: var(--text); }
+:root[data-theme="light"] .gate-chip .gc-pct { color: var(--text-2); }
+
+/* فلش‌کارت: سفید و روشن (در حالت روشن دیگر تیره نیست) */
+:root[data-theme="light"] .flashcard-face {
+  background: radial-gradient(ellipse at 50% 0%, rgba(91, 48, 214, .07), transparent 55%), linear-gradient(160deg, #ffffff, #f4f3fd);
+  border: 1px solid var(--aurora-line-strong);
+  box-shadow: var(--shadow-md), inset 0 1px 0 #fff;
+}
+:root[data-theme="light"] .flashcard-face::before { border-color: rgba(91, 48, 214, .10); }
+:root[data-theme="light"] .flashcard-back { background: radial-gradient(ellipse at 50% 0%, rgba(10, 108, 158, .07), transparent 55%), linear-gradient(160deg, #ffffff, #f1f6fb); }
+:root[data-theme="light"] .flashcard > .flashcard-front .term-en,
+:root[data-theme="light"] .flashcard-front .term-en { color: var(--text); text-shadow: none; }
+:root[data-theme="light"] .flashcard > .flashcard-back .term-fa,
+:root[data-theme="light"] .flashcard-back .term-fa { color: var(--accent); }
+:root[data-theme="light"] .flashcard-progress,
+:root[data-theme="light"] .flashcard-progress span { color: var(--text-2); }
+:root[data-theme="light"] .flashcard-usage { background: #f4f4fb; border: 1px solid var(--aurora-line); color: var(--text-2); }
+:root[data-theme="light"] .flashcard-mnemonic { background: rgba(91, 48, 214, .06); border: 1px solid var(--accent-border); color: var(--text-2); }
+:root[data-theme="light"] .flashcard .badge { background: var(--bg-3); color: var(--text-2); }
+:root[data-theme="light"] .fc-tool { background: rgba(10, 108, 158, .08); border-color: rgba(10, 108, 158, .28); color: var(--aurora-cyan); box-shadow: none; }
+:root[data-theme="light"] .fc-speak { color: var(--aurora-cyan); }
+:root[data-theme="light"] .fc-related { color: var(--accent); background: var(--accent-soft); border-color: var(--accent-border); }
+:root[data-theme="light"] .fc-hard { color: var(--warning); background: var(--warning-soft); border-color: var(--warning-border); }
+:root[data-theme="light"] .fc-hard.on { color: #fff; background: #b45309; border-color: #b45309; }
+:root[data-theme="light"] .fc-badge { background: #0f7a3d; color: #fff; box-shadow: 0 2px 5px rgba(15, 122, 61, .35); }
+/* بند ۱۶: آیکون «گزارش خطا» در چکیده‌ها (حالت روشن) */
+:root[data-theme="light"] .fc-report { color: var(--danger); background: linear-gradient(145deg, rgba(191, 29, 70, .14), rgba(191, 29, 70, .05)); border-color: var(--danger-border); box-shadow: 0 2px 8px rgba(191, 29, 70, .12); }
+:root[data-theme="light"] .fc-report:hover { border-color: var(--danger); box-shadow: 0 3px 12px rgba(191, 29, 70, .22); }
+:root[data-theme="light"] .fc-report.open { color: #fff; background: linear-gradient(145deg, #d6264f, #a3153a); border-color: #a3153a; box-shadow: 0 4px 14px rgba(191, 29, 70, .32); }
+:root[data-theme="light"] .fact-report-title svg { color: var(--danger); }
+:root[data-theme="light"] .term-pronounce { background: rgba(10, 108, 158, .08); border-color: rgba(10, 108, 158, .25); color: var(--aurora-cyan); }
+:root[data-theme="light"] .term-pronounce:hover { background: var(--accent); color: #fff; }
+
+/* نمره‌ها (۴ مربع) */
+:root[data-theme="light"] .grade-again,
+:root[data-theme="light"] .grade-1 { color: #ab1740 !important; border-color: rgba(191, 29, 70, .38) !important; background: rgba(191, 29, 70, .07) !important; }
+:root[data-theme="light"] .grade-hard,
+:root[data-theme="light"] .grade-2 { color: #8a5200 !important; border-color: rgba(170, 96, 0, .40) !important; background: rgba(217, 119, 6, .09) !important; }
+:root[data-theme="light"] .grade-good,
+:root[data-theme="light"] .grade-3 { color: #0a6e52 !important; border-color: rgba(11, 122, 90, .38) !important; background: rgba(11, 122, 90, .08) !important; }
+:root[data-theme="light"] .grade-easy,
+:root[data-theme="light"] .grade-4 { color: #0a5a86 !important; border-color: rgba(10, 108, 158, .38) !important; background: rgba(10, 108, 158, .08) !important; }
+:root[data-theme="light"] .grade-again:hover:not(:disabled),
+:root[data-theme="light"] .grade-1:hover:not(:disabled) { background: rgba(191, 29, 70, .15) !important; }
+:root[data-theme="light"] .grade-hard:hover:not(:disabled),
+:root[data-theme="light"] .grade-2:hover:not(:disabled) { background: rgba(217, 119, 6, .18) !important; }
+:root[data-theme="light"] .grade-good:hover:not(:disabled),
+:root[data-theme="light"] .grade-3:hover:not(:disabled) { background: rgba(11, 122, 90, .16) !important; }
+:root[data-theme="light"] .grade-easy:hover:not(:disabled),
+:root[data-theme="light"] .grade-4:hover:not(:disabled) { background: rgba(10, 108, 158, .16) !important; }
+
+/* کارت اصطلاح / چکیده */
+:root[data-theme="light"] .term-en,
+:root[data-theme="light"] .term-row-en { color: var(--text); }
+:root[data-theme="light"] .term-fa,
+:root[data-theme="light"] .story-sub { color: var(--accent); }
+:root[data-theme="light"] .term-row-fa { color: var(--text-2); }
+:root[data-theme="light"] .card-header { border-color: var(--aurora-line); }
+:root[data-theme="light"] .card-section { background: var(--lt-row); border: 1px solid var(--aurora-line); }
+:root[data-theme="light"] .card-section-label { color: var(--text-3); }
+:root[data-theme="light"] .card-section-content { color: var(--text-2); }
+:root[data-theme="light"] .mnemonic { color: #4a2fa8; background: rgba(91, 48, 214, .07); border-right-color: var(--accent); }
+:root[data-theme="light"] .card-actions { border-color: var(--aurora-line); }
+:root[data-theme="light"] .term-card.is-hard { border-color: var(--warning-border); }
+:root[data-theme="light"] .term-card.is-problem { border-color: var(--danger-border); }
+
+:root[data-theme="light"] .fact-section,
+:root[data-theme="light"] .fact-count,
+:root[data-theme="light"] .fact-src,
+:root[data-theme="light"] .fact-id { color: var(--text-3); }
+:root[data-theme="light"] .fact-id { background: var(--bg-3); border-color: var(--aurora-line); }
+:root[data-theme="light"] .fact-q { color: var(--text); }
+:root[data-theme="light"] .fact-a { color: var(--text); background: linear-gradient(125deg, rgba(10, 108, 158, .07), rgba(91, 48, 214, .05)); border: 1px solid rgba(10, 108, 158, .22); border-right: 3px solid var(--aurora-cyan); }
+:root[data-theme="light"] .fact-anchor,
+:root[data-theme="light"] .fact-leech,
+:root[data-theme="light"] .fact-cap { background: var(--lt-row); color: var(--text-2); border-color: var(--aurora-line); }
+:root[data-theme="light"] .fact-leech { background: var(--warning-soft); border-color: var(--warning-border); }
+:root[data-theme="light"] .fact-anchor b,
+:root[data-theme="light"] .fact-rel b { color: var(--accent); }
+:root[data-theme="light"] .fact-rel { background: var(--lt-row); border-color: var(--aurora-line); }
+:root[data-theme="light"] .fact-list { color: var(--text-2); }
+:root[data-theme="light"] .fact-src-warn { color: var(--warning); }
+:root[data-theme="light"] .term-chip { color: #0a5f8f; background: rgba(10, 108, 158, .08); border-color: rgba(10, 108, 158, .28); }
+:root[data-theme="light"] .fact-row,
+:root[data-theme="light"] .term-row { background: #fff; border-color: var(--aurora-line-strong); color: var(--text); box-shadow: 0 1px 2px rgba(28, 26, 84, .04); }
+:root[data-theme="light"] .fact-row:hover,
+:root[data-theme="light"] .term-row:hover { background: var(--lt-hover); border-color: var(--accent-border); }
+:root[data-theme="light"] .fact-row.is-opened,
+:root[data-theme="light"] .term-row.is-opened { border-color: #1a9a52; background: color-mix(in srgb, #1a9a52 8%, #fff); }
+:root[data-theme="light"] .fact-row-q { color: var(--text); }
+:root[data-theme="light"] .term-row-hard { color: var(--warning); }
+:root[data-theme="light"] .dot-new { background: #8a84b5; }
+:root[data-theme="light"] .list-group,
+:root[data-theme="light"] .list-group small,
+:root[data-theme="light"] .list-progress,
+:root[data-theme="light"] .lg-count { color: var(--text-2); }
+:root[data-theme="light"] .list-group small,
+:root[data-theme="light"] .list-progress { color: var(--text-3); }
+:root[data-theme="light"] .lg-done { color: var(--success); }
+
+/* گزارش جلسه و اسکلت */
+:root[data-theme="light"] .session-complete-icon { color: var(--success); filter: none; }
+:root[data-theme="light"] .session-complete-card h3 { color: var(--text); }
+:root[data-theme="light"] .session-complete-card p,
+:root[data-theme="light"] .session-locked-text { color: var(--text-2); }
+:root[data-theme="light"] .session-ready { background: var(--success-soft); border-color: var(--success-border); color: var(--success); }
+:root[data-theme="light"] .session-locked { background: var(--warning-soft); border: 1px solid var(--warning-border); box-shadow: none; }
+:root[data-theme="light"] .session-locked-icon { color: var(--warning); }
+:root[data-theme="light"] .sk-bone { background: linear-gradient(100deg, #e4e6f3 30%, #f1f2fa 50%, #e4e6f3 70%); background-size: 200% 100%; }
+:root[data-theme="light"] .sk-line,
+:root[data-theme="light"] .sk-card { background: var(--bg-3); }
+
+/* ---------- ۸) آزمون ---------- */
+:root[data-theme="light"] .quiz-top,
+:root[data-theme="light"] .quiz-review,
+:root[data-theme="light"] .sheet-sec,
+:root[data-theme="light"] .option-detail { border-color: var(--aurora-line); }
+:root[data-theme="light"] .quiz-view > .modal-title { color: var(--text); }
+:root[data-theme="light"] .quiz-view > .modal-sub,
+:root[data-theme="light"] .modal-sub,
+:root[data-theme="light"] .round-info,
+:root[data-theme="light"] .quiz-progress-text,
+:root[data-theme="light"] .quiz-sub,
+:root[data-theme="light"] .option-desc,
+:root[data-theme="light"] .option-detail,
+:root[data-theme="light"] .review-answers { color: var(--text-3); }
+:root[data-theme="light"] .quiz-step { color: var(--accent); background: var(--accent-soft); }
+:root[data-theme="light"] .timer-badge { color: #0a5f8f; background: rgba(10, 108, 158, .08); border-color: rgba(10, 108, 158, .26); }
+:root[data-theme="light"] .hint-text { color: var(--aurora-cyan); }
+:root[data-theme="light"] .combo-badge { color: var(--warning); background: var(--warning-soft); border-color: var(--warning-border); }
+:root[data-theme="light"] .quiz-option { background: #fff; color: var(--text-2); border-color: var(--aurora-line-strong); }
+:root[data-theme="light"] .quiz-option:hover { background: var(--lt-hover); border-color: var(--accent-border); }
+:root[data-theme="light"] .quiz-option.selected { background: var(--accent-soft); border-color: var(--accent); color: var(--text); }
+:root[data-theme="light"] .quiz-option.correct { background: var(--success-soft); border-color: var(--success); color: var(--success); }
+:root[data-theme="light"] .quiz-option.wrong { background: var(--danger-soft); border-color: var(--danger); color: var(--danger); }
+:root[data-theme="light"] .quiz-feedback.correct,
+:root[data-theme="light"] .quiz-feedback.ok { background: var(--success-soft); color: var(--success); }
+:root[data-theme="light"] .quiz-feedback.wrong,
+:root[data-theme="light"] .quiz-feedback.err { background: var(--danger-soft); color: var(--danger); }
+:root[data-theme="light"] .option-row { background: #fff; }
+:root[data-theme="light"] .option-row:hover:not(.disabled) { background: var(--lt-hover); border-color: var(--accent-border); }
+:root[data-theme="light"] .option-row.selected { background: var(--accent-soft); border-color: var(--accent); box-shadow: none; }
+:root[data-theme="light"] .option-label { color: var(--text); }
+:root[data-theme="light"] .review-item { background: #fff; border-color: var(--aurora-line); }
+:root[data-theme="light"] .review-item.correct { background: var(--success-soft); border-color: var(--success-border); }
+:root[data-theme="light"] .review-item.wrong { background: var(--danger-soft); border-color: var(--danger-border); }
+:root[data-theme="light"] .review-num { background: var(--bg-3); border-color: var(--aurora-line); color: var(--text-2); }
+:root[data-theme="light"] .review-term { color: var(--text); }
+:root[data-theme="light"] .summary-item { background: var(--lt-row); border-color: var(--aurora-line); }
+:root[data-theme="light"] .quiz-review-title,
+:root[data-theme="light"] .gate-adv-label,
+:root[data-theme="light"] .sheet-sec > b { color: var(--accent); }
+:root[data-theme="light"] .gate-adv-label { color: var(--text-3); }
+
+/* ---------- ۹) پیشرفت، نمودار، دستاوردها ---------- */
+:root[data-theme="light"] .chart-wrap { background: var(--lt-row); }
+:root[data-theme="light"] .chart-empty { background: var(--lt-row); color: var(--text-3); }
+:root[data-theme="light"] .calendar-day { background: var(--bg-3); color: var(--text-2); }
+:root[data-theme="light"] .calendar-day.today { color: var(--accent); border-color: var(--accent); }
+:root[data-theme="light"] .calendar-day.active { background: linear-gradient(135deg, #4b24d1, #7a36d8); color: #fff; box-shadow: none; }
+:root[data-theme="light"] .calendar-day.active.today { border-color: transparent; color: #fff; }
+:root[data-theme="light"] .calendar-title,
+:root[data-theme="light"] .calendar-dow { color: var(--text-3); }
+:root[data-theme="light"] .achievements-list .achievement,
+:root[data-theme="light"] .achievement { background: var(--bg-3); border: 1px solid var(--aurora-line); }
+:root[data-theme="light"] .achievement.unlocked { background: var(--accent-soft); border-color: var(--accent-border); box-shadow: none; }
+:root[data-theme="light"] .mastery-bar { background: var(--bg-4); }
+:root[data-theme="light"] .mastery-summary-value { color: var(--accent); }
+:root[data-theme="light"] .mastery-summary-label,
+:root[data-theme="light"] .mastery-legend-item { color: var(--text-2); }
+:root[data-theme="light"] .mastery-legend-item b { color: var(--text); }
+:root[data-theme="light"] .stat6-label { color: var(--text-2); }
+:root[data-theme="light"] .stat6-sub { color: var(--text-3); }
+
+/* ---------- ۱۰) نوار مایع، پنجره‌ی درس، اهداف، پروفایل ---------- */
+:root[data-theme="light"] .liquid { background: #fff; border-color: var(--aurora-line-strong); color: var(--text); box-shadow: 0 1px 2px rgba(28, 26, 84, .05); }
+:root[data-theme="light"] .liquid-fill { opacity: .5; }
+:root[data-theme="light"] .liquid-body,
+:root[data-theme="light"] .liquid-pct { text-shadow: none; color: var(--text); }
+:root[data-theme="light"] .liquid-meta { opacity: 1; color: var(--text-2); }
+:root[data-theme="light"] button.liquid:hover:not(:disabled) { border-color: var(--accent-border); }
+:root[data-theme="light"] .cw-tab.active { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(91, 48, 214, .20); }
+:root[data-theme="light"] .cw-topic.is-last { border-color: var(--accent-border); box-shadow: 0 0 0 1px rgba(91, 48, 214, .22); }
+:root[data-theme="light"] .gl-hint,
+:root[data-theme="light"] .profile-user { color: var(--text-3); }
+:root[data-theme="light"] .vdd-btn { background: #fff; border-color: var(--aurora-line-strong); color: var(--text); }
+:root[data-theme="light"] .vdd-count { background: var(--accent-soft); color: var(--accent); }
+:root[data-theme="light"] .vdd-opt:hover,
+:root[data-theme="light"] .vdd-opt:focus-visible { background: var(--lt-hover); }
+:root[data-theme="light"] .vdd-opt[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+:root[data-theme="light"] .rs-type { color: var(--accent); }
+:root[data-theme="light"] .rs-chip { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+:root[data-theme="light"] .rs-lv { background: var(--success-soft); color: var(--success); }
+:root[data-theme="light"] .rs-meta,
+:root[data-theme="light"] .rs-field b,
+:root[data-theme="light"] .rs-count { color: var(--text-3); }
+:root[data-theme="light"] .rs-count { color: var(--text-2); }
+
+/* ---------- ۱۱) تنظیمات، توسعه‌دهنده، لاگ ---------- */
+:root[data-theme="light"] .settings-desc,
+:root[data-theme="light"] .settings-group small { color: var(--text-3); }
+:root[data-theme="light"] .privacy-page p,
+:root[data-theme="light"] .privacy-page li { color: var(--text-2); }
+:root[data-theme="light"] .dev-chip { background: var(--bg-3); color: var(--text-2); border-color: var(--aurora-line); }
+:root[data-theme="light"] .dev-chip b { color: var(--text); }
+:root[data-theme="light"] .dev-chip.ok { color: var(--success); background: var(--success-soft); border-color: var(--success-border); }
+:root[data-theme="light"] .dev-chip.warn { color: var(--warning); background: var(--warning-soft); border-color: var(--warning-border); }
+:root[data-theme="light"] .log-viewer { background: #f8f8fd; border-color: var(--aurora-line); }
+:root[data-theme="light"] .log-line { border-bottom-color: var(--border); }
+:root[data-theme="light"] .log-time { color: var(--text-3); }
+:root[data-theme="light"] .log-type { color: var(--accent); }
+:root[data-theme="light"] .log-msg { color: var(--text-2); }
+:root[data-theme="light"] .modal-status.ok { background: var(--success-soft); color: var(--success); }
+:root[data-theme="light"] .modal-status.err { background: var(--danger-soft); color: var(--danger); }
+:root[data-theme="light"] .modal-status.loading { background: var(--accent-soft); color: var(--accent); }
+:root[data-theme="light"] .onboarding-step { background: var(--lt-row); box-shadow: none; }
+
+/* ---------- ۱۲) پنجره‌ها: modal، sheet، palette، چت، toast، tooltip، بنر ---------- */
+:root[data-theme="light"] .modal-overlay,
+:root[data-theme="light"] .sheet-overlay { background: rgba(26, 24, 72, .44); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+:root[data-theme="light"] .modal,
+:root[data-theme="light"] .sheet,
+:root[data-theme="light"] .palette,
+:root[data-theme="light"] .chat-panel {
+  background: #fff; border: 1px solid var(--aurora-line-strong); box-shadow: var(--shadow-xl); color: var(--text);
+}
+:root[data-theme="light"] .modal-title,
+:root[data-theme="light"] .sheet-title,
+:root[data-theme="light"] .chat-title,
+:root[data-theme="light"] .chat-setup-title { color: var(--text); }
+:root[data-theme="light"] .sheet-crumbs,
+:root[data-theme="light"] .chat-setup-desc,
+:root[data-theme="light"] .chat-toggle-row,
+:root[data-theme="light"] .palette-footer { color: var(--text-3); }
+:root[data-theme="light"] .crumb { color: var(--accent); }
+:root[data-theme="light"] .palette-item.active,
+:root[data-theme="light"] .palette-item:hover { background: var(--accent-soft); }
+:root[data-theme="light"] .palette-footer,
+:root[data-theme="light"] .palette-input { border-color: var(--aurora-line); }
+:root[data-theme="light"] .chat-header { background: #f6f5fd; border-color: var(--aurora-line); }
+:root[data-theme="light"] .chat-header-btn { background: #fff; border-color: var(--aurora-line); color: var(--text-2); }
+:root[data-theme="light"] .chat-msg.bot { background: #f1f2fa; color: var(--text); border-color: var(--aurora-line); }
+:root[data-theme="light"] .chat-msg.user { background: var(--accent); color: #fff; border-color: transparent; }
+:root[data-theme="light"] .chat-quick button { background: #fff; color: var(--text-2); border-color: var(--aurora-line-strong); }
+:root[data-theme="light"] .chat-quick button:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+:root[data-theme="light"] .chat-input-area { background: #f8f8fd; border-color: var(--aurora-line); }
+:root[data-theme="light"] .chat-input-area button { background: var(--accent); color: #fff; }
+:root[data-theme="light"] .chat-setup-icon { color: var(--accent); filter: none; }
+:root[data-theme="light"] .chat-toggle-row { color: var(--text-2); border-color: var(--aurora-line); }
+/* toast و tooltip: «اسنک‌بار» تیره با متن روشن (در هر دو حالت خوانا) */
+:root[data-theme="light"] .toast { background: #25215a; color: #f6f4ff; border-color: transparent; box-shadow: var(--shadow-lg); }
+:root[data-theme="light"] .toast.success { background: #0d6b55; color: #fff; }
+:root[data-theme="light"] .toast.error { background: #a31a44; color: #fff; }
+:root[data-theme="light"] .toast.info { background: #17508a; color: #fff; }
+:root[data-theme="light"] .tooltip { background: #25215a; color: #f6f4ff; border-color: transparent; }
+:root[data-theme="light"] .update-banner { background: #fff; color: var(--text); border: 1px solid var(--accent-border); box-shadow: var(--shadow-lg); }
+:root[data-theme="light"] .update-banner-text { color: var(--text); }
+:root[data-theme="light"] .update-banner-btn { background: var(--accent); color: #fff; }
+:root[data-theme="light"] .update-banner-dismiss { color: var(--text-3); }
+:root[data-theme="light"] .modal a,
+:root[data-theme="light"] .onboarding-modal a,
+:root[data-theme="light"] .privacy-page a,
+:root[data-theme="light"] .sheet a:not(.btn),
+:root[data-theme="light"] .settings-group a { color: var(--accent); }
+:root[data-theme="light"] .dependency-alert { color: var(--text); border-color: var(--warning-border); }
+:root[data-theme="light"] .dependency-alert-icon { background: var(--warning-soft); color: var(--warning); }
+:root[data-theme="light"] .dependency-alert p { color: var(--text-2); }
+:root[data-theme="light"] .dependency-alert code { background: var(--accent-soft); color: var(--accent); }
+
+/* V6.4.6: دکمه‌ی «شروع مرور» (مستطیل‌های پایان مرور) در حالت روشن */
+:root[data-theme="light"] .btn.review-start { border: 1.5px solid rgba(86, 40, 203, .5); color: var(--text);
+  background: linear-gradient(145deg, rgba(86, 40, 203, .10), rgba(108, 47, 198, .05)); box-shadow: 0 2px 8px rgba(75, 36, 209, .10); }
+:root[data-theme="light"] .btn.review-start:hover:not(:disabled) { border-color: rgba(66, 32, 189, .8); background: rgba(86, 40, 203, .16); }
+
+/* V6.4.7.1 — بند ۱ (حالت روشن): «چکیده‌های مرتبط» و «گزارش خطا» بدون درخشش، سایه و پس‌زمینه‌ی نیمه‌شفاف؛ رنگ تخت و مات، متن کاملاً شفاف */
+:root[data-theme="light"] .fc-related { color: #4a1fc2; background: #ebe5fb; border-color: var(--accent-border); box-shadow: none; }
+:root[data-theme="light"] .fc-related:hover, :root[data-theme="light"] .fc-related.open { background: #e2d9fa; box-shadow: none; }
+:root[data-theme="light"] .fc-report { color: #a8123c; background: #fce8ee; border-color: var(--danger-border); box-shadow: none; }
+:root[data-theme="light"] .fc-report:hover { background: #f9d9e3; border-color: var(--danger); box-shadow: none; }
+:root[data-theme="light"] .fc-report.open { color: #fff; background: #bf1d46; border-color: #a3153a; box-shadow: none; }
+:root[data-theme="light"] .fc-report svg, :root[data-theme="light"] .fc-related svg { filter: none; }
+
+/* ---------- V6.4.7.22: فرم هدف‌گذاری در حالت روز ---------- */
+:root[data-theme="light"] .gf { background: linear-gradient(158deg, #ffffff, #f1eeff); border-color: var(--aurora-line-strong); box-shadow: 0 18px 44px rgba(52,40,110,.13), inset 0 1px #fff; }
+:root[data-theme="light"] .gf-bg i { opacity: .3; }
+:root[data-theme="light"] .gf .vdd-btn, :root[data-theme="light"] .gf-numbox { background: #fff; border-color: var(--aurora-line-strong); color: var(--text); box-shadow: 0 2px 8px rgba(52,40,110,.06); }
+:root[data-theme="light"] .gf .vdd-btn:not(.is-ph) { background: linear-gradient(180deg, #f4efff, #ebe4ff); border-color: var(--accent-border); }
+:root[data-theme="light"] .gf .vdd-btn:hover { box-shadow: 0 10px 22px rgba(110,76,210,.16); }
+:root[data-theme="light"] .gf .vdd.open .vdd-btn, :root[data-theme="light"] .gf .vdd-btn:focus-visible, :root[data-theme="light"] .gf-numbox:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(91,48,214,.16), 0 10px 24px rgba(110,76,210,.16); }
+:root[data-theme="light"] .gf .vdd-list { background: rgba(255,255,255,.97); border-color: var(--accent-border); box-shadow: 0 18px 40px rgba(52,40,110,.2); }
+:root[data-theme="light"] .gf .vdd-opt:hover, :root[data-theme="light"] .gf .vdd-opt:focus-visible { background: var(--accent-soft); }
+:root[data-theme="light"] .gf-input { color: var(--text); }
+:root[data-theme="light"] .gf-save { box-shadow: 0 12px 26px rgba(91,48,214,.28), inset 0 1px rgba(255,255,255,.35); }
+
+/* V6.5.4.10 — مستطیل «بررسی پاسخ» در حالت روز */
+:root[data-theme="light"] .quiz-check:not([data-state="correct"]):not([data-state="wrong"]) { background: #fff; color: var(--text-2); border-color: var(--aurora-line-strong); }
+:root[data-theme="light"] .quiz-next:disabled { background: #e6e3f7; color: #8d86b3; border-color: transparent; }
+:root[data-theme="light"] .quiz-check[data-state="correct"],
+:root[data-theme="light"] .quiz-check[data-state="correct"]:disabled {
+  opacity: 1; color: #fff; border-color: #1fae68; background: linear-gradient(120deg, #139a58, #25c476); box-shadow: 0 8px 20px rgba(30,180,110,.30);
+}
+:root[data-theme="light"] .quiz-check[data-state="wrong"],
+:root[data-theme="light"] .quiz-check[data-state="wrong"]:disabled {
+  opacity: 1; color: #fff; border-color: #b3121f; background: linear-gradient(120deg, #7d0c16, #b3121f); box-shadow: 0 8px 20px rgba(150,12,26,.34);
+}
+
+/* V6.5.4.11 — صفحه‌ی شروع آزمون‌ها در حالت روز */
+:root[data-theme="light"] .qz-bg i { opacity: .2; }
+:root[data-theme="light"] .qz-field .vdd-btn { background: linear-gradient(180deg, #fff, color-mix(in srgb, var(--accent) 6%, #fff)); box-shadow: inset 0 1px rgba(255,255,255,.9), 0 6px 16px rgba(60,60,120,.10); }
+:root[data-theme="light"] .qz-field.is-picked .vdd-btn { background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 16%, #fff), color-mix(in srgb, var(--accent) 6%, #fff)); }
+:root[data-theme="light"] .qz-field .vdd-list { box-shadow: 0 18px 40px rgba(60,60,120,.22), 0 0 0 1px color-mix(in srgb, var(--accent) 26%, transparent); }

@@ -1,0 +1,663 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s8",
+ "terms": [
+  {
+   "id": "T-PY2-068",
+   "en": "Central chemoreceptor",
+   "fa": "کمو‌رسپتور مرکزی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "گیرنده‌ی شیمیایی در سطح شکمی بصل‌النخاع که با تغییر H+ مایع مغزی-نخاعی ناشی از CO2، تنفس را تنظیم می‌کند.",
+   "usage": "The central chemoreceptor responds to rising carbon dioxide in cerebrospinal fluid.",
+   "dict": {
+    "central": "مرکزی",
+    "chemoreceptor": "کمو‌رسپتور",
+    "responds": "پاسخ می‌دهد",
+    "rising": "رو به افزایش",
+    "carbon": "کربن",
+    "dioxide": "دی‌اکسید",
+    "cerebrospinal": "مغزی-نخاعی",
+    "fluid": "مایع"
+   },
+   "factIds": [
+    "PY2-097",
+    "PY2-102",
+    "PY2-103",
+    "PY2-017"
+   ],
+   "audit": {
+    "rank": 19,
+    "why": "فکت‌های ۰۹۷ و ۱۰۲؛ قوی‌ترین محرک تنفس",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-069",
+   "en": "Peripheral chemoreceptor",
+   "fa": "کمو‌رسپتور محیطی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "گیرنده‌ی شیمیایی در اجسام کاروتید و آئورتی که به افت اکسیژن شریانی و افزایش CO2 و H+ سریع پاسخ می‌دهد.",
+   "usage": "The peripheral chemoreceptor detects arterial hypoxia within seconds.",
+   "dict": {
+    "peripheral": "محیطی",
+    "chemoreceptor": "کمو‌رسپتور",
+    "detects": "تشخیص می‌دهد",
+    "arterial": "شریانی",
+    "hypoxia": "هیپوکسی",
+    "within": "در عرض",
+    "seconds": "چند ثانیه"
+   },
+   "factIds": [
+    "PY2-101",
+    "PY2-102",
+    "PY2-017"
+   ],
+   "audit": {
+    "rank": 20,
+    "why": "فکت‌های ۰۹۸ و ۱۰۱",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-065",
+   "en": "Dorsal respiratory group",
+   "fa": "گروه تنفسی پشتی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گروهی از نورون‌های بصل‌النخاع که ریتم پایه‌ی دم را می‌سازند و پیام گیرنده‌های ریه را دریافت می‌کنند.",
+   "usage": "The dorsal respiratory group drives quiet inspiration.",
+   "dict": {
+    "dorsal": "پشتی",
+    "respiratory": "تنفسی",
+    "group": "گروه",
+    "drives": "به راه می‌اندازد",
+    "quiet": "آرام",
+    "inspiration": "دم"
+   },
+   "factIds": [
+    "PY2-096"
+   ],
+   "audit": {
+    "rank": 92,
+    "why": "جزئیات مرکز تنفس (فکت ۰۹۶)",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "review": "⚠️ بازبینی لازم: از سرفصل کتاب‌ها و بدون شماره‌ی فصل تأییدشده‌ی Guyton",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-070",
+   "en": "Hering–Breuer reflex",
+   "fa": "رفلکس هرینگ-بروئر",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رفلکسی که با کشیده شدن بیش‌ازحد ریه، دم را متوقف می‌کند و از بیش‌دم جلوگیری می‌کند.",
+   "usage": "The Hering-Breuer reflex stops inspiration when the lungs stretch.",
+   "dict": {
+    "hering-breuer": "هرینگ-بروئر",
+    "reflex": "رفلکس",
+    "stops": "متوقف می‌کند",
+    "inspiration": "دم",
+    "lungs": "ریه‌ها",
+    "stretch": "کشیده می‌شوند"
+   },
+   "factIds": [
+    "PY2-099"
+   ],
+   "audit": {
+    "rank": 67,
+    "why": "رفلکس کلاسیک تنفس",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-065"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-066",
+   "en": "Ventral respiratory group",
+   "fa": "گروه تنفسی شکمی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "گروهی از نورون‌های بصل‌النخاع که در تنفس عمیق و فعال، دم و بازدم را تقویت می‌کنند.",
+   "usage": "The ventral respiratory group adds force during heavy breathing.",
+   "dict": {
+    "ventral": "شکمی",
+    "respiratory": "تنفسی",
+    "group": "گروه",
+    "adds": "می‌افزاید",
+    "force": "نیرو",
+    "heavy": "سنگین",
+    "breathing": "تنفس"
+   },
+   "factIds": [
+    "PY2-096"
+   ],
+   "audit": {
+    "rank": 93,
+    "why": "جزئیات مرکز تنفس",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-065"
+    ],
+    "review": "⚠️ بازبینی لازم: از سرفصل کتاب‌ها و بدون شماره‌ی فصل تأییدشده‌ی Guyton",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-067",
+   "en": "Pneumotaxic center",
+   "fa": "مرکز پنوموتاکسیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ناحیه‌ای در پل مغز که با محدود کردن زمان دم، تعداد تنفس را تنظیم می‌کند.",
+   "usage": "The pneumotaxic center limits inspiration and raises the breathing rate.",
+   "dict": {
+    "pneumotaxic": "پنوموتاکسیک",
+    "center": "مرکز",
+    "limits": "محدود می‌کند",
+    "inspiration": "دم",
+    "raises": "بالا می‌برد",
+    "breathing": "تنفس",
+    "rate": "تعداد"
+   },
+   "factIds": [
+    "PY2-096",
+    "PY2-098"
+   ],
+   "variants": [
+    "pneumotaxic centre"
+   ],
+   "audit": {
+    "rank": 94,
+    "why": "جزئیات مرکز تنفس",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-066"
+    ],
+    "review": "⚠️ بازبینی لازم: از سرفصل کتاب‌ها و بدون شماره‌ی فصل تأییدشده‌ی Guyton",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-187",
+   "en": "Metabolic acidosis",
+   "fa": "اسیدوز متابولیک",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کاهش pH خون به‌دلیل کم‌شدن بی‌کربنات یا افزایش اسیدهای غیرفرار؛ ریه با تنفس عمیق جبران می‌کند.",
+   "usage": "Severe diarrhea can cause metabolic acidosis in calves.",
+   "dict": {
+    "severe": "شدید",
+    "diarrhea": "اسهال",
+    "cause": "ایجاد کند",
+    "metabolic": "متابولیک",
+    "acidosis": "اسیدوز",
+    "calves": "گوساله‌ها"
+   },
+   "factIds": [
+    "PY2-104",
+    "PY2-163"
+   ],
+   "forms": [
+    "acidotic"
+   ],
+   "audit": {
+    "rank": 104,
+    "why": "اختلال شایع بالینی",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-156",
+   "en": "Hypoxic ventilatory drive",
+   "fa": "محرک هیپوکسیک تنفس",
+   "type": "semi",
+   "tier": 2,
+   "definition": "تحریک تنفس به‌دست کمو‌رسپتورهای محیطی در پاسخ به افت اکسیژن؛ فقط در فشار اکسیژن بسیار پایین اهمیت پیدا می‌کند.",
+   "usage": "Hypoxic ventilatory drive takes over when carbon dioxide drive fails.",
+   "dict": {
+    "hypoxic": "هیپوکسیک",
+    "ventilatory": "تهویه‌ای",
+    "drive": "محرک",
+    "takes": "می‌گیرد",
+    "over": "به دست",
+    "when": "وقتی",
+    "carbon": "کربن",
+    "dioxide": "دی‌اکسید",
+    "fails": "از کار می‌افتد"
+   },
+   "factIds": [
+    "PY2-101",
+    "PY2-102"
+   ],
+   "aliases": [
+    "hypoxic drive"
+   ],
+   "audit": {
+    "rank": 121,
+    "why": "فکت‌های ۱۰۱ و ۱۰۲",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-163",
+   "en": "Unidirectional airflow",
+   "fa": "جریان یک‌طرفه هوا",
+   "type": "semi",
+   "tier": 2,
+   "definition": "الگوی تنفس پرندگان که در آن هوا در پارابرونش‌ها همیشه یک‌جهته می‌گذرد و خون با هوای تازه تماس پیوسته دارد.",
+   "usage": "Birds achieve unidirectional airflow through their lungs.",
+   "dict": {
+    "birds": "پرندگان",
+    "achieve": "به دست می‌آورند",
+    "unidirectional": "یک‌طرفه",
+    "airflow": "جریان هوا",
+    "through": "در",
+    "their": "خود",
+    "lungs": "ریه‌ها"
+   },
+   "factIds": [
+    "PY2-106",
+    "PY2-107"
+   ],
+   "audit": {
+    "rank": 123,
+    "why": "فکت‌های ۱۰۶ و ۱۰۷",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-150",
+   "en": "Hypercapnia",
+   "fa": "هایپرکاپنی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "افزایش CO2 خون شریانی که معمولاً از تهویه‌ی ناکافی ناشی می‌شود.",
+   "usage": "Poor ventilation leads to hypercapnia and acidosis.",
+   "dict": {
+    "poor": "ضعیف",
+    "ventilation": "تهویه",
+    "leads": "منجر می‌شود",
+    "hypercapnia": "هایپرکاپنی",
+    "acidosis": "اسیدوز"
+   },
+   "factIds": [
+    "PY2-102",
+    "PY2-134"
+   ],
+   "aliases": [
+    "hypercarbia"
+   ],
+   "forms": [
+    "hypercapnic"
+   ],
+   "audit": {
+    "rank": 151,
+    "why": "پایه‌ی نارسایی تنفسی نوع II",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-158",
+   "en": "Apneustic center",
+   "fa": "مرکز آپنوستیک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ناحیه‌ای در بخش پایینی پل مغز که دم را طولانی می‌کند و در نبود مهار پنوموتاکسیک و واگ، تنفس را در حالت دم نگه می‌دارد.",
+   "usage": "Without vagal input the apneustic center prolongs inspiration.",
+   "dict": {
+    "without": "بدون",
+    "vagal": "واگی",
+    "input": "ورودی",
+    "apneustic": "آپنوستیک",
+    "center": "مرکز",
+    "prolongs": "طولانی می‌کند",
+    "inspiration": "دم"
+   },
+   "factIds": [],
+   "variants": [
+    "apneustic centre"
+   ],
+   "audit": {
+    "rank": 185,
+    "why": "جزئیات مرکز تنفس؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "review": "⚠️ بازبینی لازم: Guyton ch.42 تک‌به‌تک تأیید نشد",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-159",
+   "en": "Pre-Botzinger complex",
+   "fa": "کمپلکس پره‌بوتزینگر",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گروه نورونی بصل‌النخاع که به‌عنوان ضربان‌ساز ریتم پایه‌ی تنفس شناخته می‌شود.",
+   "usage": "The pre-Botzinger complex generates the basic breathing rhythm.",
+   "dict": {
+    "pre-botzinger": "پره‌بوتزینگر",
+    "complex": "کمپلکس",
+    "generates": "تولید می‌کند",
+    "basic": "پایه",
+    "breathing": "تنفس",
+    "rhythm": "ریتم"
+   },
+   "factIds": [],
+   "variants": [
+    "Pre-Bötzinger complex"
+   ],
+   "audit": {
+    "rank": 186,
+    "why": "ضربان‌ساز تنفس؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "review": "⚠️ بازبینی لازم: املای فارسی «پره‌بوتزینگر» برداشت من است",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-160",
+   "en": "Cheyne–Stokes respiration",
+   "fa": "تنفس چین-استوکس",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "الگوی تنفسی دوره‌ای که عمق تنفس به‌تدریج زیاد و سپس کم می‌شود و با وقفه‌ی تنفسی همراه است.",
+   "usage": "Cheyne-Stokes respiration may appear in severe heart failure.",
+   "dict": {
+    "cheyne-stokes": "چین-استوکس",
+    "respiration": "تنفس",
+    "may": "ممکن است",
+    "appear": "دیده شود",
+    "severe": "شدید",
+    "heart": "قلب",
+    "failure": "نارسایی"
+   },
+   "factIds": [
+    "PY2-105"
+   ],
+   "audit": {
+    "rank": 187,
+    "why": "فکت ۱۰۵",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-161",
+   "en": "Kussmaul breathing",
+   "fa": "تنفس کوسمول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "تنفس عمیق و تند که در اسیدوز متابولیک برای دفع CO2 و جبران pH رخ می‌دهد.",
+   "usage": "Kussmaul breathing helps the body offset metabolic acidosis.",
+   "dict": {
+    "kussmaul": "کوسمول",
+    "breathing": "تنفس",
+    "helps": "کمک می‌کند",
+    "body": "بدن",
+    "offset": "جبران کند",
+    "metabolic": "متابولیک",
+    "acidosis": "اسیدوز"
+   },
+   "factIds": [
+    "PY2-104"
+   ],
+   "aliases": [
+    "Kussmaul respiration"
+   ],
+   "audit": {
+    "rank": 188,
+    "why": "فکت ۱۰۴؛ پیوند با اسیدوز متابولیک",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-164",
+   "en": "J receptor",
+   "fa": "گیرنده J",
+   "type": "semi",
+   "tier": 2,
+   "definition": "گیرنده‌ی انتهای عصب واگ در دیواره‌ی آلوئول، کنار مویرگ، که با پرخونی یا ادم ریه تحریک می‌شود و تنفس سریع و سطحی می‌آورد.",
+   "usage": "The J receptor responds to fluid in the alveolar wall.",
+   "dict": {
+    "j": "J",
+    "receptor": "گیرنده",
+    "responds": "پاسخ می‌دهد",
+    "fluid": "مایع",
+    "alveolar": "آلوئولی",
+    "wall": "دیواره"
+   },
+   "factIds": [],
+   "aliases": [
+    "juxtacapillary receptor"
+   ],
+   "audit": {
+    "rank": 189,
+    "why": "Ganong ch.36؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.49 (تأییدشده)",
+     "Ganong 25th ch.36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "review": "⚠️ بازبینی لازم: معادل فارسی «گیرنده J» برداشت من است؛ شماره‌ی فصل Ganong از ویرایش‌های ۲۴ و ۲۶",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-165",
+   "en": "Air capillary",
+   "fa": "مویرگ هوایی",
+   "type": "transparent",
+   "tier": 2,
+   "definition": "لوله‌ی بسیار ریز که از دیواره‌ی پارابرونش پرندگان جدا می‌شود و محل تبادل گاز با مویرگ‌های خونی کنار آن است.",
+   "usage": "In birds, oxygen diffuses from the air capillary into the blood.",
+   "dict": {
+    "birds": "پرندگان",
+    "oxygen": "اکسیژن",
+    "diffuses": "انتشار می‌یابد",
+    "air": "هوا",
+    "capillary": "مویرگ",
+    "blood": "خون"
+   },
+   "factIds": [
+    "PY2-106",
+    "PY2-107"
+   ],
+   "audit": {
+    "rank": 190,
+    "why": "محل تبادل گاز در ریه‌ی پرندگان؛ فکت‌های ۱۰۶ و ۱۰۷",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-163"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  }
+ ]
+}

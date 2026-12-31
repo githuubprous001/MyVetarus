@@ -1,0 +1,1124 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s3",
+ "terms": [
+  {
+   "id": "T-PY2-033",
+   "en": "Starling forces",
+   "fa": "نیروهای استارلینگ",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نیروهای هیدرواستاتیک و انکوتیک در دیواره‌ی مویرگ که جهت و میزان خروج یا ورود مایع را تعیین می‌کنند.",
+   "usage": "Starling forces decide whether fluid leaves the capillary.",
+   "dict": {
+    "starling": "استارلینگ",
+    "forces": "نیروها",
+    "decide": "تعیین می‌کنند",
+    "whether": "آیا",
+    "fluid": "مایع",
+    "leaves": "خارج می‌شود",
+    "capillary": "مویرگ"
+   },
+   "factIds": [
+    "PY2-030",
+    "PY2-062"
+   ],
+   "audit": {
+    "rank": 10,
+    "why": "پایه‌ی ادم و فیلتراسیون گلومرولی (پل به بخش کلیه)",
+    "sources": [
+     "Cunningham 5th ch.23 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-035",
+   "en": "Autoregulation",
+   "fa": "خودتنظیمی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "توانایی عضو برای ثابت نگه داشتن جریان خون (یا فیلتراسیون) خود با وجود تغییرات فشار خون.",
+   "usage": "Autoregulation keeps cerebral blood flow steady when pressure changes.",
+   "dict": {
+    "autoregulation": "خودتنظیمی",
+    "keeps": "نگه می‌دارد",
+    "cerebral": "مغزی",
+    "blood": "خون",
+    "flow": "جریان",
+    "steady": "ثابت",
+    "pressure": "فشار",
+    "changes": "تغییر می‌کند"
+   },
+   "factIds": [
+    "PY2-021",
+    "PY2-027",
+    "PY2-171"
+   ],
+   "faAliases": [
+    "اتورگولاسیون"
+   ],
+   "audit": {
+    "rank": 11,
+    "why": "در مغز، کلیه و قلب؛ پل به بخش کلیه (فکت ۱۷۱)",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "review": "⚠️ بازبینی لازم: در فکت‌ها «اتوregulasi» با حروف لاتین مخلوط نوشته شده؛ معادل «اتورگولاسیون» برداشت شد",
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-027",
+   "en": "Peripheral resistance",
+   "fa": "مقاومت محیطی",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "مقاومتی که رگ‌های محیطی، به‌ویژه شریانچه‌ها، در برابر جریان خون ایجاد می‌کنند.",
+   "usage": "Vasoconstriction raises peripheral resistance and blood pressure.",
+   "dict": {
+    "vasoconstriction": "وازوکنستریکشن",
+    "raises": "بالا می‌برد",
+    "peripheral": "محیطی",
+    "resistance": "مقاومت",
+    "blood": "خون",
+    "pressure": "فشار"
+   },
+   "factIds": [
+    "PY2-031"
+   ],
+   "abbr": "TPR",
+   "aliases": [
+    "total peripheral resistance"
+   ],
+   "audit": {
+    "rank": 36,
+    "why": "یکی از دو عامل تعیین‌کننده‌ی فشار شریانی",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-028",
+   "en": "Poiseuille's law",
+   "fa": "قانون پوازیه",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "قانونی که نشان می‌دهد جریان در لوله به توان چهارم شعاع بستگی دارد؛ شعاع رگ مهم‌ترین عامل مقاومت است.",
+   "usage": "Poiseuille predicts that a narrow vessel greatly reduces flow.",
+   "dict": {
+    "poiseuille": "پوازیه",
+    "predicts": "پیش‌بینی می‌کند",
+    "narrow": "باریک",
+    "vessel": "رگ",
+    "greatly": "به‌شدت",
+    "reduces": "کاهش می‌دهد",
+    "flow": "جریان"
+   },
+   "factIds": [
+    "PY2-031"
+   ],
+   "aliases": [
+    "Hagen-Poiseuille law"
+   ],
+   "audit": {
+    "rank": 37,
+    "why": "پایه‌ی درک مقاومت عروقی و تنگی",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "prereq": [
+     "T-PY2-027"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-034",
+   "en": "Oncotic pressure",
+   "fa": "فشار انکوتیک",
+   "type": "semi",
+   "tier": 1,
+   "definition": "بخشی از فشار اسمزی که پروتئین‌های پلاسما، به‌ویژه آلبومین، ایجاد می‌کنند و مایع را درون مویرگ نگه می‌دارد.",
+   "usage": "Low albumin reduces plasma oncotic pressure and favors fluid loss.",
+   "dict": {
+    "low": "کم",
+    "albumin": "آلبومین",
+    "reduces": "کاهش می‌دهد",
+    "plasma": "پلاسما",
+    "oncotic": "انکوتیک",
+    "pressure": "فشار",
+    "favors": "تسهیل می‌کند",
+    "fluid": "مایع",
+    "loss": "خروج"
+   },
+   "factIds": [
+    "PY2-062",
+    "PY2-140"
+   ],
+   "aliases": [
+    "colloid osmotic pressure"
+   ],
+   "audit": {
+    "rank": 38,
+    "why": "نیروی کلیدی نیروهای استارلینگ و فیلتراسیون گلومرولی",
+    "sources": [
+     "Cunningham 5th ch.23 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "prereq": [
+     "T-PY2-033"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-039",
+   "en": "Coronary reserve",
+   "fa": "ذخیره کرونری",
+   "type": "semi",
+   "tier": 1,
+   "definition": "توان عروق کرونر برای چندبرابر کردن جریان خون عضله‌ی قلب نسبت به حالت استراحت، هنگام نیاز شدید.",
+   "usage": "Coronary reserve lets the heart meet extra oxygen demand during exercise.",
+   "dict": {
+    "coronary": "کرونری",
+    "reserve": "ذخیره",
+    "lets": "اجازه می‌دهد",
+    "heart": "قلب",
+    "meet": "تأمین کند",
+    "extra": "اضافه",
+    "oxygen": "اکسیژن",
+    "demand": "نیاز",
+    "exercise": "ورزش"
+   },
+   "factIds": [
+    "PY2-025",
+    "PY2-043"
+   ],
+   "audit": {
+    "rank": 39,
+    "why": "فکت ۰۴۳",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-026",
+   "en": "Mean arterial pressure",
+   "fa": "فشار متوسط شریانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "میانگین فشار خون سرخرگی در طول یک چرخه‌ی قلبی؛ شاخص کافی بودن خون‌رسانی اندام‌ها.",
+   "usage": "Mean arterial pressure must stay high enough to supply the brain.",
+   "dict": {
+    "mean": "میانگین",
+    "arterial": "شریانی",
+    "pressure": "فشار",
+    "must": "باید",
+    "stay": "بماند",
+    "high": "بالا",
+    "enough": "کافی",
+    "supply": "تأمین کند",
+    "brain": "مغز"
+   },
+   "factIds": [
+    "PY2-013"
+   ],
+   "abbr": "MAP",
+   "audit": {
+    "rank": 57,
+    "why": "پایه‌ی خودتنظیمی و شوک",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-029",
+   "en": "Reynolds number",
+   "fa": "عدد رینولدز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "شاخص بدون‌بعد که از سرعت، قطر رگ و چگالی تقسیم بر ویسکوزیته به‌دست می‌آید و آشفتگی جریان را پیش‌بینی می‌کند.",
+   "usage": "A high Reynolds number makes blood flow turbulent.",
+   "dict": {
+    "high": "بالا",
+    "reynolds": "رینولدز",
+    "number": "عدد",
+    "makes": "می‌کند",
+    "blood": "خون",
+    "flow": "جریان",
+    "turbulent": "آشفته"
+   },
+   "factIds": [
+    "PY2-033",
+    "PY2-034"
+   ],
+   "audit": {
+    "rank": 58,
+    "why": "پیش‌بینی جریان آشفته و سوفل؛ فکت ۰۳۴",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-037",
+   "en": "Active hyperemia",
+   "fa": "پرخونی فعال",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "افزایش جریان خون یک بافت هم‌زمان با افزایش فعالیت آن، در اثر گشاد شدن رگ‌ها با واسطه‌ی مواد متابولیک.",
+   "usage": "Exercising muscle shows active hyperemia within seconds.",
+   "dict": {
+    "exercising": "در حال ورزش",
+    "muscle": "عضله",
+    "shows": "نشان می‌دهد",
+    "active": "فعال",
+    "hyperemia": "پرخونی",
+    "within": "در عرض",
+    "seconds": "چند ثانیه"
+   },
+   "factIds": [
+    "PY2-022",
+    "PY2-029"
+   ],
+   "variants": [
+    "active hyperaemia"
+   ],
+   "audit": {
+    "rank": 59,
+    "why": "پایه‌ی کنترل متابولیک جریان (فکت ۰۲۲)",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "prereq": [
+     "T-PY2-035"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-040",
+   "en": "Shunt",
+   "fa": "شنت",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مسیر ارتباطی که خون را از جریان معمول منحرف می‌کند، مانند مجرای بیضی و مجرای شریانی در جنین.",
+   "usage": "Fetal blood bypasses the lungs through a shunt.",
+   "dict": {
+    "fetal": "جنینی",
+    "blood": "خون",
+    "bypasses": "دور می‌زند",
+    "lungs": "ریه‌ها",
+    "through": "از طریق",
+    "shunt": "شنت"
+   },
+   "factIds": [
+    "PY2-041",
+    "PY2-042",
+    "PY2-122"
+   ],
+   "senseLabel": "در گردش خون جنینی",
+   "moreSenses": [
+    {
+     "label": "در ریه",
+     "fa": "شنت ریوی",
+     "definition": "عبور خون از ریه بدون تماس با آلوئول‌های دارای تهویه که اکسیژن شریانی را کم می‌کند.",
+     "usage": "A large pulmonary shunt causes low arterial oxygen.",
+     "contextMeaning": "شنت ریوی",
+     "dict": {
+      "large": "بزرگ",
+      "pulmonary": "ریوی",
+      "shunt": "شنت",
+      "causes": "باعث می‌شود",
+      "low": "کم",
+      "arterial": "شریانی",
+      "oxygen": "اکسیژن"
+     }
+    }
+   ],
+   "audit": {
+    "rank": 75,
+    "why": "تب دوم معنای ریوی را پوشش می‌دهد",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "review": "⚠️ بازبینی لازم: دو معنا (جنینی/ریوی) در یک کارت؛ تأیید کاربر برای تب‌بندی",
+    "scores": {
+     "syllabus": 2,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-036",
+   "en": "Myogenic response",
+   "fa": "پاسخ میوژنیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "انقباض خودبه‌خودی عضله‌ی صاف رگ در پاسخ به کشیده شدن که جریان خون را در فشارهای مختلف ثابت نگه می‌دارد.",
+   "usage": "The myogenic response narrows a stretched arteriole.",
+   "dict": {
+    "myogenic": "میوژنیک",
+    "response": "پاسخ",
+    "narrows": "تنگ می‌کند",
+    "stretched": "کشیده‌شده",
+    "arteriole": "شریانچه"
+   },
+   "factIds": [
+    "PY2-021",
+    "PY2-171"
+   ],
+   "faAliases": [
+    "تنظیم میوژنیک"
+   ],
+   "audit": {
+    "rank": 80,
+    "why": "سازوکار خودتنظیمی (فکت ۰۲۱)",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "prereq": [
+     "T-PY2-035"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-038",
+   "en": "Endothelin",
+   "fa": "اندوتلین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پپتید قدرتمند تنگ‌کننده‌ی رگ که سلول‌های اندوتلیال می‌سازند و با گشادکننده‌هایی مانند نیتریک اکساید تعادل دارد.",
+   "usage": "Endothelin from damaged vessels causes strong local vasoconstriction.",
+   "dict": {
+    "endothelin": "اندوتلین",
+    "damaged": "آسیب‌دیده",
+    "vessels": "رگ‌ها",
+    "causes": "ایجاد می‌کند",
+    "strong": "قوی",
+    "local": "موضعی",
+    "vasoconstriction": "تنگی رگ"
+   },
+   "factIds": [
+    "PY2-024"
+   ],
+   "audit": {
+    "rank": 87,
+    "why": "فکت ۰۲۴",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-118",
+   "en": "Murmur",
+   "fa": "سوفل",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "صدای اضافی و آشفته‌ی قلب که از جریان آشفته‌ی خون در قلب یا رگ‌ها در سیستول یا دیاستول شنیده می‌شود.",
+   "usage": "The veterinarian heard a systolic murmur over the mitral valve.",
+   "dict": {
+    "veterinarian": "دامپزشک",
+    "heard": "شنید",
+    "systolic": "سیستولی",
+    "murmur": "سوفل",
+    "over": "روی",
+    "mitral": "میترال",
+    "valve": "دریچه"
+   },
+   "factIds": [
+    "PY2-033",
+    "PY2-034",
+    "PY2-042",
+    "PY2-009",
+    "PY2-040"
+   ],
+   "faAliases": [
+    "سوفل قلبی"
+   ],
+   "audit": {
+    "rank": 101,
+    "why": "یافته‌ی اصلی معاینه‌ی قلب؛ زمان‌بندی سوفل در فکت ۰۴۰",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-125",
+   "en": "Pulse pressure",
+   "fa": "فشار نبض",
+   "type": "transparent",
+   "tier": 2,
+   "definition": "اختلاف فشار سیستولی و دیاستولی؛ نشانگر حجم ضربه‌ای و انعطاف سرخرگ‌ها.",
+   "usage": "A narrow pulse pressure can signal aortic stenosis.",
+   "dict": {
+    "narrow": "باریک",
+    "pulse": "نبض",
+    "pressure": "فشار",
+    "signal": "نشان دهد",
+    "aortic": "آئورتی",
+    "stenosis": "تنگی"
+   },
+   "factIds": [
+    "PY2-014"
+   ],
+   "audit": {
+    "rank": 108,
+    "why": "کاربرد بالینی در بررسی نبض",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-120",
+   "en": "Fetal circulation",
+   "fa": "گردش خون جنینی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "الگوی گردش خون پیش از تولد که ریه‌ی غیرفعال را با مجاری میان‌بر، مانند مجرای بیضی و مجرای شریانی، دور می‌زند.",
+   "usage": "Fetal circulation bypasses the collapsed lungs through two shunts.",
+   "dict": {
+    "fetal": "جنینی",
+    "circulation": "گردش خون",
+    "bypasses": "دور می‌زند",
+    "collapsed": "فروریخته",
+    "lungs": "ریه‌ها",
+    "through": "از طریق",
+    "two": "دو",
+    "shunts": "شنت‌ها"
+   },
+   "factIds": [
+    "PY2-041",
+    "PY2-042"
+   ],
+   "variants": [
+    "foetal circulation"
+   ],
+   "audit": {
+    "rank": 112,
+    "why": "فکت‌های ۰۴۱ و ۰۴۲",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-124",
+   "en": "Skeletal muscle pump",
+   "fa": "پمپ عضله اسکلتی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "فشرده شدن وریدهای اندام با انقباض عضلات که با کمک دریچه‌های وریدی خون را به‌سوی قلب می‌راند.",
+   "usage": "The skeletal muscle pump pushes blood toward the heart during walking.",
+   "dict": {
+    "skeletal": "اسکلتی",
+    "muscle": "عضله",
+    "pump": "پمپ",
+    "pushes": "می‌راند",
+    "blood": "خون",
+    "toward": "به سوی",
+    "heart": "قلب",
+    "walking": "راه رفتن"
+   },
+   "factIds": [
+    "PY2-029",
+    "PY2-046"
+   ],
+   "aliases": [
+    "muscle pump"
+   ],
+   "audit": {
+    "rank": 113,
+    "why": "فکت ۰۴۶",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-133",
+   "en": "Lymphatic pump",
+   "fa": "پمپ لنفاوی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انقباض ریتمیک رگ‌های لنفی و فشار عضلات اطراف که با دریچه‌های یک‌طرفه، لنف را به‌سوی قلب می‌راند.",
+   "usage": "The lymphatic pump moves lymph forward through one-way valves.",
+   "dict": {
+    "lymphatic": "لنفاوی",
+    "pump": "پمپ",
+    "moves": "حرکت می‌دهد",
+    "lymph": "لنف",
+    "forward": "به جلو",
+    "through": "از طریق",
+    "one-way": "یک‌طرفه",
+    "valves": "دریچه‌ها"
+   },
+   "factIds": [
+    "PY2-045"
+   ],
+   "audit": {
+    "rank": 114,
+    "why": "فکت ۰۴۵",
+    "sources": [
+     "Cunningham 5th ch.23 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-123",
+   "en": "Capacitance vessel",
+   "fa": "رگ ظرفیتی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "رگی، به‌ویژه ورید، که با انعطاف‌پذیری بالا بخش بزرگی از خون را ذخیره می‌کند و با انقباض آن را به گردش بازمی‌گرداند.",
+   "usage": "Veins act as capacitance vessels that store most of the blood.",
+   "dict": {
+    "veins": "وریدها",
+    "act": "عمل می‌کنند",
+    "capacitance": "ظرفیتی",
+    "vessels": "رگ‌ها",
+    "store": "ذخیره می‌کنند",
+    "most": "بیشتر",
+    "blood": "خون"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 140,
+    "why": "نقش ذخیره‌ای وریدها در بازگشت وریدی",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-126",
+   "en": "Coronary perfusion pressure",
+   "fa": "فشار پرفیوژن کرونری",
+   "type": "semi",
+   "tier": 2,
+   "definition": "اختلاف فشار آئورت و فشار بطن در دیاستول که جریان خون عضله‌ی قلب، به‌ویژه بطن چپ، را تعیین می‌کند.",
+   "usage": "Low diastolic pressure reduces coronary perfusion pressure.",
+   "dict": {
+    "low": "کم",
+    "diastolic": "دیاستولی",
+    "pressure": "فشار",
+    "reduces": "کاهش می‌دهد",
+    "coronary": "کرونری",
+    "perfusion": "پرفیوژن"
+   },
+   "factIds": [
+    "PY2-025"
+   ],
+   "audit": {
+    "rank": 141,
+    "why": "فکت ۰۲۵",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-149",
+   "en": "Pulmonary vascular resistance",
+   "fa": "مقاومت عروق ریوی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مقاومت شبکه‌ی عروقی ریه در برابر جریان خون؛ بسیار کمتر از گردش سیستمیک است و با باز شدن رگ‌ها در ورزش باز هم کم می‌شود.",
+   "usage": "Pulmonary vascular resistance stays low even when blood flow rises.",
+   "dict": {
+    "pulmonary": "ریوی",
+    "vascular": "عروقی",
+    "resistance": "مقاومت",
+    "stays": "می‌ماند",
+    "low": "کم",
+    "even": "حتی",
+    "when": "وقتی",
+    "blood": "خون",
+    "flow": "جریان",
+    "rises": "بالا می‌رود"
+   },
+   "factIds": [
+    "PY2-026"
+   ],
+   "audit": {
+    "rank": 150,
+    "why": "فکت ۰۲۶",
+    "sources": [
+     "Cunningham 5th ch.46 (تأییدشده)",
+     "Guyton 13th ch.39 (تأییدشده: Pulmonary Circulation, Edema, Pleural Fluid)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-114",
+   "en": "Dicrotic notch",
+   "fa": "بریدگی دایکروتیک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "فرورفتگی کوچک در منحنی فشار آئورت هنگام بسته شدن دریچه‌ی آئورت که برگشت کوتاه خون را نشان می‌دهد.",
+   "usage": "The dicrotic notch marks closure of the aortic valve.",
+   "dict": {
+    "dicrotic": "دایکروتیک",
+    "notch": "بریدگی",
+    "marks": "نشان می‌دهد",
+    "closure": "بسته شدن",
+    "aortic": "آئورتی",
+    "valve": "دریچه"
+   },
+   "factIds": [],
+   "aliases": [
+    "incisura"
+   ],
+   "audit": {
+    "rank": 170,
+    "why": "جزئیات شکل موج فشار؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-117",
+   "en": "Windkessel effect",
+   "fa": "اثر ویندکسل",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "خاصیت کشسان سرخرگ‌های بزرگ که ضربه‌ی قلب را ذخیره می‌کند و جریان ضربانی را به جریان نسبتاً پیوسته در محیط تبدیل می‌کند.",
+   "usage": "The Windkessel effect smooths pulsatile flow into continuous capillary flow.",
+   "dict": {
+    "windkessel": "ویندکسل",
+    "effect": "اثر",
+    "smooths": "هموار می‌کند",
+    "pulsatile": "ضربانی",
+    "flow": "جریان",
+    "continuous": "پیوسته",
+    "capillary": "مویرگی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 171,
+    "why": "نقش انعطاف‌پذیری آئورت؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-129",
+   "en": "Shear stress",
+   "fa": "تنش برشی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نیروی اصطکاک خون در امتداد دیواره‌ی رگ که اندوتلیوم آن را حس می‌کند و با ترشح نیتریک اکساید رگ را گشاد می‌کند.",
+   "usage": "Higher shear stress makes the endothelium release more nitric oxide.",
+   "dict": {
+    "higher": "بیشتر",
+    "shear": "برشی",
+    "stress": "تنش",
+    "makes": "باعث می‌شود",
+    "endothelium": "اندوتلیوم",
+    "release": "آزاد کند",
+    "more": "بیشتر",
+    "nitric": "نیتریک",
+    "oxide": "اکسید"
+   },
+   "factIds": [
+    "PY2-023"
+   ],
+   "audit": {
+    "rank": 175,
+    "why": "پیوند اندوتلیوم و NO (فکت ۰۲۳)",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-130",
+   "en": "Reactive hyperemia",
+   "fa": "پرخونی واکنشی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "افزایش گذرای جریان خون یک بافت پس از رفع انسداد کوتاه جریان آن، چون متابولیت‌های انباشته رگ‌ها را گشاد کرده‌اند.",
+   "usage": "Reactive hyperemia follows release of a brief arterial occlusion.",
+   "dict": {
+    "reactive": "واکنشی",
+    "hyperemia": "پرخونی",
+    "follows": "به دنبال می‌آید",
+    "release": "برداشتن",
+    "brief": "کوتاه",
+    "arterial": "شریانی",
+    "occlusion": "انسداد"
+   },
+   "factIds": [
+    "PY2-022"
+   ],
+   "variants": [
+    "reactive hyperaemia"
+   ],
+   "audit": {
+    "rank": 176,
+    "why": "جفت پرخونی فعال؛ Guyton Unit IV",
+    "sources": [
+     "Cunningham 5th ch.24 (تأییدشده)",
+     "Ganong 25th ch.32–33 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-131",
+   "en": "Precapillary sphincter",
+   "fa": "اسفنکتر پیش‌مویرگی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "حلقه‌ی عضله‌ی صاف در ابتدای مویرگ که با باز و بسته شدن، جریان خون را در شبکه‌ی مویرگی هدایت می‌کند.",
+   "usage": "A precapillary sphincter opens when local oxygen falls.",
+   "dict": {
+    "precapillary": "پیش‌مویرگی",
+    "sphincter": "اسفنکتر",
+    "opens": "باز می‌شود",
+    "local": "موضعی",
+    "oxygen": "اکسیژن",
+    "falls": "کم می‌شود"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 177,
+    "why": "کنترل جریان مویرگی؛ Guyton Unit IV",
+    "sources": [
+     "Cunningham 5th ch.23 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-132",
+   "en": "Vasomotion",
+   "fa": "وازوموشن",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "باز و بسته شدن متناوب و تکراری شریانچه‌ها و اسفنکترهای پیش‌مویرگی که جریان خون مویرگی را موجی می‌کند.",
+   "usage": "Vasomotion makes capillary blood flow rise and fall rhythmically.",
+   "dict": {
+    "vasomotion": "وازوموشن",
+    "makes": "می‌کند",
+    "capillary": "مویرگی",
+    "blood": "خون",
+    "flow": "جریان",
+    "rise": "بالا رفتن",
+    "fall": "پایین آمدن",
+    "rhythmically": "ریتمیک"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 178,
+    "why": "جزئیات کنترل موضعی؛ Guyton Unit IV",
+    "sources": [
+     "Cunningham 5th ch.23 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-134",
+   "en": "Safety factor against edema",
+   "fa": "ضریب اطمینان در برابر ادم",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "میزان افزایش فشار بین‌بافتی و جریان لنف که بافت را پیش از تجمع مایع محافظت می‌کند؛ ادم تنها پس از عبور از آن رخ می‌دهد.",
+   "usage": "A strong safety factor against edema protects tissues during moderate pressure rises.",
+   "dict": {
+    "strong": "قوی",
+    "safety": "اطمینان",
+    "factor": "ضریب",
+    "against": "در برابر",
+    "edema": "ادم",
+    "protects": "محافظت می‌کند",
+    "tissues": "بافت‌ها",
+    "moderate": "متوسط",
+    "pressure": "فشار",
+    "rises": "افزایش‌ها"
+   },
+   "factIds": [
+    "PY2-062"
+   ],
+   "contextMeaning": "ضریب اطمینان",
+   "audit": {
+    "rank": 179,
+    "why": "مفهوم Guyton ch.16؛ مرتبط با فکت ۰۶۲",
+    "sources": [
+     "Cunningham 5th ch.23 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "review": "⚠️ بازبینی لازم: فصل Guyton تک‌به‌تک تأیید نشد",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,964 @@
+{
+ "release": false,
+ "summary": [
+  {
+   "id": "physio1",
+   "status": "beta",
+   "level": 3,
+   "facts": 191,
+   "terms": 200,
+   "stories": 2,
+   "termsLinked": 187,
+   "termsApproved": 187,
+   "factsWithTerms": 161,
+   "factsWithApprovedTerms": 161,
+   "unresolvedCore": 13
+  },
+  {
+   "id": "physio2",
+   "status": "beta",
+   "level": 2,
+   "facts": 190,
+   "terms": 200,
+   "stories": 0,
+   "termsLinked": 166,
+   "termsApproved": 166,
+   "factsWithTerms": 155,
+   "factsWithApprovedTerms": 155,
+   "unresolvedCore": 0
+  },
+  {
+   "id": "physio3",
+   "status": "beta",
+   "level": 2,
+   "facts": 198,
+   "terms": 200,
+   "stories": 0,
+   "termsLinked": 165,
+   "termsApproved": 165,
+   "factsWithTerms": 158,
+   "factsWithApprovedTerms": 158,
+   "unresolvedCore": 0
+  },
+  {
+   "id": "anat1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "anat2",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "topo1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "pharma1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "pharma2",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "path1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "path2",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "viro1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "immuno1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "animal1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "poultry1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "nematode",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "cestode",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "proto1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "arthro",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "fungi1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  },
+  {
+   "id": "bact1",
+   "status": "hidden",
+   "level": 0,
+   "note": "بدون محتوا"
+  }
+ ],
+ "findings": [
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-006",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-007",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-008",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-009",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-010",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-011",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-019",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-021",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-022",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-023",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-025",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-031",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-035",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-036",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-038",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-046",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-048",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio1/PY1-057",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-079",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-082",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-085",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-090",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-096",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-105",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-107",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-116",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-141",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-142",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-156",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-163",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio1/PY1-180",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T102 «Amphipathic»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T112 «Selectivity filter»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T126 «Transcytosis»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T128 «Ubiquitin»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T132 «Phospholipase C»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T133 «Inositol trisphosphate»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T153 «Series elastic element»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T089 «Reciprocal inhibition»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T163 «Axonal transport»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T164 «Kinesin»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T165 «Dynein»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T169 «Compound action potential»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L08",
+   "where": "physio1",
+   "msg": "PY1-T180 «Neurotransmitter reuptake»: core بدون هیچ فکت — الزامی نیست"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-012",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-059",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-075",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-055",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-056",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-057",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-028",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-032",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-044",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-058",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-063",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-064",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-066",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-070",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-073",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-076",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-108",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-088",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-089",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-095",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-110",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-120",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-100",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-136",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-131",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-132",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-133",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-134",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-137",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-155",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-174",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-175",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-187",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-170",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-177",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-178",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-167",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-168",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-168",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-184",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio2/PY2-185",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-185",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio2/PY2-188",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-001",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-032",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-058",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-022",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-034",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-052",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-019",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-021",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-010",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-046",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-017",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-035",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-025",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-026",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-033",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-005",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-063",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-067",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-068",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-109",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-078",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-082",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-103",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-104",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-095",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio3/PY3-096",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-100",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio3/PY3-115",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-102",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-165",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-157",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-197",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-053",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-176",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-164",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-177",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-186",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-147",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-149",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-152",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "L15",
+   "where": "physio3/PY3-154",
+   "msg": "متن شامل < یا > (HTML خام؟) — در UI escape می‌شود"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-156",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "I",
+   "code": "L09",
+   "where": "physio3/PY3-181",
+   "msg": "بدون اصطلاح مرتبط"
+  },
+  {
+   "sev": "W",
+   "code": "DK03",
+   "where": "daily-knowledge/DK-001",
+   "msg": "بازبینی انسانی نشده (draft)"
+  },
+  {
+   "sev": "W",
+   "code": "DK03",
+   "where": "daily-knowledge/DK-002",
+   "msg": "بازبینی انسانی نشده (draft)"
+  },
+  {
+   "sev": "W",
+   "code": "DK03",
+   "where": "daily-knowledge/DK-003",
+   "msg": "بازبینی انسانی نشده (draft)"
+  },
+  {
+   "sev": "W",
+   "code": "DK03",
+   "where": "daily-knowledge/DK-004",
+   "msg": "بازبینی انسانی نشده (draft)"
+  },
+  {
+   "sev": "W",
+   "code": "DK03",
+   "where": "daily-knowledge/DK-005",
+   "msg": "بازبینی انسانی نشده (draft)"
+  },
+  {
+   "sev": "I",
+   "code": "N/A",
+   "where": "—",
+   "msg": "L18–L35 (رسانه/کارت‌های پیشرفته/گونه/ارجاع): تا فاز ۱۲–۱۵ محتوایی ندارد؛ قواعد پیاده نشده‌اند"
+  }
+ ]
+}

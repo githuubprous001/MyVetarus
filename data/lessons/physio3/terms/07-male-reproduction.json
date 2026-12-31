@@ -1,0 +1,747 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s7",
+ "terms": [
+  {
+   "id": "T-PY3-063",
+   "en": "Spermatogenesis",
+   "fa": "اسپرماتوژنز",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فرایند پیوسته‌ی تبدیل اسپرماتوگونی به اسپرم در لوله‌های سمینیفر، شامل تکثیر، میوز و تمایز.",
+   "usage": "Heat stress in the scrotum slows spermatogenesis and lowers sperm quality.",
+   "dict": {
+    "heat": "گرما",
+    "stress": "تنش",
+    "scrotum": "اسکروتوم",
+    "slows": "کند می‌کند",
+    "spermatogenesis": "اسپرماتوژنز",
+    "lowers": "کم می‌کند",
+    "sperm": "اسپرم",
+    "quality": "کیفیت"
+   },
+   "factIds": [
+    "PY3-122",
+    "PY3-124",
+    "PY3-178",
+    "PY3-194",
+    "PY3-196"
+   ],
+   "faAliases": [
+    "اسپرم‌زایی"
+   ],
+   "audit": {
+    "rank": 18,
+    "why": "فرایند کلیدی تولیدمثل نر؛ زمان در گونه‌ها",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-062"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-064",
+   "en": "Spermiogenesis",
+   "fa": "اسپرمیوژنز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مرحله‌ی پایانی اسپرم‌زایی که در آن اسپرماتید گرد، بدون تقسیم، آکروزوم و دم می‌سازد و به اسپرم تبدیل می‌شود.",
+   "usage": "Chromatin condensation during spermiogenesis shrinks the sperm head.",
+   "dict": {
+    "chromatin": "کروماتین",
+    "condensation": "چگالش",
+    "spermiogenesis": "اسپرمیوژنز",
+    "shrinks": "کوچک می‌کند",
+    "sperm": "اسپرم",
+    "head": "سر"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 82,
+    "why": "مرحله‌ی تمایز بدون تقسیم",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-063"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-065",
+   "en": "Spermiation",
+   "fa": "اسپرمیاسیون",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آزادشدن اسپرماتیدهای رسیده از سلول سرتولی به مجرای لوله‌ی سمینیفر؛ آخرین رویداد درون‌بیضه‌ای.",
+   "usage": "Hormone imbalance can disrupt spermiation even when earlier stages proceed normally.",
+   "dict": {
+    "hormone": "هورمون",
+    "imbalance": "عدم تعادل",
+    "disrupt": "مختل کند",
+    "spermiation": "اسپرمیاسیون",
+    "even": "حتی",
+    "earlier": "پیشین",
+    "stages": "مرحله‌ها",
+    "proceed": "پیش بروند",
+    "normally": "به‌طور طبیعی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 83,
+    "why": "گام پایانی درون‌بیضه‌ای",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-064"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-066",
+   "en": "Sertoli cell",
+   "fa": "سلول سرتولی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول حمایتی بزرگ دیواره‌ی لوله‌ی سمینیفر که زاده‌های اسپرمی را تغذیه می‌کند و زیر اثر FSH اینهیبین و ABP می‌سازد.",
+   "usage": "Sertoli cells phagocytose the residual cytoplasm shed during spermiation.",
+   "dict": {
+    "sertoli": "سرتولی",
+    "cells": "سلول‌ها",
+    "phagocytose": "فاگوسیت می‌کنند",
+    "residual": "باقی‌مانده",
+    "cytoplasm": "سیتوپلاسم",
+    "shed": "ریخته‌شده",
+    "spermiation": "اسپرمیاسیون"
+   },
+   "factIds": [
+    "PY3-121",
+    "PY3-123"
+   ],
+   "audit": {
+    "rank": 19,
+    "why": "سلول پرستار اسپرم؛ فکت سرتولی-لیدیگ",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-065"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-067",
+   "en": "Blood-testis barrier",
+   "fa": "سد خونی-بیضه‌ای",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سدی از اتصالات محکم بین سلول‌های سرتولی که اسپرماتوسیت‌ها و اسپرماتیدها را از خون و سامانه‌ی ایمنی جدا می‌کند.",
+   "usage": "A broken blood-testis barrier can trigger antibodies against sperm antigens.",
+   "dict": {
+    "broken": "آسیب‌دیده",
+    "blood-testis": "خونی-بیضه‌ای",
+    "barrier": "سد",
+    "trigger": "برانگیزد",
+    "antibodies": "آنتی‌بادی‌ها",
+    "against": "علیه",
+    "sperm": "اسپرم",
+    "antigens": "آنتی‌ژن‌ها"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 66,
+    "why": "حفاظت ایمنی اسپرم",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-066"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-068",
+   "en": "Leydig cell",
+   "fa": "سلول لیدیگ",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول بینابینی بیضه در فضای بین لوله‌ها که با تحریک LH کلسترول را به تستوسترون تبدیل می‌کند.",
+   "usage": "Leydig cells also make small amounts of estrogen in the boar.",
+   "dict": {
+    "leydig": "لیدیگ",
+    "cells": "سلول‌ها",
+    "make": "می‌سازند",
+    "small": "اندک",
+    "amounts": "مقدار",
+    "estrogen": "استروژن",
+    "boar": "گراز"
+   },
+   "factIds": [
+    "PY3-120",
+    "PY3-121",
+    "PY3-167",
+    "PY3-194"
+   ],
+   "audit": {
+    "rank": 20,
+    "why": "منبع تستوسترون؛ جفت سرتولی در امتحان",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-067"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-069",
+   "en": "Androgen-binding protein",
+   "fa": "پروتئین متصل‌شونده به آندروژن",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئینی که سلول سرتولی ترشح می‌کند و تستوسترون را در مجرای لوله‌ی سمینیفر متمرکز نگه می‌دارد.",
+   "usage": "FSH stimulates Sertoli cells to secrete androgen-binding protein.",
+   "dict": {
+    "fsh": "FSH",
+    "stimulates": "تحریک می‌کند",
+    "sertoli": "سرتولی",
+    "cells": "سلول‌ها",
+    "secrete": "ترشح کنند",
+    "androgen-binding": "متصل‌شونده به آندروژن",
+    "protein": "پروتئین"
+   },
+   "factIds": [],
+   "abbr": "ABP",
+   "audit": {
+    "rank": 84,
+    "why": "هم‌کنش FSH و تستوسترون در لوله",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-068"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-070",
+   "en": "Inhibin",
+   "fa": "اینهیبین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمون پپتیدی سلول‌های سرتولی در نر و گرانولوزا در ماده که ترشح FSH را به‌صورت انتخابی مهار می‌کند.",
+   "usage": "Castration removes inhibin feedback and therefore raises circulating FSH.",
+   "dict": {
+    "castration": "اخته‌کردن",
+    "removes": "برمی‌دارد",
+    "inhibin": "اینهیبین",
+    "feedback": "بازخورد",
+    "therefore": "بنابراین",
+    "raises": "بالا می‌برد",
+    "circulating": "در گردش",
+    "fsh": "FSH"
+   },
+   "factIds": [
+    "PY3-121",
+    "PY3-123",
+    "PY3-167",
+    "PY3-187"
+   ],
+   "audit": {
+    "rank": 21,
+    "why": "بازخورد منفی اختصاصی FSH؛ فکت اینهیبین",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "prereq": [
+     "T-PY3-069"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-071",
+   "en": "Epididymal sperm maturation",
+   "fa": "بلوغ اسپرم در اپیدیدیم",
+   "type": "semi",
+   "tier": 1,
+   "definition": "تغییرات غشایی و متابولیکی اسپرم در اپیدیدیم که بدون آن‌ها اسپرم هنوز توان تحرک رو‌به‌جلو و لقاح ندارد.",
+   "usage": "Sperm lose their cytoplasmic droplet as they travel along the epididymis.",
+   "dict": {
+    "sperm": "اسپرم",
+    "lose": "از دست می‌دهند",
+    "their": "آن‌ها",
+    "cytoplasmic": "سیتوپلاسمی",
+    "droplet": "قطره",
+    "they": "آن‌ها",
+    "travel": "حرکت می‌کنند",
+    "along": "در امتداد",
+    "epididymis": "اپیدیدیم"
+   },
+   "factIds": [
+    "PY3-125"
+   ],
+   "audit": {
+    "rank": 85,
+    "why": "محل رسیدن و ذخیره‌ی اسپرم؛ فکت اپیدیدیم",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-065"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-161",
+   "en": "Testicular thermoregulation",
+   "fa": "تنظیم دمای بیضه",
+   "type": "semi",
+   "tier": 2,
+   "definition": "فرایندی که بیضه‌ها را با کیسه‌ی بیضه، کرماستر و شبکه‌ی پامپینیفرم خنک‌تر از بدن نگه می‌دارد تا اسپرم‌سازی طبیعی بماند.",
+   "usage": "Testicular thermoregulation fails in cryptorchidism, so spermatogenesis declines.",
+   "dict": {
+    "testicular": "بیضه‌ای",
+    "thermoregulation": "تنظیم دما",
+    "fails": "ناکام می‌ماند",
+    "cryptorchidism": "کریپتورکیدیسم",
+    "so": "پس",
+    "spermatogenesis": "اسپرماتوژنز",
+    "declines": "کاهش می‌یابد"
+   },
+   "factIds": [
+    "PY3-124",
+    "PY3-158",
+    "PY3-159"
+   ],
+   "audit": {
+    "rank": 114,
+    "why": "شرط دمایی اسپرماتوژنز؛ فکت‌های دمای بهینه، اسکروتوم و کریپتورکیدیسم",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-063"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 21
+    }
+   }
+  },
+  {
+   "id": "T-PY3-162",
+   "en": "Cryptorchidism",
+   "fa": "کریپتورکیدیسم",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نزول‌نکردن یک یا هر دو بیضه به کیسه‌ی بیضه که با گرمای بدن اسپرم‌زایی را مختل می‌کند و خطر تومور را بالا می‌برد.",
+   "usage": "Bilateral cryptorchidism leads to sterility but not to loss of male behavior.",
+   "dict": {
+    "bilateral": "دوطرفه",
+    "cryptorchidism": "کریپتورکیدیسم",
+    "leads": "منجر می‌شود",
+    "sterility": "عقیمی",
+    "but": "اما",
+    "loss": "از دست رفتن",
+    "male": "نر",
+    "behavior": "رفتار"
+   },
+   "factIds": [
+    "PY3-159"
+   ],
+   "forms": [
+    "cryptorchid"
+   ],
+   "audit": {
+    "rank": 162,
+    "why": "اختلال نزول بیضه؛ فکت کریپتورکیدیسم",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "prereq": [
+     "T-PY3-161"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 3,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-163",
+   "en": "Seminal plasma",
+   "fa": "پلاسمای منی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بخش مایع منی از غدد ضمیمه و اپیدیدیم که به اسپرم‌ها محیط، انرژی (فروکتوز) و بافر می‌دهد.",
+   "usage": "Seminal plasma volume differs greatly between the boar and the bull.",
+   "dict": {
+    "seminal": "منی",
+    "plasma": "پلاسما",
+    "volume": "حجم",
+    "differs": "فرق می‌کند",
+    "greatly": "بسیار",
+    "boar": "گراز",
+    "bull": "گاو نر"
+   },
+   "factIds": [
+    "PY3-126",
+    "PY3-127"
+   ],
+   "audit": {
+    "rank": 163,
+    "why": "ترکیب منی؛ فکت غدد ضمیمه",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.23",
+     "Cunningham ch.40*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-165",
+   "en": "SRY",
+   "fa": "ژن SRY",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ژنی روی کروموزوم Y که گناد جنین را به سمت بیضه می‌برد و آغازگر تمایز جنسی نر است.",
+   "usage": "Embryos lacking SRY develop ovaries even when the karyotype is XY.",
+   "dict": {
+    "embryos": "جنین‌ها",
+    "lacking": "فاقد",
+    "sry": "SRY",
+    "develop": "می‌سازند",
+    "ovaries": "تخمدان‌ها",
+    "even": "حتی",
+    "karyotype": "کاریوتیپ",
+    "xy": "XY"
+   },
+   "factIds": [
+    "PY3-168"
+   ],
+   "abbr": "SRY",
+   "audit": {
+    "rank": 192,
+    "why": "کلید تمایز جنسی نر؛ فکت SRY",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 17
+    }
+   }
+  },
+  {
+   "id": "T-PY3-166",
+   "en": "Anti-Müllerian hormone",
+   "fa": "هورمون ضدمولری",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون سلول‌های سرتولی جنین نر که مجاری مولر را از بین می‌برد؛ در ماده نشانگر ذخیره‌ی فولیکولی تخمدان است.",
+   "usage": "Anti-Mullerian hormone in blood estimates how many follicles a cow still has.",
+   "dict": {
+    "anti-mullerian": "ضدمولری",
+    "hormone": "هورمون",
+    "blood": "خون",
+    "estimates": "برآورد می‌کند",
+    "how": "چند",
+    "many": "تعداد",
+    "follicles": "فولیکول‌ها",
+    "cow": "گاو",
+    "still": "هنوز",
+    "has": "دارد"
+   },
+   "factIds": [
+    "PY3-168",
+    "PY3-175"
+   ],
+   "abbr": "AMH",
+   "audit": {
+    "rank": 165,
+    "why": "تمایز جنسی و ذخیره‌ی تخمدان؛ فکت AMH",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "prereq": [
+     "T-PY3-165"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-167",
+   "en": "Dihydrotestosterone",
+   "fa": "دی‌هیدروتستوسترون",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آندروژن قوی‌تری که ۵-آلفا-ردوکتاز در بافت‌های هدف از تستوسترون می‌سازد و رشد دستگاه تناسلی خارجی نر را هدایت می‌کند.",
+   "usage": "Tissues that convert testosterone to dihydrotestosterone develop male external genitalia.",
+   "dict": {
+    "tissues": "بافت‌ها",
+    "convert": "تبدیل می‌کنند",
+    "testosterone": "تستوسترون",
+    "dihydrotestosterone": "دی‌هیدروتستوسترون",
+    "develop": "می‌سازند",
+    "male": "نر",
+    "external": "خارجی",
+    "genitalia": "دستگاه تناسلی"
+   },
+   "factIds": [
+    "PY3-168"
+   ],
+   "abbr": "DHT",
+   "audit": {
+    "rank": 166,
+    "why": "آندروژن فعال بافتی؛ فکت تمایز جنسی",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "prereq": [
+     "T-PY3-166"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-168",
+   "en": "Wolffian duct",
+   "fa": "مجرای ولف",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مجرای جنینی که زیر اثر تستوسترون به اپیدیدیم، مجرای دفران و وزیکول سمینال تبدیل می‌شود و در ماده پسرفت می‌کند.",
+   "usage": "Testosterone keeps the Wolffian duct, while AMH removes the Mullerian duct.",
+   "dict": {
+    "testosterone": "تستوسترون",
+    "keeps": "حفظ می‌کند",
+    "wolffian": "ولف",
+    "duct": "مجرا",
+    "amh": "هورمون ضدمولری",
+    "removes": "حذف می‌کند",
+    "mullerian": "مولر"
+   },
+   "factIds": [
+    "PY3-122",
+    "PY3-168"
+   ],
+   "aliases": [
+    "mesonephric duct"
+   ],
+   "faAliases": [
+    "مجرای مزونفریک"
+   ],
+   "audit": {
+    "rank": 167,
+    "why": "مسیر مردانه‌ی مجاری جنینی؛ فکت تمایز جنسی و نقش تستوسترون",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-165",
+     "T-PY3-166"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-172",
+   "en": "Activin",
+   "fa": "اکتیوین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون خانواده‌ی TGF-β که فولیکول‌ها می‌سازند و برخلاف اینهیبین ترشح FSH را زیاد می‌کند.",
+   "usage": "Activin and inhibin share a beta subunit but act in opposite ways.",
+   "dict": {
+    "activin": "اکتیوین",
+    "inhibin": "اینهیبین",
+    "share": "سهیم‌اند",
+    "beta": "بتا",
+    "subunit": "زیرواحد",
+    "but": "اما",
+    "act": "عمل می‌کنند",
+    "opposite": "مخالف",
+    "ways": "راه‌ها"
+   },
+   "factIds": [
+    "PY3-123"
+   ],
+   "audit": {
+    "rank": 170,
+    "why": "جفت اینهیبین؛ فکت اینهیبین و اکتیوین",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-070"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  }
+ ]
+}

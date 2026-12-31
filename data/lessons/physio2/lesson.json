@@ -1,0 +1,183 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "title": "فیزیولوژی ۲",
+ "prefixes": {
+  "term": "PY2",
+  "fact": "PY2"
+ },
+ "topics": [
+  {
+   "slug": "cardiac-electrophysiology",
+   "name": "الکتروفیزیولوژی قلب و ECG",
+   "nameEn": "Cardiac electrophysiology and ECG",
+   "terms": "terms/01-cardiac-electrophysiology.json",
+   "facts": "facts/01-cardiac-electrophysiology.json",
+   "counts": {
+    "terms": 24,
+    "facts": 20
+   }
+  },
+  {
+   "slug": "cardiac-mechanics",
+   "name": "عملکرد مکانیکی قلب و صداها",
+   "nameEn": "Cardiac mechanics and heart sounds",
+   "terms": "terms/02-cardiac-mechanics.json",
+   "facts": "facts/02-cardiac-mechanics.json",
+   "counts": {
+    "terms": 18,
+    "facts": 15
+   }
+  },
+  {
+   "slug": "hemodynamics-circulations",
+   "name": "همودینامیک و گردش‌های اختصاصی",
+   "nameEn": "Hemodynamics and regional circulations",
+   "terms": "terms/03-hemodynamics-circulations.json",
+   "facts": "facts/03-hemodynamics-circulations.json",
+   "counts": {
+    "terms": 27,
+    "facts": 23
+   }
+  },
+  {
+   "slug": "blood-pressure-regulation",
+   "name": "تنظیم فشار خون",
+   "nameEn": "Blood pressure regulation",
+   "terms": "terms/04-blood-pressure-regulation.json",
+   "facts": "facts/04-blood-pressure-regulation.json",
+   "counts": {
+    "terms": 6,
+    "facts": 6
+   }
+  },
+  {
+   "slug": "heart-failure-shock",
+   "name": "نارسایی قلب و شوک",
+   "nameEn": "Heart failure and shock",
+   "terms": "terms/05-heart-failure-shock.json",
+   "facts": "facts/05-heart-failure-shock.json",
+   "counts": {
+    "terms": 2,
+    "facts": 11
+   }
+  },
+  {
+   "slug": "lung-mechanics",
+   "name": "مکانیک تنفس و حجم‌های ریوی",
+   "nameEn": "Respiratory mechanics and lung volumes",
+   "terms": "terms/06-lung-mechanics.json",
+   "facts": "facts/06-lung-mechanics.json",
+   "counts": {
+    "terms": 22,
+    "facts": 18
+   }
+  },
+  {
+   "slug": "gas-exchange-transport",
+   "name": "تبادل و انتقال گازها",
+   "nameEn": "Gas exchange and transport",
+   "terms": "terms/07-gas-exchange-transport.json",
+   "facts": "facts/07-gas-exchange-transport.json",
+   "counts": {
+    "terms": 16,
+    "facts": 19
+   }
+  },
+  {
+   "slug": "respiratory-control",
+   "name": "کنترل تنفس",
+   "nameEn": "Control of breathing",
+   "terms": "terms/08-respiratory-control.json",
+   "facts": "facts/08-respiratory-control.json",
+   "counts": {
+    "terms": 16,
+    "facts": 13
+   }
+  },
+  {
+   "slug": "hypoxia-respiratory-disorders",
+   "name": "هیپوکسی و اختلالات تنفسی",
+   "nameEn": "Hypoxia and respiratory disorders",
+   "terms": "terms/09-hypoxia-respiratory-disorders.json",
+   "facts": "facts/09-hypoxia-respiratory-disorders.json",
+   "counts": {
+    "terms": 6,
+    "facts": 11
+   }
+  },
+  {
+   "slug": "kidney-filtration-assessment",
+   "name": "فیلتراسیون و ارزیابی کلیه",
+   "nameEn": "Glomerular filtration and kidney assessment",
+   "terms": "terms/10-kidney-filtration-assessment.json",
+   "facts": "facts/10-kidney-filtration-assessment.json",
+   "counts": {
+    "terms": 17,
+    "facts": 16
+   }
+  },
+  {
+   "slug": "tubular-function-urine",
+   "name": "عملکرد توبول و دفع ادرار",
+   "nameEn": "Tubular function and urine excretion",
+   "terms": "terms/11-tubular-function-urine.json",
+   "facts": "facts/11-tubular-function-urine.json",
+   "counts": {
+    "terms": 17,
+    "facts": 14
+   }
+  },
+  {
+   "slug": "renal-hormones-fluid-acidbase",
+   "name": "هورمون، آب، الکترولیت و اسید-باز",
+   "nameEn": "Hormones, fluid, electrolytes and acid-base",
+   "terms": "terms/12-renal-hormones-fluid-acidbase.json",
+   "facts": "facts/12-renal-hormones-fluid-acidbase.json",
+   "counts": {
+    "terms": 29,
+    "facts": 24
+   }
+  }
+ ],
+ "counts": {
+  "topics": 12,
+  "terms": 200,
+  "facts": 190
+ },
+ "groups": [
+  {
+   "id": "physio2.s1",
+   "name": "قلب و گردش خون",
+   "nameEn": "Cardiovascular physiology",
+   "slugs": [
+    "cardiac-electrophysiology",
+    "cardiac-mechanics",
+    "hemodynamics-circulations",
+    "blood-pressure-regulation",
+    "heart-failure-shock"
+   ]
+  },
+  {
+   "id": "physio2.s2",
+   "name": "تنفس",
+   "nameEn": "Respiratory physiology",
+   "slugs": [
+    "lung-mechanics",
+    "gas-exchange-transport",
+    "respiratory-control",
+    "hypoxia-respiratory-disorders"
+   ]
+  },
+  {
+   "id": "physio2.s3",
+   "name": "کلیه و مایعات",
+   "nameEn": "Renal and body fluids",
+   "slugs": [
+    "kidney-filtration-assessment",
+    "tubular-function-urine",
+    "renal-hormones-fluid-acidbase"
+   ]
+  }
+ ]
+}

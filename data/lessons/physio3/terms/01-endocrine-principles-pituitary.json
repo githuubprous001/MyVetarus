@@ -1,0 +1,904 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s1",
+ "terms": [
+  {
+   "id": "T-PY3-001",
+   "en": "Hypophyseal portal system",
+   "fa": "دستگاه باب هیپوفیزی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "شبکه‌ی مویرگی-وریدی بین برجستگی میانی و هیپوفیز قدامی که پیام هیپوتالاموس را بدون رقیق‌شدن در گردش عمومی می‌رساند.",
+   "usage": "Cutting the hypophyseal portal system raises prolactin but lowers other anterior pituitary hormones.",
+   "dict": {
+    "cutting": "قطع کردن",
+    "hypophyseal": "هیپوفیزی",
+    "portal": "باب",
+    "system": "دستگاه",
+    "raises": "بالا می‌برد",
+    "prolactin": "پرولاکتین",
+    "but": "اما",
+    "lowers": "پایین می‌آورد",
+    "other": "دیگر",
+    "anterior": "قدامی",
+    "pituitary": "هیپوفیز",
+    "hormones": "هورمون‌ها"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 3,
+    "why": "مسیر رساندن هورمون‌های آزادکننده به هیپوفیز؛ پایه‌ی همه‌ی محورها",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-005",
+   "en": "Tropic hormone",
+   "fa": "هورمون تروپیک",
+   "type": "semi",
+   "tier": 1,
+   "definition": "هورمونی که هدفش غده‌ی درون‌ریز دیگری است و رشد و ترشح آن را تنظیم می‌کند؛ مانند TSH و ACTH.",
+   "usage": "Without a tropic hormone the adrenal cortex shrinks and cortisol falls.",
+   "dict": {
+    "without": "بدون",
+    "tropic": "تروپیک",
+    "hormone": "هورمون",
+    "adrenal": "آدرنال",
+    "cortex": "قشر",
+    "shrinks": "کوچک می‌شود",
+    "cortisol": "کورتیزول",
+    "falls": "افت می‌کند"
+   },
+   "factIds": [
+    "PY3-013",
+    "PY3-015"
+   ],
+   "variants": [
+    "trophic hormone"
+   ],
+   "audit": {
+    "rank": 4,
+    "why": "مفهوم محوری محورهای هیپوفیزی؛ پایه‌ی بازخورد",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-062",
+   "en": "Gonadotropin",
+   "fa": "گنادوتروپین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمون گلیکوپروتئینی هیپوفیز یا جفت که گناد را تحریک می‌کند؛ شامل FSH، LH و در جفت hCG و eCG.",
+   "usage": "Both gonadotropins share an alpha chain but differ in their beta subunits.",
+   "dict": {
+    "gonadotropins": "گنادوتروپین‌ها",
+    "share": "سهیم‌اند",
+    "alpha": "آلفا",
+    "chain": "زنجیره",
+    "but": "اما",
+    "differ": "فرق دارند",
+    "their": "آن‌ها",
+    "beta": "بتا",
+    "subunits": "زیرواحدها"
+   },
+   "factIds": [
+    "PY3-013"
+   ],
+   "audit": {
+    "rank": 17,
+    "why": "گروه هورمون‌های محرک گناد؛ فکت هورمون‌های قدامی",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "prereq": [
+     "T-PY3-061"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-008",
+   "en": "Proopiomelanocortin",
+   "fa": "پرواوپیومالانوکورتین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئین پیش‌سازی بزرگ که از شکستنش ACTH، MSH و بتا-اندورفین به دست می‌آید؛ نوع برش آن در هر بافت فرق می‌کند.",
+   "usage": "Pituitary cells cleave proopiomelanocortin into ACTH and several smaller peptides.",
+   "dict": {
+    "pituitary": "هیپوفیز",
+    "cells": "سلول‌ها",
+    "cleave": "می‌شکنند",
+    "proopiomelanocortin": "پرواوپیومالانوکورتین",
+    "acth": "ACTH",
+    "several": "چندین",
+    "smaller": "کوچک‌تر",
+    "peptides": "پپتیدها"
+   },
+   "factIds": [
+    "PY3-013"
+   ],
+   "abbr": "POMC",
+   "audit": {
+    "rank": 29,
+    "why": "پیش‌ساز مشترک ACTH و MSH",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 26
+    }
+   }
+  },
+  {
+   "id": "T-PY3-003",
+   "en": "Neurosecretory cell",
+   "fa": "سلول نوروسکرتوری",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نورونی که به‌جای انتقال‌دهنده‌ی عصبی، هورمون می‌سازد و از پایانه‌ی خود به خون یا مویرگ باب آزاد می‌کند.",
+   "usage": "Magnocellular neurosecretory cells send their axons down to the posterior pituitary.",
+   "dict": {
+    "magnocellular": "درشت‌سلولی",
+    "neurosecretory": "نوروسکرتوری",
+    "cells": "سلول‌ها",
+    "send": "می‌فرستند",
+    "their": "آن‌ها",
+    "axons": "آکسون‌ها",
+    "down": "پایین",
+    "posterior": "خلفی",
+    "pituitary": "هیپوفیز"
+   },
+   "factIds": [
+    "PY3-008",
+    "PY3-024"
+   ],
+   "aliases": [
+    "neuroendocrine cell"
+   ],
+   "audit": {
+    "rank": 30,
+    "why": "پل عصب و غده؛ مبنای هیپوفیز خلفی",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Guyton 13th ch.29",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*",
+     "Cunningham ch.43*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-006",
+   "en": "Somatotroph",
+   "fa": "سوماتوتروف",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول هیپوفیز قدامی سازنده‌ی هورمون رشد که با GHRH تحریک و با سوماتواستاتین مهار می‌شود.",
+   "usage": "Tumors of somatotrophs in older cats can cause excess growth hormone.",
+   "dict": {
+    "tumors": "تومورها",
+    "somatotrophs": "سوماتوتروف‌ها",
+    "older": "مسن",
+    "cats": "گربه‌ها",
+    "cause": "ایجاد کنند",
+    "excess": "مازاد",
+    "growth": "رشد",
+    "hormone": "هورمون"
+   },
+   "factIds": [
+    "PY3-009",
+    "PY3-039"
+   ],
+   "variants": [
+    "somatotrope"
+   ],
+   "audit": {
+    "rank": 59,
+    "why": "سلول سازنده‌ی GH؛ فکت GH",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-010",
+   "en": "Insulin-like growth factor-1",
+   "fa": "عامل رشد شبه‌انسولین ۱",
+   "type": "semi",
+   "tier": 1,
+   "definition": "پپتیدی که کبد و بافت‌ها با تحریک GH می‌سازند؛ اثر رشدیِ GH را واسطه‌گری می‌کند و بر هیپوفیز بازخورد منفی دارد.",
+   "usage": "Low IGF-1 in a young dog suggests poor growth hormone signaling.",
+   "dict": {
+    "low": "پایین",
+    "igf-": "IGF-1",
+    "young": "جوان",
+    "dog": "سگ",
+    "suggests": "نشان می‌دهد",
+    "poor": "ضعیف",
+    "growth": "رشد",
+    "hormone": "هورمون",
+    "signaling": "پیام‌رسانی"
+   },
+   "factIds": [
+    "PY3-009",
+    "PY3-039",
+    "PY3-174"
+   ],
+   "abbr": "IGF-1",
+   "audit": {
+    "rank": 31,
+    "why": "واسطه‌ی اثر GH؛ فکت‌های IGF-1",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-006"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-007",
+   "en": "Lactotroph",
+   "fa": "لاکتوتروف",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول هیپوفیز قدامی سازنده‌ی پرولاکتین که بیشتر زیر مهار دوپامینِ هیپوتالاموس قرار دارد.",
+   "usage": "Lactotrophs begin secreting freely when dopamine from the hypothalamus is withdrawn.",
+   "dict": {
+    "lactotrophs": "لاکتوتروف‌ها",
+    "begin": "آغاز می‌کنند",
+    "secreting": "ترشح کردن",
+    "freely": "آزادانه",
+    "dopamine": "دوپامین",
+    "hypothalamus": "هیپوتالاموس",
+    "withdrawn": "برداشته شود"
+   },
+   "factIds": [
+    "PY3-007"
+   ],
+   "variants": [
+    "lactotrope"
+   ],
+   "audit": {
+    "rank": 60,
+    "why": "تنها سلول قدامی با کنترل مهاری غالب",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-006"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-009",
+   "en": "Corticotroph",
+   "fa": "کورتیکوتروف",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول هیپوفیز قدامی که POMC را می‌سازد و ACTH را از آن جدا می‌کند؛ با CRH تحریک و با کورتیزول مهار می‌شود.",
+   "usage": "Chronic glucocorticoid treatment can shrink corticotrophs and suppress ACTH release.",
+   "dict": {
+    "chronic": "مزمن",
+    "glucocorticoid": "گلوکوکورتیکوئید",
+    "treatment": "درمان",
+    "shrink": "کوچک کند",
+    "corticotrophs": "کورتیکوتروف‌ها",
+    "suppress": "سرکوب کند",
+    "acth": "ACTH",
+    "release": "آزادسازی"
+   },
+   "factIds": [
+    "PY3-013",
+    "PY3-037"
+   ],
+   "variants": [
+    "corticotrope"
+   ],
+   "audit": {
+    "rank": 61,
+    "why": "سلول سازنده‌ی ACTH؛ محور HPA",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-008"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-002",
+   "en": "Median eminence",
+   "fa": "برجستگی میانی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ناحیه‌ی کف هیپوتالاموس که پایانه‌های عصبی در آن هورمون‌های آزادکننده را به مویرگ‌های باب هیپوفیز می‌ریزند.",
+   "usage": "Damage at the median eminence silences several pituitary hormone axes.",
+   "dict": {
+    "damage": "آسیب",
+    "median": "میانی",
+    "eminence": "برجستگی",
+    "silences": "خاموش می‌کند",
+    "several": "چندین",
+    "pituitary": "هیپوفیز",
+    "hormone": "هورمون",
+    "axes": "محورها"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 71,
+    "why": "نقطه‌ی تماس نورون و مویرگ باب؛ محل رهایش هورمون‌های هیپوتالاموس",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-001"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-004",
+   "en": "Neurophysin",
+   "fa": "نوروفیزین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئین همراه اکسی‌توسین یا وازوپرسین که با آن از یک پیش‌ساز مشترک ساخته می‌شود و هورمون را تا پایانه همراهی می‌کند.",
+   "usage": "Each secretory granule carries a hormone and its neurophysin down the axon.",
+   "dict": {
+    "secretory": "ترشحی",
+    "granule": "گرانول",
+    "carries": "حمل می‌کند",
+    "hormone": "هورمون",
+    "neurophysin": "نوروفیزین",
+    "down": "پایین",
+    "axon": "آکسون"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 129,
+    "why": "حامل هورمون‌های هیپوفیز خلفی",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Guyton 13th ch.29",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*",
+     "Cunningham ch.43*"
+    ],
+    "prereq": [
+     "T-PY3-003"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-108",
+   "en": "Growth hormone-releasing hormone",
+   "fa": "هورمون آزادکننده‌ی هورمون رشد",
+   "type": "semi",
+   "tier": 2,
+   "definition": "پپتید هیپوتالاموس که با تحریک سوماتوتروف‌ها ساخت و رهایش GH را زیاد می‌کند؛ در برابر سوماتواستاتین.",
+   "usage": "Pulses of GHRH and somatostatin together shape the rhythm of GH release.",
+   "dict": {
+    "pulses": "پالس‌های",
+    "ghrh": "GHRH",
+    "somatostatin": "سوماتواستاتین",
+    "together": "با هم",
+    "shape": "شکل می‌دهند",
+    "rhythm": "آهنگ",
+    "gh": "GH",
+    "release": "رهایش"
+   },
+   "factIds": [
+    "PY3-018"
+   ],
+   "abbr": "GHRH",
+   "audit": {
+    "rank": 136,
+    "why": "کنترل هیپوتالاموسی GH",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-006"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-109",
+   "en": "Somatostatin",
+   "fa": "سوماتواستاتین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پپتید مهارکننده‌ی هیپوتالاموس و سلول‌های دلتا که ترشح GH، انسولین، گلوکاگون و بسیاری هورمون‌های گوارشی را کم می‌کند.",
+   "usage": "Somatostatin acts locally as a paracrine brake inside the pancreatic islets.",
+   "dict": {
+    "somatostatin": "سوماتواستاتین",
+    "acts": "عمل می‌کند",
+    "locally": "موضعی",
+    "paracrine": "پاراکرین",
+    "brake": "ترمز",
+    "inside": "درون",
+    "pancreatic": "پانکراسی",
+    "islets": "جزایر"
+   },
+   "factIds": [
+    "PY3-018",
+    "PY3-059"
+   ],
+   "audit": {
+    "rank": 70,
+    "why": "مهارکننده‌ی چندمنظوره؛ فکت‌های پاراکرین",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-108"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-105",
+   "en": "Pulsatile secretion",
+   "fa": "ترشح پالسی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "رهایش هورمون در دفعه‌های کوتاه و تکرارشونده به‌جای جریان ثابت؛ فرکانس و دامنه‌ی پالس‌ها پیام را رمزگذاری می‌کند.",
+   "usage": "A high GnRH pulse frequency favors LH, while a low frequency favors FSH.",
+   "dict": {
+    "high": "بالا",
+    "gnrh": "GnRH",
+    "pulse": "پالس",
+    "frequency": "فرکانس",
+    "favors": "به سود می‌کند",
+    "lh": "LH",
+    "low": "پایین",
+    "fsh": "FSH"
+   },
+   "factIds": [
+    "PY3-027",
+    "PY3-172"
+   ],
+   "audit": {
+    "rank": 96,
+    "why": "رمزگذاری با فرکانس؛ فکت GnRH پالسی",
+    "sources": [
+     "Guyton 13th ch.75",
+     "Ganong 25th ch.16",
+     "Cunningham ch.33*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-061"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-128",
+   "en": "Melatonin",
+   "fa": "ملاتونین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون ایندولی غده‌ی پینه‌آل که در تاریکی ترشح می‌شود و ریتم شبانه‌روزی و فصل تولیدمثل را به بدن گزارش می‌کند.",
+   "usage": "Bright light at night suppresses melatonin secretion.",
+   "dict": {
+    "bright": "روشن",
+    "light": "نور",
+    "night": "شب",
+    "suppresses": "سرکوب می‌کند",
+    "melatonin": "ملاتونین",
+    "secretion": "ترشح"
+   },
+   "factIds": [
+    "PY3-012",
+    "PY3-153"
+   ],
+   "audit": {
+    "rank": 98,
+    "why": "پیوند نور و تولیدمثل؛ فکت پینه‌آل",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-110",
+   "en": "Acromegaly",
+   "fa": "آکرومگالی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "حالتی ناشی از GH مازاد در بزرگسال، با رشد بافت نرم و استخوان و مقاومت به انسولین؛ در گربه معمولاً از آدنوم هیپوفیز.",
+   "usage": "Cats with acromegaly often become insulin-resistant diabetics.",
+   "dict": {
+    "cats": "گربه‌ها",
+    "acromegaly": "آکرومگالی",
+    "often": "اغلب",
+    "become": "می‌شوند",
+    "insulin-resistant": "مقاوم به انسولین",
+    "diabetics": "دیابتی‌ها"
+   },
+   "factIds": [
+    "PY3-009",
+    "PY3-018"
+   ],
+   "audit": {
+    "rank": 109,
+    "why": "اضافه‌ی GH؛ پیوند با دیابت گربه",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-006"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 1,
+     "weighted": 21
+    }
+   }
+  },
+  {
+   "id": "T-PY3-102",
+   "en": "Receptor downregulation",
+   "fa": "کاهش‌تنظیمی گیرنده",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کم‌شدن تعداد یا حساسیت گیرنده‌ها در پی تماس طولانی و زیاد با هورمون که پاسخ سلول را فروکش می‌دهد.",
+   "usage": "Constant high insulin leads to receptor downregulation and weaker responses.",
+   "dict": {
+    "constant": "پیوسته",
+    "high": "بالا",
+    "insulin": "انسولین",
+    "leads": "منجر می‌شود",
+    "receptor": "گیرنده",
+    "downregulation": "کاهش‌تنظیمی",
+    "weaker": "ضعیف‌تر",
+    "responses": "پاسخ‌ها"
+   },
+   "factIds": [],
+   "variants": [
+    "receptor down-regulation"
+   ],
+   "audit": {
+    "rank": 117,
+    "why": "مکانیسم تطابق سلول؛ پایه‌ی مقاومت",
+    "sources": [
+     "Guyton 13th ch.75",
+     "Ganong 25th ch.16",
+     "Cunningham ch.33*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    },
+    "review": "⚠️ بازبینی: معادل فارسی «کاهش‌تنظیمی/تنظیم کاهشی گیرنده» تأیید شود."
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-106",
+   "en": "Pars intermedia",
+   "fa": "بخش میانی هیپوفیز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "بخش میانی هیپوفیز که POMC را به α-MSH و بتا-اندورفین می‌شکند؛ در اسب بزرگ است و زیر مهار دوپامین قرار دارد.",
+   "usage": "Loss of dopaminergic neurons can cause pars intermedia enlargement in older horses.",
+   "dict": {
+    "loss": "از دست رفتن",
+    "dopaminergic": "دوپامینرژیک",
+    "neurons": "نورون‌ها",
+    "cause": "ایجاد کند",
+    "pars": "بخش",
+    "intermedia": "میانی",
+    "enlargement": "بزرگ‌شدن",
+    "older": "مسن",
+    "horses": "اسب‌ها"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 135,
+    "why": "بخش میانی؛ پایه‌ی بیماری PPID اسب",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-008"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-107",
+   "en": "Melanocyte-stimulating hormone",
+   "fa": "هورمون محرک ملانوسیت",
+   "type": "semi",
+   "tier": 2,
+   "definition": "پپتید مشتق از POMC که ملانوسیت‌ها را به ساخت رنگدانه وامی‌دارد و در مغز بر اشتها اثر می‌گذارد.",
+   "usage": "In the hypothalamus, MSH acts to reduce appetite.",
+   "dict": {
+    "hypothalamus": "هیپوتالاموس",
+    "msh": "MSH",
+    "acts": "اثر می‌کند",
+    "reduce": "بکاهد",
+    "appetite": "اشتها"
+   },
+   "factIds": [],
+   "abbr": "MSH",
+   "audit": {
+    "rank": 188,
+    "why": "فراورده‌ی POMC؛ پیوند با اشتها",
+    "sources": [
+     "Guyton 13th ch.76",
+     "Ganong 25th ch.17",
+     "Ganong 25th ch.18",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-106"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 17
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-111",
+   "en": "Arginine vasotocin",
+   "fa": "آرژنین وازوتوسین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پپتید هیپوفیز خلفی پرندگان و خزندگان، معادل وازوپرسین، که تعادل آب و انقباض مجرای تخم را تنظیم می‌کند.",
+   "usage": "Birds release arginine vasotocin when dehydrated.",
+   "dict": {
+    "birds": "پرندگان",
+    "release": "آزاد می‌کنند",
+    "arginine": "آرژنین",
+    "vasotocin": "وازوتوسین",
+    "dehydrated": "کم‌آب"
+   },
+   "factIds": [
+    "PY3-008"
+   ],
+   "abbr": "AVT",
+   "audit": {
+    "rank": 198,
+    "why": "معادل پرندگان؛ فکت AVT",
+    "sources": [
+     "Cunningham (فکت‌ها؛ فصل مشخص نشد)",
+     "Ganong 25th ch.18",
+     "Guyton 13th ch.76"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 15
+    }
+   }
+  },
+  {
+   "id": "T-PY3-112",
+   "en": "Mesotocin",
+   "fa": "مزوتوسین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پپتید هیپوفیز خلفی پرندگان و خزندگان که معادل اکسی‌توسین پستانداران است.",
+   "usage": "Mesotocin differs from oxytocin by a single amino acid.",
+   "dict": {
+    "mesotocin": "مزوتوسین",
+    "differs": "فرق دارد",
+    "oxytocin": "اکسی‌توسین",
+    "single": "یک",
+    "amino": "آمینه",
+    "acid": "اسید"
+   },
+   "factIds": [
+    "PY3-030"
+   ],
+   "audit": {
+    "rank": 199,
+    "why": "معادل پرندگان؛ فکت مزوتوسین",
+    "sources": [
+     "Cunningham (فکت‌ها؛ فصل مشخص نشد)",
+     "Ganong 25th ch.18",
+     "Guyton 13th ch.76"
+    ],
+    "prereq": [
+     "T-PY3-111"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 15
+    }
+   }
+  }
+ ]
+}

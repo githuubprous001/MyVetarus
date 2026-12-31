@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "title": "فیزیولوژی ۳",
+ "prefixes": {
+  "term": "PY3",
+  "fact": "PY3"
+ },
+ "topics": [
+  {
+   "slug": "endocrine-principles-pituitary",
+   "name": "اصول هورمون‌ها و هیپوتالاموس–هیپوفیز",
+   "nameEn": "Hormone principles and hypothalamus-pituitary",
+   "terms": "terms/01-endocrine-principles-pituitary.json",
+   "facts": "facts/01-endocrine-principles-pituitary.json",
+   "counts": {
+    "terms": 21,
+    "facts": 17
+   }
+  },
+  {
+   "slug": "thyroid-calcium",
+   "name": "تیروئید و تنظیم کلسیم",
+   "nameEn": "Thyroid and calcium regulation",
+   "terms": "terms/02-thyroid-calcium.json",
+   "facts": "facts/02-thyroid-calcium.json",
+   "counts": {
+    "terms": 20,
+    "facts": 16
+   }
+  },
+  {
+   "slug": "adrenal-pancreas-metabolism",
+   "name": "آدرنال، پانکراس و تنظیم متابولیسم",
+   "nameEn": "Adrenal, pancreas and metabolic regulation",
+   "terms": "terms/03-adrenal-pancreas-metabolism.json",
+   "facts": "facts/03-adrenal-pancreas-metabolism.json",
+   "counts": {
+    "terms": 21,
+    "facts": 24
+   }
+  },
+  {
+   "slug": "gi-structure-motility",
+   "name": "ساختار و حرکات دستگاه گوارش",
+   "nameEn": "GI structure and motility",
+   "terms": "terms/04-gi-structure-motility.json",
+   "facts": "facts/04-gi-structure-motility.json",
+   "counts": {
+    "terms": 16,
+    "facts": 9
+   }
+  },
+  {
+   "slug": "gi-secretion-digestion-absorption",
+   "name": "ترشح، هضم و جذب",
+   "nameEn": "GI secretion, digestion and absorption",
+   "terms": "terms/05-gi-secretion-digestion-absorption.json",
+   "facts": "facts/05-gi-secretion-digestion-absorption.json",
+   "counts": {
+    "terms": 22,
+    "facts": 25
+   }
+  },
+  {
+   "slug": "ruminant-hindgut-digestion",
+   "name": "گوارش نشخوارکنندگان و تخمیر پس‌معده",
+   "nameEn": "Ruminant and hindgut digestion",
+   "terms": "terms/06-ruminant-hindgut-digestion.json",
+   "facts": "facts/06-ruminant-hindgut-digestion.json",
+   "counts": {
+    "terms": 22,
+    "facts": 23
+   }
+  },
+  {
+   "slug": "male-reproduction",
+   "name": "تولیدمثل نر",
+   "nameEn": "Male reproduction",
+   "terms": "terms/07-male-reproduction.json",
+   "facts": "facts/07-male-reproduction.json",
+   "counts": {
+    "terms": 17,
+    "facts": 17
+   }
+  },
+  {
+   "slug": "female-cycle-ovulation",
+   "name": "چرخه فحلی و تخمک‌گذاری",
+   "nameEn": "Estrous cycle and ovulation",
+   "terms": "terms/08-female-cycle-ovulation.json",
+   "facts": "facts/08-female-cycle-ovulation.json",
+   "counts": {
+    "terms": 30,
+    "facts": 29
+   }
+  },
+  {
+   "slug": "fertilization-pregnancy-parturition",
+   "name": "لقاح، آبستنی و زایمان",
+   "nameEn": "Fertilization, pregnancy and parturition",
+   "terms": "terms/09-fertilization-pregnancy-parturition.json",
+   "facts": "facts/09-fertilization-pregnancy-parturition.json",
+   "counts": {
+    "terms": 17,
+    "facts": 17
+   }
+  },
+  {
+   "slug": "lactation",
+   "name": "شیردهی و آغوز",
+   "nameEn": "Lactation and colostrum",
+   "terms": "terms/10-lactation.json",
+   "facts": "facts/10-lactation.json",
+   "counts": {
+    "terms": 9,
+    "facts": 15
+   }
+  },
+  {
+   "slug": "avian-reproduction",
+   "name": "تولیدمثل پرندگان",
+   "nameEn": "Avian reproduction",
+   "terms": "terms/11-avian-reproduction.json",
+   "facts": "facts/11-avian-reproduction.json",
+   "counts": {
+    "terms": 5,
+    "facts": 6
+   }
+  }
+ ],
+ "counts": {
+  "topics": 11,
+  "terms": 200,
+  "facts": 198
+ },
+ "groups": [
+  {
+   "id": "physio3.s1",
+   "name": "غدد درون‌ریز",
+   "nameEn": "Endocrine physiology",
+   "slugs": [
+    "endocrine-principles-pituitary",
+    "thyroid-calcium",
+    "adrenal-pancreas-metabolism"
+   ],
+   "facts": [
+    "PY3-011",
+    "PY3-024",
+    "PY3-053",
+    "PY3-054",
+    "PY3-055"
+   ]
+  },
+  {
+   "id": "physio3.s2",
+   "name": "گوارش",
+   "nameEn": "Digestive physiology",
+   "slugs": [
+    "gi-structure-motility",
+    "gi-secretion-digestion-absorption",
+    "ruminant-hindgut-digestion"
+   ]
+  },
+  {
+   "id": "physio3.s3",
+   "name": "تولید مثل و شیردهی",
+   "nameEn": "Reproduction and lactation",
+   "slugs": [
+    "male-reproduction",
+    "female-cycle-ovulation",
+    "fertilization-pregnancy-parturition",
+    "lactation",
+    "avian-reproduction"
+   ]
+  }
+ ]
+}

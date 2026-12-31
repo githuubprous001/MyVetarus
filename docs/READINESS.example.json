@@ -1,0 +1,8 @@
+{
+  "_comment": "کپی کن به content/<subId>/READINESS.json و فقط بعد از انجام واقعی هر مورد پر کن. این گواهی خودِ شماست؛ ابزار آن را راستی‌آزمایی نمی‌کند.",
+  "reviewedAt": "YYYY-MM-DD",
+  "sample30": { "done": false, "seed": "v6-beta1", "errorsFound": 0, "errorsFixed": 0 },
+  "sensitive": { "mode": "expert | self_reviewed", "reviewer": "نام/سمت (اگر expert)" },
+  "manualSession10": false,
+  "lessonSpecific": false
+}

@@ -1,0 +1,1193 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s12",
+ "terms": [
+  {
+   "id": "T-PY2-085",
+   "en": "Osmolarity",
+   "fa": "اسمولاریته",
+   "type": "semi",
+   "tier": 1,
+   "definition": "غلظت ذرات حل‌شده‌ی فعال اسمزی در محلول؛ تعیین می‌کند آب به کدام سو حرکت کند.",
+   "usage": "Plasma osmolarity rises when the animal loses water.",
+   "dict": {
+    "plasma": "پلاسما",
+    "osmolarity": "اسمولاریته",
+    "rises": "بالا می‌رود",
+    "animal": "حیوان",
+    "loses": "از دست می‌دهد",
+    "water": "آب"
+   },
+   "factIds": [
+    "PY2-151",
+    "PY2-159",
+    "PY2-190"
+   ],
+   "audit": {
+    "rank": 47,
+    "why": "متغیر تنظیمی ADH؛ پایه‌ی مایعات",
+    "sources": [
+     "Guyton 13th ch.25 (تأییدشده: Body Fluid Compartments)",
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)"
+    ],
+    "review": "⚠️ بازبینی لازم: در متون دامپزشکی «osmolality» نیز رایج است؛ این‌جا به‌عنوان مترادف ثبت نشد",
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-089",
+   "en": "Antidiuretic hormone",
+   "fa": "هورمون ضدادراری",
+   "type": "semi",
+   "tier": 1,
+   "definition": "هورمونی از هیپوفیز خلفی که با افزایش بازجذب آب، ادرار را غلیظ و حجم آن را کم می‌کند.",
+   "usage": "Antidiuretic hormone makes the urine more concentrated.",
+   "dict": {
+    "antidiuretic": "ضدادراری",
+    "hormone": "هورمون",
+    "makes": "می‌کند",
+    "urine": "ادرار",
+    "more": "بیشتر",
+    "concentrated": "غلیظ"
+   },
+   "factIds": [
+    "PY2-144",
+    "PY2-151",
+    "PY2-159",
+    "PY2-181",
+    "PY2-182",
+    "PY2-183",
+    "PY2-020",
+    "PY2-190"
+   ],
+   "abbr": "ADH",
+   "aliases": [
+    "vasopressin",
+    "arginine vasopressin"
+   ],
+   "audit": {
+    "rank": 3,
+    "why": "هورمون محوری تنظیم آب؛ در سه کتاب و فکت‌های هر دو بخش",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-085"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 3,
+     "weighted": 30
+    }
+   }
+  },
+  {
+   "id": "T-PY2-092",
+   "en": "Angiotensin II",
+   "fa": "آنژیوتانسین II",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پپتیدی که رگ‌ها را شدیداً منقبض می‌کند، آلدوسترون و تشنگی را برمی‌انگیزد و فشار خون را بالا می‌برد.",
+   "usage": "Angiotensin II raises blood pressure by narrowing arteries.",
+   "dict": {
+    "angiotensin": "آنژیوتانسین",
+    "ii": "II",
+    "raises": "بالا می‌برد",
+    "blood": "خون",
+    "pressure": "فشار",
+    "narrowing": "تنگ کردن",
+    "arteries": "سرخرگ‌ها"
+   },
+   "factIds": [
+    "PY2-145",
+    "PY2-150",
+    "PY2-018",
+    "PY2-068",
+    "PY2-173"
+   ],
+   "abbr": "Ang II",
+   "audit": {
+    "rank": 24,
+    "why": "مؤثرترین واسطه‌ی RAAS؛ هدف ACE inhibitor",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-091"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-093",
+   "en": "Aldosterone",
+   "fa": "آلدوسترون",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمونی از قشر آدرنال که بازجذب سدیم و دفع پتاسیم را در توبول دیستال زیاد می‌کند.",
+   "usage": "Aldosterone increases sodium retention and potassium loss in urine.",
+   "dict": {
+    "aldosterone": "آلدوسترون",
+    "increases": "افزایش می‌دهد",
+    "sodium": "سدیم",
+    "retention": "نگه‌داری",
+    "potassium": "پتاسیم",
+    "loss": "دفع",
+    "urine": "ادرار"
+   },
+   "factIds": [
+    "PY2-145",
+    "PY2-150",
+    "PY2-151",
+    "PY2-160",
+    "PY2-018",
+    "PY2-143",
+    "PY2-179"
+   ],
+   "audit": {
+    "rank": 25,
+    "why": "هورمون اصلی تنظیم حجم و پتاسیم",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-092"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-094",
+   "en": "Renin–angiotensin–aldosterone system",
+   "fa": "سیستم رنین-آنژیوتانسین-آلدوسترون",
+   "type": "semi",
+   "tier": 1,
+   "definition": "آبشار هورمونی که با افت فشار یا حجم فعال می‌شود و با نگه‌داری سدیم و آب فشار خون را بالا می‌برد.",
+   "usage": "The renin-angiotensin-aldosterone system restores blood pressure after bleeding.",
+   "dict": {
+    "renin-angiotensin-aldosterone": "رنین-آنژیوتانسین-آلدوسترون",
+    "system": "سیستم",
+    "restores": "بازمی‌گرداند",
+    "blood": "خون",
+    "pressure": "فشار",
+    "bleeding": "خونریزی"
+   },
+   "factIds": [
+    "PY2-145",
+    "PY2-148",
+    "PY2-149",
+    "PY2-150",
+    "PY2-018",
+    "PY2-068",
+    "PY2-072"
+   ],
+   "abbr": "RAAS",
+   "audit": {
+    "rank": 26,
+    "why": "پل بین بخش قلب و کلیه",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-091",
+     "T-PY2-092",
+     "T-PY2-093"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-100",
+   "en": "Hyperkalemia",
+   "fa": "هایپرکالمی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "افزایش پتاسیم خون؛ با اختلال ریتم قلب (مثلاً موج T بلند) خطرناک است.",
+   "usage": "Hyperkalemia can slow the heart and cause arrhythmia.",
+   "dict": {
+    "hyperkalemia": "هایپرکالمی",
+    "slow": "کند کند",
+    "heart": "قلب",
+    "cause": "ایجاد کند",
+    "arrhythmia": "آریتمی"
+   },
+   "factIds": [
+    "PY2-161"
+   ],
+   "variants": [
+    "hyperkalaemia"
+   ],
+   "audit": {
+    "rank": 27,
+    "why": "پیوند کلیه و قلب؛ اختلال الکترولیتی اصلی",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-095",
+   "en": "Pressure natriuresis",
+   "fa": "ناتریورز فشاری",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "افزایش دفع سدیم و آب با بالا رفتن فشار شریانی که فشار را به حد طبیعی برمی‌گرداند؛ پایه‌ی کنترل بلندمدت فشار.",
+   "usage": "Pressure natriuresis restores blood pressure by increasing sodium excretion.",
+   "dict": {
+    "pressure": "فشار",
+    "natriuresis": "ناتریورز",
+    "restores": "بازمی‌گرداند",
+    "blood": "خون",
+    "increasing": "افزایش",
+    "sodium": "سدیم",
+    "excretion": "دفع"
+   },
+   "factIds": [
+    "PY2-148"
+   ],
+   "audit": {
+    "rank": 49,
+    "why": "فکت ۱۴۸؛ Guyton ch.19",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-097",
+   "en": "Henderson–Hasselbalch equation",
+   "fa": "معادله هندرسون-هاسلبالخ",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رابطه‌ای که pH خون را از نسبت بی‌کربنات به CO2 محلول به‌دست می‌دهد و مبنای تفسیر اختلالات اسید-باز است.",
+   "usage": "The Henderson-Hasselbalch equation links pH to bicarbonate and carbon dioxide.",
+   "dict": {
+    "henderson-hasselbalch": "هندرسون-هاسلبالخ",
+    "equation": "معادله",
+    "links": "پیوند می‌دهد",
+    "ph": "pH",
+    "bicarbonate": "بی‌کربنات",
+    "carbon": "کربن",
+    "dioxide": "دی‌اکسید"
+   },
+   "factIds": [
+    "PY2-146",
+    "PY2-163"
+   ],
+   "audit": {
+    "rank": 72,
+    "why": "Guyton ch.31؛ پایه‌ی اسید-باز",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-098",
+   "en": "Respiratory compensation",
+   "fa": "جبران تنفسی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "تغییر تهویه برای بازگرداندن pH در اختلال متابولیک؛ در اسیدوز تنفس عمیق‌تر و در آلکالوز آهسته‌تر می‌شود.",
+   "usage": "Deep breathing provides respiratory compensation for metabolic acidosis.",
+   "dict": {
+    "deep": "عمیق",
+    "breathing": "تنفس",
+    "provides": "فراهم می‌کند",
+    "respiratory": "تنفسی",
+    "compensation": "جبران",
+    "metabolic": "متابولیک",
+    "acidosis": "اسیدوز"
+   },
+   "factIds": [
+    "PY2-163",
+    "PY2-164"
+   ],
+   "audit": {
+    "rank": 50,
+    "why": "فکت‌های ۱۶۳ و ۱۶۴",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-097"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-099",
+   "en": "Renal compensation",
+   "fa": "جبران کلیوی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "تغییر دفع اسید و بازجذب بی‌کربنات در کلیه برای اصلاح pH در اختلال تنفسی؛ روزها طول می‌کشد.",
+   "usage": "Renal compensation for respiratory acidosis develops over several days.",
+   "dict": {
+    "renal": "کلیوی",
+    "compensation": "جبران",
+    "respiratory": "تنفسی",
+    "acidosis": "اسیدوز",
+    "develops": "شکل می‌گیرد",
+    "over": "طی",
+    "several": "چند",
+    "days": "روز"
+   },
+   "factIds": [
+    "PY2-165",
+    "PY2-166"
+   ],
+   "audit": {
+    "rank": 51,
+    "why": "فکت‌های ۱۶۵ و ۱۶۶",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-097"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-090",
+   "en": "Aquaporin",
+   "fa": "آکواپورین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کانال پروتئینی ویژه‌ی عبور آب از غشا؛ ADH تعداد آن‌ها را در سلول‌های توبول جمع‌کننده زیاد می‌کند.",
+   "usage": "Aquaporin channels let water cross the cell membrane quickly.",
+   "dict": {
+    "aquaporin": "آکواپورین",
+    "channels": "کانال‌ها",
+    "let": "اجازه می‌دهند",
+    "water": "آب",
+    "cross": "عبور کند",
+    "cell": "سلول",
+    "membrane": "غشا",
+    "quickly": "سریع"
+   },
+   "factIds": [
+    "PY2-144",
+    "PY2-182"
+   ],
+   "aliases": [
+    "water channel"
+   ],
+   "audit": {
+    "rank": 71,
+    "why": "سازوکار مولکولی اثر ADH",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-089"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-189",
+   "en": "Respiratory acidosis",
+   "fa": "اسیدوز تنفسی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کاهش pH خون به‌دلیل تجمع CO2 در اثر تهویه‌ی ناکافی؛ کلیه با بازجذب بی‌کربنات جبران می‌کند.",
+   "usage": "Poor ventilation under anesthesia can cause respiratory acidosis.",
+   "dict": {
+    "poor": "ضعیف",
+    "ventilation": "تهویه",
+    "under": "تحت",
+    "anesthesia": "بیهوشی",
+    "cause": "ایجاد کند",
+    "respiratory": "تنفسی",
+    "acidosis": "اسیدوز"
+   },
+   "factIds": [
+    "PY2-165"
+   ],
+   "audit": {
+    "rank": 105,
+    "why": "پیوند تنفس و کلیه؛ جبران کلیوی",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-188",
+   "en": "Metabolic alkalosis",
+   "fa": "آلکالوز متابولیک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "افزایش pH خون به‌دلیل زیاد شدن بی‌کربنات یا از دست رفتن اسید، مانند استفراغ شدید.",
+   "usage": "Persistent vomiting can lead to metabolic alkalosis.",
+   "dict": {
+    "persistent": "مداوم",
+    "vomiting": "استفراغ",
+    "lead": "منجر شود",
+    "metabolic": "متابولیک",
+    "alkalosis": "آلکالوز"
+   },
+   "factIds": [
+    "PY2-164"
+   ],
+   "forms": [
+    "alkalotic"
+   ],
+   "audit": {
+    "rank": 110,
+    "why": "جفت اسیدوز متابولیک",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-187"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-190",
+   "en": "Respiratory alkalosis",
+   "fa": "آلکالوز تنفسی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "افزایش pH خون به‌دلیل دفع بیش‌ازحد CO2 در اثر تهویه‌ی زیاد؛ کلیه با دفع بی‌کربنات جبران می‌کند.",
+   "usage": "Panting can cause respiratory alkalosis in overheated dogs.",
+   "dict": {
+    "panting": "له‌له زدن",
+    "cause": "ایجاد کند",
+    "respiratory": "تنفسی",
+    "alkalosis": "آلکالوز",
+    "overheated": "دچار گرمازدگی",
+    "dogs": "سگ‌ها"
+   },
+   "factIds": [
+    "PY2-166"
+   ],
+   "audit": {
+    "rank": 111,
+    "why": "جفت اسیدوز تنفسی",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-189"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-191",
+   "en": "Bicarbonate reabsorption",
+   "fa": "بازجذب بی‌کربنات",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بازگرداندن تقریباً تمام بی‌کربنات فیلترشده به خون که با ترشح H+ و کمک آنهیدراز کربنیک در توبول انجام می‌شود.",
+   "usage": "Most bicarbonate reabsorption occurs in the proximal tubule.",
+   "dict": {
+    "most": "بیشتر",
+    "bicarbonate": "بی‌کربنات",
+    "reabsorption": "بازجذب",
+    "occurs": "رخ می‌دهد",
+    "proximal": "پروکسیمال",
+    "tubule": "توبول"
+   },
+   "factIds": [
+    "PY2-146",
+    "PY2-147",
+    "PY2-176"
+   ],
+   "audit": {
+    "rank": 125,
+    "why": "فکت‌های ۱۴۶ و ۱۴۷",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-192",
+   "en": "Hypokalemia",
+   "fa": "هایپوکالمی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کاهش پتاسیم خون که ضعف عضلانی، خستگی و اختلال ریتم قلب ایجاد می‌کند.",
+   "usage": "Hypokalemia causes muscle weakness and tiredness.",
+   "dict": {
+    "hypokalemia": "هایپوکالمی",
+    "causes": "باعث می‌شود",
+    "muscle": "عضله",
+    "weakness": "ضعف",
+    "tiredness": "خستگی"
+   },
+   "factIds": [
+    "PY2-160",
+    "PY2-162"
+   ],
+   "variants": [
+    "hypokalaemia"
+   ],
+   "audit": {
+    "rank": 126,
+    "why": "جفت هایپرکالمی؛ فکت ۱۶۲",
+    "sources": [
+     "Guyton 13th ch.25 (تأییدشده: Body Fluid Compartments)",
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-193",
+   "en": "Hyponatremia",
+   "fa": "هیپوناترمی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "غلظت سدیم خون کمتر از محدوده‌ی طبیعی؛ ورود آب به سلول‌ها می‌تواند ادم مغزی و تشنج ایجاد کند.",
+   "usage": "Severe hyponatremia can cause seizures.",
+   "dict": {
+    "severe": "شدید",
+    "hyponatremia": "هیپوناترمی",
+    "can": "می‌تواند",
+    "cause": "ایجاد کند",
+    "seizures": "تشنج"
+   },
+   "factIds": [
+    "PY2-183",
+    "PY2-184"
+   ],
+   "variants": [
+    "hyponatraemia"
+   ],
+   "audit": {
+    "rank": 127,
+    "why": "فکت‌های ۱۸۳ و ۱۸۴",
+    "sources": [
+     "Guyton 13th ch.25 (تأییدشده: Body Fluid Compartments)",
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)"
+    ],
+    "review": "⚠️ بازبینی لازم: فکت ۱۸۴ آستانه‌ی عددی ۱۳۵ را آورده؛ محدوده‌ی طبیعی سدیم در گونه‌ها فرق دارد، پس عدد در تعریف نیامد",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-170",
+   "en": "Intercalated cell",
+   "fa": "سلول اینترکاله",
+   "type": "semi",
+   "tier": 2,
+   "definition": "سلول توبول انتهایی که با ترشح H+ یا بی‌کربنات pH خون را تنظیم می‌کند.",
+   "usage": "The intercalated cell secretes hydrogen ions into the tubule.",
+   "dict": {
+    "intercalated": "اینترکاله",
+    "cell": "سلول",
+    "secretes": "ترشح می‌کند",
+    "hydrogen": "هیدروژن",
+    "ions": "یون‌ها",
+    "into": "به",
+    "tubule": "توبول"
+   },
+   "factIds": [
+    "PY2-146",
+    "PY2-147"
+   ],
+   "audit": {
+    "rank": 157,
+    "why": "فکت‌های ۱۴۶ و ۱۴۷؛ Guyton ch.28",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "review": "⚠️ بازبینی لازم: «سلول اینترکاله» معادل برداشتی من است",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-175",
+   "en": "Water diuresis",
+   "fa": "دیورز آبی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "افزایش حجم ادرار رقیق در اثر کمبود ADH پس از نوشیدن آب زیاد؛ برخلاف دیورز اسمزی، دفع املاح بیشتر نمی‌شود.",
+   "usage": "Drinking much water causes water diuresis by suppressing ADH.",
+   "dict": {
+    "drinking": "نوشیدن",
+    "much": "زیاد",
+    "water": "آب",
+    "causes": "باعث می‌شود",
+    "diuresis": "دیورز",
+    "suppressing": "مهار",
+    "adh": "ADH"
+   },
+   "factIds": [
+    "PY2-159"
+   ],
+   "audit": {
+    "rank": 159,
+    "why": "فکت ۱۵۹",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-174"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-177",
+   "en": "Osmoreceptor",
+   "fa": "اسمورسپتور",
+   "type": "semi",
+   "tier": 2,
+   "definition": "گیرنده‌ی هیپوتالاموس که تغییر اسمولاریته‌ی خون را حس می‌کند و ترشح ADH و تشنگی را تنظیم می‌کند.",
+   "usage": "The osmoreceptor triggers ADH release when plasma osmolarity rises.",
+   "dict": {
+    "osmoreceptor": "اسمورسپتور",
+    "triggers": "برمی‌انگیزد",
+    "adh": "ADH",
+    "release": "ترشح",
+    "when": "وقتی",
+    "plasma": "پلاسما",
+    "osmolarity": "اسمولاریته",
+    "rises": "بالا می‌رود"
+   },
+   "factIds": [
+    "PY2-151",
+    "PY2-159"
+   ],
+   "audit": {
+    "rank": 160,
+    "why": "فکت‌های ۱۵۱ و ۱۵۹؛ Guyton ch.29",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-181",
+   "en": "Bicarbonate buffer system",
+   "fa": "سیستم بافر بی‌کربنات",
+   "type": "semi",
+   "tier": 2,
+   "definition": "جفت بی‌کربنات و اسید کربنیک که مهم‌ترین بافر مایع خارج‌سلولی است و با ریه و کلیه قابل تنظیم است.",
+   "usage": "The bicarbonate buffer system neutralizes added acid quickly.",
+   "dict": {
+    "bicarbonate": "بی‌کربنات",
+    "buffer": "بافر",
+    "system": "سیستم",
+    "neutralizes": "خنثی می‌کند",
+    "added": "اضافه‌شده",
+    "acid": "اسید",
+    "quickly": "سریع"
+   },
+   "factIds": [
+    "PY2-146"
+   ],
+   "audit": {
+    "rank": 161,
+    "why": "فکت ۱۴۶؛ Guyton ch.31",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-186",
+   "en": "Anion gap",
+   "fa": "شکاف آنیونی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "اختلاف کاتیون‌ها و آنیون‌های اندازه‌گیری‌شده‌ی سرم که به شناخت علت اسیدوز متابولیک کمک می‌کند.",
+   "usage": "A raised anion gap points to unmeasured acids in the blood.",
+   "dict": {
+    "raised": "بالا رفته",
+    "anion": "آنیون",
+    "gap": "شکاف",
+    "points": "اشاره می‌کند",
+    "unmeasured": "اندازه‌گیری‌نشده",
+    "acids": "اسیدها",
+    "blood": "خون"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 162,
+    "why": "تفسیر اسید-باز؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-178",
+   "en": "Volume receptor",
+   "fa": "گیرنده حجم",
+   "type": "semi",
+   "tier": 2,
+   "definition": "گیرنده‌ی کششی در دهلیزها و رگ‌های بزرگ که کاهش حجم خون را حس می‌کند و ترشح ADH و آلدوسترون را زیاد می‌کند.",
+   "usage": "A volume receptor in the atrium senses falling blood volume.",
+   "dict": {
+    "volume": "حجم",
+    "receptor": "گیرنده",
+    "atrium": "دهلیز",
+    "senses": "حس می‌کند",
+    "falling": "رو به کاهش",
+    "blood": "خون"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 193,
+    "why": "Guyton ch.29؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-179",
+   "en": "Transcellular fluid",
+   "fa": "مایع ترانس‌سلولی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مایعات تخصصی بدن مانند مایع مغزی-نخاعی، مفصلی و جنب که در لایه‌ی سلول‌های اپیتلیال جدا از پلاسما قرار دارند.",
+   "usage": "Cerebrospinal fluid belongs to the transcellular fluid compartment.",
+   "dict": {
+    "cerebrospinal": "مغزی-نخاعی",
+    "fluid": "مایع",
+    "belongs": "تعلق دارد",
+    "transcellular": "ترانس‌سلولی",
+    "compartment": "بخش"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 194,
+    "why": "Guyton ch.25 (تأییدشده)؛ در فکت‌ها نیست",
+    "sources": [
+     "Guyton 13th ch.25 (تأییدشده: Body Fluid Compartments)",
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-180",
+   "en": "Indicator-dilution method",
+   "fa": "روش رقیق‌سازی شاخص",
+   "type": "semi",
+   "tier": 2,
+   "definition": "اندازه‌گیری حجم یک بخش مایع با تزریق مقدار معلومی ماده‌ی شاخص و سنجش غلظت آن پس از پخش کامل.",
+   "usage": "The indicator-dilution method measures plasma volume with a marked dye.",
+   "dict": {
+    "indicator-dilution": "رقیق‌سازی شاخص",
+    "method": "روش",
+    "measures": "اندازه می‌گیرد",
+    "plasma": "پلاسما",
+    "volume": "حجم",
+    "marked": "نشان‌دار",
+    "dye": "رنگ"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 195,
+    "why": "Guyton ch.25 (تأییدشده)؛ در فکت‌ها نیست",
+    "sources": [
+     "Guyton 13th ch.25 (تأییدشده: Body Fluid Compartments)",
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-182",
+   "en": "Phosphate buffer system",
+   "fa": "سیستم بافر فسفات",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بافری که H+ ترشح‌شده در توبول را می‌گیرد و دفع اسید به‌صورت اسید قابل‌تیتر را ممکن می‌کند.",
+   "usage": "The phosphate buffer system carries hydrogen ions out in urine.",
+   "dict": {
+    "phosphate": "فسفات",
+    "buffer": "بافر",
+    "system": "سیستم",
+    "carries": "حمل می‌کند",
+    "hydrogen": "هیدروژن",
+    "ions": "یون‌ها",
+    "out": "بیرون",
+    "urine": "ادرار"
+   },
+   "factIds": [
+    "PY2-146"
+   ],
+   "audit": {
+    "rank": 196,
+    "why": "Guyton ch.31",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-181"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-183",
+   "en": "Titratable acid",
+   "fa": "اسید قابل‌تیتر",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "بخشی از اسید دفع‌شده در ادرار که به بافرهایی مانند فسفات متصل است و با تیتر کردن تا pH خون سنجیده می‌شود.",
+   "usage": "Titratable acid reflects hydrogen ions buffered by phosphate in urine.",
+   "dict": {
+    "titratable": "قابل‌تیتر",
+    "acid": "اسید",
+    "reflects": "نشان می‌دهد",
+    "hydrogen": "هیدروژن",
+    "ions": "یون‌ها",
+    "buffered": "بافرشده",
+    "phosphate": "فسفات",
+    "urine": "ادرار"
+   },
+   "factIds": [
+    "PY2-146"
+   ],
+   "audit": {
+    "rank": 197,
+    "why": "Ganong ch.39",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-182"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-184",
+   "en": "Ammonia buffer system",
+   "fa": "سیستم بافر آمونیاک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "سازوکار کلیه که در توبول آمونیاک می‌سازد و H+ را به‌صورت آمونیوم دفع می‌کند؛ در اسیدوز مزمن افزایش می‌یابد.",
+   "usage": "The ammonia buffer system excretes acid as ammonium during acidosis.",
+   "dict": {
+    "ammonia": "آمونیاک",
+    "buffer": "بافر",
+    "system": "سیستم",
+    "excretes": "دفع می‌کند",
+    "acid": "اسید",
+    "ammonium": "آمونیوم",
+    "acidosis": "اسیدوز"
+   },
+   "factIds": [
+    "PY2-146"
+   ],
+   "audit": {
+    "rank": 198,
+    "why": "Guyton ch.31",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-183"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-185",
+   "en": "Base excess",
+   "fa": "مازاد باز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مقدار باز (یا کمبود باز) لازم برای رساندن pH خون به ۷٫۴ در PCO2 ثابت؛ شاخص بخش متابولیک اختلال اسید-باز.",
+   "usage": "A negative base excess indicates metabolic acidosis.",
+   "dict": {
+    "negative": "منفی",
+    "base": "باز",
+    "excess": "مازاد",
+    "indicates": "نشان می‌دهد",
+    "metabolic": "متابولیک",
+    "acidosis": "اسیدوز"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 199,
+    "why": "تفسیر گاز خون؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.44 و ch.52 (تأییدشده)",
+     "Ganong 25th ch.39 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

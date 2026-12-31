@@ -1,0 +1,686 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s11",
+ "terms": [
+  {
+   "id": "T-PY2-086",
+   "en": "Countercurrent multiplier",
+   "fa": "تکثیرکننده ضدجریان",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سازوکار قوس هنله که با پمپ فعال نمک در شاخه‌ی صعودی، شیب اسمزی مدولا را چند برابر می‌کند.",
+   "usage": "The countercurrent multiplier concentrates solutes in the renal medulla.",
+   "dict": {
+    "countercurrent": "ضدجریان",
+    "multiplier": "تکثیرکننده",
+    "concentrates": "غلیظ می‌کند",
+    "solutes": "املاح",
+    "renal": "کلیوی",
+    "medulla": "مدولا"
+   },
+   "factIds": [
+    "PY2-142",
+    "PY2-190"
+   ],
+   "faAliases": [
+    "سیستم ضدجریان"
+   ],
+   "audit": {
+    "rank": 22,
+    "why": "فکت ۱۹۰؛ پایه‌ی غلیظ‌سازی ادرار",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-088",
+   "en": "Medullary osmotic gradient",
+   "fa": "شیب اسمزی مدولا",
+   "type": "semi",
+   "tier": 1,
+   "definition": "افزایش تدریجی اسمولاریته‌ی مایع بین‌بافتی از قشر تا نوک مدولا که ADH با بهره‌گیری از آن ادرار را غلیظ می‌کند.",
+   "usage": "ADH uses the medullary osmotic gradient to concentrate urine.",
+   "dict": {
+    "adh": "ADH",
+    "uses": "به‌کار می‌گیرد",
+    "medullary": "مدولایی",
+    "osmotic": "اسمزی",
+    "gradient": "شیب",
+    "concentrate": "غلیظ کند",
+    "urine": "ادرار"
+   },
+   "factIds": [
+    "PY2-190",
+    "PY2-159"
+   ],
+   "aliases": [
+    "hyperosmotic medulla"
+   ],
+   "audit": {
+    "rank": 48,
+    "why": "فکت‌های ۱۹۰ و ۱۵۹",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-086"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-087",
+   "en": "Countercurrent exchange",
+   "fa": "تبادل ضدجریان",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آرایش موازی رگ‌های مستقیم (وازا رکتا) که املاح مدولا را از شسته شدن حفظ می‌کند و شیب اسمزی را نگه می‌دارد.",
+   "usage": "Countercurrent exchange in the vasa recta preserves the medullary gradient.",
+   "dict": {
+    "countercurrent": "ضدجریان",
+    "exchange": "تبادل",
+    "vasa": "وازا",
+    "recta": "رکتا",
+    "preserves": "حفظ می‌کند",
+    "medullary": "مدولایی",
+    "gradient": "شیب"
+   },
+   "factIds": [
+    "PY2-190"
+   ],
+   "audit": {
+    "rank": 70,
+    "why": "فکت ۱۹۰",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-086"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-083",
+   "en": "Tubular maximum",
+   "fa": "حداکثر انتقال توبولی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "بیشترین مقداری از یک ماده که ناقلان توبول می‌توانند در واحد زمان بازجذب کنند؛ مازاد آن در ادرار ظاهر می‌شود.",
+   "usage": "Glucose exceeds the tubular maximum in uncontrolled diabetes.",
+   "dict": {
+    "glucose": "گلوکز",
+    "exceeds": "فراتر می‌رود",
+    "tubular": "توبولی",
+    "maximum": "حداکثر",
+    "uncontrolled": "کنترل‌نشده",
+    "diabetes": "دیابت"
+   },
+   "factIds": [],
+   "abbr": "Tm",
+   "aliases": [
+    "transport maximum"
+   ],
+   "audit": {
+    "rank": 99,
+    "why": "پایه‌ی آستانه‌ی کلیوی؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.42 (تأییدشده)",
+     "Ganong 25th ch.37–38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.28 (تأییدشده: Tubular Reabsorption and Secretion)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-084",
+   "en": "Renal threshold",
+   "fa": "آستانه کلیوی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "غلظت خونی یک ماده که بالاتر از آن ظرفیت بازجذب توبول پر می‌شود و ماده در ادرار ظاهر می‌شود.",
+   "usage": "Glucose appears in urine above the renal threshold.",
+   "dict": {
+    "glucose": "گلوکز",
+    "appears": "ظاهر می‌شود",
+    "urine": "ادرار",
+    "above": "بالاتر از",
+    "renal": "کلیوی",
+    "threshold": "آستانه"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 84,
+    "why": "مفهوم کلاسیک انتقال توبولی؛ در فکت‌ها نیست (از سرفصل)",
+    "sources": [
+     "Cunningham 5th ch.42 (تأییدشده)",
+     "Ganong 25th ch.37–38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.28 (تأییدشده: Tubular Reabsorption and Secretion)"
+    ],
+    "prereq": [
+     "T-PY2-083"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-082",
+   "en": "Glomerulotubular balance",
+   "fa": "تعادل گلومرولی-توبولی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "تناسب خودکار بازجذب توبول پروکسیمال با GFR که با تغییر GFR، درصد تقریباً ثابتی از فیلترا را بازجذب می‌کند.",
+   "usage": "Glomerulotubular balance keeps the fraction reabsorbed fairly constant.",
+   "dict": {
+    "glomerulotubular": "گلومرولی-توبولی",
+    "balance": "تعادل",
+    "keeps": "نگه می‌دارد",
+    "fraction": "کسر",
+    "reabsorbed": "بازجذب‌شده",
+    "fairly": "نسبتاً",
+    "constant": "ثابت"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 98,
+    "why": "Guyton ch.28؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.42 (تأییدشده)",
+     "Ganong 25th ch.37–38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.28 (تأییدشده: Tubular Reabsorption and Secretion)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-096",
+   "en": "Free water clearance",
+   "fa": "کلیرانس آب آزاد",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "حجم آبِ بدون املاحی که کلیه در واحد زمان دفع (مثبت) یا حفظ (منفی) می‌کند؛ نشانگر رقیق یا غلیظ بودن ادرار.",
+   "usage": "Positive free water clearance means the kidney excretes dilute urine.",
+   "dict": {
+    "positive": "مثبت",
+    "free": "آزاد",
+    "water": "آب",
+    "clearance": "کلیرانس",
+    "means": "یعنی",
+    "kidney": "کلیه",
+    "excretes": "دفع می‌کند",
+    "dilute": "رقیق",
+    "urine": "ادرار"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 100,
+    "why": "Guyton ch.29؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-176",
+   "en": "Osmotic diuresis",
+   "fa": "دیورز اسمزی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "افزایش حجم ادرار به‌دلیل وجود مواد حل‌شده‌ی بازجذب‌نشده در توبول که آب را با خود نگه می‌دارند.",
+   "usage": "Mannitol causes osmotic diuresis.",
+   "dict": {
+    "mannitol": "مانیتول",
+    "causes": "باعث می‌شود",
+    "osmotic": "اسمزی",
+    "diuresis": "دیورز"
+   },
+   "factIds": [
+    "PY2-180"
+   ],
+   "audit": {
+    "rank": 124,
+    "why": "فکت ۱۸۰ (مانیتول)",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-194",
+   "en": "Urine specific gravity",
+   "fa": "وزن مخصوص ادرار",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نسبت چگالی ادرار به چگالی آب؛ توان کلیه در غلیظ یا رقیق کردن ادرار را نشان می‌دهد.",
+   "usage": "Urine specific gravity shows how well the kidney concentrates urine.",
+   "dict": {
+    "urine": "ادرار",
+    "specific": "مخصوص",
+    "gravity": "وزن",
+    "shows": "نشان می‌دهد",
+    "how": "چقدر",
+    "well": "خوب",
+    "kidney": "کلیه",
+    "concentrates": "غلیظ می‌کند"
+   },
+   "factIds": [
+    "PY2-170",
+    "PY2-159"
+   ],
+   "abbr": "USG",
+   "audit": {
+    "rank": 128,
+    "why": "آزمون روتین بالینی؛ فکت ۱۷۰",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-195",
+   "en": "Isosthenuria",
+   "fa": "ایزوستنوری",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ادراری با وزن مخصوص تقریباً برابر پلاسما که نشانه‌ی ناتوانی کلیه در غلیظ و رقیق کردن ادرار است.",
+   "usage": "Isosthenuria suggests that the kidneys cannot concentrate or dilute urine.",
+   "dict": {
+    "isosthenuria": "ایزوستنوری",
+    "suggests": "نشان می‌دهد",
+    "kidneys": "کلیه‌ها",
+    "cannot": "نمی‌توانند",
+    "concentrate": "غلیظ کنند",
+    "dilute": "رقیق کنند",
+    "urine": "ادرار"
+   },
+   "factIds": [
+    "PY2-170"
+   ],
+   "audit": {
+    "rank": 129,
+    "why": "فکت ۱۷۰",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-194"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-199",
+   "en": "Micturition reflex",
+   "fa": "رفلکس ادرار کردن",
+   "type": "semi",
+   "tier": 2,
+   "definition": "رفلکس نخاعی-مغزی که با کشیده شدن مثانه، دتروزور را منقبض و اسفنکتر داخلی را شل می‌کند و ادرار تخلیه می‌شود.",
+   "usage": "Bladder stretch starts the micturition reflex.",
+   "dict": {
+    "bladder": "مثانه",
+    "stretch": "کشش",
+    "starts": "آغاز می‌کند",
+    "micturition": "ادرار کردن",
+    "reflex": "رفلکس"
+   },
+   "factIds": [
+    "PY2-156",
+    "PY2-157",
+    "PY2-158"
+   ],
+   "aliases": [
+    "voiding reflex"
+   ],
+   "audit": {
+    "rank": 132,
+    "why": "فکت‌های ۱۵۶ تا ۱۵۸",
+    "sources": [
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.26 (تأییدشده)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-167",
+   "en": "Juxtamedullary nephron",
+   "fa": "نفرون کنارمدولایی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نفرونی با گلومرول نزدیک مدولا و قوس هنله‌ی بلند که بیشترین سهم را در غلیظ‌سازی ادرار دارد.",
+   "usage": "A juxtamedullary nephron has a long loop of Henle.",
+   "dict": {
+    "juxtamedullary": "کنارمدولایی",
+    "nephron": "نفرون",
+    "has": "دارد",
+    "long": "بلند",
+    "loop": "قوس",
+    "henle": "هنله"
+   },
+   "factIds": [
+    "PY2-190"
+   ],
+   "audit": {
+    "rank": 154,
+    "why": "وابسته به فکت ۱۹۰",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-171",
+   "en": "Vasa recta",
+   "fa": "واسا ریکتا",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مویرگ‌های U‌شکل مدولای کلیه که مانند مبادله‌گر ضدجریان عمل می‌کنند و شیب اسمزی مدولا را حفظ می‌کنند.",
+   "usage": "Slow blood flow in the vasa recta preserves the medullary osmotic gradient.",
+   "dict": {
+    "slow": "کند",
+    "blood": "خون",
+    "flow": "جریان",
+    "vasa": "واسا",
+    "recta": "ریکتا",
+    "preserves": "حفظ می‌کند",
+    "medullary": "مدولاری",
+    "osmotic": "اسمزی",
+    "gradient": "شیب"
+   },
+   "factIds": [
+    "PY2-190",
+    "PY2-159"
+   ],
+   "aliases": [
+    "vas rectum"
+   ],
+   "audit": {
+    "rank": 133,
+    "why": "نگهدارنده‌ی شیب اسمزی مدولا؛ فکت ۱۹۰ (سیستم ضدجریان)",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "prereq": [
+     "T-PY2-167"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY2-169",
+   "en": "Principal cell",
+   "fa": "سلول اصلی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "سلول توبول انتهایی و مجرای جمع‌کننده که با آلدوسترون سدیم را بازجذب و پتاسیم را ترشح می‌کند.",
+   "usage": "The principal cell reabsorbs sodium and secretes potassium under aldosterone.",
+   "dict": {
+    "principal": "اصلی",
+    "cell": "سلول",
+    "reabsorbs": "بازجذب می‌کند",
+    "sodium": "سدیم",
+    "secretes": "ترشح می‌کند",
+    "potassium": "پتاسیم",
+    "under": "تحت",
+    "aldosterone": "آلدوسترون"
+   },
+   "factIds": [
+    "PY2-143",
+    "PY2-179",
+    "PY2-144",
+    "PY2-145"
+   ],
+   "audit": {
+    "rank": 156,
+    "why": "فکت‌های ۱۴۳ و ۱۴۵؛ Guyton ch.28",
+    "sources": [
+     "Cunningham 5th ch.42 (تأییدشده)",
+     "Ganong 25th ch.37–38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.28 (تأییدشده: Tubular Reabsorption and Secretion)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-173",
+   "en": "Obligatory urine volume",
+   "fa": "حجم اجباری ادرار",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کمترین حجم ادرار لازم برای دفع مواد زائد با بیشترین توان غلیظ‌سازی کلیه؛ کمتر از آن مواد زائد انباشته می‌شوند.",
+   "usage": "Low concentrating ability raises the obligatory urine volume.",
+   "dict": {
+    "low": "کم",
+    "concentrating": "غلیظ‌سازی",
+    "ability": "توان",
+    "raises": "بالا می‌برد",
+    "obligatory": "اجباری",
+    "urine": "ادرار",
+    "volume": "حجم"
+   },
+   "factIds": [
+    "PY2-152"
+   ],
+   "audit": {
+    "rank": 191,
+    "why": "Guyton ch.29",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-174",
+   "en": "Osmolar clearance",
+   "fa": "کلیرانس اسمولار",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "حجم پلاسمایی که در هر دقیقه از کل مواد اسمزی فعال پاک می‌شود؛ همراه کلیرانس آب آزاد حجم ادرار را می‌سازد.",
+   "usage": "Osmolar clearance describes total solute removal by the kidney.",
+   "dict": {
+    "osmolar": "اسمولار",
+    "clearance": "کلیرانس",
+    "describes": "توصیف می‌کند",
+    "total": "کل",
+    "solute": "املاح",
+    "removal": "برداشت",
+    "kidney": "کلیه"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 192,
+    "why": "Guyton ch.29؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-200",
+   "en": "Cystometrogram",
+   "fa": "سیستومتروگرام",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نمودار فشار درون مثانه در برابر حجم پرشدگی آن که دوره‌های تون و انقباض دتروزور را نشان می‌دهد.",
+   "usage": "A cystometrogram plots bladder pressure against filling volume.",
+   "dict": {
+    "cystometrogram": "سیستومتروگرام",
+    "plots": "ترسیم می‌کند",
+    "bladder": "مثانه",
+    "pressure": "فشار",
+    "against": "در برابر",
+    "filling": "پرشدن",
+    "volume": "حجم"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 200,
+    "why": "Guyton ch.26 (تأییدشده)؛ در فکت‌ها نیست",
+    "sources": [
+     "Ganong 25th ch.37 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.26 (تأییدشده)"
+    ],
+    "prereq": [
+     "T-PY2-199"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

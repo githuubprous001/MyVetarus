@@ -1,0 +1,509 @@
+{
+  "subId": "physio3",
+  "prefix": "PY3",
+  "format": "lesson-json",
+  "counts": {
+    "topics": 11,
+    "terms": 200,
+    "facts": 198,
+    "tier1": 100,
+    "tier2": 100,
+    "basic": 124,
+    "challenge": 74,
+    "links": 308,
+    "termsWithoutFacts": 35,
+    "factsWithoutTerms": 40,
+    "perTopic": [
+      {
+        "n": 1,
+        "name": "اصول هورمون‌ها و هیپوتالاموس–هیپوفیز",
+        "terms": 21,
+        "facts": 17
+      },
+      {
+        "n": 2,
+        "name": "تیروئید و تنظیم کلسیم",
+        "terms": 20,
+        "facts": 16
+      },
+      {
+        "n": 3,
+        "name": "آدرنال، پانکراس و تنظیم متابولیسم",
+        "terms": 21,
+        "facts": 24
+      },
+      {
+        "n": 4,
+        "name": "ساختار و حرکات دستگاه گوارش",
+        "terms": 16,
+        "facts": 9
+      },
+      {
+        "n": 5,
+        "name": "ترشح، هضم و جذب",
+        "terms": 22,
+        "facts": 25
+      },
+      {
+        "n": 6,
+        "name": "گوارش نشخوارکنندگان و تخمیر پس‌معده",
+        "terms": 22,
+        "facts": 23
+      },
+      {
+        "n": 7,
+        "name": "تولیدمثل نر",
+        "terms": 17,
+        "facts": 17
+      },
+      {
+        "n": 8,
+        "name": "چرخه فحلی و تخمک‌گذاری",
+        "terms": 30,
+        "facts": 29
+      },
+      {
+        "n": 9,
+        "name": "لقاح، آبستنی و زایمان",
+        "terms": 17,
+        "facts": 17
+      },
+      {
+        "n": 10,
+        "name": "شیردهی و آغوز",
+        "terms": 9,
+        "facts": 15
+      },
+      {
+        "n": 11,
+        "name": "تولیدمثل پرندگان",
+        "terms": 5,
+        "facts": 6
+      }
+    ]
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "L04",
+      "file": "facts/01-endocrine-principles-pituitary.json › PY3-015",
+      "msg": "PY3-015: منبع ناقص «Guyton 13th (فصل هورمون‌های هیپوفیز و کنترل هیپوتالاموسی)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/01-endocrine-principles-pituitary.json › PY3-022",
+      "msg": "PY3-022: منبع ناقص «Guyton 13th (فصل هورمون‌های هیپوفیز و کنترل هیپوتالاموسی) + Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/01-endocrine-principles-pituitary.json › PY3-030",
+      "msg": "PY3-030: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/01-endocrine-principles-pituitary.json › PY3-052",
+      "msg": "PY3-052: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/02-thyroid-calcium.json › PY3-036",
+      "msg": "PY3-036: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/02-thyroid-calcium.json › PY3-010",
+      "msg": "PY3-010: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/02-thyroid-calcium.json › PY3-061",
+      "msg": "PY3-061: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/02-thyroid-calcium.json › PY3-062",
+      "msg": "PY3-062: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/03-adrenal-pancreas-metabolism.json › PY3-037",
+      "msg": "PY3-037: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/03-adrenal-pancreas-metabolism.json › PY3-025",
+      "msg": "PY3-025: منبع ناقص «Guyton 13th (فصل گلبول‌های قرمز، کم‌خونی و پلی‌سیتمی) + Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/03-adrenal-pancreas-metabolism.json › PY3-038",
+      "msg": "PY3-038: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/04-gi-structure-motility.json › PY3-109",
+      "msg": "PY3-109: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/05-gi-secretion-digestion-absorption.json › PY3-099",
+      "msg": "PY3-099: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/05-gi-secretion-digestion-absorption.json › PY3-111",
+      "msg": "PY3-111: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/05-gi-secretion-digestion-absorption.json › PY3-103",
+      "msg": "PY3-103: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/05-gi-secretion-digestion-absorption.json › PY3-104",
+      "msg": "PY3-104: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-091",
+      "msg": "PY3-091: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-092",
+      "msg": "PY3-092: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-095",
+      "msg": "PY3-095: منبع ناقص «Cunningham 5th (فصل گوارش نشخوارکنندگان)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-096",
+      "msg": "PY3-096: منبع ناقص «Cunningham 5th (فصل گوارش نشخوارکنندگان)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-086",
+      "msg": "PY3-086: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-087",
+      "msg": "PY3-087: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-088",
+      "msg": "PY3-088: منبع ناقص «Cunningham 5th (فصل گوارش نشخوارکنندگان)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-097",
+      "msg": "PY3-097: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-093",
+      "msg": "PY3-093: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-094",
+      "msg": "PY3-094: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-110",
+      "msg": "PY3-110: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-100",
+      "msg": "PY3-100: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-114",
+      "msg": "PY3-114: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-118",
+      "msg": "PY3-118: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-105",
+      "msg": "PY3-105: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-106",
+      "msg": "PY3-106: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-098",
+      "msg": "PY3-098: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-115",
+      "msg": "PY3-115: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-119",
+      "msg": "PY3-119: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-101",
+      "msg": "PY3-101: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-102",
+      "msg": "PY3-102: منبع ناقص «Cunningham 5th (فصل گوارش تک‌معده‌ای‌ها)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-116",
+      "msg": "PY3-116: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-ruminant-hindgut-digestion.json › PY3-117",
+      "msg": "PY3-117: منبع ناقص «Cunningham 5th, GI» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/07-male-reproduction.json › PY3-159",
+      "msg": "PY3-159: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/07-male-reproduction.json › PY3-167",
+      "msg": "PY3-167: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/07-male-reproduction.json › PY3-168",
+      "msg": "PY3-168: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/07-male-reproduction.json › PY3-165",
+      "msg": "PY3-165: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/07-male-reproduction.json › PY3-157",
+      "msg": "PY3-157: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-133",
+      "msg": "PY3-133: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-134",
+      "msg": "PY3-134: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-135",
+      "msg": "PY3-135: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-136",
+      "msg": "PY3-136: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-137",
+      "msg": "PY3-137: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-153",
+      "msg": "PY3-153: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-163",
+      "msg": "PY3-163: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-189",
+      "msg": "PY3-189: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-193",
+      "msg": "PY3-193: منبع ناقص «Cunningham 5th (فصل فیزیولوژی تولیدمثل ماده)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-197",
+      "msg": "PY3-197: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-198",
+      "msg": "PY3-198: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-053",
+      "msg": "PY3-053: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-173",
+      "msg": "PY3-173: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-174",
+      "msg": "PY3-174: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-175",
+      "msg": "PY3-175: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-female-cycle-ovulation.json › PY3-176",
+      "msg": "PY3-176: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-164",
+      "msg": "PY3-164: منبع ناقص «Cunningham 5th (فصل فیزیولوژی تولیدمثل ماده)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-179",
+      "msg": "PY3-179: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-184",
+      "msg": "PY3-184: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-169",
+      "msg": "PY3-169: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-170",
+      "msg": "PY3-170: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-185",
+      "msg": "PY3-185: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-186",
+      "msg": "PY3-186: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-171",
+      "msg": "PY3-171: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/09-fertilization-pregnancy-parturition.json › PY3-180",
+      "msg": "PY3-180: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-150",
+      "msg": "PY3-150: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-148",
+      "msg": "PY3-148: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-149",
+      "msg": "PY3-149: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-151",
+      "msg": "PY3-151: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-152",
+      "msg": "PY3-152: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-166",
+      "msg": "PY3-166: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-141",
+      "msg": "PY3-141: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-142",
+      "msg": "PY3-142: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-lactation.json › PY3-183",
+      "msg": "PY3-183: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-avian-reproduction.json › PY3-154",
+      "msg": "PY3-154: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-avian-reproduction.json › PY3-155",
+      "msg": "PY3-155: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-avian-reproduction.json › PY3-156",
+      "msg": "PY3-156: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-avian-reproduction.json › PY3-011",
+      "msg": "PY3-011: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-avian-reproduction.json › PY3-181",
+      "msg": "PY3-181: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-avian-reproduction.json › PY3-182",
+      "msg": "PY3-182: منبع ناقص «Cunningham 5th» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    }
+  ],
+  "changes": []
+}

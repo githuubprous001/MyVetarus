@@ -1,0 +1,905 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s6",
+ "terms": [
+  {
+   "id": "T-PY2-041",
+   "en": "Pleural pressure",
+   "fa": "فشار پلور",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فشار در فضای باریک میان ریه و دیواره‌ی قفسه‌ی سینه؛ در حالت طبیعی منفی است و ریه را باز نگه می‌دارد.",
+   "usage": "Pleural pressure becomes more negative during inspiration.",
+   "dict": {
+    "pleural": "پلور",
+    "pressure": "فشار",
+    "becomes": "می‌شود",
+    "more": "بیشتر",
+    "negative": "منفی",
+    "inspiration": "دم"
+   },
+   "factIds": [
+    "PY2-078",
+    "PY2-129",
+    "PY2-130"
+   ],
+   "aliases": [
+    "intrapleural pressure"
+   ],
+   "audit": {
+    "rank": 12,
+    "why": "پایه‌ی درک پنوموتوراکس و کلاپس ریه",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-043",
+   "en": "Compliance",
+   "fa": "کمپلیانس",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "میزان تغییر حجم ریه به‌ازای هر واحد تغییر فشار؛ نشانگر سهولت باز شدن ریه.",
+   "usage": "Stiff lungs have low compliance and need more effort to inflate.",
+   "dict": {
+    "stiff": "سفت",
+    "lungs": "ریه‌ها",
+    "have": "دارند",
+    "low": "کم",
+    "compliance": "کمپلیانس",
+    "need": "نیاز دارند",
+    "more": "بیشتر",
+    "effort": "تلاش",
+    "inflate": "باد شوند"
+   },
+   "factIds": [
+    "PY2-115",
+    "PY2-117"
+   ],
+   "contextMeaning": "کمپلیانس ریه",
+   "senseLabel": "در ریه",
+   "moreSenses": [
+    {
+     "label": "در عروق",
+     "fa": "کمپلیانس",
+     "definition": "میزان تغییر حجم رگ به‌ازای تغییر فشار درونی آن؛ در وریدها بسیار بیشتر از سرخرگ‌هاست.",
+     "usage": "Veins have high compliance and store a large volume of blood.",
+     "contextMeaning": "انعطاف‌پذیری رگ",
+     "dict": {
+      "veins": "وریدها",
+      "have": "دارند",
+      "high": "زیاد",
+      "compliance": "کمپلیانس",
+      "store": "ذخیره می‌کنند",
+      "large": "زیاد",
+      "volume": "حجم",
+      "blood": "خون"
+     }
+    }
+   ],
+   "audit": {
+    "rank": 13,
+    "why": "مفهوم محوری مکانیک ریه؛ تب دوم برای رگ‌ها",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "review": "⚠️ بازبینی لازم: انتخاب «کمپلیانس» به‌عنوان یک کارت دومعنایی (ریه/عروق) را کاربر تأیید کند",
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-045",
+   "en": "Surfactant",
+   "fa": "سورفاکتانت",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ماده‌ی چرب‌پروتئینی در آلوئول که کشش سطحی را کم می‌کند و مانع فروریختن آلوئول‌ها می‌شود.",
+   "usage": "Surfactant keeps small alveoli from collapsing.",
+   "dict": {
+    "surfactant": "سورفاکتانت",
+    "keeps": "نگه می‌دارد",
+    "small": "کوچک",
+    "alveoli": "آلوئول‌ها",
+    "collapsing": "فروریختن"
+   },
+   "factIds": [
+    "PY2-079",
+    "PY2-112",
+    "PY2-116"
+   ],
+   "aliases": [
+    "pulmonary surfactant"
+   ],
+   "audit": {
+    "rank": 14,
+    "why": "عنوان صریح در طرح درس‌ها؛ پایه‌ی کمپلیانس",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-046",
+   "en": "Tidal volume",
+   "fa": "حجم جاری",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "حجم هوایی که در هر دم یا بازدم آرام وارد یا خارج می‌شود.",
+   "usage": "Tidal volume is larger in a horse than in a dog.",
+   "dict": {
+    "tidal": "جاری",
+    "volume": "حجم",
+    "larger": "بزرگ‌تر",
+    "horse": "اسب",
+    "dog": "سگ"
+   },
+   "factIds": [
+    "PY2-080",
+    "PY2-083",
+    "PY2-084"
+   ],
+   "abbr": "TV",
+   "audit": {
+    "rank": 15,
+    "why": "پایه‌ی همه‌ی حجم‌ها و ظرفیت‌های ریوی",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-051",
+   "en": "Anatomic dead space",
+   "fa": "فضای مرده آناتومیک",
+   "type": "semi",
+   "tier": 1,
+   "definition": "حجم هوای مجاری هدایت‌کننده، از بینی تا برونشیول‌ها، که در دم پر می‌شود ولی هرگز با خون تبادل گاز نمی‌کند.",
+   "usage": "Air in the trachea fills the anatomic dead space.",
+   "dict": {
+    "air": "هوا",
+    "trachea": "نای",
+    "fills": "پر می‌کند",
+    "anatomic": "آناتومیک",
+    "dead": "مرده",
+    "space": "فضا"
+   },
+   "factIds": [
+    "PY2-085"
+   ],
+   "variants": [
+    "anatomical dead space"
+   ],
+   "audit": {
+    "rank": 62,
+    "why": "فکت ۰۸۵",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-050",
+   "en": "Minute ventilation",
+   "fa": "تهویه دقیقه‌ای",
+   "type": "semi",
+   "tier": 1,
+   "definition": "حجم کل هوایی که در یک دقیقه وارد یا خارج می‌شود؛ حاصل‌ضرب حجم جاری در تعداد تنفس.",
+   "usage": "Minute ventilation rises sharply during heavy exercise.",
+   "dict": {
+    "minute": "دقیقه‌ای",
+    "ventilation": "تهویه",
+    "rises": "بالا می‌رود",
+    "sharply": "به‌شدت",
+    "heavy": "سنگین",
+    "exercise": "ورزش"
+   },
+   "factIds": [
+    "PY2-083"
+   ],
+   "audit": {
+    "rank": 43,
+    "why": "شاخص بالینی تهویه",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "prereq": [
+     "T-PY2-046"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-052",
+   "en": "Alveolar ventilation",
+   "fa": "تهویه آلوئولی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "بخشی از تهویه که واقعاً به آلوئول‌ها می‌رسد؛ برابر (حجم جاری منهای فضای مرده) ضرب در تعداد تنفس.",
+   "usage": "Shallow breathing lowers alveolar ventilation even if the rate is high.",
+   "dict": {
+    "shallow": "سطحی",
+    "breathing": "تنفس",
+    "lowers": "کاهش می‌دهد",
+    "alveolar": "آلوئولی",
+    "ventilation": "تهویه",
+    "even": "حتی",
+    "if": "اگر",
+    "rate": "تعداد",
+    "high": "بالا"
+   },
+   "factIds": [
+    "PY2-084"
+   ],
+   "audit": {
+    "rank": 16,
+    "why": "تهویه‌ی مؤثر برای تبادل گاز",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "prereq": [
+     "T-PY2-051",
+     "T-PY2-050"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-047",
+   "en": "Vital capacity",
+   "fa": "ظرفیت حیاتی",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "بیشترین حجم هوایی که پس از یک دم کامل می‌توان با بازدم کامل بیرون داد.",
+   "usage": "A lung disease can reduce vital capacity.",
+   "dict": {
+    "lung": "ریه",
+    "disease": "بیماری",
+    "reduce": "کاهش دهد",
+    "vital": "حیاتی",
+    "capacity": "ظرفیت"
+   },
+   "factIds": [
+    "PY2-081"
+   ],
+   "abbr": "VC",
+   "audit": {
+    "rank": 40,
+    "why": "ظرفیت اصلی ارزیابی تنفسی",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "prereq": [
+     "T-PY2-046"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-048",
+   "en": "Residual volume",
+   "fa": "حجم باقی‌مانده",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "حجم هوایی که پس از شدیدترین بازدم هم در ریه‌ها باقی می‌ماند.",
+   "usage": "Residual volume increases in chronic obstructive lung disease.",
+   "dict": {
+    "residual": "باقی‌مانده",
+    "volume": "حجم",
+    "increases": "افزایش می‌یابد",
+    "chronic": "مزمن",
+    "obstructive": "انسدادی",
+    "lung": "ریه",
+    "disease": "بیماری"
+   },
+   "factIds": [
+    "PY2-082"
+   ],
+   "abbr": "RV",
+   "audit": {
+    "rank": 41,
+    "why": "نشانگر بیماری‌های انسدادی ریه",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "prereq": [
+     "T-PY2-047"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-042",
+   "en": "Elastic recoil",
+   "fa": "بازگشت الاستیک",
+   "type": "semi",
+   "tier": 1,
+   "definition": "تمایل بافت کشیده‌ی ریه برای بازگشت به اندازه‌ی اولیه؛ نیروی اصلی بازدم آرام.",
+   "usage": "Elastic recoil of the lungs drives quiet expiration.",
+   "dict": {
+    "elastic": "کشسان",
+    "recoil": "بازگشت",
+    "lungs": "ریه‌ها",
+    "drives": "به راه می‌اندازد",
+    "quiet": "آرام",
+    "expiration": "بازدم"
+   },
+   "factIds": [
+    "PY2-077",
+    "PY2-113",
+    "PY2-116"
+   ],
+   "audit": {
+    "rank": 60,
+    "why": "توضیح بازدم غیرفعال و FRC",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-049",
+   "en": "Functional residual capacity",
+   "fa": "ظرفیت باقی‌مانده عملکردی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "حجم هوای ریه در پایان بازدم آرام؛ جایی که کشش به‌سوی داخل ریه و کشش به‌سوی بیرون قفسه‌ی سینه یکدیگر را خنثی می‌کنند.",
+   "usage": "Functional residual capacity acts as an oxygen store between breaths.",
+   "dict": {
+    "functional": "عملکردی",
+    "residual": "باقی‌مانده",
+    "capacity": "ظرفیت",
+    "acts": "عمل می‌کند",
+    "oxygen": "اکسیژن",
+    "store": "ذخیره",
+    "breaths": "نفس‌ها"
+   },
+   "factIds": [
+    "PY2-113"
+   ],
+   "abbr": "FRC",
+   "audit": {
+    "rank": 42,
+    "why": "نقطه‌ی تعادل نیروهای ریه و قفسه‌ی سینه",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "prereq": [
+     "T-PY2-048",
+     "T-PY2-042"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-044",
+   "en": "Elastance",
+   "fa": "الاستانس",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "وارون کمپلیانس؛ سفتی ساختار که مقدار فشار لازم برای تغییر یک واحد حجم را نشان می‌دهد.",
+   "usage": "High elastance means the lung resists stretching.",
+   "dict": {
+    "high": "زیاد",
+    "elastance": "الاستانس",
+    "means": "یعنی",
+    "lung": "ریه",
+    "resists": "مقاومت می‌کند",
+    "stretching": "کشیده شدن"
+   },
+   "factIds": [
+    "PY2-116"
+   ],
+   "audit": {
+    "rank": 61,
+    "why": "فکت ۱۱۶؛ جفت کمپلیانس",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "prereq": [
+     "T-PY2-043",
+     "T-PY2-042"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-143",
+   "en": "Surface tension",
+   "fa": "کشش سطحی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نیروی کششی سطح مایع که در لایه‌ی آب آلوئول‌ها آن‌ها را به فروریختن می‌کشاند و سورفاکتانت آن را کم می‌کند.",
+   "usage": "High surface tension makes small alveoli collapse.",
+   "dict": {
+    "high": "زیاد",
+    "surface": "سطحی",
+    "tension": "کشش",
+    "makes": "باعث می‌شود",
+    "small": "کوچک",
+    "alveoli": "آلوئول‌ها",
+    "collapse": "فرو بریزند"
+   },
+   "factIds": [
+    "PY2-079",
+    "PY2-112"
+   ],
+   "audit": {
+    "rank": 115,
+    "why": "فکت‌های ۰۷۹ و ۱۱۲",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-144",
+   "en": "Physiologic dead space",
+   "fa": "فضای مرده فیزیولوژیک",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مجموع فضای مرده‌ی آناتومیک و آلوئول‌هایی که تهویه دارند ولی خون‌رسانی نمی‌شوند؛ در بیماری ریه بزرگ‌تر می‌شود.",
+   "usage": "Poor perfusion enlarges physiologic dead space.",
+   "dict": {
+    "poor": "ضعیف",
+    "perfusion": "خون‌رسانی",
+    "enlarges": "بزرگ می‌کند",
+    "physiologic": "فیزیولوژیک",
+    "dead": "مرده",
+    "space": "فضا"
+   },
+   "factIds": [
+    "PY2-123"
+   ],
+   "variants": [
+    "physiological dead space"
+   ],
+   "audit": {
+    "rank": 116,
+    "why": "فکت ۱۲۳",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-136",
+   "en": "Inspiratory reserve volume",
+   "fa": "حجم ذخیره دمی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بیشترین حجم هوایی که پس از یک دم آرام می‌توان با دم عمیق اضافه وارد ریه کرد.",
+   "usage": "Inspiratory reserve volume allows a deeper breath during exercise.",
+   "dict": {
+    "inspiratory": "دمی",
+    "reserve": "ذخیره",
+    "volume": "حجم",
+    "allows": "اجازه می‌دهد",
+    "deeper": "عمیق‌تر",
+    "breath": "نفس",
+    "exercise": "ورزش"
+   },
+   "factIds": [
+    "PY2-080",
+    "PY2-081"
+   ],
+   "abbr": "IRV",
+   "audit": {
+    "rank": 144,
+    "why": "تکمیل حجم‌های ریوی؛ در فصل حجم‌ها و ظرفیت‌ها",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-137",
+   "en": "Expiratory reserve volume",
+   "fa": "حجم ذخیره بازدمی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بیشترین حجم هوایی که پس از یک بازدم آرام می‌توان با بازدم فعال بیرون داد.",
+   "usage": "Expiratory reserve volume is used during forceful breathing.",
+   "dict": {
+    "expiratory": "بازدمی",
+    "reserve": "ذخیره",
+    "volume": "حجم",
+    "used": "استفاده می‌شود",
+    "forceful": "شدید",
+    "breathing": "تنفس"
+   },
+   "factIds": [
+    "PY2-081"
+   ],
+   "abbr": "ERV",
+   "audit": {
+    "rank": 145,
+    "why": "تکمیل حجم‌های ریوی",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "prereq": [
+     "T-PY2-136"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-139",
+   "en": "Airway resistance",
+   "fa": "مقاومت راه‌های هوایی",
+   "type": "transparent",
+   "tier": 2,
+   "definition": "مقاومتی که مجاری هوایی در برابر جریان هوا ایجاد می‌کنند و با تنگ شدن آن‌ها زیاد می‌شود.",
+   "usage": "Bronchoconstriction increases airway resistance.",
+   "dict": {
+    "bronchoconstriction": "انقباض برونش",
+    "increases": "افزایش می‌دهد",
+    "airway": "راه هوایی",
+    "resistance": "مقاومت"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 146,
+    "why": "عامل غیرکشسان مکانیک تنفس؛ در فکت‌ها نیست (از سرفصل)",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-140",
+   "en": "Work of breathing",
+   "fa": "کار تنفس",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انرژی عضلات تنفسی برای غلبه بر کشسانی ریه و مقاومت راه‌های هوایی؛ در بیماری‌های سفت‌کننده یا انسدادی زیاد می‌شود.",
+   "usage": "Narrow airways increase the work of breathing.",
+   "dict": {
+    "narrow": "تنگ",
+    "airways": "راه‌های هوایی",
+    "increase": "افزایش می‌دهند",
+    "work": "کار",
+    "breathing": "تنفس"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 147,
+    "why": "از سرفصل؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-142",
+   "en": "Chest wall compliance",
+   "fa": "کمپلیانس قفسه سینه",
+   "type": "semi",
+   "tier": 2,
+   "definition": "میزان تغییر حجم قفسه‌ی سینه به‌ازای تغییر فشار؛ همراه کمپلیانس ریه، کمپلیانس کل دستگاه تنفس را می‌سازد.",
+   "usage": "Obesity reduces chest wall compliance.",
+   "dict": {
+    "obesity": "چاقی",
+    "reduces": "کاهش می‌دهد",
+    "chest": "قفسه‌ی سینه",
+    "wall": "دیواره",
+    "compliance": "کمپلیانس"
+   },
+   "factIds": [
+    "PY2-117"
+   ],
+   "audit": {
+    "rank": 148,
+    "why": "فکت ۱۱۷",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-162",
+   "en": "Mucociliary clearance",
+   "fa": "پاکسازی مخاطی-مژکی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "سازوکار دفاعی که در آن مژک‌های اپیتلیوم، لایه‌ی مخاطی حاوی ذرات و میکروب را به‌سوی حلق می‌رانند.",
+   "usage": "Mucociliary clearance removes inhaled particles from the airways.",
+   "dict": {
+    "mucociliary": "مخاطی-مژکی",
+    "clearance": "پاکسازی",
+    "removes": "برمی‌دارد",
+    "inhaled": "استنشاق‌شده",
+    "particles": "ذرات",
+    "airways": "راه‌های هوایی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 152,
+    "why": "از سرفصل دفاع تنفسی؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-138",
+   "en": "Total lung capacity",
+   "fa": "ظرفیت کل ریه",
+   "type": "transparent",
+   "tier": 2,
+   "definition": "حجم کل هوای ریه پس از یک دم کامل؛ برابر مجموع ظرفیت حیاتی و حجم باقی‌مانده.",
+   "usage": "Total lung capacity includes the air that remains after full expiration.",
+   "dict": {
+    "total": "کل",
+    "lung": "ریه",
+    "capacity": "ظرفیت",
+    "includes": "شامل می‌شود",
+    "air": "هوا",
+    "remains": "باقی می‌ماند",
+    "full": "کامل",
+    "expiration": "بازدم"
+   },
+   "factIds": [
+    "PY2-081"
+   ],
+   "abbr": "TLC",
+   "audit": {
+    "rank": 180,
+    "why": "جمع‌بندی حجم‌ها و ظرفیت‌ها",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "prereq": [
+     "T-PY2-137"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-141",
+   "en": "Hysteresis",
+   "fa": "هیستروزیس",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "اختلاف مسیر منحنی فشار-حجم ریه در دم و بازدم؛ باز کردن آلوئول‌ها در دم فشار بیشتری لازم دارد.",
+   "usage": "Hysteresis shows that inflating the lung needs more pressure than deflating.",
+   "dict": {
+    "hysteresis": "هیستروزیس",
+    "shows": "نشان می‌دهد",
+    "inflating": "باد کردن",
+    "lung": "ریه",
+    "needs": "نیاز دارد",
+    "more": "بیشتر",
+    "pressure": "فشار",
+    "than": "تا",
+    "deflating": "تخلیه شدن"
+   },
+   "factIds": [
+    "PY2-115"
+   ],
+   "audit": {
+    "rank": 181,
+    "why": "تکمیل کمپلیانس و سورفاکتانت",
+    "sources": [
+     "Cunningham 5th ch.45 (تأییدشده)",
+     "Ganong 25th ch.34 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  }
+ ]
+}

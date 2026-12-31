@@ -1,0 +1,253 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s4",
+ "terms": [
+  {
+   "id": "T-PY2-030",
+   "en": "Baroreceptor",
+   "fa": "بارورسپتور",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ی کششی در سینوس کاروتید و قوس آئورت که تغییر فشار خون را حس و به مغز گزارش می‌کند.",
+   "usage": "The baroreceptor detects a fall in arterial pressure.",
+   "dict": {
+    "baroreceptor": "بارورسپتور",
+    "detects": "تشخیص می‌دهد",
+    "fall": "افت",
+    "arterial": "شریانی",
+    "pressure": "فشار"
+   },
+   "factIds": [
+    "PY2-015",
+    "PY2-016"
+   ],
+   "aliases": [
+    "pressoreceptor"
+   ],
+   "audit": {
+    "rank": 9,
+    "why": "پایه‌ی تنظیم سریع فشار؛ عنوان در همه‌ی طرح‌ها",
+    "sources": [
+     "Cunningham 5th ch.25 (تأییدشده)",
+     "Ganong 25th ch.32 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "prereq": [
+     "T-PY2-026"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-091",
+   "en": "Renin",
+   "fa": "رنین",
+   "type": "semi",
+   "tier": 1,
+   "definition": "آنزیمی که سلول‌های کنارگلومرولی کلیه در پاسخ به افت فشار ترشح می‌کنند و آبشار آنژیوتانسین را آغاز می‌کند.",
+   "usage": "Low blood pressure triggers renin release from the kidney.",
+   "dict": {
+    "low": "کم",
+    "blood": "خون",
+    "pressure": "فشار",
+    "triggers": "برمی‌انگیزد",
+    "renin": "رنین",
+    "release": "ترشح",
+    "kidney": "کلیه"
+   },
+   "factIds": [
+    "PY2-018",
+    "PY2-149",
+    "PY2-173"
+   ],
+   "audit": {
+    "rank": 23,
+    "why": "آغازگر RAAS",
+    "sources": [
+     "Cunningham 5th ch.43 (تأییدشده)",
+     "Ganong 25th ch.38 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit V (ch.25–31)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-031",
+   "en": "Vasomotor center",
+   "fa": "مرکز وازوموتور",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ناحیه‌ای در بصل‌النخاع که با تنظیم تون سمپاتیک رگ‌ها فشار خون را کنترل می‌کند.",
+   "usage": "The vasomotor center adjusts vascular tone through sympathetic nerves.",
+   "dict": {
+    "vasomotor": "وازوموتور",
+    "center": "مرکز",
+    "adjusts": "تنظیم می‌کند",
+    "vascular": "عروقی",
+    "tone": "تون",
+    "through": "از طریق",
+    "sympathetic": "سمپاتیک",
+    "nerves": "اعصاب"
+   },
+   "factIds": [
+    "PY2-015"
+   ],
+   "variants": [
+    "vasomotor centre"
+   ],
+   "audit": {
+    "rank": 79,
+    "why": "مرکز کنترل عصبی فشار",
+    "sources": [
+     "Cunningham 5th ch.25 (تأییدشده)",
+     "Ganong 25th ch.32 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "prereq": [
+     "T-PY2-030"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 3,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-115",
+   "en": "Chronotropic effect",
+   "fa": "اثر کرونوتروپیک",
+   "type": "semi",
+   "tier": 2,
+   "definition": "تأثیر یک عامل (عصب یا دارو) بر سرعت ضربان قلب؛ مثبت یعنی تندتر و منفی یعنی کندتر شدن ضربان.",
+   "usage": "Vagal stimulation has a negative chronotropic effect on the heart.",
+   "dict": {
+    "vagal": "واگی",
+    "stimulation": "تحریک",
+    "has": "دارد",
+    "negative": "منفی",
+    "chronotropic": "کرونوتروپیک",
+    "effect": "اثر",
+    "heart": "قلب"
+   },
+   "factIds": [],
+   "forms": [
+    "chronotropy",
+    "chronotropic"
+   ],
+   "audit": {
+    "rank": 137,
+    "why": "جفت اینوتروپی",
+    "sources": [
+     "Cunningham 5th ch.25 (تأییدشده)",
+     "Ganong 25th ch.32 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-127",
+   "en": "Bainbridge reflex",
+   "fa": "رفلکس بین‌بریج",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "تندتر شدن ضربان قلب در پاسخ به کشیده شدن دهلیز راست ناشی از افزایش بازگشت وریدی.",
+   "usage": "The Bainbridge reflex raises heart rate when atrial stretch increases.",
+   "dict": {
+    "bainbridge": "بین‌بریج",
+    "reflex": "رفلکس",
+    "raises": "بالا می‌برد",
+    "heart": "قلب",
+    "rate": "ضربان",
+    "atrial": "دهلیزی",
+    "stretch": "کشش",
+    "increases": "زیاد می‌شود"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 142,
+    "why": "از سرفصل «رفلکس‌های دهلیزی»؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.25 (تأییدشده)",
+     "Ganong 25th ch.32 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-128",
+   "en": "Cushing reflex",
+   "fa": "رفلکس کوشینگ",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پاسخ ایسکمیک مرکز وازوموتور به افزایش فشار داخل جمجمه که با فشار خون بالا و کندی ضربان قلب همراه است.",
+   "usage": "Raised intracranial pressure triggers the Cushing reflex and slows the heart.",
+   "dict": {
+    "raised": "بالا رفته",
+    "intracranial": "داخل جمجمه",
+    "pressure": "فشار",
+    "triggers": "برمی‌انگیزد",
+    "cushing": "کوشینگ",
+    "reflex": "رفلکس",
+    "slows": "کند می‌کند",
+    "heart": "قلب"
+   },
+   "factIds": [
+    "PY2-019"
+   ],
+   "audit": {
+    "rank": 174,
+    "why": "از سرفصل",
+    "sources": [
+     "Cunningham 5th ch.25 (تأییدشده)",
+     "Ganong 25th ch.32 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  }
+ ]
+}

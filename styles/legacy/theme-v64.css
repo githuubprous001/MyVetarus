@@ -1,0 +1,1474 @@
+/* =====================================================================
+   theme-v64.css — رابط V6.4: پنجره‌ی درس، نوار مایع، کارت درس، حلقه‌ی جلسه، فلش‌کارت، Dropdown،
+   صفحه‌ی اصلی (کاروسل/جستجو/ادامه)، نتایج، آمار، اهداف، Skeleton، حرکت کاهش‌یافته.
+   (راست‌چین؛ رنگ‌ها از متغیرهای تم + طیف مشترک --liquid-*)
+   ===================================================================== */
+:root {
+  --liquid-grad: linear-gradient(to left, #9c1a22 0.00%, #9c1a22 2.50%, #9e1d1f 5.00%, #a12217 7.50%, #a62b02 10.00%, #a63f00 12.50%, #a65200 15.00%, #a86400 17.50%, #a97500 20.00%, #a98600 22.50%, #a79700 25.00%, #a1a600 27.50%, #98b300 30.00%, #8fbc2a 32.50%, #89c139 35.00%, #86c43f 37.50%, #86c440 40.00%, #7bc750 42.50%, #5ecc72 45.00%, #31d19a 47.50%, #00d3c0 50.00%, #2fd1dd 52.50%, #58cdee 55.00%, #70caf6 57.50%, #79c9f8 60.00%, #6fc2f7 62.50%, #66bbf7 65.00%, #5db3f6 67.50%, #56abf6 70.00%, #50a3f5 72.50%, #4b9bf4 75.00%, #4892f3 77.50%, #4689f1 80.00%, #4680ef 82.50%, #4776ee 85.00%, #486deb 87.50%, #4a62e9 90.00%, #4d57e6 92.50%, #4f4ce2 95.00%, #523fde 97.50%, #5430da 100.00%);   /* V6.4.7: گذار هموار قرمزِ خون ← سبزِ چمنی ← آبیِ آسمانی (از liquidGradient) */
+  --wave-r: 10px; --wave-m: 15px; --wave-k: 3px;   /* هم‌اندازه با WAVE_RESERVE / WAVE_CREST / WAVE_OVERLAP در core/liquid.js */
+  --v64-glass: rgba(255,255,255,.06);
+  --v64-glass-border: rgba(160,170,255,.22);
+  --ring-track: rgba(140,130,200,.22);
+}
+[data-theme="light"] { --v64-glass: rgba(255,255,255,.7); --v64-glass-border: rgba(90,80,170,.2); --ring-track: rgba(90,80,150,.18); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- فلش‌کارت (رفع باگ: بدون preserve-3d؛ هر وجه جدا می‌چرخد، وجه پنهان visibility:hidden است) ---------- */
+.flashcard { display: grid; position: relative; filter: none !important; perspective: none !important; transform: none !important; transform-style: flat !important; -webkit-transform-style: flat !important; transition: none !important; }
+.flashcard > .flashcard-face { position: relative !important; inset: auto !important; grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  transition: transform .55s cubic-bezier(.4,0,.2,1), opacity .3s ease, visibility 0s linear .3s; will-change: transform; }
+.flashcard > .flashcard-front { transform: perspective(1200px) rotateY(0deg); opacity: 1; visibility: visible; transition-delay: 0s, 0s, 0s; }
+.flashcard > .flashcard-back  { transform: perspective(1200px) rotateY(-180deg); opacity: 0; visibility: hidden; }
+.flashcard.flipped > .flashcard-front { transform: perspective(1200px) rotateY(180deg); opacity: 0; visibility: hidden; transition-delay: 0s, 0s, .3s; }
+.flashcard.flipped > .flashcard-back  { transform: perspective(1200px) rotateY(0deg); opacity: 1; visibility: visible; transition-delay: 0s, 0s, 0s; }
+.flashcard:focus-visible > .flashcard-face { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* ---------- نوار مایع ---------- */
+.liquid { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 62px; padding: 10px 16px; border-radius: 16px; overflow: hidden;
+  background: var(--v64-glass); border: 1px solid var(--v64-glass-border); color: var(--text); text-align: right; font: inherit; cursor: default; isolation: isolate; box-shadow: inset 0 1px rgba(255,255,255,.08); }
+button.liquid { cursor: pointer; transition: transform .18s ease, border-color .2s; }
+button.liquid:hover:not(:disabled) { transform: translateY(-1px); border-color: rgba(190,200,255,.5); }
+button.liquid:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.liquid-track { position: absolute; inset: 0; z-index: -1; }
+/* بدنه‌ی مایع به‌اندازه‌ی --wave-r کوتاه‌تر از سطح اسمی تمام می‌شود تا قعرِ موج بتواند عقب برود؛ گرادیانت همچنان روی کل طول نوار نگاشت می‌شود */
+.liquid-fill { position: absolute; top: 0; bottom: 0; inset-inline-start: 0; width: max(0px, calc(var(--p) * 100% - var(--wave-r))); opacity: .62;
+  background-image: var(--liquid-grad); background-repeat: no-repeat; background-size: calc((100% + var(--wave-r)) / max(var(--p), .0001)) 100%; background-position: right center; transition: width .7s cubic-bezier(.3,.7,.2,1); }
+.liquid[style*="--p:0.0000"] .liquid-fill { display: none; }
+/* سطح آب (چپِ پرشدگی در RTL): بوم کوچکی که core/liquid-wave.js با فیزیک تلاطم آب در آن می‌کشد (V6.4.7) */
+.liquid-wave { position: absolute; top: 0; height: 100%; left: calc(-1 * (var(--wave-r) + var(--wave-m))); width: calc(var(--wave-r) + var(--wave-m) + var(--wave-k)); display: block; pointer-events: none; }
+.liquid-body { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; text-shadow: 0 1px 6px rgba(0,0,0,.45); }
+.liquid-label { font-weight: 800; font-size: 15px; overflow-wrap: anywhere; }
+.liquid-meta { font-size: 11px; opacity: .85; font-weight: 600; }
+.liquid-pct { font-weight: 900; font-size: 15px; min-width: 3.2em; text-align: left; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.liquid.empty { opacity: .75; }
+[data-theme="light"] .liquid { color: #17143a; } [data-theme="light"] .liquid-body, [data-theme="light"] .liquid-pct { text-shadow: 0 1px 3px rgba(255,255,255,.7); }
+
+/* ---------- پنجره‌ی درس ---------- */
+.course-window { max-width: 760px; }
+.cw-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+.cw-tab { min-height: 64px; }
+.cw-tab.active { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent), inset 0 1px rgba(255,255,255,.1); }
+.cw-tab .liquid-label { font-size: 17px; }
+.cw-topics { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.cw-topic { min-height: 66px; }
+
+/* ---------- کارت درس (اندازه‌ی کارت دست‌نخورده) ---------- */
+.course-card.v64 { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; cursor: pointer; container-type: inline-size; }   /* V6.4.7.3: کارت «ظرف» است تا متن «مبحث/جلسه» بتواند به پهنای خودش اندازه بگیرد */
+.cc-top { display: flex; align-items: center; gap: 14px; }
+.cc-stats { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; flex: 1; min-width: 0; font-size: clamp(19.8px, calc((100cqw - 108.68px - 14px - 24.75px - 7px) / 3.3), 25.74px); font-weight: 700; color: var(--text-2); }   /* ۱۲ × ۱٫۶۵ × ۱٫۳ = ۲۵٫۷۴px (V6.4.7.3: متن ×۱٫۳ و فاصله‌ی دو خط ۹ ← ۱۴px؛ آیکون چک دست‌نخورده)؛ در کارتِ باریک به‌اندازه‌ای کم می‌شود که «۰ مبحث» در یک خط بماند (کف: اندازه‌ی قبلی ۱۹٫۸px) */
+.cc-stats li { display: flex; align-items: center; gap: 7px; }
+.cc-stats span { overflow-wrap: anywhere; line-height: 1.5; }
+.donut { flex: none; }
+.donut-track { stroke: var(--ring-track); }
+.donut-arc { transition: stroke-dasharray .6s ease; }
+.donut-text { fill: var(--text); font-size: 39.312px; font-weight: 900; }   /* ۲۸٫۰۸ × ۱٫۴ (V6.4.7.3: عدد وسط دونات ۴۰٪ بزرگ‌تر) */
+.tick-ic { flex: none; }
+.course-card.v64 .cc-stats .tick-ic { width: 24.75px; height: 24.75px; }   /* ۱۵ × ۱٫۶۵ */
+.course-card.v64 .course-card-name { font-size: 28px; line-height: 1.35; }   /* ۱۴ × ۲ */
+
+/* ---------- حلقه‌ی جلسه + یادداشت گیت‌ها ---------- */
+.session-ring .ring-q { transition: stroke .3s; }
+.gate-note { grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+.gate-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 99px; font-size: 11px; border: 1px solid var(--gc, var(--border)); background: color-mix(in srgb, var(--gc, #888) 14%, transparent); color: var(--text); }
+.gate-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--gc, #888); }
+/* V6.4.3: «گیت n | ٪درصد» بدون هیچ متنی بعد از درصد؛ فاصله‌ی «گیت n» تا درصد بیشتر از فاصله‌ی معمول (۶px + ۱۰px) */
+.gate-chip .gc-name { font-weight: 800; }
+.gate-chip .gc-pct { margin-inline-start: 10px; font-weight: 700; }
+.session-bar { flex-wrap: wrap; }
+
+/* ---------- لیست‌ها: ردیف فشرده + حاشیه‌ی سبز «باز شده» ---------- */
+.fact-rows { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.fact-row, .term-row { width: 100%; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 14px; text-align: right; font: inherit; color: var(--text);
+  background: var(--v64-glass); border: 2px solid var(--v64-glass-border); cursor: pointer; min-height: 52px; transition: border-color .2s, background .2s; }
+.fact-row:hover, .term-row:hover { border-color: rgba(190,200,255,.5); }
+.fact-row:focus-visible, .term-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fact-row.is-opened, .term-row.is-opened { border-color: #22c55e; background: color-mix(in srgb, #22c55e 10%, var(--v64-glass)); }
+.fact-row-q { flex: 1; min-width: 0; overflow-wrap: anywhere; font-weight: 700; font-size: 14px; line-height: 1.7; }
+.term-row-en { font-weight: 800; direction: ltr; unicode-bidi: isolate; text-align: left; min-width: 7em; }
+.term-row-fa { flex: 1; color: var(--text-2); font-size: 13px; overflow-wrap: anywhere; }
+.term-row-hard { color: #f59e0b; display: inline-flex; }
+.list-group { font-size: 14px; margin: 16px 2px 8px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; } .list-group small { color: var(--text-3); font-weight: 600; font-size: 11px; }
+.list-progress { font-size: 12px; color: var(--text-3); margin: 0 2px 10px; }
+.fact-level { display: flex; gap: 8px; margin-bottom: 10px; } .fact-mode { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.fact-filters { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; } .fact-dd { min-width: 220px; flex: 1; max-width: 340px; }
+.fact-check { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; color: var(--text-2); }
+.fact-pos { text-align: center; color: var(--text-3); font-size: 12px; margin: 8px 0; }
+
+/* ---------- Dropdown اختصاصی ---------- */
+.vdd { position: relative; }
+.vdd-btn { width: 100%; min-height: 46px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 14px; border-radius: 14px; font: inherit; color: var(--text); text-align: right; cursor: pointer;
+  background: var(--v64-glass); border: 1px solid var(--v64-glass-border); }
+.vdd-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.vdd-cur { display: inline-flex; align-items: center; gap: 8px; } .vdd-label { font-weight: 700; font-size: 13px; }
+.vdd-count { min-width: 1.9em; padding: 1px 7px; border-radius: 99px; background: color-mix(in srgb, var(--accent) 22%, transparent); font-size: 11px; text-align: center; }
+.vdd-chev { transition: transform .2s; } .vdd.open .vdd-chev { transform: rotate(180deg); }
+.vdd-list { position: absolute; z-index: 60; inset-inline: 0; top: calc(100% + 6px); margin: 0; padding: 6px; list-style: none; border-radius: 14px; max-height: 330px; overflow-y: auto;
+  background: var(--bg-elev, #14123a); border: 1px solid var(--v64-glass-border); box-shadow: 0 18px 40px rgba(0,0,0,.4); }
+.vdd-list[hidden] { display: none; }
+.vdd-opt { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: 10px; cursor: pointer; font-size: 13px; }
+.vdd-opt:hover, .vdd-opt:focus-visible { background: color-mix(in srgb, var(--accent) 16%, transparent); outline: none; }
+.vdd-opt[aria-selected="true"] { font-weight: 800; background: color-mix(in srgb, var(--accent) 22%, transparent); }
+
+/* ---------- صفحه‌ی اصلی V6.4 ---------- */
+.home-hero.v64 { min-height: 300px; padding: 14px 14px 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+.hero-profile { position: relative; z-index: 3; align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; padding: 5px 7.7px 5px 20.9px; max-width: 100%; box-sizing: border-box; border-radius: 99px; border: 1px solid rgba(190,200,255,.3); background: rgba(14,12,40,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; font: inherit; cursor: pointer; }
+.hero-profile:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.hero-avatar { width: 38px; height: 38px; border-radius: 50%; display: inline-grid; place-items: center; font-weight: 900; font-size: 17px; color: #fff; background: linear-gradient(135deg, #8a5cff, #25c8f4); } .hero-avatar.lg { width: 84px; height: 84px; font-size: 36px; }
+.hero-name { font-weight: 800; font-size: 14px; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+/* V6.4.7.30 بند ۳: آیکون و نام ۱۰٪ عرض مستطیل (۱۴٫۹px از ۱۴۹٫۳px) به لبه‌ی راست نزدیک‌تر (پدینگ راست ۲۲٫۶ ← ۷٫۷px)؛ همان مقدار به پدینگ چپ اضافه شد تا مستطیل کوچک نشود؛ عرض مستطیل با طول نام کش می‌آید (nowrap، فقط وقتی از عرض هدر بیشتر شود با «…» کوتاه می‌شود) */
+.dk { position: relative; z-index: 2; margin-top: auto; outline: none; touch-action: pan-y; }
+.dk:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 22px; }
+.dk-view { position: relative; overflow: hidden; border-radius: 22px; }
+.dk-track { position: relative; display: flex; transition: transform .6s cubic-bezier(.3,.7,.2,1); }
+.dk-slide { flex: 0 0 100%; min-width: 0; padding: 0; }   /* ارتفاع کاروسل = بلندترین کارت؛ متن بریده نمی‌شود */
+.dk-card { height: 100%; min-height: 118px; padding: 14px 18px; border-radius: 22px; display: flex; flex-direction: column; justify-content: center; gap: 6px; color: #fff; border: 1px solid rgba(220,225,255,.32);
+  background: rgba(24,20,66,.42); -webkit-backdrop-filter: blur(16px) saturate(1.3); backdrop-filter: blur(16px) saturate(1.3); box-shadow: inset 0 1px rgba(255,255,255,.2), 0 10px 28px rgba(0,0,0,.25); }
+.dk-body { margin: 0; font-size: 13px; line-height: 1.85; color: #ece9ff; }
+.dk-title { font-weight: 900; color: #fff; }
+.dk-dots { display: flex; justify-content: center; gap: 6px; margin-top: 9px; }
+.dk-dot { width: 7px; height: 7px; border-radius: 99px; background: rgba(255,255,255,.4); transition: width .3s, background .3s; } .dk-dot.on { width: 20px; background: #fff; }
+
+.home-search { position: relative; margin: 14px 0 12px; z-index: 20; }
+.hs-box { display: flex; align-items: center; gap: 8px; padding: 4px 8px 4px 16px; min-height: 54px; border-radius: 18px; background: var(--v64-glass); border: 1px solid var(--v64-glass-border); }
+.hs-box:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
+.hs-ic { background: none; border: 0; color: var(--text-2); cursor: pointer; display: inline-flex; padding: 8px; }
+.hs-input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--text); font: inherit; font-size: 15px; padding: 10px 4px; } .hs-input::-webkit-search-cancel-button { display: none; }
+.ac-box { position: absolute; inset-inline: 0; top: calc(100% + 6px); border-radius: 16px; overflow: hidden; max-height: 60vh; overflow-y: auto; background: var(--bg-elev, #14123a); border: 1px solid var(--v64-glass-border); box-shadow: 0 18px 40px rgba(0,0,0,.4); }
+.ac-box[hidden] { display: none; }
+.ac-item { width: 100%; display: flex; align-items: flex-start; gap: 10px; padding: 11px 14px; border: 0; background: transparent; text-align: right; font: inherit; color: var(--text); cursor: pointer; border-bottom: 1px solid var(--v64-glass-border); }
+.ac-item:last-child { border-bottom: 0; } .ac-item:hover, .ac-item.on { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.ac-type { flex: none; font-size: 10px; padding: 2px 8px; border-radius: 99px; font-weight: 800; background: rgba(120,100,255,.25); } .ac-type.t-term { background: rgba(34,197,94,.25); } .ac-type.t-note { background: rgba(245,158,11,.25); }
+.ac-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .ac-title { font-weight: 700; font-size: 13.5px; overflow-wrap: anywhere; } .ac-sub { color: var(--text-3); font-size: 11px; overflow-wrap: anywhere; }
+.ac-empty { padding: 16px; text-align: center; color: var(--text-3); font-size: 13px; }
+mark { background: rgba(255,214,74,.38); color: inherit; border-radius: 4px; padding: 0 2px; }
+
+.continue-card { position: relative; width: 100%; display: flex; align-items: center; gap: 5.6px; padding: 6.4px 18px; border-radius: 22px; overflow: hidden; text-align: right; font: inherit; color: #fff; cursor: pointer; border: 1px solid rgba(180,190,255,.3); background: linear-gradient(135deg, #1a1650, #0c0b2c); margin-bottom: 14px; isolation: isolate; }
+.continue-art { position: absolute; inset: 0; z-index: -2; background-image: var(--course-art); background-size: cover; background-position: left center; opacity: .5; filter: blur(1.2px); }
+.continue-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(270deg, rgba(10,9,35,.94) 28%, rgba(10,9,35,.55) 68%, rgba(10,9,35,.25)); }
+.continue-ic { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; background: linear-gradient(135deg, #8a5cff, #25c8f4); flex: none; }
+.continue-copy { flex: 1; display: flex; flex-direction: column; gap: 1.6px; min-width: 0; } .continue-copy b { font-size: 16px; font-weight: 900; } .continue-copy small { font-size: 12px; color: #d8d4ff; overflow-wrap: anywhere; line-height: 1.6; }
+.continue-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* ---------- نتایج جستجو ---------- */
+.results-page .home-search { margin-top: 0; } .rs-count { font-size: 13px; color: var(--text-2); margin: 4px 2px 12px; font-weight: 700; }
+.rs-list { display: grid; gap: 12px; } .rs-card { padding: 14px 16px; border-radius: 18px; background: var(--v64-glass); border: 1px solid var(--v64-glass-border); overflow-wrap: anywhere; }
+.rs-meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; font-size: 11px; color: var(--text-3); } .rs-type { color: var(--accent); font-weight: 800; }
+.rs-title { margin: 0 0 6px; font-size: 15px; line-height: 1.8; } .rs-fa { font-weight: 700; margin-bottom: 6px; }
+.rs-field { margin-top: 7px; font-size: 13px; line-height: 1.9; } .rs-field b { display: block; font-size: 11px; color: var(--text-3); margin-bottom: 1px; }
+.rs-more { text-align: center; margin: 16px 0; }
+
+/* ---------- پروفایل ---------- */
+.profile-card { display: flex; align-items: center; gap: 16px; padding: 18px; border-radius: 22px; background: var(--v64-glass); border: 1px solid var(--v64-glass-border); }
+.profile-name { font-size: 20px; font-weight: 900; } .profile-user { color: var(--text-3); }
+.page-title { margin: 0 0 14px; font-size: 22px; font-weight: 900; }
+
+/* ---------- شش کارت آماری (ترتیب DOM در RTL: از راست) ---------- */
+.stat6 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+.stat6-card { min-height: 104px; padding: 12px 8px; border-radius: 18px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: var(--v64-glass); border: 1px solid var(--v64-glass-border); }
+.stat6-label { font-size: 11.5px; font-weight: 800; color: var(--text-2); line-height: 1.5; } .stat6-value { font-size: clamp(22px, 6vw, 30px); font-weight: 900; line-height: 1.2; } .stat6-sub { font-size: 10px; color: var(--text-3); line-height: 1.4; }
+.stat6-flip { position: relative; width: 100%; min-height: 52px; display: grid; } .stat6-face { grid-area: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; transition: opacity .45s ease; } .stat6-face.on { opacity: 1; }
+
+/* ---------- اهداف یادگیری ---------- */
+.goals-page { max-width: 640px; } .gl-hint { color: var(--text-3); font-size: 12px; line-height: 1.9; margin: 0 0 12px; }
+.gl-bar { grid-column: 1 / -1; min-height: 12px !important; padding: 0 !important; border-radius: 99px; } .gl-bar .liquid-body { display: none; }
+.hg-row { display: flex; justify-content: space-between; font-size: 12.5px; margin: 8px 2px 4px; font-weight: 700; }
+.home-goal-card .gl-bar { margin-bottom: 2px; }
+
+/* ---------- Skeleton ---------- */
+.sk-bone { display: block; border-radius: 10px; background: linear-gradient(100deg, rgba(150,150,200,.12) 30%, rgba(190,190,240,.24) 50%, rgba(150,150,200,.12) 70%); background-size: 200% 100%; animation: sk-shimmer 1.4s ease infinite; }
+@keyframes sk-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+.sk-card-box { display: flex; flex-direction: column; justify-content: flex-start; }
+
+/* ---------- منوی کشویی: اسکرول‌بار باریک‌تر + فضای ثابت (بدون پرش محتوا) ---------- */
+.drawer-nav { overflow-y: auto; scrollbar-gutter: stable; scrollbar-width: thin; scrollbar-color: var(--border-strong, rgba(150,150,200,.4)) transparent; }
+.drawer-nav::-webkit-scrollbar { width: 4px; } .drawer-nav::-webkit-scrollbar-thumb { background: var(--border-strong, rgba(150,150,200,.4)); border-radius: 99px; }
+
+/* ---------- حرکت کاهش‌یافته ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .liquid-wave, .sk-bone { animation: none !important; }
+  .liquid-fill, .dk-track, .donut-arc, .donut-bar, .stat6-face, .vdd-chev, .session-ring .ring-q { transition: none !important; }
+  .flashcard > .flashcard-face { transition: none !important; }
+  button.liquid:hover:not(:disabled) { transform: none; }
+}
+[data-motion="reduce"] .liquid-wave, [data-motion="reduce"] .sk-bone { animation: none !important; }
+[data-motion="reduce"] .liquid-fill, [data-motion="reduce"] .dk-track, [data-motion="reduce"] .donut-arc, [data-motion="reduce"] .donut-bar, [data-motion="reduce"] .stat6-face { transition: none !important; }
+[data-motion="reduce"] .flashcard > .flashcard-face { transition: none !important; }
+
+@media (max-width: 480px) { .stat6 { gap: 8px; } .stat6-card { padding: 10px 6px; min-height: 98px; } .cc-top { gap: 10px; } }
+
+/* هوک‌های ساختاری (بدون استایل مستقل) */
+.continue-arrow { flex: none; opacity: .85; display: inline-flex; }
+.home-v64 { padding-bottom: 28px; }
+.term-list { display: block; }
+.fact-sessions { margin-bottom: 8px; }
+.rs-top { margin-bottom: 8px; }
+.profile-page { max-width: 560px; }
+.sk-wrap { padding-top: 8px; }
+.stat6-card.flip { overflow: hidden; }
+
+.cw-topic.is-last { border-color: color-mix(in srgb, var(--accent) 70%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent); }
+.rs-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; } .rs-chip { font-size: 11px; padding: 3px 10px; border-radius: 99px; background: rgba(120,100,255,.18); border: 1px solid var(--v64-glass-border); }
+.rs-lv { font-size: 10px; padding: 1px 8px; border-radius: 99px; background: rgba(34,197,94,.2); }
+.profile-body { min-height: 120px; }
+
+/* هدف لمسی حداقل ۴۴px برای کنترل‌های اصلی */
+.fact-level .btn, .fact-mode .btn, .home-text-action { min-height: 44px; }
+.hs-ic { min-width: 44px; min-height: 44px; justify-content: center; align-items: center; }
+
+/* کارت درس در موبایل: اندازه‌ی خارجی کارت نسبت به V6.3 بزرگ‌تر نمی‌شود (۱۸۰×۱۷۰) */
+@media (max-width: 520px) {
+  /* V6.4.7: دونات ۱٫۳ برابر شد؛ برای اینکه کارت دوباره دو‌خطی/بلندتر نشود، فاصله‌های داخلی افقی کمی کم شد */
+  .course-card.v64 { padding: 14px 3px; gap: 10px; }   /* V6.4.7.1: padding افقی ۷ ← ۳ تا با دونات ۱٫۱ برابر «۰ مبحث / ۰ جلسه» در یک خط بماند */
+  .course-card.v64 .cc-top { gap: 2px; align-items: center; }   /* V6.4.7.1: دو خط (مبحث/جلسه) دقیقاً وسط دونات؛ فاصله‌ی بالا و پایینشان تا لبه‌ی دونات برابر */
+  .course-card.v64 .donut { width: 85.8px; height: 85.8px; }   /* ۶۰ × ۱٫۳ × ۱٫۱ (V6.4.7.1) */
+  .course-card.v64 .cc-stats { font-size: clamp(17.325px, calc((100cqw - 85.8px - 2px - 21.45px - 4px - 2px) / 3.3), 22.5225px); gap: 11px; }   /* ۱۰٫۵ × ۱٫۶۵ × ۱٫۳ = ۲۲٫۵۲۲۵px (V6.4.7.3: متن ×۱٫۳ و فاصله‌ی دو خط ۷ ← ۱۱px)؛ در کارتِ باریک (گوشی ≈۳۹۰px) به‌اندازه‌ای کم می‌شود که «۰ مبحث» در یک خط بماند (کف: اندازه‌ی قبلی ۱۷٫۳۲۵px) */
+  .course-card.v64 .cc-stats li { gap: 4px; align-items: center; }
+  .course-card.v64 .cc-stats span { word-break: keep-all; overflow-wrap: normal; line-height: 1.5; }
+  .course-card.v64 .cc-stats .tick-ic { width: 21.45px; height: 21.45px; margin-top: 0; }   /* ۱۳ × ۱٫۶۵ */
+  .course-card.v64 .course-card-name { font-size: 30px; }   /* ۱۵ × ۲ */
+}
+
+/* =====================================================================
+   V6.4.2 — اصلاح‌های رابط (بندهای ۵، ۶ و ۸)
+   ===================================================================== */
+
+/* ---------- ۵) سرصفحه‌ی «والد ← عنوان» (پنجره‌ی درس، صفحه‌ی مطالعه، صفحه‌ی چکیده‌ها؛ هر سه دقیقاً یکسان) ----------
+   متن والد: هم‌اندازه‌ی عنوان، ضخامت ≈۶۰٪ عنوان (۹۰۰ × ۰٫۶ = ۵۴۰)، کمی راست‌تر (بدون padding و آیکون قبلی).
+   فاصله‌ی دو متن = ۱۰٪ عرض گوشی (۱۰vw؛ سقف ۵۶px روی صفحه‌های پهن) و فلش درست وسط آن،
+   هم‌اندازه (۱em) و هم‌ضخامت عنوان، جهت از والد به عنوان (در راست‌چین: به سمت چپ). */
+.crumb-head { --crumb-fs: clamp(20px, 5vw, 26px); --crumb-w-title: 900; --crumb-w-back: 400; display: flex; align-items: center; gap: 0; margin: 0 0 14px; font-size: var(--crumb-fs); line-height: 1.4; }
+.crumb-back { font: inherit; font-size: var(--crumb-fs); font-weight: var(--crumb-w-back); line-height: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; min-height: 44px; flex: none; white-space: nowrap; cursor: pointer; }
+.crumb-back:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.crumb-sep { flex: none; width: min(10vw, 56px); display: inline-flex; align-items: center; justify-content: center; }
+.crumb-arrow { width: 1em; height: 1em; flex: none; stroke-width: 3.4; }
+.crumb-title { margin: 0; min-width: 0; font-size: var(--crumb-fs); font-weight: var(--crumb-w-title); line-height: inherit; overflow-wrap: anywhere; }
+
+/* ---------- ۸) مربع‌های نمره: ترتیب آسان (راست) ← فراموشی (چپ) در HTML اعمال شده؛ متن‌ها و مربع‌ها ×۱٫۳۵ ---------- */
+:root { --k-grade: 1.35; }
+/* مربع‌های نمره (اصطلاحات: ۱۲px، چکیده‌ها: ۱۱px؛ ارتفاع ۵۲px — موبایل ≤۷۰۰px: ۱۰px و ۴۸px) */
+.grade-group .btn { font-size: calc(12px * var(--k-grade)); min-height: calc(52px * var(--k-grade)); }
+.fact-grades .btn { font-size: calc(11px * var(--k-grade)); min-height: calc(52px * var(--k-grade)); }
+.fact-grades .btn kbd { font-size: calc(11px * var(--k-grade)); padding: calc(1px * var(--k-grade)) calc(6px * var(--k-grade)); margin-inline-start: calc(6px * var(--k-grade)); }
+@media (max-width: 700px) {
+  .grade-group .btn, .fact-grades .btn { font-size: calc(10px * var(--k-grade)); min-height: calc(48px * var(--k-grade)); padding: calc(7px * var(--k-grade)) calc(3px * var(--k-grade)); }
+}
+/* دو مربع پایینی «قبلی | بعدی» (بعد از نمایش پاسخ): ۱۳٫۵px (موبایل ≤۶۰۰px: ۱۲px)، ارتفاع ۴۸px، آیکون ۱۶px */
+.flashcard-nav-row.two .btn { font-size: calc(13.5px * var(--k-grade)); min-height: calc(48px * var(--k-grade)); padding: calc(8px * var(--k-grade)) calc(16px * var(--k-grade)); gap: calc(6px * var(--k-grade)); }
+.flashcard-nav-row.two .btn .icon { width: calc(16px * var(--k-grade)); height: calc(16px * var(--k-grade)); }
+@media (max-width: 600px) {
+  .flashcard-nav-row.two .btn { font-size: calc(12px * var(--k-grade)); padding: calc(8px * var(--k-grade)) calc(10px * var(--k-grade)); }
+}
+
+/* ======================= V6.4.4 ======================= */
+/* ۱۳) «پایه | چالشی» — دو مستطیل هم‌اندازه (هرکدام نصف عرض) و هم‌عرض/هم‌قد با نوار «جلسه‌ها | مرور | لیست» و بقیه‌ی المان‌های صفحه؛
+   همان قاب، همان ارتفاع (۴۴px)، همان گردی و همان رنگ فعال؛ لبه‌های راست و چپ دقیقاً روی لبه‌ی بقیه‌ی المان‌هاست. */
+.fact-level, .fact-mode {
+  display: flex; flex-wrap: nowrap; align-items: stretch; gap: 5px; width: 100%; box-sizing: border-box;
+  padding: 5px; margin: 0 0 10px; border: 1px solid var(--aurora-line); border-radius: 18px;
+  background: rgba(10,10,34,.72); box-shadow: inset 0 1px rgba(255,255,255,.035);
+}
+[data-theme="light"] .fact-level, [data-theme="light"] .fact-mode { background: rgba(234,231,250,.78); }
+.fact-level .btn, .fact-mode .btn {
+  flex: 1 1 0; min-width: 0; min-height: 44px; display: inline-flex; justify-content: center; align-items: center;
+  padding: 8px 14px; border: 1px solid transparent; border-radius: 13px;
+  color: var(--text-3); background: transparent; font-size: 12px; font-weight: 850; text-align: center;
+}
+.fact-level .btn.primary, .fact-mode .btn.primary {
+  color: #fff; background: linear-gradient(110deg,#4d2ed9,#8751ed); border-color: rgba(198,170,255,.34); box-shadow: 0 5px 17px rgba(90,56,213,.28);
+}
+
+/* ۱۵–۱۷) فلش‌کارت اصطلاحات: کلمه و آیکون‌های داخل کارت ×۱٫۵؛ سه آیکون هم‌ردیف زیر کلمه (از راست: بلندگو، چکیده‌های مرتبط، سخت) */
+:root { --k-card: 1.5; }
+.flashcard > .flashcard-front .term-en {
+  font-size: calc(clamp(27px, 5vw, 40px) * var(--k-card)); line-height: 1.15; margin-bottom: 0;
+  max-width: 100%; overflow-wrap: anywhere; text-align: center;
+}
+.flashcard > .flashcard-back .term-fa {
+  font-size: calc(clamp(22px, 3.8vw, 31px) * var(--k-card)); line-height: 1.35; max-width: 100%; overflow-wrap: anywhere; text-align: center;
+}
+.fc-tools { display: flex; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 14px; margin-top: 8px; max-width: 100%; }
+.flashcard-back .fc-tools { margin-top: var(--s-3, 12px); }
+.fc-tool-wrap { position: relative; display: inline-flex; flex: none; }
+.fc-tool {
+  box-sizing: border-box; flex: none; height: calc(36px * var(--k-card)); min-width: calc(36px * var(--k-card)); padding: 0;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; overflow: hidden; cursor: pointer;
+  border: 1px solid var(--aurora-line, rgba(143,118,255,.3)); background: rgba(75,172,226,.13); color: var(--aurora-cyan, #4bace2);
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .15s ease;
+}
+.fc-tool .icon, .fc-tool svg { width: calc(20px * var(--k-card)); height: calc(20px * var(--k-card)); flex: none; }
+.fc-tool:hover { transform: scale(1.06); }
+.fc-tool:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.fc-pill { padding: 0 11px; }   /* بسته: 30px آیکون + ۲×۱۱ + حاشیه ۲ = ۵۴px، هم‌اندازه‌ی بلندگو */
+.fc-speak { color: var(--aurora-cyan, #4bace2); }
+.fc-related { color: #b79bff; background: rgba(143,118,255,.14); }
+.fc-hard { color: #f59e0b; background: rgba(245,158,11,.12); border-color: rgba(245,158,11,.35); }
+.fc-hard.on { color: #1b1203; background: #f59e0b; border-color: #f59e0b; }
+/* کشو: متن از کنار آیکون باز می‌شود (آیکون سمت راست می‌ماند، متن به چپ کشیده می‌شود) */
+.fc-pill-label {
+  max-width: 0; opacity: 0; overflow: hidden; white-space: nowrap; font-size: 15px; font-weight: 800; line-height: 1;
+  transition: max-width .3s ease, opacity .2s ease, margin .3s ease;
+}
+.fc-pill.open .fc-pill-label { max-width: 10em; opacity: 1; margin-inline-start: 8px; margin-inline-end: 6px; }
+/* شمارنده‌ی چکیده‌های مرتبط: دایره‌ی سبز، بالا-راست آیکون، بخشی از آن روی آیکون می‌افتد */
+.fc-badge {
+  position: absolute; top: -7px; right: -7px; z-index: 2; box-sizing: border-box; min-width: 22px; height: 22px; padding: 0 5px;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; pointer-events: none;
+  background: #16a34a; color: #fff; font-size: 12px; font-weight: 900; line-height: 1; box-shadow: 0 2px 6px rgba(0,0,0,.35);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fc-tool, .fc-pill-label { transition: none !important; }
+}
+[data-motion="reduce"] .fc-tool, [data-motion="reduce"] .fc-pill-label { transition: none !important; }
+
+/* ======================= V6.4.5 ======================= */
+/* ۱۸) سرتیتر گروه‌های لیست اصطلاحات (آیکون کتاب باز: «جلسه n · x از y باز شده · ✔ مطالعه‌شده»؛ آیکون تاس: «جلسه n · ✔ جلسه مطالعه‌شده»)
+   تیک سمت راستِ متن «مطالعه‌شده» است (اولین فرزند در راست‌چین = راست‌ترین)؛ نقطه‌ی «·» حذف شد؛
+   فاصله‌ی «x از y باز شده» تا «مطالعه‌شده» اندکی بیشتر: ۱۶px (۸px فاصله‌ی flex + ۸px حاشیه؛ قبلاً حدود ۱۰px با « · »). */
+.lg-done { display: inline-flex; align-items: center; gap: 4px; }
+.lg-tick { display: inline-block; line-height: 1; }
+.lg-count, .lg-done { white-space: nowrap; }   /* «x از y باز شده» و «✔ مطالعه‌شده» هرگز وسط عبارت نمی‌شکنند؛ در عرض کم کل بخش به خط بعد می‌رود */
+.list-group .lg-done { margin-inline-start: 8px; }
+.list-progress { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 16px; row-gap: 2px; }
+
+/* ۱۹) متن‌های فلش‌کارت اصطلاحات و لیست اصطلاحات ×۱٫۵ (متغیر --k-text).
+   کلمه‌ی انگلیسی/معنی فارسی روی کارت در V6.4.4 همین‌طور ×۱٫۵ شده بود و دوباره بزرگ نمی‌شود. */
+:root { --k-text: 1.5; }
+.flashcard-progress span { font-size: calc(12px * var(--k-text)); }
+.flashcard-usage, .flashcard-mnemonic { font-size: calc(var(--fs-sm, 13.5px) * var(--k-text)); }
+.flashcard .badge, .term-row .badge { font-size: calc(10px * var(--k-text)); padding: calc(4px * var(--k-text)) calc(9px * var(--k-text)); }
+.list-group { font-size: calc(14px * var(--k-text)); }
+.list-group small { font-size: calc(11px * var(--k-text)); }
+.list-progress { font-size: calc(12px * var(--k-text)); }
+.term-row-en { font-size: calc(15px * var(--k-text)); }
+.term-row-fa { font-size: calc(13px * var(--k-text)); }
+.term-row-hard .icon, .term-row-hard svg { width: calc(13px * var(--k-text)); height: calc(13px * var(--k-text)); }
+/* موبایل/تبلت باریک: با متن بزرگ‌تر یک ردیف جا نمی‌شود؛ کلمه‌ی انگلیسی خط اول (تمام‌عرض)، معنی فارسی + برچسب (+ پرچم سخت) خط دوم.
+   در صفحه‌ی پهن همان چیدمان تک‌خطی قبلی می‌ماند. */
+@media (max-width: 760px) {
+  .term-row { flex-wrap: wrap; row-gap: 2px; }
+  .term-row-en { flex: 1 1 100%; min-width: 0; overflow-wrap: anywhere; text-align: right; }   /* راست‌چین مثل قبل (متن لاتین خودش ltr می‌ماند) */
+  .term-row-fa { flex: 1 1 0; min-width: 0; }
+}
+
+/* ======================= V6.4.6 ======================= */
+/* پنجره‌ی راهنما (دکمه‌ی «؟») — فقط از توکن‌های تم استفاده می‌کند، پس در هر دو حالت درست است */
+.help-modal { max-width: 520px; max-height: min(88dvh, 760px); display: flex; flex-direction: column; }
+.help-list { display: grid; gap: 10px; overflow-y: auto; margin: 0 -4px; padding: 2px 4px; min-height: 0; }
+.help-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 16px; background: var(--bg-3); border: 1px solid var(--border); }
+.help-ic { flex: none; width: 38px; height: 38px; display: inline-grid; place-items: center; border-radius: 12px; color: var(--accent); background: var(--accent-soft); }
+.help-title { margin: 0 0 2px; font-size: 14px; font-weight: 900; color: var(--text); }
+.help-desc { margin: 0; font-size: 12.5px; line-height: 1.9; color: var(--text-2); }
+.help-note { margin: 12px 2px 0; font-size: 11.5px; line-height: 1.8; color: var(--text-3); }
+.help-note a { color: var(--accent); }
+
+/* ======================= V6.4.7 ======================= */
+/* ۴) ضخامت متن والد («درس‌ها» / نام درس) نسبت به عنوان (نام درس / نام مبحث)
+   مقدار قبلی ۵۴۰ (۶۰٪ از ۹۰۰) روی فونت‌های دارای وزن‌های ثابت (Regular/Bold) به نزدیک‌ترین وزن گرد می‌شد
+   و ۵۴۰ و ۹۰۰ هر دو Bold رسم می‌شدند (یعنی هم‌ضخامت). حالا والد روی وزن Regular (۴۰۰) است که روی همه‌ی فونت‌ها
+   واقعاً نازک‌تر رسم می‌شود (نسبت ضخامت خط Regular به Bold ≈ ۶۰٪). برای تنظیم دقیق‌تر فقط --crumb-w-back را عوض کن. */
+
+/* ۵) درصدها داخل پنجره‌ی درس (تب‌های اصطلاحات/چکیده‌ها + مستطیل مبحث‌ها): ۱۵px × ۱٫۳ */
+.course-window .liquid-pct { font-size: calc(15px * 1.3); min-width: calc(3.2 * 15px); }   /* عرض حداقل ستون درصد مثل قبل (۴۸px) تا جای متن/برچسب تب کم نشود */
+.course-window .cw-tab .liquid-label { white-space: nowrap; }
+
+/* ۶) مستطیل‌های «آسان تا فراموشی»: فقط عرض −۳۰٪ و متن +۱۵٪؛ مستطیل‌های «قبلی | بعدی»: عرض −۳۵٪ و متن +۱۵٪
+   ارتفاع و فاصله‌ی بین مستطیل‌ها بدون تغییر؛ مجموعه وسط ردیف می‌ماند. */
+:root { --grade-w: 0.91; --nav-w: 0.8775; --grade-h: 0.7; --nav-h: 0.65; --grade-text-k: 1.15; --grade-gap: 8px; --nav-gap: 9px; }   /* V6.4.7.1: عرض ×۱٫۳ (۰٫۷ ← ۰٫۹۱) و ارتفاع ×۰٫۷؛ قبلی/بعدی: عرض ×۱٫۳۵ (۰٫۶۵ ← ۰٫۸۷۷۵) و ارتفاع ×۰٫۶۵ */
+@media (max-width: 700px) { :root { --grade-gap: 6px; } }
+.grade-group, .fact-grades {
+  gap: var(--grade-gap); justify-content: center;
+  grid-template-columns: repeat(4, calc((100% - 3 * var(--grade-gap)) / 4 * var(--grade-w)));
+}
+.grade-group .btn { font-size: calc(12px * var(--k-grade) * var(--grade-text-k)); white-space: nowrap; }
+.fact-grades .btn { font-size: calc(11px * var(--k-grade) * var(--grade-text-k)); white-space: nowrap; }
+@media (max-width: 700px) {
+  .grade-group .btn, .fact-grades .btn { font-size: calc(10px * var(--k-grade) * var(--grade-text-k)); padding-inline: 2px; }
+}
+.flashcard-nav-row.two {
+  gap: var(--nav-gap); justify-content: center;
+  grid-template-columns: repeat(2, calc((100% - var(--nav-gap)) / 2 * var(--nav-w)));
+}
+.flashcard-nav-row.two .btn { font-size: calc(13.5px * var(--k-grade) * var(--grade-text-k)); white-space: nowrap; }
+@media (max-width: 600px) {
+  .flashcard-nav-row.two .btn { font-size: calc(12px * var(--k-grade) * var(--grade-text-k)); padding-inline: calc(6px * var(--k-grade)); }
+}
+
+/* ======================= V6.4.7 — بندهای ۸ تا ۱۲ (۲۹ نوامبر ۲۰۲۶) ======================= */
+/* ۸) سه آیکون کارت («تلفظ | چکیده‌های مرتبط | سخت») پایین و سمت راست کارت‌اند (هر دو رو).
+      .fc-tools خودش dir="rtl" دارد، پس flex-start = راست. روی روی کارت، کلمه در فضای بالای آیکون‌ها وسط می‌ماند؛
+      پشت کارت، آیکون‌ها با margin-top:auto ته کارت می‌نشینند و اگر متن بلند بود بعد از متن می‌آیند (هیچ‌وقت روی متن نمی‌افتند). */
+.fc-tools { align-self: stretch; justify-content: flex-start; }
+.flashcard > .flashcard-front .term-en { margin-block: auto; }
+.flashcard-front .fc-tools { margin-top: 12px; }
+
+/* ۱۱) پشت کارت: برچسب نوع («قابل حدس | نیمه‌قابل حدس | حفظی») پایین-چپ، سه آیکون پایین-راست، هر دو در یک ردیف ته کارت.
+      ردیف dir=ltr است (اولین فرزند = برچسب = چپ)؛ .fc-tools خودش dir=rtl دارد. اگر کشوی آیکون باز شود و جا نماند، آیکون‌ها به ردیف بعد می‌روند. */
+.flashcard-back .fc-bottom-row { align-self: stretch; margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; direction: ltr; }
+.flashcard-back .fc-bottom-row .fc-tools { margin-top: 0; margin-left: auto; align-self: auto; flex: none; }
+
+/* ۱۰) لیست اصطلاحات: عرض هر مستطیل ×۰٫۵ (وسط‌چین)، متن‌های لیست −۴۰٪ (--k-list = ۰٫۶ از اندازه‌ی فعلی)،
+      متن و ✔ سرتیتر «x از y باز شده / ✔ مطالعه‌شده» −۴۰٪؛ «جلسه n» بدون تغییر.
+      چیدمان ردیف: برچسب همیشه بالا-چپ ردیف است (float چپ)؛ کلمه‌ی انگلیسی (راست‌چین) اگر کنار برچسب جا شد در همان خط اول می‌آید،
+      وگرنه بدون شکستن وسط کلمه زیر برچسب می‌رود؛ معنی فارسی زیر هر دو. پرچم «سخت» سمت راستِ برچسب است
+      (گروه .term-row-tags با dir=rtl: اول پرچم، بعد برچسب). عرض ردیف را با --term-row-w عوض کن. */
+:root { --term-row-w: 50%; --k-list: 0.6; }
+.term-list .term-row { display: block; width: var(--term-row-w); margin-inline: auto; text-align: right; }
+.term-list .term-row-tags { float: left; display: flex; align-items: center; gap: 6px; direction: rtl; margin: 0 8px 4px 0; }
+.term-list .term-row-en { display: flow-root; width: max-content; max-width: 100%; min-width: 0; text-align: right; overflow-wrap: break-word; line-height: 1.5; font-size: calc(15px * var(--k-text) * var(--k-list)); }   /* flow-root + max-content: کل کلمه کنار برچسب جا شد همان‌جا؛ وگرنه کامل زیر برچسب می‌رود (هیچ‌وقت وسط کلمه نمی‌شکند مگر از کل عرض ردیف بلندتر باشد) */
+.term-list .term-row-fa { display: block; clear: both; min-width: 0; margin-top: 4px; line-height: 1.6; font-size: calc(13px * var(--k-text) * var(--k-list)); }
+.term-row .badge { font-size: calc(10px * var(--k-text) * var(--k-list)); padding: calc(4px * var(--k-text) * var(--k-list)) calc(9px * var(--k-text) * var(--k-list)); }
+.term-row-hard .icon, .term-row-hard svg { width: calc(13px * var(--k-text) * var(--k-list)); height: calc(13px * var(--k-text) * var(--k-list)); }
+.list-group small { font-size: calc(11px * var(--k-text) * var(--k-list)); }
+.list-progress { font-size: calc(12px * var(--k-text) * var(--k-list)); }
+
+/* ۱۲) مستطیل‌های «این جلسه آماده آزمون است» / «جلسه کامل شد»: تیک دیگر آیکون تکیِ بالای متن نیست؛
+      هم‌اندازه‌ی متن، اول خط اول عنوان (در راست‌چین = راستِ متن) و هم‌خط با آن است. */
+.session-complete-card h3 .session-complete-icon { display: inline-block; margin: 0; margin-inline-end: .4em; vertical-align: -.2em; line-height: 1; }
+.session-complete-card h3 .session-complete-icon svg { width: 1.15em; height: 1.15em; position: relative; top: .1em; }
+
+/* ۱۳) مستطیل‌های پایان مرور («این جلسه آماده آزمون است» / «جلسه کامل شد»): دکمه‌ی «شروع مرور» داخل مستطیل
+      با حاشیه‌ی بنفش و پس‌زمینه‌ی ملایم (متن‌های توضیحی و «بازگشت به خانه» حذف شدند). */
+.btn.review-start { min-width: 150px; justify-content: center; border: 1.5px solid rgba(179,151,255,.62);
+  background: linear-gradient(145deg, rgba(122,92,255,.20), rgba(70,60,170,.14)); color: var(--text);
+  box-shadow: 0 4px 14px rgba(93,51,218,.16), inset 0 1px rgba(255,255,255,.06); }
+.btn.review-start:hover:not(:disabled) { border-color: rgba(205,184,255,.9); background: linear-gradient(145deg, rgba(122,92,255,.30), rgba(70,60,170,.22)); }
+.session-complete-card h3 { margin-bottom: 0; }
+
+/* ۱۴) چکیده‌ها ← تب «جلسه‌ها»: برچسب «پایه/چالش» و نام مبحث حذف؛ شناسه‌ی چکیده (مثل PY1-011) بالا-چپِ کارت و هم‌ردیف
+      با سؤال (سؤال خط اول، راست). دکمه‌ی «نمایش جواب» بدون راهنمای «Space» و متنش ۲۵٪ بزرگ‌تر. */
+.fact-card-s .fact-head { display: flex; align-items: flex-start; gap: 12px; direction: rtl; margin: 2px 0 17px; }
+.fact-card-s .fact-head .fact-q { flex: 1; min-width: 0; margin: 0; }
+.fact-card-s .fact-head .fact-id { flex: none; margin: 0; margin-top: 6px; }
+.fact-card-s .fact-meta { margin-bottom: 10px; }
+.fact-card-s .fact-reveal { font-size: calc(var(--fs-sm, 13.5px) * 1.25); }
+
+/* ۱۵) چکیده‌ها: نوار پیشرفت «x از y» همان نوار بخش اصطلاحات است (کلاس‌های .flashcard-progress*). */
+
+/* ۱۶) چکیده‌ها — پایین پاسخ (زیر خط، هم‌ردیف با منبع):
+      منبع سمت چپ؛ آیکون‌های «سخت» و «گزارش خطا» سمت راست، دقیقاً همان آیکون/اندازه/افکت/کشوی فلش‌کارت اصطلاحات
+      (کلاس‌های .fc-tool .fc-pill .fc-pill-label؛ آیکون ۳۰px، قرص ۵۴px، کلیک اول = باز شدن کشو، کلیک دوم = اجرا).
+      ردیف dir=ltr است (اولین فرزند = منبع = چپ)؛ .fc-tools خودش dir=rtl دارد: اول «گزارش خطا» (راست‌ترین)، بعد «سخت». */
+.fact-foot { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--aurora-line); display: flex; align-items: center; justify-content: space-between; gap: 12px; direction: ltr; }
+.fact-foot .fact-src { flex: 1 1 auto; min-width: 0; margin: 0; padding: 0; border: 0; direction: ltr; text-align: left; overflow-wrap: anywhere; }
+.fact-pills, .fact-foot .fc-tools { flex: none; align-self: auto; margin: 0; width: auto; justify-content: flex-start; }
+/* آیکون «گزارش خطا»: هم‌قد و هم‌شکل بقیه‌ی آیکون‌های کشویی؛ رنگ سرخ‌گلی با گرادیان ملایم، درخشش و حلقه‌ی داخلی */
+.fc-report {
+  color: #fb7185; border-color: rgba(251,113,133,.42);
+  background: linear-gradient(145deg, rgba(244,63,94,.24), rgba(244,63,94,.07));
+  box-shadow: 0 3px 12px rgba(244,63,94,.18), inset 0 1px rgba(255,255,255,.08);
+}
+.fc-report:hover { border-color: rgba(251,113,133,.7); box-shadow: 0 4px 16px rgba(244,63,94,.32), inset 0 1px rgba(255,255,255,.12); }
+.fc-report.open { color: #fff; background: linear-gradient(145deg, #f43f5e, #be123c); border-color: #fb7185; box-shadow: 0 5px 18px rgba(244,63,94,.38), inset 0 1px rgba(255,255,255,.22); }
+.fc-report svg { filter: drop-shadow(0 1px 2px rgba(244,63,94,.35)); }
+.fact-report-title { display: flex; align-items: center; gap: 8px; }
+.fact-report-title svg { color: #fb7185; flex: none; }
+/* زیر مربع‌های «آسان تا فراموشی»، مستطیل‌های «قبلی | بعدی» (همان ظرف و فاصله‌ی فلش‌کارت اصطلاحات) */
+.fact-actions .fact-grades { margin-top: 0; }
+.fact-actions .flashcard-nav-row { margin: 0; }
+
+/* ======================= V6.4.7.1 (۲۹ نوامبر ۲۰۲۶) ======================= */
+/* ۱) «چکیده‌های مرتبط» و «گزارش خطا»: هر لایه‌ای که پشت/روی متن کشو می‌افتاد و آن را کم‌رنگ و محو می‌نمایاند حذف شد —
+      درخشش و سایه‌ی دور برچسب، خط روشن داخلی، سایه‌ی آیکون، پس‌زمینه‌ی نیمه‌شفاف (کارت از پشتش دیده می‌شد) و محو شدنِ متن
+      هنگام باز شدن کشو (opacity). حالا پس‌زمینه یک رنگ تخت و مات است و متن همیشه با opacity:1 و کاملاً شفاف نوشته می‌شود
+      (کشو فقط با max-width باز/بسته می‌شود). */
+.fc-pill-label { opacity: 1; text-shadow: none; transition: max-width .3s ease, margin .3s ease; }
+.fc-pill.open .fc-pill-label { opacity: 1; }
+.fc-related { color: #cdbcff; background: #261f55; border-color: rgba(183,155,255,.45); box-shadow: none; }
+.fc-related:hover { background: #2d2563; border-color: rgba(183,155,255,.7); box-shadow: none; }
+.fc-related.open { color: #e4d9ff; background: #2d2563; }
+.fc-report { color: #ff93a5; background: #3b1423; border-color: rgba(251,113,133,.5); box-shadow: none; }
+.fc-report:hover { background: #461829; border-color: rgba(251,113,133,.75); box-shadow: none; }
+.fc-report.open { color: #fff; background: #d81b45; border-color: #fb7185; box-shadow: none; }
+.fc-report svg, .fc-related svg { filter: none; }
+
+/* ۳) کارت درس: دو خط «مبحث / جلسه» همیشه (دسکتاپ و موبایل) دقیقاً وسط دایره‌ی دونات‌اند — مرکزِ عمودی ستون با مرکز دونات یکی است،
+      پس فاصله‌ی بالای خط اول و پایین خط دوم تا لبه‌ی دونات برابر می‌شود. تیک‌ها «چک تأیید» سبز (دایره‌ی پُر + تیک سفید) و هم‌اندازه‌ی متن‌اند. */
+.course-card.v64 .cc-top { align-items: center; }
+.course-card.v64 .cc-stats { align-self: center; }
+.course-card.v64 .cc-stats li { align-items: center; }
+.course-card.v64 .cc-stats .tick-ic { margin-top: 0; }
+
+/* ۴) مربع‌های «آسان تا فراموشی»: فقط خودِ مربع — عرض ×۱٫۳ (--grade-w: ۰٫۷ ← ۰٫۹۱) و ارتفاع ×۰٫۷ (--grade-h)؛
+      مستطیل‌های «قبلی | بعدی»: عرض ×۱٫۳۵ (--nav-w: ۰٫۶۵ ← ۰٫۸۷۷۵) و ارتفاع ×۰٫۶۵ (--nav-h). اندازه‌ی متن، آیکون و فاصله‌ها دست‌نخورده‌اند.
+      ارتفاع قبلی: مربع‌های نمره ۵۲×۱٫۳۵ (موبایل ≤۷۰۰px: ۴۸×۱٫۳۵)، قبلی/بعدی ۴۸×۱٫۳۵. برای اینکه محتوا ارتفاع را بزرگ‌تر از مقدار تعیین‌شده نکند،
+      پدینگ عمودیِ این دکمه‌ها صفر است و محتوا با flex وسط می‌ماند. */
+.grade-group .btn, .fact-grades .btn { --gh: calc(52px * var(--k-grade) * var(--grade-h)); height: var(--gh); min-height: var(--gh); box-sizing: border-box; padding-block: 0; }
+@media (max-width: 700px) {
+  .grade-group .btn, .fact-grades .btn { --gh: calc(48px * var(--k-grade) * var(--grade-h)); }
+}
+.flashcard-nav-row.two .btn { --nh: calc(48px * var(--k-grade) * var(--nav-h)); height: var(--nh); min-height: var(--nh); box-sizing: border-box; padding-block: 0; }
+
+/* ۵) کلمات جمله‌ی فلش‌کارت: (الف) هر کلمه — حتی بدون معنی ثبت‌شده — کلیک را می‌گیرد و کارت نمی‌چرخد (کلاس .plain-word.no-meaning)؛
+      (ب) خط زیر کلمه‌ی دارای معنی «صاف» است نه خط‌چین (هم کلمه‌های اصطلاحی .tooltip-target، هم .plain-word)؛
+      (پ) کلمه‌ی کلیک‌شده (.word-active) ۱۵٪ بزرگ‌تر می‌شود تا راهنما بسته شود؛ line-height:1 تا ارتفاع خط جمله نپرد. */
+.tooltip-target { border-bottom: 1px solid var(--accent); }
+.plain-word:hover { border-bottom: 0; }
+@media (hover: hover) { .plain-word:not(.no-meaning):hover { color: var(--accent); border-bottom: 1px solid var(--accent); } }
+.plain-word.no-meaning { cursor: pointer; }
+.plain-word.no-meaning:hover { color: inherit; border-bottom: 0; }
+.plain-word.word-active, .tooltip-target.word-active { font-size: 1.15em; line-height: 1; }
+.plain-word.word-active:not(.no-meaning) { color: var(--accent); border-bottom: 1px solid var(--accent); }
+.plain-word.no-meaning.word-active { border-bottom: 0; }
+
+/* ۳) رفع بریده‌شدن لبه‌ی پایین/راست حلقه‌ی دونات و تیک‌ها: اندازه‌ی کسری (مثلاً ۸۵٫۸px) در Chromium viewport آیکون SVG را چند پیکسل
+      کوچک‌تر از محتوا می‌کرد؛ محتوا همیشه داخل viewBox است، پس overflow:visible بی‌خطر است. */
+.donut, .tick-ic { overflow: visible; }
+
+/* ======================= V6.4.7.2 (۳۰ نوامبر ۲۰۲۶) — بندهای ۶ تا ۱۰ ======================= */
+/* ۶) لیست اصطلاحات: عرض هر مستطیل ×۱٫۵ (۵۰٪ ← ۷۵٪ عرض لیست، --term-row-w) و ارتفاع ×۰٫۵ (--term-row-h)؛ «جلسه n» ×۰٫۷۵ (--k-sess).
+      ارتفاع قبلی: دسکتاپ ۷۶٫۵۵px ← ۳۸٫۲۷px؛ موبایل (≤۷۰۰px) ۱۰۰٫۸۰px ← ۵۰٫۴۰px. اندازه‌ی متن‌ها و برچسب دست‌نخورده است.
+      چیدمان: دسکتاپ یک خط — انگلیسی (راست)، معنی فارسی، و برچسب/پرچم «سخت» (چپ)؛ موبایل دو خط — انگلیسی و برچسب بالا، معنی فارسی زیرش.
+      ارتفاع با min-height ثابت می‌ماند و محتوا وسط‌چین عمودی است (اصطلاحِ بسیار بلند که خودش چند خط شود، ردیف را بلندتر می‌کند). */
+:root { --term-row-w: 75%; --term-row-h: 38.27px; --k-sess: 0.75; }
+@media (max-width: 700px) { :root { --term-row-h: 50.4px; } }
+.term-list .term-row { display: grid; width: var(--term-row-w); min-height: var(--term-row-h); padding: 4px 14px; align-items: center; column-gap: 10px; row-gap: 0;
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr) auto; grid-template-areas: "en fa tags"; }
+.term-list .term-row-tags { grid-area: tags; float: none; margin: 0; justify-self: end; }
+.term-list .term-row .badge { line-height: 1.2; }   /* ارتفاع خطِ ارثی ۱۶٫۶۵px برای متن ۹px برچسب را ۲۵٫۸px می‌کرد و ردیف نصف نمی‌شد؛ اندازه‌ی متن و پدینگ برچسب دست‌نخورده */
+.term-list .term-row-en { grid-area: en; display: block; width: auto; max-width: 100%; line-height: 1.25; text-align: right; }
+.term-list .term-row-fa { grid-area: fa; clear: none; margin: 0; line-height: 1.35; text-align: right; }
+@media (max-width: 700px) {
+  .term-list .term-row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "en tags" "fa fa"; }
+}
+.term-list .list-group { font-size: calc(14px * var(--k-text) * var(--k-sess)); }
+
+/* ۷) پایان مرور: آیکون چک ۰٫۲۸em بالاتر آمد (vertical-align ‎-.2em ← ‎.08em) تا وسطِ آیکون دقیقاً روی وسطِ متن عنوان بنشیند.
+      دکمه‌ی «شروع مرور»: فقط عرض −۳۰٪ (۱۵۰ ← ۱۰۵px)؛ اندازه‌ی متن و ارتفاع دست‌نخورده. */
+.session-complete-card h3 .session-complete-icon { vertical-align: .08em; }
+.btn.review-start { --review-w: 105px; width: var(--review-w); min-width: 0; padding-inline: 0; flex: none; }
+
+/* ۸) پشت‌نمای «روی» فلش‌کارت اصطلاحات: کلمه‌ی انگلیسی دقیقاً وسط کارت است، هم افقی هم عمودی (قبلاً فقط در فضای بالای آیکون‌ها وسط بود).
+      سه ردیف 1fr / auto / 1fr: کلمه ردیف وسط، آیکون‌ها ته ردیف پایین؛ چون دو ردیف کناری هم‌اندازه‌اند مرکز کلمه = مرکز کارت. */
+.flashcard > .flashcard-front { display: grid; grid-template-columns: 100%; grid-template-rows: 1fr auto 1fr; justify-items: center; align-items: center; }
+.flashcard > .flashcard-front .term-en { grid-row: 2; margin: 0; }
+.flashcard > .flashcard-front .fc-tools { grid-row: 3; align-self: end; justify-self: stretch; }
+
+/* ۹) چکیده‌ها (فقط پایین پاسخ): آیکون‌های «سخت» و «گزارش خطا» ۳۵٪ کوچک‌تر (--k-fact-tool = ۰٫۶۵)؛ قرص ۵۴ ← ۳۵٫۱px، آیکون ۳۰ ← ۱۹٫۵px.
+      آیکون‌های بخش اصطلاحات (.flashcard .fc-tool) دست‌نخورده‌اند. */
+:root { --k-fact-tool: 0.65; }
+.fact-foot .fc-tool { height: calc(36px * var(--k-card) * var(--k-fact-tool)); min-width: calc(36px * var(--k-card) * var(--k-fact-tool)); }
+.fact-foot .fc-tool .icon, .fact-foot .fc-tool svg { width: calc(20px * var(--k-card) * var(--k-fact-tool)); height: calc(20px * var(--k-card) * var(--k-fact-tool)); }
+.fact-foot .fc-pill { padding: 0 calc(8px * var(--k-card) * var(--k-fact-tool) - 1px); }   /* بسته: مربع ۳۵٫۱×۳۵٫۱ (آیکون ۱۹٫۵ + ۲×۶٫۸ + حاشیه ۲) */
+
+/* ۱۰) نوار مایع در ۱۰۰٪: قبلاً بدنه‌ی مایع همیشه --wave-r (۱۰px) کوتاه‌تر از سطح اسمی تمام می‌شد (جای قعر موج) و در ۱۰۰٪ موجی کشیده نمی‌شد،
+       پس ۱۰px آخر مستطیل خالی می‌ماند. حالا در ۱۰۰٪ بدنه کل عرض را می‌پوشاند و گرادیانت کل طیف را تا آبیِ پایان نشان می‌دهد
+       (در core/liquid.js هم p ≥ ۰٫۹۹۵ — یعنی همان «۱۰۰٪» نوشته‌شده — کامل پر حساب می‌شود). */
+.liquid[style*="--p:1.0000"] .liquid-fill { width: 100%; background-size: 100% 100%; }
+
+/* ======================= V6.4.7.4 (۳۰ نوامبر ۲۰۲۶) ======================= */
+/* ۳) مستطیل‌های «آسان تا فراموشی» و «قبلی | بعدی» (فلش‌کارت اصطلاحات): مجموعه‌ی هر ردیف دقیقاً هم‌عرض مربع کارت (محور x) است —
+      لبه‌ی راست مستطیل راست و لبه‌ی چپ مستطیل چپ دقیقاً روی لبه‌های کارت می‌افتد. چهار مستطیل نمره با هم کاملاً هم‌اندازه‌اند و دو مستطیل
+      قبلی/بعدی هم (ستون‌های هم‌اندازه‌ی grid). به‌همین دلیل --grade-w و --nav-w برابر ۱ شد (عرض هر ستون = (۱۰۰٪ − فاصله‌ها) ÷ تعداد).
+      ارتفاع و فاصله‌ها دست‌نخورده‌اند. متن: «آسان تا فراموشی» ×۱٫۲ (--grade-text-k: ۱٫۱۵ ← ۱٫۳۸)، «قبلی | بعدی» ×۱٫۱ (--nav-text-k: ۱٫۱۵ ← ۱٫۲۶۵)؛ فقط متن، نه مستطیل. */
+:root { --grade-w: 1; --nav-w: 1; --grade-text-k: 1.38; --nav-text-k: 1.265; }
+.grade-group, .fact-grades { width: 100%; box-sizing: border-box; }
+.grade-group .btn, .fact-grades .btn { min-width: 0; }
+.flashcard-nav-row.two { width: 100%; box-sizing: border-box; }
+.flashcard-nav-row.two .btn { min-width: 0; font-size: calc(13.5px * var(--k-grade) * var(--nav-text-k)); }
+@media (max-width: 600px) {
+  .flashcard-nav-row.two .btn { font-size: calc(12px * var(--k-grade) * var(--nav-text-k)); }
+}
+
+/* ۴) سه آیکون پایین-راست مربع فلش‌کارت (تلفظ | چکیده‌های مرتبط | سخت): هر دو رو، اندازه ×۰٫۸۵ (۱۵٪ کوچک‌تر) — قرص ۵۴ ← ۴۵٫۹px، آیکون ۳۰ ← ۲۵٫۵px.
+      فقط خودِ آیکون‌های داخل .flashcard؛ آیکون‌های چکیده‌ها (.fact-foot) و متن کشو و نشان‌ شمارنده دست‌نخورده‌اند. */
+:root { --k-fc-icons: 0.85; }
+.flashcard .fc-tool { height: calc(36px * var(--k-card) * var(--k-fc-icons)); min-width: calc(36px * var(--k-card) * var(--k-fc-icons)); }
+.flashcard .fc-tool .icon, .flashcard .fc-tool svg { width: calc(20px * var(--k-card) * var(--k-fc-icons)); height: calc(20px * var(--k-card) * var(--k-fc-icons)); }
+.flashcard .fc-pill { padding: 0 calc(12px * var(--k-fc-icons) - 1px); }   /* بسته: مربع ۴۵٫۹×۴۵٫۹ (آیکون ۲۵٫۵ + ۲×۹٫۲ + حاشیه ۲) */
+
+/* ۵) راهنمای ترجمه‌ی کلمات جمله‌ی انگلیسی پشت فلش‌کارت: فاصله‌ی راهنما تا خود کلمه نصف شد (۱۰ ← ۵px)؛ مقدار در app.js (TIP_GAP_FLASHCARD) است. */
+
+/* ======================= V6.4.7.5 (۳۰ نوامبر ۲۰۲۶) — بندهای ۶ و ۷ (لیست اصطلاحات) ======================= */
+/* ۶) سرتیتر گروه در لیست اصطلاحات (کتاب باز) عیناً مثل لیست چکیده‌ها: همان نشانه‌گذاری (‌<h2 class="list-group">جلسه n <small>x از y باز شده · مطالعه‌شده ✔</small>‌)،
+       همان اندازه‌ی «جلسه n» (۲۱px — --k-sess از ۰٫۷۵ به ۱ برگشت؛ در چکیده‌ها هم ۲۱px است) و «x از y باز شده» (۹٫۹px)، همان فاصله‌ها (gap ۸px، margin ‎16px 2px 8px)
+       و تیک ✔ سمت چپ متن «مطالعه‌شده». عدد «n اصطلاح» بالای لیست همان کلاس .fact-count «۴۰ چکیده» است و رنگ/اندازه‌ی آن را همان قاعده می‌دهد. */
+:root { --k-sess: 1; }
+/* ۷) لیست اصطلاحات: عرض هر مستطیل = عرض مستطیل‌های لیست چکیده‌ها (هر دو داخل ul.fact-rows با width: 100% — --term-row-w: 75% ← 100%)؛
+       برچسب (و پرچم «سخت» کنارش که در همان گروه است) به لبه‌ی چپ مستطیل نزدیک‌تر شد: پدینگ چپ ۱۴ ← ۷px؛ پدینگ راست/بالا/پایین دست‌نخورده. */
+:root { --term-row-w: 100%; --term-row-pl: 7px; }
+.term-list .term-row { padding: 4px 14px 4px var(--term-row-pl); }
+
+/* ===== V6.4.7.6 (۳۰ نوامبر ۲۰۲۶) — مستطیل‌های پایان مرور («این جلسه آماده آزمون است» / «جلسه کامل شد») ===== */
+/* ۸) دو دکمه‌ی «شروع گیت ۱» و «شروع مرور» دقیقاً هم‌اندازه‌اند (عرض ۱۴۲px (≈۱۲۸px روی صفحه) = عرض قبلیِ «شروع گیت ۱»؛ ارتفاع هر دو یکی است)؛
+      «شروع مرور» آیکون رفرش (refreshCw) سمت چپ متن دارد، با همان فاصله‌ی ۸px که فلش «شروع گیت ۱» تا متنش دارد؛
+      آیکون هر دو دکمه (فلش و رفرش) ۱px پایین‌تر آمد تا با متن هم‌راست‌تر شود؛ آیکون چکِ بالای متن عنوان هم ۰٫۰۶em پایین‌تر. */
+.session-complete-actions .btn.lg { --cta-w: 142px; width: var(--cta-w); min-width: 0; padding-inline: 0; flex: none; gap: 8px; }
+.session-complete-actions .btn.lg svg { position: relative; top: 1px; flex: none; }
+.session-complete-card h3 .session-complete-icon { vertical-align: .02em; }
+
+/* ===== V6.4.7.7 — ۱۰) برچسب «چکیده‌های مرتبط» و «گزارش خطا» ===== */
+/* علت: برچسب کشو overflow:hidden (برای باز/بسته شدن با max-width) و line-height:1 داشت؛ جعبه‌ی متن فقط ۱۵px ارتفاع داشت و
+   دنباله‌ی حروف فارسی (ر، ی، ش، ه، خ، ط …) و نقطه‌های پایین/بالای حروف بریده می‌شد و «زیر چیزی» می‌رفت.
+   حالا جعبه‌ی متن بلندتر است (line-height 1.8 + padding عمودی) و همه‌ی حروف کامل دیده می‌شوند؛ ارتفاع قرص (۳۶px) و باز/بسته شدن کشو بدون تغییر. */
+.fc-pill-label { line-height: 1.8; padding-block: .15em; }
+.fc-pill-label { display: inline-flex; align-items: center; }
+
+/* ===== V6.4.7.8 (۳۰ نوامبر ۲۰۲۶) — ۱۱) کادر جستجوی صفحه‌ی اصلی و کادر نتایج زیر آن ===== */
+/* الف) ذره‌بین سمت چپ (در home.js آخرین فرزند کادر است) + برچسب «n نتیجه» با فاصله‌ی کم کنارش؛ گوشه‌های کادر کاملاً گرد (قرص)؛ ورودی از راست شروع می‌شود (پدینگ راست ۲۰px، چپ ۸px). */
+.home-search .hs-box { border-radius: 999px; padding: 4px 20px 4px 8px; transition: border-color .2s, box-shadow .2s; }
+.hs-ic { border-radius: 50%; }
+.hs-count { flex: none; font-size: 12px; font-weight: 800; line-height: 1.6; padding: 2px 10px; border-radius: 99px; white-space: nowrap;
+  background: rgba(120,100,255,.25); color: var(--text); margin-inline-end: -6px; }   /* فاصله‌ی دیدنی تا آیکون ≈ ۱۲px */
+.hs-count[hidden] { display: none; }
+/* ب) فقط خودِ ذره‌بین، متنی که تایپ می‌شود و placeholder ۲۰٪ بزرگ‌تر (۲۰←۲۴px و ۱۵←۱۸px)؛ اندازه‌ی کادر (min-height ۵۴px) و دکمه‌ی ۴۴px بدون تغییر. */
+.home-search .hs-box .hs-input { font-size: 18px; height: 44px; padding-block: 0; }   /* height ثابت ۴۴px: کادر هم‌قد قبل (۵۴px) می‌ماند و با فونت بزرگ‌تر بلند نمی‌شود */
+/* ج) هاور/فوکوس: مستطیل داخلی ورودی (outline سراسری) حذف شد؛ همان لحظه رنگ کناره‌ی خود کادر قرصی عوض می‌شود (بدون مستطیل). */
+.home-search .hs-box .hs-input:focus, .home-search .hs-box .hs-input:focus-visible,
+:root[data-theme="light"] .home-search .hs-box .hs-input:focus-visible { outline: none; box-shadow: none; }
+.home-search .hs-box:focus-within,
+:root[data-theme="light"] .home-search .hs-box:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
+/* د) کادر نتایج زیر جستجو: در حالت شب مات (پشتش دیده نمی‌شد؛ --bg-elev نیمه‌شفاف بود). حالت روز بدون تغییر (قاعده‌ی روز در theme-v646-light.css قوی‌تر است). */
+.ac-box { background: #15123b; -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* هـ) فقط اندازه‌ی متن‌های داخل نتایج ۱۵٪ بزرگ‌تر (برچسب‌ها، عنوان، سطر زیرین، پیام «نتیجه‌ای نیست»)؛ مستطیل‌ها و پدینگ‌ها دست‌نخورده. */
+.ac-type { font-size: 11.5px; margin-top: 3px; }   /* برچسب «چکیده» و … کمی پایین‌تر: هم‌راست با خط اول عنوان */
+.ac-title { font-size: 15.5px; }
+.ac-sub { font-size: 12.65px; }
+.ac-empty { font-size: 15px; }
+/* و) فلش بین درس ‹ مبحث ‹ جلسه (به‌جای نقطه‌ی «·»)، هم‌شکل فلش دکمه‌ی «شروع گیت ۱» (chevronLeft). */
+.ac-arrow { display: inline-flex; vertical-align: middle; margin-inline: 2px; opacity: .85; }
+.ac-arrow svg { width: 13px; height: 13px; }
+:root[data-theme="light"] .hs-count { background: var(--accent-soft); color: var(--accent); }
+
+/* ===== V6.4.7.9 (۳۰ نوامبر ۲۰۲۶) — ۱۳) کارت درس‌ها: سه فاز ۳ثانیه‌ای + دونات دوقسمتی با هاله‌ی نئونی ===== */
+/* الف) سه نما روی هم (grid یک‌خانه‌ای: کارت به‌اندازه‌ی بلندترین نما می‌ماند و نماها جابه‌جا نمی‌پرند) با انیمیشن ۹ثانیه‌ای؛
+        هر نما ۳ثانیه دیده می‌شود: ۱) اصطلاحات ۲) چکیده‌ها ۳) کلی (همان نمای قبلی). تأخیرهای منفی: در لحظه‌ی صفر فاز ۱ شروع می‌شود. */
+.cc-phases { display: grid; }
+.cc-phases > .cc-phase { grid-area: 1 / 1; opacity: 0; animation: ccPhase 9s linear infinite; }
+.cc-phases > .cc-ph-term { animation-delay: 0s; }
+.cc-phases > .cc-ph-fact { animation-delay: -6s; }
+.cc-phases > .cc-ph-all { animation-delay: -3s; }
+@keyframes ccPhase { 0% { opacity: 0; } 3.33% { opacity: 1; } 33.33% { opacity: 1; } 36.66% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes ccPhaseCut { 0%, 33.32% { opacity: 1; } 33.33%, 100% { opacity: 0; } }   /* حرکت کاهش‌یافته: عوض‌شدن بدون محو */
+@media (prefers-reduced-motion: reduce) { .cc-phases > .cc-phase { animation-name: ccPhaseCut; } }
+[data-motion="reduce"] .cc-phases > .cc-phase { animation-name: ccPhaseCut; }
+/* ب) فاز اصطلاحات/چکیده‌ها: سه خط — خط اول برچسب («اصطلاحات» / «چکیده‌ها»)، بعد «n مبحث» و «n جلسه» (اندازه‌ی متن و آیکون همان قبل)؛ فاصله‌ی خط‌ها کمی کمتر تا کارت زیاد بلند نشود. */
+.cc-stats.cc-stats-kind { gap: 8px; }
+.cc-kind { display: flex; }
+.cc-badge { font-size: .62em; font-weight: 800; line-height: 1.5; padding: 1px .7em; border-radius: 99px; white-space: nowrap; color: var(--text); background: rgba(120,100,255,.25); border: 1px solid rgba(160,170,255,.22); }
+:root[data-theme="light"] .cc-badge { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
+@media (max-width: 480px) { .course-card.v64 .cc-stats.cc-stats-kind { gap: 5px; } }
+/* ج) خط نازک نئونی دور بخش پُرِ «چکیده‌ها» + هاله‌ی کوتاه (هاله از فیلتر SVG می‌آید و هم‌رنگ خط است): شب سفید، روز سیاه. */
+/* V6.4.7.14: خط سفید/سیاه و رنگ نئونیِ قبلی برداشته شد؛ بخشِ پُرِ چکیده‌ها (در نمای چکیده‌ها و در نمای کلی) رنگِ طیفِ درصدِ خودش را دارد
+   و رنگش «نئونی» است: درخشش هم‌رنگِ خودِ قوس (currentColor ← style="color" روی قوس). */
+/* V6.4.7.30 بند ۲: هاله‌ی نئونی (.donut-arc-neon) از همه‌ی دونات‌ها حذف شد؛ به‌جایش نوار سفید گرد .donut-bar داخل حلقه‌ی چکیده‌ها (core/liquid.js) */
+.donut-bar { transition: stroke-dasharray .6s ease; pointer-events: none; }
+/* د) در نماهای اصطلاحات/چکیده‌ها «n مبحث / n جلسه» همیشه یک خط می‌ماند؛ عدد دو/سه‌رقمی متن را کمی کوچک می‌کند (نمای «کلی» دست‌نخورده). */
+.cc-stats-kind span { white-space: nowrap; }
+.cc-stats-kind .cc-d2 span { font-size: .84em; }
+.cc-stats-kind .cc-d3 span { font-size: .7em; }
+
+/* ===== V6.4.7.10 (۱ دسامبر ۲۰۲۶) — ۱۴) راهنمای ترجمه‌ی کلمات در کارت بازشده‌ی لیست اصطلاحات ===== */
+/* علت: راهنما (.tooltip، z-index ۲۰۰۰) پشت کشوی کارت (.sheet-overlay، z-index ۳۵۰۰) باز می‌شد و دیده نمی‌شد؛
+   حالا بالاتر از کشو است (پالت جستجو با ۷۰۰۰ همچنان بالاتر می‌ماند). */
+.tooltip { z-index: 4000; }
+
+/* ===== V6.4.7.11 (۱ دسامبر ۲۰۲۶) — ۱۵) مستطیل پایان مرور ‹ فاصله‌ی آیکون چک تا متن ۶۰٪ کمتر ===== */
+/* فاصله‌ی چک تا متن «جلسه کامل شد» / «این جلسه آماده آزمون است»: ۰٫۴em ← ۰٫۱۶em (۶۰٪ کمتر؛ اندازه‌ی آیکون و متن بدون تغییر).
+   فلش‌کارت‌ها هم تا زدنِ «شروع مرور» زیر مستطیل نمی‌آیند (منطق در app.js: appState.studyReviewStarted). */
+.session-complete-card h3 .session-complete-icon { margin-inline-end: .16em; }
+
+/* ===== V6.4.7.11 — ۱۶) کادر جستجو: ذره‌بین، متن اصلی، برچسب «n نتیجه» و نور نئونیِ لامپ مهتابی ===== */
+/* الف) ذره‌بین ۲۰٪ بزرگ‌تر (۲۴ ← ۲۸٫۸px) و فاصله‌ی شکل آن تا لبه‌ی چپ کادر نصف: ۱۸px ← ۹px.
+        دکمه همان ۴۴×۴۴ لمسی می‌ماند و آیکون وسطش است (۷٫۶px هر طرف)، پس پدینگ چپ کادر ۸ ← ۱٫۴px (۱٫۴ + ۷٫۶ = ۹px). */
+.hs-ic { padding: 0; width: 44px; height: 44px; }
+.hs-ic svg, .hs-ic .icon { width: 28.8px; height: 28.8px; }
+.home-search .hs-box { padding-left: 1.4px; }
+/* ب) متن اصلی (متن تایپ‌شده و placeholder) ۲۰٪ بزرگ‌تر: ۱۸ ← ۲۱٫۶px؛ ارتفاع ثابت ۴۴px ورودی و اندازه‌ی کادر بدون تغییر. */
+.home-search .hs-box .hs-input { font-size: 21.6px; }
+/* ج) برچسب «n نتیجه»: اندازه‌ی متن و پدینگ ۲۰٪ بیشتر (۱۲ ← ۱۴٫۴px) و فاصله‌ی دیدنی‌اش تا شکل ذره‌بین نصف (۱۲px ← ۶px):
+        gap کادر ۸px؛ ۶ = ۸ + margin + ۷٫۶ ← margin = −۹٫۶px. */
+.hs-count { font-size: 14.4px; padding: 2.4px 12px; margin-inline-end: -9.6px; }
+/* د) هنگام کلیک/فوکوس روی کادر جستجو: نور نئونی پرنورِ لامپ مهتابی (سفیدِ مایل به آبی‌یخی)؛ لبه‌ی روشن + چند لایه هاله‌ی بیرونی + درخشش ملایم درون کادر؛
+        با یک سوسوی کوتاه روشن‌شدنِ لامپ (حذف‌شونده با «کاهش حرکت»). */
+.home-search .hs-box:focus-within,
+:root[data-theme="light"] .home-search .hs-box:focus-within {
+  border-color: #f2fbff;
+  box-shadow:
+    0 0 1px 1px rgba(255,255,255,.95),
+    0 0 7px 1px rgba(236,250,255,.95),
+    0 0 16px 3px rgba(178,230,255,.80),
+    0 0 34px 8px rgba(110,196,255,.55),
+    0 0 64px 16px rgba(80,160,255,.30),
+    inset 0 0 12px rgba(226,246,255,.40);
+  animation: hsTube .55s steps(1, end) 1;
+}
+:root[data-theme="light"] .home-search .hs-box:focus-within {   /* روی زمینه‌ی سفید، سفید دیده نمی‌شود: لوله‌ی آبی‌یخیِ پرنور */
+  border-color: #19b6ff;
+  box-shadow:
+    0 0 1px 1px rgba(25,182,255,.95),
+    0 0 8px 1px rgba(25,182,255,.85),
+    0 0 18px 3px rgba(60,190,255,.65),
+    0 0 36px 8px rgba(90,200,255,.42),
+    inset 0 0 12px rgba(120,215,255,.30);
+}
+@keyframes hsTube { 0%, 18%, 36% { opacity: .75; } 9%, 27%, 45%, 100% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .home-search .hs-box:focus-within { animation: none; } }
+[data-motion="reduce"] .home-search .hs-box:focus-within { animation: none; }
+
+/* ===== V6.4.7.14 (۱ دسامبر ۲۰۲۶) — ۹) فاصله‌ی خط‌های کارت درس‌ها ===== */
+/* الف) نمای «کلی» (دو خط «n مبحث» / «n جلسه»): فاصله‌ی دو خط ۱۵٪ کمتر — دسکتاپ ۱۴px ← ۱۱٫۹px، موبایل (≤۵۲۰px) ۱۱px ← ۹٫۳۵px. */
+.course-card.v64 .cc-ph-all .cc-stats { gap: 11.9px; }
+/* ب) نمای «اصطلاحات» و «چکیده‌ها» (سه خط: برچسب، n مبحث، n جلسه): فاصله‌ی هر دو خط متوالی = ۳٪ ضلع مربعی که دونات در آن است
+   (دسکتاپ ۱۰۸٫۶۸px × ۰٫۰۳ = ۳٫۲۶۰۴px؛ موبایل ۸۵٫۸px × ۰٫۰۳ = ۲٫۵۷۴px). */
+.course-card.v64 .cc-stats.cc-stats-kind { gap: calc(108.68px * 0.03); }
+@media (max-width: 520px) {
+  .course-card.v64 .cc-ph-all .cc-stats { gap: 9.35px; }
+  .course-card.v64 .cc-stats.cc-stats-kind { gap: calc(85.8px * 0.03); }
+}
+
+/* ===== V6.4.7.16 (۱ دسامبر ۲۰۲۶) — راهنمای ترجمه‌ی کلمه‌ی انگلیسی روی فلش‌کارت ===== */
+/* ۱) فاصله‌ی مستطیل ترجمه تا خودِ کلمه‌ی انگلیسی ۶۰٪ کمتر (۲٫۵ ← ۱px) — در app.js (TIP_GAP_FLASHCARD).
+   ۲) فقط اندازه‌ی متن ترجمه‌ی داخل مستطیل ۳۰٪ بزرگ‌تر (--fs-sm × ۱٫۳)؛ دکمه‌ی «چکیده‌های مرتبط» و اندازه‌ی کلمه دست‌نخورده. */
+.tooltip.tooltip-fc .tooltip-section { font-size: calc(var(--fs-sm) * 1.3); }
+/* V6.4.7.30 (۳ دسامبر ۲۰۲۶) بند ۱: متن ترجمه‌ی هر کلمه (راهنمای پشت فلش‌کارت) ۱۰٪ کوچک‌تر (۱٫۳ ← ۱٫۱۷)؛ پدینگ متن تا اضلاع مستطیل ۶۰٪ کمتر (۸/۱۲px ← ۳٫۲/۴٫۸px) */
+.tooltip.tooltip-fc .tooltip-section { font-size: calc(var(--fs-sm) * 1.3 * 0.9); padding: calc(var(--s-2) * 0.4) calc(var(--s-3) * 0.4); }
+
+/* ===== V6.4.7.18 (۱ دسامبر ۲۰۲۶) — فاصله‌ی خط‌های کارت درس‌ها ===== */
+/* الف) نمای «کلی» (دو خط «n مبحث» / «n جلسه»): فاصله‌ی دو خط ۲۵٪ کمتر — دسکتاپ ۱۱٫۹px ← ۸٫۹۲۵px، موبایل (≤۵۲۰px) ۹٫۳۵px ← ۷٫۰۱۲۵px. */
+.course-card.v64 .cc-ph-all .cc-stats { gap: 8.925px; }
+/* ب) نمای «اصطلاحات» و «چکیده‌ها» (سه خط: برچسب، n مبحث، n جلسه): فاصله‌ی هر دو خط متوالی ۳۰٪ کمتر
+   (دسکتاپ ۳٫۲۶۰۴px ← ۲٫۲۸۲۸px = ۱۰۸٫۶۸ × ۰٫۰۳ × ۰٫۷؛ موبایل ۲٫۵۷۴px ← ۱٫۸۰۱۸px = ۸۵٫۸ × ۰٫۰۳ × ۰٫۷). */
+.course-card.v64 .cc-stats.cc-stats-kind { gap: calc(108.68px * 0.03 * 0.7); }
+@media (max-width: 520px) {
+  .course-card.v64 .cc-ph-all .cc-stats { gap: 7.0125px; }
+  .course-card.v64 .cc-stats.cc-stats-kind { gap: calc(85.8px * 0.03 * 0.7); }
+}
+
+/* ======================= V6.4.7.19 ======================= */
+/* ۴) کارت «ادامه مطالعه» (صفحه‌ی اصلی): فلش به‌جای خط فاصله + نوع بخش (اصطلاحات/چکیده‌ها) بین نام درس و نام مبحث
+   فاصله‌ها (padding و gap) ۶۰٪ کمتر: عمودی ۱۶←۶٫۴px، فاصله‌ی آیکون و متن ۱۴←۵٫۶px، فاصله‌ی دو خط متن ۴←۱٫۶px
+   (min-height ۹۶px حذف شد تا کم‌شدن فاصله‌ی بالا و پایین واقعاً دیده شود؛ فاصله‌ی افقی کنار کارت برای گوشه‌ی گرد دست‌نخورده ماند) */
+.continue-copy small { display: flex; flex-wrap: wrap; align-items: center; gap: 1.6px 0; }
+.continue-seg { min-width: 0; overflow-wrap: anywhere; }
+.continue-sep { display: inline-flex; align-items: center; flex: none; margin: 0 5px; opacity: .9; }
+.continue-sep .crumb-arrow { width: 1em; height: 1em; stroke-width: 3.4; }
+
+/* ======================= V6.4.7.19 — بند ۵ ======================= */
+/* پروفایل صفحه‌ی اصلی: آدمک به‌جای حرف اول؛ فاصله‌ی آیکون تا «دانشجوی وِت» ۶۰٪ کمتر (۱۰ ← ۴px)؛
+   مستطیل فقط از سمت چپ ۶٪ بزرگ‌تر شد (پدینگ چپ ۱۴ ← ۲۲٫۶px؛ ≈۶٪ عرض مستطیل ≈۱۴۳px، پس از اعمال بقیه‌ی تغییرها نیز سمت راست و آیکون ثابت‌اند) */
+.hero-avatar-ic { width: 22px; height: 22px; display: block; }
+
+/* ---------- V6.4.7.21: سرتیتر و لینک کارت هدف صفحه‌ی اصلی دو برابر ---------- */
+.home-goal-top .home-goal-kicker { font-size: 20px; line-height: 1.3; margin-bottom: 0; }
+.home-goal-top .home-goal-link { font-size: 17.6px; gap: 3px; translate: -7px 0; translate: calc(-0.02 * (100cqw + 2 * var(--hg-px) + 2px)) 0; }   /* V6.4.7.31: متن و فلش ۲۰٪ کوچک‌تر (۲۲←۱۷٫۶، ۲۸←۲۲٫۴)، فاصله‌ی متن تا فلش نصف (۶←۳px)، فلش ۲٪ عرض کل مستطیل کارت به چپ */
+.home-goal-top .home-goal-link svg { width: 22.4px; height: 22.4px; flex: none; }
+.home-goal-card { container-type: inline-size; --hg-px: 17px; padding-inline: var(--hg-px); }   /* پدینگ افقی همان قبلی (۱۷px؛ ≤۶۰۰px: ۱۴px) ولی در متغیر، تا ۲٪ از عرض کل مستطیل (با پدینگ و حاشیه) حساب شود، نه فقط محتوا */
+@media (max-width: 600px) { .home-goal-card { --hg-px: 14px; } }
+
+/* =====================================================================
+   V6.4.7.22 — صفحه‌ی هدف‌گذاری: فرم مرحله‌ای (نوع هدف ← شیوه ← بازه ← عدد ← «ذخیره هدف»)
+   (چیدمان از V6.4.7.31 دو ستونه است؛ پایین‌تر «V6.4.7.31» را ببین.)
+   همه‌ی کادرها دقیقاً هم‌اندازه‌اند (--gf-h). مستطیل با باز شدن هر مرحله از محور Y بلند می‌شود.
+   ===================================================================== */
+@property --gf-a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.gf { --gf-h: 48px; --gf-gap: 10px; --gf-ease: cubic-bezier(.3,.8,.25,1); --gf-spring: cubic-bezier(.34,1.56,.64,1);
+  position: relative; isolation: isolate; max-width: 520px; margin: 6px auto 28px; padding: 16px 8px; border-radius: 26px;
+  background: linear-gradient(158deg, rgba(48,40,118,.62), rgba(15,13,46,.78)); border: 1px solid var(--v64-glass-border);
+  box-shadow: 0 22px 54px rgba(0,0,0,.34), inset 0 1px rgba(255,255,255,.1); animation: gfIn .7s var(--gf-ease) backwards; }
+.gf::before { content: ''; position: absolute; inset: -1px; z-index: -1; border-radius: inherit; padding: 1.5px; pointer-events: none;
+  background: conic-gradient(from var(--gf-a), transparent 0 50%, color-mix(in srgb, var(--accent) 90%, transparent) 72%, var(--accent-2, #21c8f6) 86%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: gfSpin 7s linear infinite; opacity: .85; }
+.gf-bg { position: absolute; inset: 0; z-index: -1; border-radius: inherit; overflow: hidden; pointer-events: none; }
+.gf-bg i { position: absolute; width: 190px; height: 190px; border-radius: 50%; filter: blur(46px); opacity: .5; animation: gfFloat 11s ease-in-out infinite alternate; }
+.gf-bg i:nth-child(1) { inset-block-start: -70px; inset-inline-end: -50px; background: radial-gradient(circle, rgba(135,84,255,.75), transparent 70%); }
+.gf-bg i:nth-child(2) { inset-block-end: -80px; inset-inline-start: -60px; background: radial-gradient(circle, rgba(33,200,246,.5), transparent 70%); animation-delay: -5s; animation-direction: alternate-reverse; }
+@keyframes gfIn { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes gfSpin { to { --gf-a: 360deg; } }
+@keyframes gfFloat { from { transform: translate(0,0) scale(1); } to { transform: translate(-26px,22px) scale(1.18); } }
+
+.gf-r1, .gf-r2-pad { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gf-gap); }
+/* V6.4.7.31 (راست‌چین: ستون ۱ = راست). ردیف ۱: نوع هدف (راست) | نوع مطالعه (چپ). ردیف ۲: بازه (راست) | عدد (چپ).
+   شرکت در آزمون: بازه بالا-چپ می‌رود و عدد زیر «نوع هدف» (هم‌عرض) می‌نشیند. */
+.gf-kind { grid-column: 1; } .gf-mode { grid-column: 2; } .gf-period { grid-column: 1; } .gf-num { grid-column: 2; }
+.gf.is-exams .gf-period { grid-column: 2; } .gf.is-exams .gf-num { grid-column: 1; } .gf.is-exams .gf-mode { display: none; }
+.gf-kind, .gf-mode, .gf-period, .gf-num { grid-row: 1; }
+.gf-r2-pad { padding-top: var(--gf-gap); } .gf-r3-pad { padding: 14px 2px 4px; }
+.gf-r2, .gf-r3 { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .6s var(--gf-ease); }
+.gf-r2-in, .gf-r3-in { min-height: 0; overflow: hidden; }
+.gf.has-r2 .gf-r2 { grid-template-rows: 1fr; } .gf.has-num .gf-r3 { grid-template-rows: 1fr; }
+.gf-r3-in { visibility: hidden; transition: visibility 0s linear .6s; }          /* دکمه‌ی «ذخیره هدف» تا وقتی ردیفش بسته است با Tab هم فوکوس نمی‌گیرد */
+.gf.has-num .gf-r3-in { visibility: visible; transition-delay: 0s; }
+.gf.settled .gf-r2-in, .gf.settled-n .gf-r3-in { overflow: visible; }   /* بعد از باز شدن ردیف، لیست «بازه» و درخشش دکمه از کادر بیرون می‌زند */
+
+/* ظهور کادرها: از پشتِ کادر کناری بیرون می‌لغزند (شیوه از چپ به راست، عدد از راست به چپ، بازه از بالا) */
+.gf-cell { opacity: 0; visibility: hidden; filter: blur(7px); transform: translateY(-16px) scale(.84);
+  transition: opacity .35s ease, filter .4s ease, transform .6s var(--gf-spring), visibility 0s linear .6s; }
+.gf-mode, .gf-num { transform: translateX(52%) scale(.84); } .gf.is-exams .gf-num { transform: translateY(-16px) scale(.84); }
+.gf-kind, .gf.has-mode .gf-mode, .gf.has-period .gf-period, .gf.has-num .gf-num { opacity: 1; visibility: visible; filter: none; transform: none; transition-delay: 0s; }
+.gf.has-period .gf-period { transition-delay: .12s; } .gf.has-num .gf-num { transition-delay: .18s; }
+
+/* کادرها (هم‌اندازه) */
+.gf .vdd.open { z-index: 80; }
+.gf .vdd-btn, .gf-numbox { width: 100%; height: var(--gf-h); min-height: var(--gf-h); padding: 1.2px 4px; border-radius: 16px; box-sizing: border-box;
+  background: linear-gradient(180deg, rgba(255,255,255,.1), rgba(255,255,255,.035)); border: 1px solid rgba(172,162,255,.3); color: var(--text);
+  box-shadow: inset 0 1px rgba(255,255,255,.1); transition: border-color .25s, box-shadow .3s, transform .25s var(--gf-spring), background .25s; }
+.gf .vdd-btn { gap: 4px; justify-content: center; }
+.gf .vdd-btn:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 75%, transparent); box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 22%, transparent), inset 0 1px rgba(255,255,255,.12); }
+.gf .vdd-btn:active { transform: scale(.97); }
+.gf .vdd-btn:not(.is-ph) { border-color: color-mix(in srgb, var(--accent) 62%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 24%, transparent), color-mix(in srgb, var(--accent) 9%, transparent)); }
+.gf .vdd.open .vdd-btn, .gf .vdd-btn:focus-visible, .gf-numbox:focus-within { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 28%, transparent), 0 12px 28px color-mix(in srgb, var(--accent) 26%, transparent); }
+.gf .vdd-cur { flex: 1; min-width: 0; justify-content: center; }
+.gf .vdd-label { font-size: min(18.975px, calc((50vw - 58.6px) * 0.129)); white-space: nowrap; line-height: 1.4; font-weight: 800; text-align: center; overflow-wrap: break-word; }
+.gf .vdd-btn.is-ph .vdd-label { color: var(--text-3); font-weight: 600; }
+.gf .vdd-chev { width: 19.6px; height: 19.6px; flex: none; opacity: .8; transition: transform .35s var(--gf-spring); }
+.gf .vdd.open .vdd-chev { transform: rotate(180deg); }
+
+/* لیست گزینه‌ها */
+.gf .vdd-list { inset-inline-start: 0; inset-inline-end: auto; width: max-content; min-width: 100%; max-width: min(250px, 78vw); padding: 3px 6px; border-radius: 18px; transform-origin: top right;
+  background: color-mix(in srgb, var(--bg-3, #151438) 94%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 38%, transparent);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 22px 48px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.04) inset; animation: gfPop .3s var(--gf-spring) both; }
+.gf .vdd-opt { padding: 6px 13px; font-size: 16.675px; font-weight: 700; border-radius: 12px; animation: gfOpt .32s var(--gf-ease) both; transition: background .18s, transform .18s; }
+.gf .vdd-opt:nth-child(2) { animation-delay: .05s; } .gf .vdd-opt:nth-child(3) { animation-delay: .1s; }
+.gf .vdd-opt:hover, .gf .vdd-opt:focus-visible { transform: translateX(-3px); }
+.gf .vdd-opt[aria-selected="true"]::after { content: ''; width: 16px; height: 16px; flex: none; background: var(--accent); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / contain no-repeat; }
+@keyframes gfPop { from { opacity: 0; transform: translateY(-8px) scale(.92); } to { opacity: 1; transform: none; } }
+@keyframes gfOpt { from { opacity: 0; transform: translateX(12px); } to { opacity: 1; transform: none; } }
+
+/* کادر عدد */
+.gf-numbox { position: relative; display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 6px; cursor: text; }   /* V6.5.4.12: «تعداد/عدد» وسط کادر؛ واحد (.gf-unit) مطلق، نزدیک لبه‌ی چپ */
+.gf-input { width: 100%; min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; font-size: 28.8px; font-weight: 900; line-height: 1.15; text-align: center; }
+.gf .gf-input:focus, .gf .gf-input:focus-visible { outline: none !important; box-shadow: none !important; }   /* حلقه‌ی فوکوس را خودِ کادر (focus-within) نشان می‌دهد */
+.gf-input::placeholder { color: var(--text-3); font-size: 20.7px; font-weight: 600; }
+.gf-numbox small { font-size: 17.25px; font-weight: 700; color: var(--text-3); line-height: 1.2; white-space: nowrap; flex: none; }
+.gf-numbox .gf-unit { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; }   /* واحد: «تعداد» (۲۰٫۷px) = ۱٫۲ × واحد (۱۷٫۲۵px) */
+/* V6.5.4.1: «تعداد» (یا عدد تایپ‌شده) و واحد («جلسه»/«اصطلاح»/«چکیده»/«آزمون») کنار هم در یک ردیف؛ عرض کادر ورودی با متنش رشد می‌کند (حدود +۲۰٪ متن) */
+.gf-grow { position: relative; display: inline-block; min-width: 5.4ch; max-width: 100%; padding-inline: .5em; box-sizing: content-box; }   /* V6.5.4.12: جای ۵ رقم + حاشیه‌ی دو طرف */
+.gf-grow::after { content: attr(data-v); display: block; visibility: hidden; white-space: pre; font: inherit; font-size: 28.8px; font-weight: 900; line-height: 1.5; pointer-events: none; }
+.gf-grow > .gf-input { position: absolute; inset: 0; width: 100%; height: 100%; min-width: 0; line-height: 1.5; overflow: visible; }   /* ورودی روی نمونه‌ی نامرئیِ متن می‌نشیند؛ عرض را همان نمونه تعیین می‌کند */
+.gf-numbox.is-empty .gf-grow::after { font-size: 20.7px; font-weight: 600; }
+.gf-numbox.shake { animation: gfShake .45s cubic-bezier(.36,.07,.19,.97); border-color: var(--danger); }
+@keyframes gfShake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+
+/* مستطیل «ذخیره هدف» */
+.gf-save { position: relative; display: block; width: 100%; height: 52px; padding: 0; border: 0; border-radius: 16px; overflow: hidden; cursor: pointer; color: #fff; font: inherit; font-size: 15px; font-weight: 900;
+  background: var(--grad-accent, linear-gradient(112deg, #5228e8, #873cff 52%, #b34dff)); box-shadow: 0 12px 28px rgba(110,60,240,.42), inset 0 1px rgba(255,255,255,.3);
+  transition: transform .25s var(--gf-spring), box-shadow .3s, background .4s, filter .2s; }
+.gf-save::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.34) 50%, transparent 62%); transform: translateX(130%); animation: gfSheen 3.4s ease-in-out 1.2s infinite; }
+@keyframes gfSheen { 0% { transform: translateX(130%); } 45%, 100% { transform: translateX(-130%); } }
+.gf-save:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(110,60,240,.5), inset 0 1px rgba(255,255,255,.34); }
+.gf-save:active { transform: scale(.98); }
+.gf-save:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent-2, #21c8f6) 70%, transparent); outline-offset: 3px; }
+.gf-save-face { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 8px; transition: transform .5s var(--gf-spring), opacity .3s; }
+.gf-save-ok { transform: translateY(120%); opacity: 0; }
+.gf-save.done { background: linear-gradient(112deg, #14a98b, #31d8b0); box-shadow: 0 12px 28px rgba(49,216,176,.4), inset 0 1px rgba(255,255,255,.35); }
+.gf-save.done .gf-save-idle { transform: translateY(-120%); opacity: 0; } .gf-save.done .gf-save-ok { transform: none; opacity: 1; }
+.gf-save-ic { stroke-dasharray: 26; stroke-dashoffset: 26; } .gf-save.done .gf-save-ic { animation: gfTick .5s .2s ease forwards; }
+@keyframes gfTick { to { stroke-dashoffset: 0; } }
+.gf-save.busy { filter: saturate(.7) brightness(.95); pointer-events: none; }
+
+@media (max-width: 360px) { .gf { padding: 14px 8px; --gf-gap: 8px; } .gf .vdd-btn { padding: 1.2px 2.4px; gap: 2px; } .gf .vdd-label { font-size: min(17.0775px, calc((50vw - 49.6px) * 0.129)); } .gf .vdd-chev { width: 16.8px; height: 16.8px; } }
+@media (prefers-reduced-motion: reduce) {
+  .gf, .gf::before, .gf-bg i, .gf-save::after, .gf .vdd-list, .gf .vdd-opt, .gf-numbox.shake, .gf-save.done .gf-save-ic { animation: none !important; }
+  .gf-cell, .gf-r2, .gf-r3, .gf-save-face, .gf .vdd-btn, .gf .vdd-chev { transition: none !important; }
+  .gf-save-ic { stroke-dashoffset: 0; }
+}
+[data-motion="reduce"] .gf, [data-motion="reduce"] .gf::before, [data-motion="reduce"] .gf-bg i, [data-motion="reduce"] .gf-save::after, [data-motion="reduce"] .gf .vdd-list, [data-motion="reduce"] .gf .vdd-opt, [data-motion="reduce"] .gf-numbox.shake, [data-motion="reduce"] .gf-save.done .gf-save-ic { animation: none !important; }
+[data-motion="reduce"] .gf-cell, [data-motion="reduce"] .gf-r2, [data-motion="reduce"] .gf-r3, [data-motion="reduce"] .gf-save-face, [data-motion="reduce"] .gf .vdd-btn, [data-motion="reduce"] .gf .vdd-chev { transition: none !important; }
+[data-motion="reduce"] .gf-save-ic { stroke-dashoffset: 0; }
+
+/* ======================= V6.4.7.23 (۲ دسامبر ۲۰۲۶) — بند ۱۱: جواب (پشت) فلش‌کارت اصطلاحات ======================= */
+/* الف) همه‌ی متن‌ها و المان‌های داخل جواب ۳۰٪ کوچک‌تر (--k-ans: ۱ ← ۰٫۷): معنی/ترجمه‌ی کلمه، جمله‌ی انگلیسی، معنی فارسی، لنگر، برچسب نوع،
+      سه آیکون پایین (قرص، آیکون، فاصله‌ها، متن کشو، شمارنده‌ی سبز). کارت بازشده‌ی لیست (term-full)، راهنمای ترجمه (tooltip) و روی کارت (جلو) دست‌نخورده‌اند. */
+:root { --k-ans: 0.7; --fc-gap-fa-usage: 14px; }
+.flashcard > .flashcard-back .term-fa { font-size: calc(clamp(22px, 3.8vw, 31px) * var(--k-card) * var(--k-ans)); }
+.flashcard-back .flashcard-usage, .flashcard-back .flashcard-mnemonic, .flashcard-back .fc-meaning { font-size: calc(var(--fs-sm, 13.5px) * var(--k-text) * var(--k-ans)); }
+.flashcard-back .flashcard-usage { padding: calc(var(--s-3, 12px) * var(--k-ans)); }
+.flashcard-back .flashcard-mnemonic { padding: calc(13px * var(--k-ans)); }
+.flashcard-back .badge { font-size: calc(10px * var(--k-text) * var(--k-ans)); padding: calc(4px * var(--k-text) * var(--k-ans)) calc(9px * var(--k-text) * var(--k-ans)); }
+.flashcard > .flashcard-back .fc-tools { gap: calc(14px * var(--k-ans)); }
+.flashcard > .flashcard-back .fc-tool { height: calc(36px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); min-width: calc(36px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); }
+.flashcard > .flashcard-back .fc-tool .icon, .flashcard > .flashcard-back .fc-tool svg { width: calc(20px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); height: calc(20px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); }
+.flashcard > .flashcard-back .fc-pill { padding: 0 calc((16px * var(--k-card) * var(--k-fc-icons) * var(--k-ans) - 2px) / 2); }   /* بسته: مربع دقیق (آیکون + ۲×پدینگ + حاشیه ۲px = ارتفاع)؛ حاشیه مقیاس نمی‌شود پس پدینگ از روی ارتفاع می‌آید */
+.flashcard > .flashcard-back .fc-speak { width: calc(36px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); }   /* بلندگو کلاس term-pronounce هم دارد (width: 36px)؛ عرض = ارتفاع تا گرد بماند */
+.flashcard-back .fc-pill-label { font-size: calc(15px * var(--k-ans)); }
+.flashcard-back .fc-pill.open .fc-pill-label { margin-inline-start: calc(8px * var(--k-ans)); margin-inline-end: calc(6px * var(--k-ans)); }
+.flashcard-back .fc-badge { top: calc(-7px * var(--k-ans)); right: calc(-7px * var(--k-ans)); min-width: calc(22px * var(--k-ans)); height: calc(22px * var(--k-ans)); padding: 0 calc(5px * var(--k-ans)); font-size: calc(12px * var(--k-ans)); }
+
+/* ب) فاصله‌ی «ترجمه‌ی کلمه» تا «عبارت انگلیسی» پشت کارت نصف شد: ۲۸ ← ۱۴px (قبلاً gap ۱۲ + margin ترجمه ۸ + margin جمله ۸).
+      حالا ترجمه margin ندارد و فاصله‌ی نهایی = gap کارت (۱۲) + ۲px = --fc-gap-fa-usage. */
+.flashcard-back .term-fa { margin-bottom: 0; }
+.flashcard-back .term-fa + .flashcard-usage { margin-top: calc(var(--fc-gap-fa-usage) - var(--s-3, 12px)); }
+
+/* ج) معنی فارسی عبارت انگلیسی (همان متن پنجره‌ی راهنما) زیر جمله‌ی انگلیسی: معنی اصطلاحِ کارت + اصطلاح‌های دیگرِ همان جمله */
+.fc-meaning { width: 100%; box-sizing: border-box; text-align: right; line-height: var(--lh-relaxed, 1.7); color: var(--text-2); }
+.fc-meaning-main { font-weight: 700; color: var(--text); }
+/* V6.4.7.27: تعریف اصطلاح زیر معنی؛ هم‌اندازه‌ی متن معنی، وزن عادی، برچسب «تعریف:» به رنگ تأکید */
+.fc-meaning-def { margin-top: 4px; font-weight: 400; color: var(--text-2); overflow-wrap: anywhere; }
+.fc-meaning-def-label { font-weight: 800; color: var(--accent); }
+.fc-meaning-rel { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; margin-top: 4px; }
+.fc-meaning-rel bdi { font-family: 'Inter', sans-serif; font-weight: 800; color: var(--accent); }
+.fc-meaning-rel bdi::after { content: ' :'; }
+/* V6.5.0: فیلدهای اختیاری اصطلاح (درس‌های JSON): مخفف، نام‌های دیگر، صورت‌ها، معنی‌های دیگر — هم‌قالب با معنی فارسی */
+.fc-sense-label { font-weight: 500; color: var(--text-3); }
+.fc-extras { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 6px; font-size: .92em; color: var(--text-3); }
+.fc-x { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 4px; }
+.fc-extras b { font-weight: 700; color: var(--text-2); }
+.fc-extras bdi { font-family: 'Inter', sans-serif; }
+.fc-sense { margin-top: 4px; font-size: .92em; color: var(--text-2); }
+.fc-sense b { color: var(--text); }
+.card-section > .fc-meaning { margin-top: var(--s-2, 8px); font-size: var(--fs-sm, 13.5px); }
+
+/* ===== V6.4.7.24 (بند ۱۳): پنجره‌ی «چکیده/اصطلاح مرتبط» (.sheet-overlay[data-sheet="1"]) =====
+   • مسیر بالا («اصطلاح …» › «چکیده …»): رنگ مثل بقیه‌ی متن پنجره (نه آبی/بنفش)، بدون زیرخط؛ فلش (›) دو برابر
+   • بخش آخر مسیر = همین پنجره‌ی باز: کلیک‌پذیر نیست (دوباره بارگذاری نمی‌شود)؛ فقط بخش‌های قبلی (پشت فلش) برمی‌گردانند
+   • خط جداکننده‌ی «چکیده‌های مرتبط» و خط بالای منبع: ضخامت ۱ ← ۲٫۵ پیکسل (با پس‌زمینه‌ی ::before تا کروم عدد را گرد نکند)
+   • دکمه‌های «بستن» و «باز کردن کامل» از پنجره‌ی اصطلاح حذف شد؛ در پنجره‌ی چکیده فقط «👀 مشاهده کامل چکیده 👀» می‌ماند (بستن: کلیک بیرون یا Esc) */
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs { color: inherit; gap: 8px; }
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb { color: inherit; text-decoration: none; }
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs button.crumb { cursor: pointer; }
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb-current { cursor: default; pointer-events: none; user-select: text; display: inline-flex; align-items: center; min-height: 32px; padding: 0 4px; }
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb-sep { color: inherit; font-size: 22px; line-height: 1; display: inline-flex; align-items: center; }
+:root .sheet-overlay[data-sheet="1"] .sheet-sec { border-top: 0; padding-top: 0; }
+:root .sheet-overlay[data-sheet="1"] .fact-src::before { content: ""; display: block; height: 2.5px; border-radius: 2px; background: var(--aurora-line); }
+:root .sheet-overlay[data-sheet="1"] .fact-src { border-top: 0; padding-top: 0; }
+:root .sheet-overlay[data-sheet="1"] .fact-src::before { margin-bottom: 10px; }
+/* V6.4.7.33: «مشاهده کامل چکیده» — چشم‌ها با فاصله‌ی برابر و ثابت از دو لبه‌ی مستطیل؛ خودِ چشم ثابت است و فقط مردمک حرکت می‌کند:
+   یک بار چپ ← راست ← وسط ← پلک ← همان‌جا ثابت می‌ماند (با هر بازشدن پنجره یک‌بار اجرا می‌شود؛ هر دو چشم هم‌زمان و هم‌جهت). */
+.sheet-actions-full .sheet-full-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-inline: 18px; }
+.sheet-full-btn .sheet-full-txt { flex: 1 1 auto; text-align: center; }
+.sheet-full-btn .eyes { display: inline-flex; flex: none; line-height: 0; }
+.eye-svg { display: block; overflow: visible; }
+.eye-ball { fill: #fff; stroke: #2a2354; stroke-width: 1.2; }
+.eye-iris { fill: #1c1840; }
+.eye-shine { fill: #fff; }
+.eye-lid { fill: #d9b48f; stroke: #2a2354; stroke-width: 1.2; opacity: 0; transform-box: fill-box; transform-origin: 50% 0; transform: scaleY(0); }
+.eye-pupil { animation: sheet-pupil-look 3s ease-in-out .35s 1 both; }
+.eye-lid { animation: sheet-eyelid-blink 3s linear .35s 1 both; }
+@keyframes sheet-pupil-look {
+  0%        { transform: translateX(0); }
+  14%, 30%  { transform: translateX(-4px); }
+  46%, 62%  { transform: translateX(4px); }
+  78%, 100% { transform: translateX(0); }
+}
+@keyframes sheet-eyelid-blink {
+  0%, 82%   { opacity: 0; transform: scaleY(0); }
+  83%       { opacity: 1; transform: scaleY(0); }
+  90%       { opacity: 1; transform: scaleY(1); }
+  97%       { opacity: 1; transform: scaleY(0); }
+  98%, 100% { opacity: 0; transform: scaleY(0); }
+}
+@media (prefers-reduced-motion: reduce) { .eye-pupil, .eye-lid { animation: none; } }
+:root[data-motion="reduce"] .eye-pupil, :root[data-motion="reduce"] .eye-lid { animation: none; }
+
+
+/* ===== V6.4.7.25: پنجره‌ی کارت اصطلاح (.sheet-overlay[data-sheet="term-full"]) =====
+   ردیف پایین کارت = همان «بلندگو | چکیده‌های مرتبط | سخت» پشت فلش‌کارت (همان اندازه‌ها، همان رنگ‌ها، همان کشو و نشان شمارنده)؛
+   بلندگو پایین-راست و داخل مربع (عرض = ارتفاع). دکمه‌ی «بستن» و برچسب «زمینه منسجم» حذف شده‌اند. */
+[data-sheet="term-full"] .term-full-tools { align-self: stretch; margin-top: var(--s-3, 12px); display: flex; align-items: center; justify-content: flex-start; direction: rtl; }
+[data-sheet="term-full"] .term-full-tools .fc-tools { margin-top: 0; align-self: auto; justify-content: flex-start; gap: calc(14px * var(--k-ans)); }
+[data-sheet="term-full"] .fc-tool { height: calc(36px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); min-width: calc(36px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); }
+[data-sheet="term-full"] .fc-tool .icon, [data-sheet="term-full"] .fc-tool svg { width: calc(20px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); height: calc(20px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); }
+[data-sheet="term-full"] .fc-pill { padding: 0 calc((16px * var(--k-card) * var(--k-fc-icons) * var(--k-ans) - 2px) / 2); }
+[data-sheet="term-full"] .fc-speak { width: calc(36px * var(--k-card) * var(--k-fc-icons) * var(--k-ans)); }
+[data-sheet="term-full"] .fc-pill-label { font-size: calc(15px * var(--k-ans)); }
+[data-sheet="term-full"] .fc-pill.open .fc-pill-label { margin-inline-start: calc(8px * var(--k-ans)); margin-inline-end: calc(6px * var(--k-ans)); }
+[data-sheet="term-full"] .fc-badge { top: calc(-7px * var(--k-ans)); right: calc(-7px * var(--k-ans)); min-width: calc(22px * var(--k-ans)); height: calc(22px * var(--k-ans)); padding: 0 calc(5px * var(--k-ans)); font-size: calc(12px * var(--k-ans)); }
+[data-sheet="term-full"] .sheet:focus { outline: none; }
+
+/* V6.4.7.26 (بند ۱۶): فونت کادر جستجوی چکیده‌ها ۱۶px تا iOS هنگام فوکوس زوم/پرش نکند؛ ناحیه‌ی نتایج لنگر اسکرول ندارد تا با تغییر لیست صفحه نلغزد؛ کادر sticky است تا مرورگر هنگام تایپ (اسکرول خودکار به مکان‌نما) صفحه را به بالا نکشد */
+.fact-search { font-size: 16px !important; scroll-margin: 0; position: sticky; top: 8px; z-index: 6; }
+.fact-results { overflow-anchor: none; display: flow-root; }
+
+
+/* ===== V6.4.7.32 → V6.5.4.1 ===== */
+/* بند ۶) (V6.5.4.1) دایره‌های جلسه‌ی چکیده‌ها: با فیلتر فعال، جلسه‌ای که چکیده‌ی مطابق فیلتر دارد دیگر هاله‌ی نئونی/حلقه‌ی بیرونی ندارد؛
+   به‌جایش نوار گردِ داخل مربع (همان حلقه‌ی پس‌زمینه‌ی جلسه که پیش‌تر کم‌رنگ و سفید-بنفش بود) زرد می‌شود. اگر جلسه مطالعه‌شده باشد، قوس رنگی مطالعه
+   نازک‌تر (۳ از ۶) می‌شود تا لبه‌های زرد نوار هم دیده شود. .fact-sessions به‌جای اسکرول افقی می‌شکند (flex-wrap). */
+.fact-sessions { overflow: visible; --sm-yellow: #ffd60a; }
+.fact-sessions .session-circles { flex-wrap: wrap; gap: 14px; }
+.fact-sessions { padding-block: 10px 16px; }
+/* V6.5.4.13 (بند ۹): تغییر رنگ حلقه‌ی پس‌زمینه و نازک‌شدن قوس مطالعه (دو نواری که با انتخاب «وضعیت» می‌آمد) کامل برداشته شد.
+   به‌جایش فقط یک نوار زرد خورشیدی دور حلقه‌ی جلسه‌های مطابق فیلتر می‌آید (.ring-match، ضخامت = ۳۰٪ ضخامت حلقه، در ringSvg). همین زرد در شب و روز. */
+.fact-sessions .session-ring { overflow: visible; }
+
+/* بند ۷) ردیف‌های «لیست» چکیده‌ها: شناسه (مثل PY1-001) با نصف فاصله‌ی قبلی از لبه‌ی چپ مستطیل (۲px حاشیه + ۱۴px پدینگ = ۱۶px ← ۸px)؛
+   پرچم «سخت» (اگر ذخیره شده) سمت راستِ شناسه با فاصله‌ی کم (۴px)؛ متن سؤال اگر جا نشود با fitRowText کوچک می‌شود (حداکثر ۳۰٪). */
+.fact-results .fact-row { padding-left: 6px; }
+.fact-results .fact-row-hard { color: #f59e0b; display: inline-flex; align-items: center; flex: none; margin-inline-end: -6px; }
+.fact-results .fact-row .fact-id { flex: none; }
+.fact-results .fact-row-q[data-fit] { line-height: 1.7; }
+
+/* بند ۹) پنجره‌ی چکیده‌ی بازشده از لیست: بدون دکمه‌ی «بستن»؛ ردیف بالای کارت = نام مبحث (راست) | برچسب سطح + شناسه (چپ؛ سطح سمت راستِ شناسه). */
+.fact-meta .fact-meta-tags { margin-inline-start: auto; display: inline-flex; align-items: center; gap: 6px; flex: none; }
+.fact-meta .fact-meta-tags .fact-id { margin: 0; }
+[data-sheet="full"] .sheet:focus { outline: none; }
+[data-sheet="full"] .sheet-body { max-height: calc(88dvh - 48px); }
+@media (max-width: 480px) { [data-sheet="full"] .sheet-body { max-height: calc(90dvh - 36px); } }
+
+/* ===== V6.4.7.33 — پنجره‌ی «چکیده‌های مرتبط» =====
+   • فاصله‌ی فلش مسیر (›) تا متن دو طرفش نصف شد: gap ۸ ← ۴px و پدینگ افقی هر بخش ۴ ← ۲px (مجموع ۱۲ ← ۶px از هر طرف)
+   • اصطلاح/چکیده‌ای که همین الآن در مسیر پنجره باز است (چیپ یا ردیف) بی‌اثر و کم‌رنگ است؛ دوباره باز نمی‌شود */
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs { gap: 4px; }
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb { padding: 0 2px; }
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb-current { padding: 0 2px; }
+/* V6.5.4.1 (بند ۷): فاصله‌ی دیدنیِ فلش مسیر تا دو کلمه‌ی کنارش نصف شد (عرض ۳۹px که از .crumb-sep صفحه‌ی درس به اینجا نشت می‌کرد برداشته شد)
+   و فاصله‌ی دو خطِ مسیر نصف شد (۳۶ ← ۲۵px). */
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs { column-gap: 2px; row-gap: 3px; }
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb-sep { width: auto; padding: 0 6px; }   /* فاصله‌ی دیدنی هر طرف ≈ ۲۱ ← ۱۰٫۵px */
+:root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb, :root .sheet-overlay[data-sheet="1"] .sheet-crumbs .crumb-current { min-height: 22px; }
+.term-chip.is-current, .fact-row.is-current { opacity: .55; cursor: default; pointer-events: none; }
+
+/* ======================= V6.4.7.34 (۳ دسامبر ۲۰۲۶) ======================= */
+/* بند ۱۱) «تعریف» و «ترجمه‌ی جمله» پشت فلش‌کارت (و کارت بازشده‌ی اصطلاح) داخل یک مستطیلِ هم‌خانواده‌ی جمله‌ی انگلیسی و یادیار:
+   سطح ملایمِ رنگ تأکید + کادر نازک + نوار تأکید باریک سمت شروع (راست)؛ معنی پررنگ، «تعریف:» به شکل قرص کوچک بالای یک خط‌چین،
+   و اصطلاح‌های همان جمله هر کدام «واژه‌ی لاتین (قرص) + معنی». اندازه‌ی متن عوض نشده؛ فاصله‌ها با --k-ans مقیاس می‌شوند (--mk). */
+.fc-meaning { --mk: 1; --fm-line: color-mix(in srgb, var(--accent) 30%, transparent);
+  position: relative; display: flex; flex-direction: column; gap: calc(6px * var(--mk));
+  padding: calc(12px * var(--mk)) calc(14px * var(--mk)); padding-inline-start: calc(18px * var(--mk));
+  border-radius: calc(15px * max(var(--mk), .85)); overflow: hidden;
+  background: linear-gradient(165deg, color-mix(in srgb, var(--accent) 13%, transparent), color-mix(in srgb, var(--accent) 5%, transparent));
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 1px 2px rgba(0, 0, 0, .12); }
+.flashcard-back .fc-meaning { --mk: var(--k-ans); }
+.fc-meaning::before { content: ''; position: absolute; inset-block: calc(10px * var(--mk)); inset-inline-start: 0; width: calc(3.5px * max(var(--mk), .8)); border-radius: 0 3px 3px 0; background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 45%, transparent)); }
+[dir="rtl"] .fc-meaning::before, .fc-meaning[dir="rtl"]::before { border-radius: 3px 0 0 3px; }
+.fc-meaning > * { margin-top: 0; }
+.fc-meaning-main { font-weight: 800; color: var(--text); letter-spacing: 0; }
+.fc-meaning-def { padding-top: calc(7px * var(--mk)); border-top: 1px dashed var(--fm-line); line-height: 1.8; }
+.fc-meaning-def-label { display: inline-block; margin-inline-end: .45em; padding: 0 .65em; border-radius: 999px; line-height: 1.75;
+  background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); font-weight: 800; font-size: .9em; vertical-align: baseline; }
+.fc-meaning-rel { align-items: center; gap: .55em; padding-top: 0; }
+.fc-meaning-main + .fc-meaning-rel, .fc-meaning-def + .fc-meaning-rel { padding-top: calc(7px * var(--mk)); border-top: 1px dashed var(--fm-line); }
+.fc-meaning-rel bdi { padding: 0 .6em; border-radius: 999px; line-height: 1.7; background: color-mix(in srgb, var(--accent) 14%, transparent); font-size: .92em; }
+.fc-meaning-rel bdi::after { content: ''; }
+.fc-meaning-rel > span { color: var(--text); font-weight: 600; }
+.card-section > .fc-meaning { margin-top: var(--s-2, 8px); }
+
+/* بند ۱۲) برچسب «مشکل‌دار» پشت فلش‌کارت: سمت چپِ مستطیل «قابل حدس / نیمه‌قابل حدس / حفظی» (هر دو پایین-چپ، یک گروه با فاصله‌ی ۶px) */
+.flashcard-back .fc-labels { display: inline-flex; align-items: center; gap: calc(6px * var(--k-ans)); flex: none; direction: ltr; }
+.flashcard-back .fc-labels .badge { display: inline-flex; align-items: center; gap: calc(4px * var(--k-ans)); white-space: nowrap; }
+.flashcard-back .fc-labels .badge svg { flex: none; }
+
+/* بند ۱۳) جستجوی لیست چکیده‌ها */
+/* الف) حروف جست‌وجوشده‌ی داخل سؤال (و شناسه) «خط می‌خورند» */
+.fact-results .fq-hit { background: none; color: inherit; padding: 0; text-decoration: underline; text-decoration-color: #f5b700; text-decoration-thickness: 2.5px; text-underline-offset: 5px; text-decoration-skip-ink: none; }
+/* ب) خط دوم ردیف: تکه‌ی بیرون از سؤال، حروف جست‌وجوشده با پس‌زمینه‌ی رنگی */
+.fact-results .fact-rows { grid-template-columns: minmax(0, 1fr); }   /* خط دوم nowrap است؛ بدون این، ستون گرید از عرض صفحه بیرون می‌زد */
+.fact-results .fact-rows > li, .fact-results .fact-row { min-width: 0; }
+.fact-results .fact-row.has-sub { flex-wrap: wrap; row-gap: 3px; }
+.fact-results .fact-row-sub { flex: 0 0 100%; min-width: 0; box-sizing: border-box; padding-inline-start: 18px; font-size: 12px; line-height: 1.7; font-weight: 400; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: start; }
+.fact-results .fact-row-sub-label { margin-inline-end: 6px; padding: 0 7px; border-radius: 999px; font-weight: 700; font-size: 11px; color: var(--text-3, var(--text-2)); background: color-mix(in srgb, var(--text-3, #888) 16%, transparent); }
+.fact-results .fs-hit { background: rgba(255, 214, 74, .42); color: inherit; border-radius: 4px; padding: 0 2px; box-shadow: 0 0 0 1px rgba(255, 214, 74, .35); }
+/* پ) پنجره‌ی چکیده: رنگی‌شدنِ ۴ ثانیه‌ای حروف جست‌وجوشده (کلاس on از facts-view.js با تأخیر ۰٫۳ ثانیه و در لحظه‌ی دیده‌شدن) */
+.q-hit { border-radius: 4px; padding: 0; background: transparent; box-shadow: 0 0 0 0 rgba(255, 214, 74, 0); color: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-color .25s ease, box-shadow .25s ease, padding .25s ease; }
+.q-hit.on { background: rgba(255, 214, 74, .55); box-shadow: 0 0 0 2px rgba(255, 214, 74, .55); }
+@media (prefers-reduced-motion: reduce) { .q-hit { transition: none; } }
+:root[data-motion="reduce"] .q-hit { transition: none; }
+:root[data-theme="light"] .fact-results .fs-hit { background: rgba(250, 204, 21, .55); box-shadow: 0 0 0 1px rgba(202, 138, 4, .35); }
+:root[data-theme="light"] .fact-results .fq-hit { text-decoration-color: #d99100; }
+:root[data-theme="light"] .q-hit.on { background: rgba(250, 204, 21, .62); box-shadow: 0 0 0 2px rgba(250, 204, 21, .62); }
+
+/* ===== V6.4.7.34 — آیکون‌های روابط چکیده + برچسب «سخت» در پنجره‌ی کارت اصطلاح =====
+   (۱) «متضاد / مشابه / لنگر / زیرمجموعه»: به‌جای ایموجی، آیکون SVG مرتبط با معنی (متضاد = دو فلش مخالف، مشابه = علامت مساوی، لنگر = لنگر کشتی،
+       زیرمجموعه = نمودار درختی) داخل کاشیِ گردِ هم‌رنگ؛ هر رابطه یک رنگ و یک نوار رنگیِ باریک سمت راست (rtl) دارد (روز/شب).
+   (۲) پنجره‌ی کارت اصطلاح: برچسب «سخت» زیر «قابل حدس/حفظی» (تکی) یا زیر «مشکل‌دار» (وقتی با آن می‌آید) می‌نشیند و هم‌عرض همان برچسب است. */
+.rel-box-contrast { --rel-c: #ff9f5a; }
+.rel-box-similar { --rel-c: #35d0c0; }
+.rel-box-children { --rel-c: #a3adff; }
+.rel-box-exception { --rel-c: #ff6f86; }
+.fact-anchor { --rel-c: #f6c453; }
+:root[data-theme="light"] .rel-box-contrast { --rel-c: #c2570c; }
+:root[data-theme="light"] .rel-box-similar { --rel-c: #0b8579; }
+:root[data-theme="light"] .rel-box-children { --rel-c: #4452d6; }
+:root[data-theme="light"] .rel-box-exception { --rel-c: #c0284a; }
+:root[data-theme="light"] .fact-anchor { --rel-c: #a8740a; }
+.fact-rel[class*="rel-box-"], .fact-anchor { border-inline-start: 3px solid var(--rel-c); }
+.fact-rel .rel-label, .fact-anchor .rel-label,
+:root[data-theme="light"] .fact-rel .rel-label, :root[data-theme="light"] .fact-anchor .rel-label { display: flex; align-items: center; gap: 9px; margin: 0 0 8px; font-size: 13px; font-weight: 800; line-height: 1.4; color: var(--text); }
+.rel-ico { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 30px; height: 30px; border-radius: 10px; color: var(--rel-c);
+  background: color-mix(in srgb, var(--rel-c) 15%, transparent); border: 1px solid color-mix(in srgb, var(--rel-c) 40%, transparent); box-shadow: inset 0 1px 0 rgba(255,255,255,.08); }
+.rel-ico svg { width: 17px; height: 17px; stroke-width: 1.9; }
+.rel-txt { letter-spacing: 0; }
+.fact-anchor .rel-body { line-height: 1.9; }
+
+.card-badges.card-badges-stack { display: grid; grid-auto-flow: column; grid-template-rows: auto auto; gap: 6px 5px; justify-content: start; justify-items: stretch; align-items: center; flex-shrink: 0; }
+.card-badges-stack > .badge { grid-row: 1; justify-content: center; }
+.card-badges-stack > .card-hard-under { grid-row: 2; grid-column: var(--hard-col, 1); }
+
+/* ===== V6.5.4.9 (۶ دسامبر ۲۰۲۶) بند ۶ — کادر پروفایل صفحه‌ی اصلی: نوار زرد حذف شد و جایش را نوار آبیِ ضخیم‌تر گرفت =====
+   • ضخامت نوار زرد قبلی ۴px بود؛ ۳۰٪ کمتر ← ۲٫۸px. این ۲٫۸px به ضخامت نوار آبی (حاشیه‌ی ۲px) اضافه شد ← ۴٫۸px؛ دیگر هیچ نوار زردی نیست.
+   • نوار آبی با «سایه‌ی درونی» (inset، گسترش ۴٫۸px) کشیده می‌شود، نه با border: مرورگر ضخامت border کسری را به پیکسل صحیح گرد می‌کند (۴٫۸ ← ۴) ولی گسترش سایه گرد نمی‌شود.
+   • border صفر شد و پدینگ = پدینگ قبلی + ۲px حاشیه‌ی قبلی (۶ / ۸٫۷ / ۲۱٫۹) ← اندازه‌ی مستطیل و جای آیکون/نام دقیقاً مثل قبل.
+   • رنگ نوار آبی به‌آرامی (۵٫۲ثانیه) بین سه آبی می‌چرخد و هم‌زمان هاله‌ی زرد (فقط محو، بدون گسترشِ بی‌محو) پدیدار و محو می‌شود.
+   • با «حرکت کاهش‌یافته» بدون انیمیشن: نوار آبی ثابت + هاله‌ی زرد ثابت. */
+.hero-profile { border: 0; padding: 6px 8.7px 6px 21.9px;
+  box-shadow: inset 0 0 0 4.8px #4f8bff, 0 0 12px 3px rgba(255, 200, 30, .5), 0 0 22px 5px rgba(255, 170, 0, .25);
+  animation: heroBlueBlink 5.2s ease-in-out infinite; }
+@keyframes heroBlueBlink {
+  0%, 100% { box-shadow: inset 0 0 0 4.8px #3f6df2, 0 0 8px 1px rgba(255, 176, 0, .16), 0 0 16px 3px rgba(255, 150, 0, .06); }
+  35%      { box-shadow: inset 0 0 0 4.8px #38c6ff, 0 0 13px 3px rgba(255, 205, 40, .62), 0 0 26px 7px rgba(255, 176, 0, .34); }
+  70%      { box-shadow: inset 0 0 0 4.8px #7b6bff, 0 0 11px 2px rgba(255, 196, 20, .42), 0 0 22px 5px rgba(255, 166, 0, .22); }
+}
+.hero-profile:focus-visible { outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .hero-profile { animation: none; box-shadow: inset 0 0 0 4.8px #4f8bff, 0 0 12px 3px rgba(255, 200, 30, .5), 0 0 22px 5px rgba(255, 170, 0, .25); } }
+[data-motion="reduce"] .hero-profile { animation: none; box-shadow: inset 0 0 0 4.8px #4f8bff, 0 0 12px 3px rgba(255, 200, 30, .5), 0 0 22px 5px rgba(255, 170, 0, .25); }
+
+/* ===== V6.5.4.9 بند ۵ — متن ترجمه‌ی فارسیِ کلمه‌ی انگلیسی (.term-fa بالای پشتِ هر فلش‌کارت): ۳۵٪ بزرگ‌تر (--k-term-fa: 1.35)؛ فقط همین متن — تعریف، جمله، یادیار و برچسب‌ها و کارت بازشده‌ی لیست دست‌نخورده ===== */
+:root { --k-term-fa: 1.35; }
+.flashcard > .flashcard-back .term-fa { font-size: calc(clamp(22px, 3.8vw, 31px) * var(--k-card) * var(--k-ans) * var(--k-term-fa)); }
+
+/* ===== V6.5.4.4 — «مشاهده کامل چکیده»: چشم‌های عمودی مثل 👀، با فاصله‌ی کم از متن =====
+   بیضی هر چشم عمودی است (نه افقی)؛ دو چشم و متن وسط دکمه کنار هم‌اند و فاصله‌ی چشم تا متن ۶px است (قبلاً چشم‌ها به دو لبه‌ی دکمه چسبیده بودند).
+   مردمک عمودی است و فقط چپ/راست حرکت می‌کند، به‌اندازه‌ای که از سفیدی چشم بیرون نزند. */
+.sheet-actions-full .sheet-full-btn { justify-content: center; gap: 6px; }
+.sheet-full-btn .sheet-full-txt { flex: 0 1 auto; }
+.eye-svg { width: 15px; height: 23px; }
+.eye-pupil { animation-name: sheet-pupil-look-v; }
+@keyframes sheet-pupil-look-v {
+  0%        { transform: translateX(0); }
+  14%, 30%  { transform: translateX(-2px); }
+  46%, 62%  { transform: translateX(2px); }
+  78%, 100% { transform: translateX(0); }
+}
+
+/* ===== V6.5.4.5 (بند ۱۳) — خطِ دست‌نویسِ دورِ کلمه‌ی جست‌وجوشده در پنجره‌ی چکیده (اول خط، بعد هایلایت) ===== */
+.q-hit { position: relative; }
+.q-hit .q-pen { position: absolute; pointer-events: none; overflow: visible; z-index: 1; opacity: 1; transition: opacity .45s ease; }
+.q-hit .q-pen path { fill: none; stroke: #f5b700; stroke-width: 2.5px; stroke-linecap: round; stroke-linejoin: round; }
+:root[data-theme="light"] .q-hit .q-pen path { stroke: #d99100; }
+.q-hit.pen-off .q-pen { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .q-hit .q-pen { display: none; } }
+:root[data-motion="reduce"] .q-hit .q-pen { display: none; }
+
+
+/* ======================= V6.5.4.8 (۶ دسامبر ۲۰۲۶) ======================= */
+/* ۱) پشت فلش‌کارت اصطلاح: ترجمه‌ی فارسیِ تکراریِ بالای خط‌چین سفید حذف شد (در app.js)؛ خط‌چینِ بالای «تعریف:» هم با آن می‌رود
+      و فاصله‌ی «تعریف: …» تا لبه‌ی بالای مستطیل کم می‌شود (۱۲ ← ۶px × --mk). */
+.fc-meaning.fc-meaning-nomain { padding-top: calc(6px * var(--mk)); }
+.fc-meaning.fc-meaning-nomain > .fc-meaning-def:first-child { padding-top: 0; border-top: 0; }
+.fc-meaning.fc-meaning-nomain::before { inset-block-start: calc(6px * var(--mk)); }
+/* ۲) toast: متن همیشه راست‌به‌چپ و آیکون ابتدای متن (سمت راست) — منطق در app.js (تابع toast). */
+.toast { direction: rtl; text-align: start; }
+/* ۳) مستطیل «جلسه کامل شد»: متن و آیکون چکِ کنارش ۳۰٪ بزرگ‌تر (۲۲ ← ۲۸٫۶px؛ آیکون بر پایه‌ی em است و هم‌اندازه بزرگ می‌شود). */
+.session-complete-card h3 { font-size: 28.6px; }
+
+/* ===== V6.5.4.10 — آزمون‌ها: دو مستطیل هم‌اندازه «بررسی پاسخ» (راست) + «بعدی» (چپ) زیر هر سؤال ===== */
+.quiz-view .quiz-nav {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; box-sizing: border-box; margin-top: 4px;
+}
+.quiz-view .quiz-nav .btn {
+  height: 54px; min-height: 54px; min-width: 0; padding: 0 12px; box-sizing: border-box; border-radius: 15px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-size: 14px; font-weight: 850; white-space: nowrap; position: relative; overflow: hidden;
+  transition: background .35s ease, border-color .35s ease, color .35s ease, box-shadow .35s ease, opacity .3s ease, transform .2s ease;
+}
+/* پاسخ همان لحظه می‌آید؛ جای فیدبک از قبل رزرو است تا با آمدنش مستطیل‌ها پایین نپرند */
+.quiz-view .quiz-feedback {
+  display: flex; align-items: center; justify-content: center; visibility: hidden; opacity: 0;
+  min-height: 48px; box-sizing: border-box; margin: 12px 0;
+}
+.quiz-view .quiz-feedback.show { visibility: visible; opacity: 1; }
+
+/* مستطیل «بررسی پاسخ» */
+.quiz-check { background: var(--aurora-surface, var(--bg-2)); border: 1px solid var(--aurora-line-strong, var(--border)); color: var(--text); }
+.quiz-check .qc-ico { display: none; width: 22px; height: 22px; line-height: 0; }
+.quiz-check[data-state="correct"] .qc-ico, .quiz-check[data-state="wrong"] .qc-ico { display: inline-flex; }
+.quiz-check:disabled { cursor: default; }
+.quiz-check[data-state="correct"], .quiz-check[data-state="correct"]:disabled {
+  opacity: 1; color: #fff; border-color: #2fd17f;
+  background: linear-gradient(120deg, #139a58, #25c476); box-shadow: 0 8px 22px rgba(30,180,110,.34);
+  animation: qcGood .55s cubic-bezier(.2,.9,.3,1.25);
+}
+.quiz-check[data-state="wrong"], .quiz-check[data-state="wrong"]:disabled {
+  opacity: 1; color: #fff; border-color: #d4202f;
+  background: linear-gradient(120deg, #7d0c16, #b3121f); box-shadow: 0 8px 22px rgba(150,12,26,.42);   /* قرمز خونی */
+  animation: qcBad .5s cubic-bezier(.36,.07,.19,.97);
+}
+.quiz-check .qc-svg { overflow: visible; }
+.quiz-check .qc-tick path { stroke-dasharray: 24; stroke-dashoffset: 24; animation: qcDraw .42s .12s ease-out forwards; }
+.quiz-check .qc-cross path { stroke-dasharray: 18; stroke-dashoffset: 18; animation: qcDraw .3s .1s ease-out forwards; }
+.quiz-check .qc-cross .qx2 { animation-delay: .24s; }
+.quiz-check .qc-tick { animation: qcIconPop .5s cubic-bezier(.2,.9,.3,1.4); }
+.quiz-check .qc-cross { animation: qcIconPop .45s cubic-bezier(.2,.9,.3,1.4); }
+.quiz-check.nudge { animation: qcBad .45s cubic-bezier(.36,.07,.19,.97); }
+
+/* مستطیل «بعدی»: تا پاسخ داده نشده کم‌رنگ و غیرفعال؛ بعد از پاسخ با انیمیشن فعال می‌شود */
+.quiz-next:disabled { opacity: .38; cursor: not-allowed; box-shadow: none; filter: saturate(.6); }
+.quiz-next.arrive { animation: qnArrive .55s cubic-bezier(.2,.9,.3,1.15); }
+.quiz-next.arrive::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(100deg, transparent 20%, rgba(255,255,255,.38) 50%, transparent 80%);
+  transform: translateX(120%); animation: qnSweep .8s .1s ease-out forwards;
+}
+@keyframes qcDraw { to { stroke-dashoffset: 0; } }
+@keyframes qcIconPop { 0% { transform: scale(.2) rotate(-18deg); opacity: 0; } 70% { transform: scale(1.18) rotate(4deg); opacity: 1; } 100% { transform: scale(1) rotate(0); } }
+@keyframes qcGood { 0% { transform: scale(.96); } 55% { transform: scale(1.035); } 100% { transform: scale(1); } }
+@keyframes qcBad { 0%,100% { transform: translateX(0); } 18% { transform: translateX(-7px); } 36% { transform: translateX(6px); } 54% { transform: translateX(-4px); } 72% { transform: translateX(3px); } }
+@keyframes qnArrive { 0% { transform: translateX(16px) scale(.94); opacity: .38; } 60% { transform: translateX(-3px) scale(1.03); opacity: 1; } 100% { transform: none; opacity: 1; } }
+@keyframes qnSweep { to { transform: translateX(-120%); } }
+@media (prefers-reduced-motion: reduce) {
+  .quiz-check, .quiz-check *, .quiz-next.arrive, .quiz-next.arrive::after { animation-duration: .01ms !important; animation-delay: 0s !important; }
+}
+@media (max-width: 380px) { .quiz-view .quiz-nav .btn { font-size: 13px; gap: 6px; padding: 0 8px; } }
+/* منوی پایین + دکمه‌ی شناور چت: انتهای صفحه‌ی آزمون آن‌قدر جا دارد که «بعدی» زیر هیچ‌کدام نماند */
+@media (max-width: 899px) {
+  .content-gate1, .content-gate2, .content-gate3, .content-bidirectional {
+    padding-bottom: calc(var(--bottom-tabs-h) + 92px + env(safe-area-inset-bottom));
+  }
+}
+.quiz-check .qc-txt { line-height: 1; }
+.quiz-check .qc-cross .qx1 { animation-delay: .1s; }
+
+/* ===== V6.5.4.11 — صفحه‌ی شروع آزمون‌ها: عنوان بزرگ + سه Dropdown اختصاصیِ زنجیره‌ای (درس ← مبحث ← جلسه) ===== */
+.qz-view { --qz-ease: cubic-bezier(.3,.8,.25,1); --qz-spring: cubic-bezier(.34,1.56,.64,1); position: relative; isolation: isolate; transition: min-height .5s var(--qz-ease);
+  animation: qzCardIn .65s var(--qz-ease) backwards; }
+.qz-view[data-qz-stage="1"], .qz-view[data-qz-stage="2"], .qz-view[data-qz-stage="3"]:not(:has(.qz-rest.is-open)) { min-height: 392px; }
+/* پس‌زمینه‌ی زنده (درون کادر بریده می‌شود تا لیست Dropdown بتواند بیرون بزند) */
+.qz-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.qz-bg i { position: absolute; width: 190px; height: 190px; border-radius: 50%; filter: blur(46px); opacity: .34; animation: qzFloat 11s ease-in-out infinite alternate; }
+.qz-bg i:nth-child(1) { top: -70px; right: -50px; background: var(--accent); }
+.qz-bg i:nth-child(2) { bottom: -80px; left: -40px; background: #38c6ff; animation-delay: -4s; }
+.qz-bg i:nth-child(3) { top: 42%; left: 38%; width: 120px; height: 120px; background: #b06bff; opacity: .16; animation-delay: -7s; }
+.qz-view::before { content: ''; position: absolute; z-index: 1; top: 0; inset-inline: 22px; height: 3px; border-radius: 0 0 6px 6px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, var(--accent), #38c6ff, #b06bff, transparent); background-size: 220% 100%; animation: qzSweep 6s linear infinite; }
+/* عنوان: نام آزمون، بالا-راست کادر، دو برابر قبل (۲۱ ← ۴۲px) */
+.quiz-view > .modal-title.qz-title { font-size: 42px; line-height: 1.25; font-weight: 900; margin: 0 0 var(--s-5); text-align: start; letter-spacing: -.5px;
+  background: linear-gradient(100deg, var(--text), color-mix(in srgb, var(--accent) 70%, var(--text))); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: qzTitleIn .6s var(--qz-ease) .1s backwards; }
+.qz-fields { display: flex; flex-direction: column; gap: 12px; }
+.qz-slot:empty { display: none; }
+.qz-field { position: relative; z-index: 1; }
+.qz-field:focus-within, .qz-field:has(.vdd.open) { z-index: 40; }
+.qz-field.is-new { animation: qzFieldIn .55s var(--qz-spring) backwards; }
+.qz-field .qz-ico { position: absolute; z-index: 2; inset-inline-start: 14px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; display: grid; place-items: center; border-radius: 11px; pointer-events: none;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); transition: transform .4s var(--qz-spring), background .3s, color .3s; }
+.qz-field .vdd-btn { min-height: 62px; padding: 8px 14px; padding-inline-start: 58px; border-radius: 18px; gap: 8px; position: relative; overflow: hidden; border: 1.5px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 10%, var(--bg-elev, transparent)), color-mix(in srgb, var(--accent) 4%, var(--bg-elev, transparent)));
+  box-shadow: inset 0 1px rgba(255,255,255,.1), 0 6px 18px rgba(0,0,0,.14); transition: border-color .25s, box-shadow .3s, transform .3s var(--qz-spring), background .25s; }
+.qz-field .vdd-btn::after { content: ''; position: absolute; inset: 0; pointer-events: none; transform: translateX(120%); background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.16) 50%, transparent 65%); transition: transform .7s var(--qz-ease); }
+.qz-field .vdd-btn:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 70%, transparent); box-shadow: 0 12px 26px color-mix(in srgb, var(--accent) 22%, transparent), inset 0 1px rgba(255,255,255,.12); }
+.qz-field .vdd-btn:hover::after { transform: translateX(-120%); }
+.qz-field .vdd-btn:active { transform: scale(.98); }
+.qz-field:hover .qz-ico { transform: translateY(-50%) scale(1.1) rotate(-6deg); }
+.qz-field .vdd.open .vdd-btn, .qz-field .vdd-btn:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 26%, transparent), 0 14px 30px color-mix(in srgb, var(--accent) 26%, transparent); }
+.qz-field.is-picked .vdd-btn { border-color: color-mix(in srgb, var(--accent) 66%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 24%, transparent), color-mix(in srgb, var(--accent) 8%, transparent)); }
+.qz-field.is-picked .qz-ico { background: var(--accent); color: #fff; }
+.qz-field .vdd-cur { flex: 1; min-width: 0; }
+.qz-field .vdd-label { font-size: 16px; font-weight: 800; line-height: 1.5; overflow-wrap: anywhere; }
+.qz-field .vdd-btn.is-ph .vdd-label { color: var(--text-3); font-weight: 600; }
+.qz-field .vdd-chev { width: 16px; height: 16px; flex: none; opacity: .85; transition: transform .35s var(--qz-spring); }
+.qz-field .vdd.open .vdd-chev { transform: rotate(180deg); }
+.qz-field .vdd-list { top: calc(100% + 8px); padding: 7px; border-radius: 18px; transform-origin: top center; animation: qzList .36s var(--qz-ease) backwards;
+  box-shadow: 0 22px 50px rgba(0,0,0,.38), 0 0 0 1px color-mix(in srgb, var(--accent) 30%, transparent); }
+.qz-field .vdd-opt { padding: 12px 14px; font-size: 14.5px; font-weight: 700; border-radius: 12px; animation: qzOpt .34s var(--qz-ease) backwards; transition: background .18s, transform .18s; }
+.qz-field .vdd-opt:nth-child(1) { animation-delay: .02s; } .qz-field .vdd-opt:nth-child(2) { animation-delay: .05s; } .qz-field .vdd-opt:nth-child(3) { animation-delay: .08s; }
+.qz-field .vdd-opt:nth-child(4) { animation-delay: .11s; } .qz-field .vdd-opt:nth-child(5) { animation-delay: .14s; } .qz-field .vdd-opt:nth-child(n+6) { animation-delay: .17s; }
+.qz-field .vdd-opt:hover, .qz-field .vdd-opt:focus-visible { transform: translateX(-4px); }
+.qz-field .vdd-opt[aria-selected="true"]::after { content: ''; width: 16px; height: 16px; flex: none; background: var(--accent); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / contain no-repeat; }
+/* بخش حالت اجرا و بقیه: بعد از انتخاب جلسه نرم باز می‌شود */
+.qz-rest[hidden] { display: none; }
+.qz-rest { margin-top: 6px; opacity: 0; transform: translateY(14px); transition: opacity .45s ease, transform .55s var(--qz-spring); }
+.qz-rest.is-open { opacity: 1; transform: none; }
+.qz-rest .qz-modes-label { margin-top: var(--s-5); }
+.qz-rest .option-row { transition: border-color .25s, background .25s, transform .3s var(--qz-spring), box-shadow .3s; }
+.qz-rest .option-row:hover:not(.disabled) { transform: translateY(-2px); box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 16%, transparent); }
+.qz-rest .option-row.selected { box-shadow: 0 0 0 1px var(--accent), 0 10px 26px color-mix(in srgb, var(--accent) 20%, transparent); }
+/* «شروع آزمون» پایین و سمت چپ کادر (راست‌به‌چپ: flex-end = چپ) */
+.qz-actions { display: flex; justify-content: flex-end; margin-top: var(--s-5); }
+.qz-actions .btn { min-width: 168px; position: relative; overflow: hidden; transition: transform .3s var(--qz-spring), box-shadow .3s, opacity .3s; }
+.qz-actions .btn:not(:disabled):hover { transform: translateY(-2px); box-shadow: 0 14px 30px color-mix(in srgb, var(--accent) 38%, transparent); }
+.qz-actions .btn:not(:disabled):active { transform: scale(.97); }
+.qz-actions .btn:not(:disabled)::after { content: ''; position: absolute; inset: 0; pointer-events: none; transform: translateX(120%); background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.28) 50%, transparent 65%); animation: qzShine 3.4s ease-in-out 1s infinite; }
+@keyframes qzCardIn { from { opacity: 0; transform: translateY(18px) scale(.985); } }
+@keyframes qzTitleIn { from { opacity: 0; transform: translateX(26px); filter: blur(6px); } }
+@keyframes qzFieldIn { from { opacity: 0; transform: translateY(-14px) scale(.93); filter: blur(6px); } }
+@keyframes qzList { from { opacity: 0; transform: translateY(-8px) scaleY(.88); } }
+@keyframes qzOpt { from { opacity: 0; transform: translateX(14px); } }
+@keyframes qzFloat { to { transform: translate(-26px, 22px) scale(1.18); } }
+@keyframes qzSweep { to { background-position: -220% 0; } }
+@keyframes qzShine { 0%, 55% { transform: translateX(120%); } 100% { transform: translateX(-120%); } }
+@media (max-width: 380px) { .quiz-view > .modal-title.qz-title { font-size: 38px; } .qz-field .vdd-label { font-size: 14.5px; } }
+@media (prefers-reduced-motion: reduce) {
+  .qz-view, .qz-bg i, .qz-view::before, .qz-title, .qz-field.is-new, .qz-field .vdd-list, .qz-field .vdd-opt, .qz-actions .btn::after { animation: none !important; }
+  .qz-view, .qz-rest, .qz-field .vdd-btn, .qz-field .vdd-chev, .qz-field .qz-ico { transition: none !important; }
+}
+[data-motion="reduce"] .qz-view, [data-motion="reduce"] .qz-bg i, [data-motion="reduce"] .qz-view::before, [data-motion="reduce"] .qz-title, [data-motion="reduce"] .qz-field.is-new, [data-motion="reduce"] .qz-field .vdd-list, [data-motion="reduce"] .qz-field .vdd-opt, [data-motion="reduce"] .qz-actions .btn::after { animation: none !important; }
+[data-motion="reduce"] .qz-view, [data-motion="reduce"] .qz-rest, [data-motion="reduce"] .qz-field .vdd-btn, [data-motion="reduce"] .qz-field .vdd-chev { transition: none !important; }
+
+/* ======================= V6.5.4.14 (۶ دسامبر ۲۰۲۶) ======================= */
+/* بند ۱۰) الف) پنجره‌ی کارت اصطلاح (لیست اصطلاحات، .sheet-overlay[data-sheet="term-full"]):
+   ترجمه‌ی فارسی بالای مستطیل تعریف و خط‌چین زیرش نمی‌آیند (وقتی «تعریف» هست)؛ فاصله‌ی متن تعریف تا لبه‌ی بالای مستطیل خیلی کم (۳px)؛
+   هدر دو ردیف: ردیف اول اصطلاح انگلیسی (چپ) + ترجمه‌ی فارسی (راست)، ردیف دوم همه‌ی برچسب‌ها (چپ). */
+.card-header.card-header-full { display: grid; direction: ltr; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "en fa" "badges badges";
+  column-gap: 12px; row-gap: 8px; align-items: center; justify-content: stretch; }
+.card-header-full > .term-en-row { grid-area: en; min-width: 0; }
+.card-header-full .term-en { direction: ltr; text-align: left; overflow-wrap: anywhere; }
+.card-header-full > .term-fa { grid-area: fa; direction: rtl; text-align: right; margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.card-header-full > .card-badges { grid-area: badges; justify-self: start; direction: rtl; }
+.card-header-full > .card-badges.card-badges-stack { display: flex; flex-wrap: wrap; gap: 6px 5px; }   /* «سخت» هم کنار بقیه در همان ردیف دوم (نه زیر برچسب‌ها) */
+[data-sheet="term-full"] .fc-meaning, [data-sheet="term-full"] .fc-meaning.fc-meaning-nomain { padding-top: 3px; }
+[data-sheet="term-full"] .fc-meaning::before, [data-sheet="term-full"] .fc-meaning.fc-meaning-nomain::before { inset-block-start: 3px; }
+[data-sheet="term-full"] .fc-meaning > .fc-meaning-def:first-child { padding-top: 0; border-top: 0; }
+/* بند ۱۰) ب) ردیف‌های لیست اصطلاحات: ردیف اول ترجمه‌ی فارسی (راست) و اصطلاح انگلیسی (چپ)، ردیف دوم برچسب‌ها (چپ) — دسکتاپ و موبایل یکسان */
+.term-list .term-row { direction: ltr; min-height: 0; grid-template-columns: minmax(0, max-content) minmax(0, 1fr); grid-template-areas: "en fa" "tags tags"; row-gap: 3px; }
+.term-list .term-row-en { text-align: left; direction: ltr; }
+.term-list .term-row-fa { direction: rtl; text-align: right; }
+.term-list .term-row-tags { justify-self: start; direction: rtl; }
+@media (max-width: 700px) {
+  .term-list .term-row { grid-template-columns: minmax(0, max-content) minmax(0, 1fr); grid-template-areas: "en fa" "tags tags"; }
+  .term-list .term-row-en { flex: none; text-align: left; }
+}
+
+
+/* ===== V6.5.4.15 (بند ۱۱) =====
+   ۱) سرعت حرکت مردمک چشم‌های «مشاهده کامل چکیده/اصطلاح» سه برابر: ۳ ثانیه ← ۱ ثانیه (فقط مردمک؛ پلک و بقیه دست‌نخورده). */
+.eye-pupil { animation-duration: 1s; }
+/* ۲) کارت اصطلاح داخل پنجره‌ی چکیده‌ی مرتبط (.sheet-overlay[data-kind="termcard"]) — همان ظاهر پنجره‌ی کارت لیست اصطلاحات (بدون کادر مرور/آخرین و سه دکمه‌ی پایین) */
+[data-kind="termcard"] .fc-meaning, [data-kind="termcard"] .fc-meaning.fc-meaning-nomain { padding-top: 3px; }
+[data-kind="termcard"] .fc-meaning::before, [data-kind="termcard"] .fc-meaning.fc-meaning-nomain::before { inset-block-start: 3px; }
+[data-kind="termcard"] .fc-meaning > .fc-meaning-def:first-child { padding-top: 0; border-top: 0; }
+[data-kind="termcard"] .sheet-body .term-card { margin: 0; }
+
+/* ===== V6.5.4.16 (بند ۱۲) — هایلایت جستجوی چکیده‌ها ===== */
+/* الف) لیست: متنِ داخل مستطیلِ رنگی پررنگ‌تر (۹۰۰) و شفافیت مستطیل ۱۰ درصد کمتر (۰٫۴۲ ← ۰٫۳۲؛ روز ۰٫۵۵ ← ۰٫۴۵) */
+.fact-results .fs-hit { background: rgba(255, 214, 74, .32); box-shadow: 0 0 0 1px rgba(255, 214, 74, .25); font-weight: 900; }
+:root[data-theme="light"] .fact-results .fs-hit { background: rgba(250, 204, 21, .45); box-shadow: 0 0 0 1px rgba(202, 138, 4, .25); font-weight: 900; }
+/* ب) پنجره‌ی چکیده: مستطیل (پس‌زمینه و سایه) حذف شد؛ فقط خطِ دست‌نویس دورِ عبارت می‌ماند */
+.q-hit.on, :root[data-theme="light"] .q-hit.on { background: transparent; box-shadow: none; }
+/* کلمه‌ی چندخطی یا «کاهش حرکت» (خط دست‌نویس کشیده نمی‌شود): فقط زیرخط */
+.q-hit.on.no-pen { text-decoration: underline; text-decoration-color: #f5b700; text-decoration-thickness: 2.5px; text-underline-offset: 5px; text-decoration-skip-ink: none; }
+:root[data-theme="light"] .q-hit.on.no-pen { text-decoration-color: #d99100; }
+
+/* ===== V6.5.4.17 (۶ دسامبر ۲۰۲۶) — دو اصلاح ===== */
+/* بند ۳) دایره‌های جلسه‌ی چکیده‌ها: نوار زردِ جدا دور حلقه (.ring-match) حذف شد؛ به‌جایش با انتخاب گزینه‌ی دروپ‌داون «وضعیت» (یا تیک «دارای اصطلاح مرتبط»)
+   کل حلقه‌ی جلسه‌های مطابق (هم حلقه‌ی پس‌زمینه و هم قوس مطالعه، هم‌ضخامت) به همان زرد خورشیدی (--sm-yellow) درمی‌آید. ضخامت حلقه تغییر نمی‌کند. */
+.fact-sessions .session-circle.has-match .session-ring circle { stroke: var(--sm-yellow); }
+
+/* بند ۱) کادر پروفایل صفحه‌ی اصلی:
+   • کل مستطیل ۱۵٪ بزرگ‌تر (--k-prof: 1.15 روی پدینگ، فاصله، اندازه‌ی نام و آیکون)؛ فقط «گردیِ» پشت آیکون ۵٪ کوچک‌تر از اندازه‌ی بزرگ‌شده‌اش (38 × 1.15 × 0.95 = 41.515px، وسطِ همان جعبه‌ی ۴۳٫۷px؛ پس مستطیل دقیقاً ۱۵٪ بزرگ می‌ماند)؛ خودِ آدمک ۱۵٪ بزرگ می‌شود (22 ← 25.3px).
+   • نوار آبی ۶۰٪ نازک‌تر: ۴٫۸ ← ۱٫۹۲px. در همان چرخه‌ی ۵٫۲ ثانیه‌ایِ تغییر رنگ/هاله، ضخامت در لحظه‌ی نوار روشن (۳۵٪) دوباره به ۴٫۸px (ضخامت پیشین) می‌رسد و برمی‌گردد.
+   • رنگ نوار روشن کمی به سمت زردی (آبیِ #38c6ff ← فیروزه‌ای-سبزِ #3fe6d4). هاله‌ی زرد مثل قبل. */
+:root { --k-prof: 1.15; --prof-bar: 1.92px; --prof-bar-max: 4.8px; --prof-bright: #3fe6d4; }
+.hero-profile { gap: calc(4px * var(--k-prof)); padding: calc(6px * var(--k-prof)) calc(8.7px * var(--k-prof)) calc(6px * var(--k-prof)) calc(21.9px * var(--k-prof));
+  box-shadow: inset 0 0 0 var(--prof-bar) #4f8bff, 0 0 12px 3px rgba(255, 200, 30, .5), 0 0 22px 5px rgba(255, 170, 0, .25); }
+.hero-profile .hero-avatar { width: calc(38px * var(--k-prof) * .95); height: calc(38px * var(--k-prof) * .95); margin: calc(38px * var(--k-prof) * .025); } /* margin = نیمِ ۵٪ کم‌شده در هر طرف ← جعبه‌ی آواتار ۴۳٫۷px می‌ماند و مستطیل دقیقاً ۱۵٪ بزرگ می‌شود؛ گردی وسطش می‌نشیند */
+.hero-profile .hero-avatar-ic { width: calc(22px * var(--k-prof)); height: calc(22px * var(--k-prof)); }
+.hero-profile .hero-name { font-size: calc(14px * var(--k-prof)); }
+@keyframes heroBlueBlink {
+  0%, 100% { box-shadow: inset 0 0 0 var(--prof-bar) #3f6df2, 0 0 8px 1px rgba(255, 176, 0, .16), 0 0 16px 3px rgba(255, 150, 0, .06); }
+  35%      { box-shadow: inset 0 0 0 var(--prof-bar-max) var(--prof-bright), 0 0 13px 3px rgba(255, 205, 40, .62), 0 0 26px 7px rgba(255, 176, 0, .34); }
+  70%      { box-shadow: inset 0 0 0 var(--prof-bar) #7b6bff, 0 0 11px 2px rgba(255, 196, 20, .42), 0 0 22px 5px rgba(255, 166, 0, .22); }
+}
+@media (prefers-reduced-motion: reduce) { .hero-profile { animation: none; box-shadow: inset 0 0 0 var(--prof-bar) #4f8bff, 0 0 12px 3px rgba(255, 200, 30, .5), 0 0 22px 5px rgba(255, 170, 0, .25); } }
+[data-motion="reduce"] .hero-profile { animation: none; box-shadow: inset 0 0 0 var(--prof-bar) #4f8bff, 0 0 12px 3px rgba(255, 200, 30, .5), 0 0 22px 5px rgba(255, 170, 0, .25); }
+
+
+/* ======================= V6.5.4.18 (۶ دسامبر ۲۰۲۶) ======================= */
+/* بند ۲) هدف‌گذاری
+   (الف) واحد («اصطلاح/چکیده/جلسه/…») ۲۵٪ کوچک‌تر (۱۷٫۲۵ ← ۱۲٫۹۴px) و به لبه‌ی چپ نزدیک‌تر (۱۲ ← ۶px).
+   (ب) هم‌خط‌نبودنِ «تعداد» و واحد: «تعداد» با ۲۰٫۷px و واحد با فونت دیگری بود و واحد فقط با «وسطِ جعبه» (translateY(-50%)) تراز می‌شد، نه با خط پایه‌ی متن.
+       حالا واحد داخل یک خطِ هم‌اندازه‌ی «تعداد» (یا عدد ۲۸٫۸px) می‌نشیند (.gf-unit-w) و مرورگر آن‌ها را روی یک خط پایه (baseline) می‌گذارد.
+   (پ) متن دروپ‌داون‌های «نوع مطالعه» و «بازه» دقیقاً وسط مستطیل است: فلش از جریان خارج شد (مطلق، سمت چپ) تا فضای آن از وسط‌چین‌شدن کم نشود. */
+.gf-numbox .gf-unit-w { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font-size: 28.8px; font-weight: 900; line-height: 1.5; white-space: nowrap; pointer-events: none; }
+.gf-numbox.is-empty .gf-unit-w { font-size: 20.7px; font-weight: 600; }
+.gf-numbox small.gf-unit { position: static; transform: none; font-size: 12.9375px; font-weight: 700; line-height: 1.2; }
+.gf-mode .vdd-btn, .gf-period .vdd-btn { position: relative; padding-inline: 4px; }   /* فقط «نوع مطالعه» و «بازه»؛ «نوع هدف» به‌خاطر متن بلندش («مطالعه اصطلاحات») با فلش تداخل می‌کرد و دست‌نخورده ماند */
+.gf-mode .vdd-chev, .gf-period .vdd-chev { position: absolute; inset-inline-end: 10px; inset-block: 0; margin-block: auto; }
+.gf-mode .vdd-cur, .gf-period .vdd-cur { flex: 1 1 auto; justify-content: center; text-align: center; }
+.gf-mode .vdd-label, .gf-period .vdd-label { max-width: 100%; }
+
+/* بند ۵) «مشاهده کامل چکیده/اصطلاح»: مردمک ۲۰٪ کندتر (۱ ← ۱٫۲۵ثانیه). پلک، به‌جای ۲٫۸ثانیه، بلافاصله بعد از برگشتنِ مردمک به وسط می‌زند
+   (مردمک در ۷۸٪ زمانش = ۰٫۹۷۵ثانیه به وسط می‌رسد؛ پلک در ۱٫۰۲ثانیه شروع و در ۱٫۳ثانیه تمام می‌شود). */
+.eye-pupil { animation-duration: 1.25s; }
+.eye-lid { animation-name: sheet-eyelid-blink-v2; animation-duration: 1.4s; }
+@keyframes sheet-eyelid-blink-v2 {
+  0%, 72%   { opacity: 0; transform: scaleY(0); }
+  73%       { opacity: 1; transform: scaleY(0); }
+  83%       { opacity: 1; transform: scaleY(1); }
+  93%       { opacity: 1; transform: scaleY(0); }
+  94%, 100% { opacity: 0; transform: scaleY(0); }
+}
+
+/* بند ۵) اصطلاح/چکیده‌ای که از آن به این پنجره رسیده‌ایم و در ردیف «اصطلاح‌های/چکیده‌های مرتبط» هم هست: غیرقابل‌کلیک و متمایز از بقیه
+   (خط‌چین، بی‌رنگ‌شده، نقطه‌ی تأکید؛ در شب و روز) */
+:root .term-chip.is-current, :root .fact-row.is-current { opacity: 1; cursor: not-allowed; pointer-events: none; box-shadow: none; background: transparent; border: 1px dashed color-mix(in srgb, var(--text-3) 75%, transparent); color: var(--text-3); filter: grayscale(.9); }
+:root .term-chip.is-current::before { content: ''; display: inline-block; width: 6px; height: 6px; margin-inline-end: 6px; border-radius: 50%; background: currentColor; opacity: .7; vertical-align: middle; }
+:root .fact-row.is-current .fact-row-q, :root .fact-row.is-current .fact-id { color: var(--text-3); }
+:root[data-theme="light"] .term-chip.is-current, :root[data-theme="light"] .fact-row.is-current { background: transparent; border-color: rgba(60, 52, 110, .38); color: #6f6a92; }
+:root[data-theme="light"] .fact-row.is-current .fact-row-q, :root[data-theme="light"] .fact-row.is-current .fact-id { color: #6f6a92; }
+
+
+/* ======================= V6.5.4.19 (۷ دسامبر ۲۰۲۶) ======================= */
+/* بند ۴-الف) هدر پنجره‌ی کارت اصطلاح: اگر اصطلاح انگلیسی و ترجمه‌ی فارسی در یک ردیف جا نشوند (ترجمه برود خط بعد)،
+   به‌جای شکستنِ بی‌نظمِ ترجمه کنار اصطلاح، دو ردیف می‌شوند: ردیف اول اصطلاح (چپ)، ردیف دوم ترجمه (راست، تمام‌عرض)؛ برچسب‌ها همچنان ردیف آخر (چپ).
+   فقط CSS: flex-wrap با اندازه‌ی طبیعی (max-content) — وقتی جمع دو عنصر از عرض بیشتر شود، ترجمه خودکار می‌افتد ردیف بعد؛ اگر جا شوند مثل قبل در یک ردیف می‌مانند. */
+.card-header.card-header-full { display: flex; flex-wrap: wrap; direction: ltr; align-items: center; justify-content: flex-start; column-gap: 12px; row-gap: 6px; }
+.card-header-full > .term-en-row { flex: 0 1 auto; max-width: 100%; min-width: 0; }
+.card-header-full > .term-fa { flex: 1 1 auto; min-width: 0; max-width: 100%; text-align: right; }
+.card-header-full::after { content: ''; order: 1; flex: 0 0 100%; height: 0; margin: 0; }   /* شکست اجباری قبل از برچسب‌ها */
+.card-header-full > .card-badges { order: 2; flex: 0 1 auto; margin-right: auto; margin-top: 2px; }
+
+/* بند ۴-ب) نوار رنگی سمت راستِ مستطیل «تعریف / معنی» (.fc-meaning، در همه‌ی بخش‌ها: پشت فلش‌کارت، پنجره‌ی اصطلاح، کارت اصطلاح، لیست…):
+   پیش‌تر ۱۰px (در پنجره‌ها ۳px) از بالا و پایین فاصله داشت و به رنگ کم‌رنگ محو می‌شد، پس کوتاه و ناتمام به نظر می‌رسید؛
+   حالا نوارِ یک‌رنگ و کامل از لبه‌ی بالا تا لبه‌ی پایین مستطیل است و با گوشه‌های گردِ مستطیل بریده می‌شود (مثل شروعش در بالا، تمیز تا پایین). */
+.fc-meaning::before, .fc-meaning.fc-meaning-nomain::before, [dir="rtl"] .fc-meaning::before, .fc-meaning[dir="rtl"]::before,
+[data-sheet="term-full"] .fc-meaning::before, [data-sheet="term-full"] .fc-meaning.fc-meaning-nomain::before,
+[data-kind="termcard"] .fc-meaning::before, [data-kind="termcard"] .fc-meaning.fc-meaning-nomain::before {
+  inset-block: 0; border-radius: 0; background: var(--accent); }
+
+/* ======================= V6.5.4.20 (۷ دسامبر ۲۰۲۶) ======================= */
+/* بند ۶-الف) خط دوم ردیف‌های لیست چکیده‌ها («پاسخ: …»، «زیرمجموعه: …»، «اصطلاح …: …»): برچسب و متن به هم چسبیده بودند؛
+   حالا flex با فاصله‌ی ثابت ۱۲px بین برچسب و متن است. متن داخل span جدا (fact-row-sub-text) برای قطع با «…» و پدینگ ۳px تا سایه‌ی هایلایت بریده نشود.
+   حروف هایلایت‌شده دیگر پدینگ افقی ندارند (وسط کلمه، مثل «پینو|سیتوز»، حروف از هم جدا نشان داده می‌شدند). */
+.fact-results .fact-row-sub { display: flex; align-items: center; gap: 12px; }
+.fact-results .fact-row-sub-label { flex: none; margin: 0; padding: 1px 10px; line-height: 1.6; }
+.fact-results .fact-row-sub-text { flex: 1 1 auto; min-width: 0; padding: 1px 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: start; }
+.fact-results .fs-hit { padding: 0; }
+/* بند ۶-ب) متن داخل مستطیل هایلایت (جستجو) — سفید مرواریدیِ پررنگ (شب)، تا روی سبزِ ردیف «باز شده» و زمینه‌ی زرد خوب دیده شود؛ روز: مرکب تیره */
+.fact-results .fs-hit { color: #fffdf6; font-weight: 900; text-shadow: 0 0 1px rgba(0, 0, 0, .55), 0 1px 2px rgba(0, 0, 0, .35); }
+:root[data-theme="light"] .fact-results .fs-hit { color: #14122e; text-shadow: none; }
+
+/* ======================= V6.5.4.21 (۷ دسامبر ۲۰۲۶) ======================= */
+/* بند ۷) دکمه‌ی شناور «بازگشت به پیوندها» (.back-links-fab) روی پنجره‌ی «مشاهده کامل چکیده / اصطلاح»:
+   مستطیل کاملاً گرد سمت راست، ۲۵٪ ارتفاع صفحه از پایین؛ راست = آیکون داخل دایره، چپ = متن.
+   ورود: از لبه‌ی راست با کمی بزرگ‌شدن و محو‌شدن؛ ۳ ثانیه متن باز می‌ماند؛ بعد مثل کشو جمع می‌شود (عرض متن ← ۰) و مستطیلِ پشت محو می‌شود تا فقط دایره‌ی آیکون بماند.
+   رنگ‌ها از توکن‌های تم (--accent / --accent-2 / --text)، پس شب و روز خودکار هماهنگ‌اند. عرض متن را JS در --blf-w می‌گذارد. */
+.back-links-fab {
+  --blf-orb: 46px; --blf-pad: 5px; --blf-ease: cubic-bezier(.65, 0, .35, 1);
+  position: fixed; z-index: 3600; right: max(12px, env(safe-area-inset-right)); bottom: 25vh; bottom: 25dvh;
+  display: inline-flex; flex-direction: row; align-items: center; box-sizing: border-box; margin: 0;
+  padding: var(--blf-pad); border-radius: 999px; border: 1px solid transparent; font: inherit; cursor: pointer;
+  color: var(--text, #f3f1ff); background: rgba(14, 16, 40, .86);
+  border-color: color-mix(in srgb, var(--accent) 38%, rgba(255, 255, 255, .16));
+  -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .5), 0 0 0 1px rgba(255, 255, 255, .04) inset, 0 0 22px color-mix(in srgb, var(--accent) 30%, transparent);
+  -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none;
+  transform-origin: 100% 50%; will-change: transform, opacity;
+  transition: background-color .55s var(--blf-ease), border-color .55s var(--blf-ease), box-shadow .55s var(--blf-ease), -webkit-backdrop-filter .55s, backdrop-filter .55s, transform .22s ease;
+}
+.back-links-fab[data-state="enter"] { animation: blfIn .64s cubic-bezier(.18, .9, .22, 1.08) both; pointer-events: none; }
+.back-links-fab[data-state="exit"] { animation: blfOut .32s cubic-bezier(.4, 0, .8, .6) both; pointer-events: none; }
+@keyframes blfIn { 0% { opacity: 0; transform: translateX(calc(100% + 24px)) scale(.7); } 55% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+@keyframes blfOut { to { opacity: 0; transform: translateX(calc(100% + 24px)) scale(.8); } }
+.back-links-fab:active { transform: scale(.96); }
+.back-links-fab:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.back-links-fab .blf-orb {
+  flex: none; order: 0; position: relative; width: var(--blf-orb); height: var(--blf-orb); border-radius: 50%; display: grid; place-items: center; color: #fff;
+  background: linear-gradient(140deg, var(--accent) 0%, var(--accent-2) 100%);
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 45%, transparent), inset 0 1px 0 rgba(255, 255, 255, .35), inset 0 -2px 4px rgba(0, 0, 0, .18);
+}
+.back-links-fab .blf-ico { display: block; transform: scaleX(-1); filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .25)); }   /* فلش به سمت راست (راست‌چین: «بازگشت» = راست) */
+/* حلقه‌ی آرامِ نورانی دور دایره، یک‌بار بعد از ورود (توجه می‌گیرد بی‌آن‌که مزاحم شود) */
+.back-links-fab .blf-orb::after { content: ''; position: absolute; inset: -2px; border-radius: 50%; border: 2px solid var(--accent-2); opacity: 0; pointer-events: none; }
+.back-links-fab[data-state="open"] .blf-orb::after { animation: blfPulse 1.4s ease-out .1s 1 both; }
+@keyframes blfPulse { 0% { opacity: .85; transform: scale(1); } 100% { opacity: 0; transform: scale(1.55); } }
+
+.back-links-fab .blf-label { order: 1; display: block; overflow: hidden; width: var(--blf-w, auto); opacity: 1; white-space: nowrap; font-size: 14.5px; font-weight: 800; line-height: 1; letter-spacing: 0;
+  transition: width .7s var(--blf-ease), opacity .45s ease, padding .7s var(--blf-ease); }
+.back-links-fab .blf-label-in { display: block; padding-inline: 12px 16px; }
+.back-links-fab[data-state="closed"] .blf-label, .back-links-fab[data-state="exit"] .blf-label { width: 0; opacity: 0; }
+/* جمع‌شدن: مستطیل پشت محو می‌شود، فقط دایره‌ی آیکون (با سایه‌ی خودش) می‌ماند */
+.back-links-fab[data-state="closed"] { background: transparent; border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+:root[data-theme="light"] .back-links-fab { color: #14122e; background: rgba(255, 255, 255, .94);
+  border-color: color-mix(in srgb, var(--accent) 30%, rgba(38, 36, 102, .12));
+  box-shadow: 0 12px 30px rgba(38, 36, 102, .22), 0 0 0 1px rgba(255, 255, 255, .7) inset, 0 0 20px color-mix(in srgb, var(--accent) 16%, transparent); }
+:root[data-theme="light"] .back-links-fab[data-state="closed"] { background: transparent; border-color: transparent; box-shadow: none; }
+:root[data-theme="light"] .back-links-fab .blf-orb { box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 38%, transparent), inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 -2px 4px rgba(0, 0, 0, .14); }
+
+@media (prefers-reduced-motion: reduce) {
+  .back-links-fab, .back-links-fab .blf-label { transition: none; }
+  .back-links-fab[data-state="enter"], .back-links-fab[data-state="exit"] { animation: none; }
+  .back-links-fab .blf-orb::after { animation: none !important; }
+}

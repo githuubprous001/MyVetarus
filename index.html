@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#070615">
+<meta name="color-scheme" content="dark light">
+<title>وِت | سیستم یادگیری دامپزشکی</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="وِت">
+<link rel="stylesheet" href="./fonts/fonts.css">
+<link rel="stylesheet" href="./styles/legacy/styles.css">
+<link rel="stylesheet" href="./styles/legacy/theme-v62.css">
+<link rel="stylesheet" href="./styles/legacy/theme-v62-complete.css">
+<link rel="stylesheet" href="./styles/legacy/theme-v64.css">
+<link rel="stylesheet" href="./styles/legacy/theme-v646-light.css">
+<!-- styles:begin — CSS بخش‌های تازه بعد از پنج فایل قدیمی؛ اول tokens.css، بعد features/ و shared/؛ قوانین در CLAUDE.md بخش «ظاهر و استایل» -->
+<link rel="stylesheet" href="./styles/tokens.css">
+<link rel="stylesheet" href="./styles/features/profile.css">
+<!-- styles:end -->
+<script src="./vendor/dexie.min.js"></script>
+<script>
+window.__ensureXLSX = async () => {
+  if (window.XLSX) return window.XLSX;
+  await new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = './vendor/xlsx.full.min.js';
+    s.onload = res;
+    s.onerror = rej;
+    document.head.appendChild(s);
+  });
+  if (window.XLSX) return window.XLSX;
+  throw new Error('XLSX load failed');
+};
+</script>
+</head>
+<body>
+<div id="app">
+  <div class="boot-skeleton" aria-hidden="true">
+    <div class="sk-topbar"></div>
+    <div class="sk-content">
+      <div class="sk-line" style="width:55%;height:22px"></div>
+      <div class="sk-line" style="width:38%;height:14px;margin-top:8px"></div>
+      <div class="sk-grid">
+        <div class="sk-card"></div>
+        <div class="sk-card"></div>
+        <div class="sk-card"></div>
+        <div class="sk-card"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tooltip" id="tooltip"></div>
+<div class="toast-wrap" id="toastWrap"></div>
+
+<!-- Update banner -->
+<div class="update-banner" id="updateBanner" role="status" aria-live="polite">
+  <span class="update-banner-text">نسخه‌ی جدید آماده است</span>
+  <button class="update-banner-btn" id="updateNow">بروزرسانی</button>
+  <button class="update-banner-dismiss" id="updateDismiss" aria-label="بستن">×</button>
+</div>
+
+<button class="chat-fab" id="chatFab" title="دستیار هوشمند" aria-label="دستیار هوشمند">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 2 L15 9 L22 12 L15 15 L12 22 L9 15 L2 12 L9 9 Z"/>
+  </svg>
+</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="دستیار هوشمند"></div>
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true"></div>
+<script>
+  if (window.Dexie) {
+    const appModule = document.createElement('script');
+    appModule.type = 'module';
+    appModule.src = './app.js';
+    document.head.appendChild(appModule);
+  } else {
+    document.addEventListener('DOMContentLoaded', () => {
+      const root = document.getElementById('app');
+      if (!root) return;
+      root.innerHTML = `<section class="dependency-alert" role="alert" dir="rtl">
+        <div class="dependency-alert-icon">!</div>
+        <h1>کتابخانه‌ی پایگاه داده پیدا نشد</h1>
+        <p>فایل <code>vendor/dexie.min.js</code> در پروژه نیست یا بارگذاری نشد. این فایل برای ذخیره‌سازی آفلاین و راه‌اندازی برنامه ضروری است.</p>
+        <p>در پوشه‌ی پروژه این دستور را یک‌بار اجرا کن: <code dir="ltr">node scripts/fetch-vendor.mjs</code> (یا <code dir="ltr">make vendor</code>)، سپس <code dir="ltr">make build</code> و صفحه را دوباره بارگذاری کن. داده‌های قبلی مرورگر حذف نمی‌شوند.</p>
+      </section>`;
+    });
+  }
+</script>
+</body>
+</html>

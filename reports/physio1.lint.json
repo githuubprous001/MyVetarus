@@ -1,0 +1,2021 @@
+{
+  "subId": "physio1",
+  "prefix": "PY1",
+  "format": "lesson-json",
+  "counts": {
+    "topics": 3,
+    "terms": 200,
+    "facts": 191,
+    "tier1": 100,
+    "tier2": 100,
+    "basic": 124,
+    "challenge": 67,
+    "links": 328,
+    "termsWithoutFacts": 13,
+    "factsWithoutTerms": 30,
+    "perTopic": [
+      {
+        "n": 1,
+        "name": "مقدمات و فیزیولوژی سلول",
+        "terms": 70,
+        "facts": 59
+      },
+      {
+        "n": 2,
+        "name": "عضله",
+        "terms": 50,
+        "facts": 60
+      },
+      {
+        "n": 3,
+        "name": "اعصاب",
+        "terms": 80,
+        "facts": 72
+      }
+    ]
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "M05",
+      "file": "lesson.json",
+      "msg": "تعداد مبحث 3 است؛ معمولاً ۴ تا ۱۶ (مثلاً فیزیولوژی ≈ ۹)"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T001",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T001",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T002",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T002",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T003",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T003",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T004",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T004",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T005",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T005",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T006",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T006",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T007",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T007",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T008",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T008",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T009",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T009",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T010",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T010",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T011",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T011",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T012",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T012",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T013",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T013",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T014",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T014",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T015",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T015",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T016",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T016",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T017",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T017",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T018",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T018",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T019",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T019",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T020",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T020",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T021",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T021",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T022",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T022",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T023",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T023",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T024",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T024",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T025",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T025",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T026",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T026",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T027",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T027",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T028",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T028",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T029",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T029",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T030",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T030",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T101",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T101",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T102",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T102",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T103",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T103",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T104",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T104",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T105",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T105",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T106",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T106",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T107",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T107",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T108",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T108",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T109",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T109",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T110",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T110",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T111",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T111",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T112",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T112",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T113",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T113",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T114",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T114",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T115",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T115",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T116",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T116",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T117",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T117",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T118",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T118",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T119",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T119",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T120",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T120",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T121",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T121",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T122",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T122",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T123",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T124",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T124",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T125",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T125",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T126",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T126",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T127",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T127",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T128",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T128",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T129",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T129",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T130",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T130",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T131",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T132",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T132",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T133",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T133",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T134",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T134",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T135",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T135",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T136",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T137",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T137",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T138",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T138",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T139",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T139",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/01-cell-physiology.json › PY1-T140",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/01-cell-physiology.json › PY1-T140",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T031",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T031",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T032",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T032",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T033",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T033",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T034",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T034",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T035",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T035",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T036",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T036",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T037",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T037",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T038",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T038",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T039",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T039",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T040",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T040",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T041",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T041",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T042",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T042",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T043",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T043",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T044",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T044",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T045",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T045",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T046",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T046",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T047",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T047",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T048",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T048",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T049",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T049",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T050",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T050",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T051",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T051",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T052",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T052",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T053",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T053",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T054",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T054",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T055",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T055",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T056",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T056",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T057",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T057",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T058",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T058",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T059",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T059",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T060",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T060",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T141",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T141",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T142",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T142",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T143",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T143",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T144",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T144",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T145",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T145",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T146",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T146",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T147",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T147",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T148",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T148",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T149",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T149",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T150",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T150",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T151",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T152",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T152",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T153",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T153",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T154",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T154",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T155",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T155",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T156",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T156",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T157",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T157",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T158",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T158",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T159",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T159",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/02-muscle-physiology.json › PY1-T160",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/02-muscle-physiology.json › PY1-T160",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T061",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T061",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T062",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T062",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T063",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T063",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T064",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T064",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T065",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T065",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T066",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T066",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T067",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T067",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T068",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T068",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T069",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T069",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T070",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T070",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T071",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T071",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T072",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T072",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T073",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T073",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T074",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T074",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T075",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T075",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T076",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T076",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T077",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T077",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T078",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T078",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T079",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T079",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T080",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T080",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T081",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T081",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T082",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T082",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T083",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T083",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T084",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T084",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T085",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T085",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T086",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T086",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T087",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T087",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T088",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T088",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T089",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T089",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T090",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T090",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T091",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T091",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T092",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T092",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T093",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T093",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T094",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T094",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T095",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T095",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T096",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T096",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T097",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T097",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T098",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T098",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T099",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T099",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T100",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T100",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T161",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T161",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T162",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T162",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T163",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T163",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T164",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T164",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T165",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T166",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T166",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T167",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T167",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T168",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T168",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T169",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T169",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T170",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T170",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T171",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T171",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T172",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T172",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T173",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T173",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T174",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T174",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T175",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T175",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T176",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T176",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T177",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T177",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T178",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T178",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T179",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T179",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T180",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T180",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T181",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T181",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T182",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T182",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T183",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T183",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T184",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T184",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T185",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T185",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T186",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T186",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T187",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T187",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T188",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T188",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T189",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T189",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T190",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T190",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T191",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T191",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T192",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T192",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T193",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T193",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T194",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T194",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T195",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T195",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T196",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T196",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T197",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T197",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T198",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T198",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T199",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T199",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    },
+    {
+      "code": "T15",
+      "file": "terms/03-nerve-physiology.json › PY1-T200",
+      "msg": "«mnemonic» خالی است؛ فیلد را حذف کن"
+    },
+    {
+      "code": "T12",
+      "file": "terms/03-nerve-physiology.json › PY1-T200",
+      "msg": "contextMeaning همان fa است؛ حذفش کن"
+    }
+  ],
+  "changes": []
+}

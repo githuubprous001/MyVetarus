@@ -1,0 +1,742 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s2",
+ "terms": [
+  {
+   "id": "T-PY2-013",
+   "en": "Venous return",
+   "fa": "بازگشت وریدی",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "حجم خونی که در هر دقیقه از وریدها به دهلیز راست برمی‌گردد.",
+   "usage": "Muscle movement helps venous return to the heart.",
+   "dict": {
+    "muscle": "عضله",
+    "movement": "حرکت",
+    "helps": "کمک می‌کند",
+    "venous": "وریدی",
+    "return": "بازگشت",
+    "heart": "قلب"
+   },
+   "factIds": [
+    "PY2-007",
+    "PY2-046"
+   ],
+   "audit": {
+    "rank": 6,
+    "why": "تعیین‌کننده‌ی پیش‌بار و برون‌ده قلب",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-014",
+   "en": "End-diastolic volume",
+   "fa": "حجم پایان دیاستول",
+   "type": "semi",
+   "tier": 1,
+   "definition": "حجم خون داخل بطن در پایان دیاستول، درست پیش از شروع انقباض.",
+   "usage": "Higher end-diastolic volume produces a stronger contraction.",
+   "dict": {
+    "higher": "بیشتر",
+    "end-diastolic": "پایان‌دیاستولی",
+    "volume": "حجم",
+    "produces": "ایجاد می‌کند",
+    "stronger": "قوی‌تر",
+    "contraction": "انقباض"
+   },
+   "factIds": [
+    "PY2-008",
+    "PY2-037"
+   ],
+   "abbr": "EDV",
+   "variants": [
+    "end diastolic volume"
+   ],
+   "audit": {
+    "rank": 33,
+    "why": "معیار پیش‌بار و مخرج کسر تخلیه",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-018",
+   "en": "Frank–Starling law",
+   "fa": "قانون فرانک-استارلینگ",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "قانونی که می‌گوید هرچه بطن در دیاستول بیشتر کشیده شود، در سیستول قوی‌تر منقبض می‌شود.",
+   "usage": "The Frank-Starling law matches output to venous return.",
+   "dict": {
+    "frank-starling": "فرانک-استارلینگ",
+    "law": "قانون",
+    "matches": "هماهنگ می‌کند",
+    "output": "برون‌ده",
+    "venous": "وریدی",
+    "return": "بازگشت"
+   },
+   "factIds": [
+    "PY2-007"
+   ],
+   "aliases": [
+    "Frank-Starling mechanism",
+    "Starling's law of the heart"
+   ],
+   "audit": {
+    "rank": 1,
+    "why": "قانون بنیادین قلب؛ در هر سه کتاب و در امتحان‌ها",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-013",
+     "T-PY2-014",
+     "T-PY2-016"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 3,
+     "weighted": 30
+    }
+   }
+  },
+  {
+   "id": "T-PY2-017",
+   "en": "Afterload",
+   "fa": "پس‌بار",
+   "type": "semi",
+   "tier": 1,
+   "definition": "مقاومتی که بطن هنگام بیرون راندن خون با آن روبه‌رو می‌شود، مانند فشار شریانی.",
+   "usage": "High arterial pressure increases afterload on the left ventricle.",
+   "dict": {
+    "high": "بالا",
+    "arterial": "شریانی",
+    "pressure": "فشار",
+    "increases": "افزایش می‌دهد",
+    "afterload": "پس‌بار",
+    "left": "چپ",
+    "ventricle": "بطن"
+   },
+   "factIds": [
+    "PY2-037",
+    "PY2-068"
+   ],
+   "mnemonic": "پس‌بار: باری که بعد از شروع انقباض روی بطن می‌افتد",
+   "audit": {
+    "rank": 8,
+    "why": "جفت پیش‌بار؛ در درمان نارسایی قلب کلیدی است",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-016"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-019",
+   "en": "Inotropy",
+   "fa": "اینوتروپی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "میزان نیروی انقباض قلب مستقل از کشش اولیه؛ با تحریک سمپاتیک زیاد و با کمبود اکسیژن کم می‌شود.",
+   "usage": "Positive inotropy increases the force of each ventricular contraction.",
+   "dict": {
+    "positive": "مثبت",
+    "inotropy": "اینوتروپی",
+    "increases": "افزایش می‌دهد",
+    "force": "نیرو",
+    "each": "هر",
+    "ventricular": "بطنی",
+    "contraction": "انقباض"
+   },
+   "factIds": [
+    "PY2-069"
+   ],
+   "aliases": [
+    "contractility"
+   ],
+   "forms": [
+    "inotropic"
+   ],
+   "audit": {
+    "rank": 34,
+    "why": "جایگزین «Contractility»؛ مفهوم اصلی نارسایی قلب",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-015",
+   "en": "End-systolic volume",
+   "fa": "حجم پایان سیستول",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "حجم خونی که پس از پایان انقباض بطن در آن باقی می‌ماند؛ هرچه بیشتر باشد، تخلیه ضعیف‌تر بوده است.",
+   "usage": "Weak ejection leaves a larger end-systolic volume in the ventricle.",
+   "dict": {
+    "weak": "ضعیف",
+    "ejection": "تخلیه",
+    "leaves": "باقی می‌گذارد",
+    "larger": "بزرگ‌تر",
+    "end-systolic": "پایان‌سیستولی",
+    "volume": "حجم",
+    "ventricle": "بطن"
+   },
+   "factIds": [
+    "PY2-008"
+   ],
+   "abbr": "ESV",
+   "variants": [
+    "end systolic volume"
+   ],
+   "audit": {
+    "rank": 54,
+    "why": "جفت EDV و مخرج/صورت کسر تخلیه",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-020",
+   "en": "Ejection fraction",
+   "fa": "کسر تخلیه",
+   "type": "semi",
+   "tier": 1,
+   "definition": "درصدی از خون پایان دیاستول که با هر ضربه از بطن خارج می‌شود.",
+   "usage": "Ejection fraction falls when the heart muscle weakens.",
+   "dict": {
+    "ejection": "تخلیه",
+    "fraction": "کسر",
+    "falls": "کاهش می‌یابد",
+    "heart": "قلب",
+    "muscle": "عضله",
+    "weakens": "ضعیف می‌شود"
+   },
+   "factIds": [
+    "PY2-008",
+    "PY2-071"
+   ],
+   "abbr": "EF",
+   "audit": {
+    "rank": 35,
+    "why": "شاخص اصلی عملکرد سیستولیک بطن",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-014",
+     "T-PY2-015"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-024",
+   "en": "Primer pump",
+   "fa": "پمپ پرایمر",
+   "type": "semi",
+   "tier": 1,
+   "definition": "نقش دهلیزها که با انقباض پایان دیاستول پر شدن بطن را کامل‌تر می‌کنند؛ در ضربان سریع اهمیتش بیشتر است.",
+   "usage": "The atrium works as a primer pump before ventricular contraction.",
+   "dict": {
+    "atrium": "دهلیز",
+    "works": "کار می‌کند",
+    "primer": "پرایمر",
+    "pump": "پمپ",
+    "before": "پیش از",
+    "ventricular": "بطنی",
+    "contraction": "انقباض"
+   },
+   "factIds": [
+    "PY2-054"
+   ],
+   "aliases": [
+    "atrial kick"
+   ],
+   "audit": {
+    "rank": 55,
+    "why": "فکت ۰۵۴؛ تفاوت پمپاژ دهلیز و بطن",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-025",
+   "en": "Central venous pressure",
+   "fa": "فشار ورید مرکزی",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "فشار خون در وریدهای بزرگ نزدیک دهلیز راست؛ نشانگر حجم خون و عملکرد سمت راست قلب.",
+   "usage": "Central venous pressure rises in right heart failure.",
+   "dict": {
+    "central": "مرکزی",
+    "venous": "وریدی",
+    "pressure": "فشار",
+    "rises": "بالا می‌رود",
+    "right": "راست",
+    "heart": "قلب",
+    "failure": "نارسایی"
+   },
+   "factIds": [
+    "PY2-038"
+   ],
+   "abbr": "CVP",
+   "audit": {
+    "rank": 56,
+    "why": "شاخص بالینی حجم مایع و نارسایی راست",
+    "sources": [
+     "Cunningham 5th ch.22 (تأییدشده)",
+     "Ganong 25th ch.31 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-021",
+   "en": "Isovolumetric contraction",
+   "fa": "انقباض هم‌حجم",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مرحله‌ی کوتاه ابتدای سیستول که فشار بطن بالا می‌رود ولی همه‌ی دریچه‌ها بسته‌اند و حجم خون تغییر نمی‌کند.",
+   "usage": "No blood leaves the ventricle during isovolumetric contraction.",
+   "dict": {
+    "blood": "خون",
+    "leaves": "خارج می‌شود",
+    "ventricle": "بطن",
+    "isovolumetric": "هم‌حجم",
+    "contraction": "انقباض"
+   },
+   "factIds": [
+    "PY2-057"
+   ],
+   "faAliases": [
+    "انقباض ایزوولومتریک"
+   ],
+   "variants": [
+    "isovolumic contraction"
+   ],
+   "audit": {
+    "rank": 73,
+    "why": "مرحله‌ی کلاسیک چرخه‌ی قلبی",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-023",
+   "en": "Laplace's law",
+   "fa": "قانون لاپلاس",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "قانونی که می‌گوید تنش دیواره با فشار و شعاع بیشتر و با ضخامت کمتر زیاد می‌شود؛ قلب متسع تنش و مصرف اکسیژن بیشتری دارد.",
+   "usage": "Laplace predicts higher wall tension in a dilated heart.",
+   "dict": {
+    "laplace": "لاپلاس",
+    "predicts": "پیش‌بینی می‌کند",
+    "higher": "بیشتر",
+    "wall": "دیواره",
+    "tension": "تنش",
+    "dilated": "متسع",
+    "heart": "قلب"
+   },
+   "factIds": [
+    "PY2-047",
+    "PY2-112"
+   ],
+   "audit": {
+    "rank": 78,
+    "why": "کاربرد در قلب و آلوئول (فکت‌های ۰۴۷ و ۱۱۲)",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "review": "⚠️ بازبینی لازم: همین قانون برای آلوئول نیز به‌کار می‌رود؛ این‌جا فقط یک کارت (معنای کلی) ساخته شد",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-022",
+   "en": "Pressure–volume loop",
+   "fa": "حلقه فشار-حجم",
+   "type": "semi",
+   "tier": 1,
+   "definition": "نمودار تغییر فشار بطن در برابر حجم آن در یک چرخه‌ی قلبی که مراحل چرخه و کار قلب را نشان می‌دهد.",
+   "usage": "The pressure-volume loop shows each phase of the cardiac cycle.",
+   "dict": {
+    "pressure-volume": "فشار-حجم",
+    "loop": "حلقه",
+    "shows": "نشان می‌دهد",
+    "phase": "مرحله",
+    "cardiac": "قلبی",
+    "cycle": "چرخه"
+   },
+   "factIds": [],
+   "aliases": [
+    "PV loop"
+   ],
+   "audit": {
+    "rank": 86,
+    "why": "نمودار مرسوم در Ganong و Cunningham؛ جمع‌بندی مکانیک قلب",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-021"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-113",
+   "en": "Isovolumetric relaxation",
+   "fa": "استراحت هم‌حجم",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مرحله‌ی کوتاه ابتدای دیاستول که فشار بطن کم می‌شود در حالی که همه‌ی دریچه‌ها بسته‌اند و حجم بطن ثابت می‌ماند.",
+   "usage": "Ventricular pressure falls during isovolumetric relaxation.",
+   "dict": {
+    "ventricular": "بطنی",
+    "pressure": "فشار",
+    "falls": "افت می‌کند",
+    "isovolumetric": "هم‌حجم",
+    "relaxation": "استراحت"
+   },
+   "factIds": [],
+   "variants": [
+    "isovolumic relaxation"
+   ],
+   "audit": {
+    "rank": 136,
+    "why": "جفت انقباض هم‌حجم",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-116",
+   "en": "Cardiac index",
+   "fa": "شاخص قلبی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "برون‌ده قلبی تقسیم بر سطح بدن؛ برای مقایسه‌ی عملکرد قلب حیواناتی با جثه‌های متفاوت به‌کار می‌رود.",
+   "usage": "Cardiac index allows fair comparison of output between small and large dogs.",
+   "dict": {
+    "cardiac": "قلبی",
+    "index": "شاخص",
+    "allows": "اجازه می‌دهد",
+    "fair": "منصفانه",
+    "comparison": "مقایسه",
+    "output": "برون‌ده",
+    "small": "کوچک",
+    "large": "بزرگ",
+    "dogs": "سگ‌ها"
+   },
+   "factIds": [
+    "PY2-006",
+    "PY2-036"
+   ],
+   "audit": {
+    "rank": 138,
+    "why": "نرمال‌سازی برون‌ده بین گونه‌ها؛ فکت‌های ۰۰۶ و ۰۳۶",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-119",
+   "en": "Gallop rhythm",
+   "fa": "ریتم گالوپ",
+   "type": "semi",
+   "tier": 2,
+   "definition": "ریتم سه‌تایی قلب با صدای اضافی S3 یا S4 که در سگ و گربه نشانه‌ی بیماری قلبی است.",
+   "usage": "A gallop rhythm in a cat suggests heart disease.",
+   "dict": {
+    "gallop": "گالوپ",
+    "rhythm": "ریتم",
+    "cat": "گربه",
+    "suggests": "نشان می‌دهد",
+    "heart": "قلب",
+    "disease": "بیماری"
+   },
+   "factIds": [
+    "PY2-039"
+   ],
+   "audit": {
+    "rank": 139,
+    "why": "تفاوت گونه‌ای: طبیعی در اسب، غیرطبیعی در سگ و گربه",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-135",
+   "en": "Cardiac reserve",
+   "fa": "ذخیره قلبی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "میزان افزایش ممکن برون‌ده قلب در نیاز شدید نسبت به حالت استراحت؛ در ورزشکار بیشتر از جانور کم‌تحرک است.",
+   "usage": "Athletes have greater cardiac reserve than sedentary animals.",
+   "dict": {
+    "athletes": "ورزشکاران",
+    "have": "دارند",
+    "greater": "بیشتر",
+    "cardiac": "قلبی",
+    "reserve": "ذخیره",
+    "sedentary": "کم‌تحرک",
+    "animals": "جانوران"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 143,
+    "why": "Guyton ch.20؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-121",
+   "en": "Cardiac function curve",
+   "fa": "منحنی عملکرد قلب",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نمودار ارتباط برون‌ده قلب با فشار دهلیز راست که توان پمپی قلب را نشان می‌دهد و با منحنی بازگشت وریدی تعادل می‌سازد.",
+   "usage": "The cardiac function curve rises with right atrial pressure.",
+   "dict": {
+    "cardiac": "قلبی",
+    "function": "عملکرد",
+    "curve": "منحنی",
+    "rises": "بالا می‌رود",
+    "right": "راست",
+    "atrial": "دهلیزی",
+    "pressure": "فشار"
+   },
+   "factIds": [],
+   "aliases": [
+    "cardiac output curve"
+   ],
+   "audit": {
+    "rank": 172,
+    "why": "تحلیل گرافیکی Guyton؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-122",
+   "en": "Mean circulatory filling pressure",
+   "fa": "فشار متوسط پرشدگی گردش خون",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "فشار تعادلی کل دستگاه گردش خون هنگام توقف قلب؛ نیروی محرک اصلی بازگشت وریدی را مشخص می‌کند.",
+   "usage": "Blood volume expansion raises mean circulatory filling pressure.",
+   "dict": {
+    "blood": "خون",
+    "volume": "حجم",
+    "expansion": "افزایش",
+    "raises": "بالا می‌برد",
+    "mean": "متوسط",
+    "circulatory": "گردش خونی",
+    "filling": "پرشدگی",
+    "pressure": "فشار"
+   },
+   "factIds": [],
+   "contextMeaning": "فشار پرشدگی گردش خون",
+   "audit": {
+    "rank": 173,
+    "why": "مفهوم Guyton برای بازگشت وریدی؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.21 (تأییدشده)",
+     "Ganong 25th ch.30 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "review": "⚠️ بازبینی لازم: شماره‌ی فصل Guyton (ch.20) تک‌به‌تک تأیید نشد",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+  "subId": "physio2",
+  "prefix": "PY2",
+  "format": "lesson-json",
+  "counts": {
+    "topics": 12,
+    "terms": 200,
+    "facts": 190,
+    "tier1": 100,
+    "tier2": 100,
+    "basic": 122,
+    "challenge": 68,
+    "links": 294,
+    "termsWithoutFacts": 34,
+    "factsWithoutTerms": 35,
+    "perTopic": [
+      {
+        "n": 1,
+        "name": "الکتروفیزیولوژی قلب و ECG",
+        "terms": 24,
+        "facts": 20
+      },
+      {
+        "n": 2,
+        "name": "عملکرد مکانیکی قلب و صداها",
+        "terms": 18,
+        "facts": 15
+      },
+      {
+        "n": 3,
+        "name": "همودینامیک و گردش‌های اختصاصی",
+        "terms": 27,
+        "facts": 23
+      },
+      {
+        "n": 4,
+        "name": "تنظیم فشار خون",
+        "terms": 6,
+        "facts": 6
+      },
+      {
+        "n": 5,
+        "name": "نارسایی قلب و شوک",
+        "terms": 2,
+        "facts": 11
+      },
+      {
+        "n": 6,
+        "name": "مکانیک تنفس و حجم‌های ریوی",
+        "terms": 22,
+        "facts": 18
+      },
+      {
+        "n": 7,
+        "name": "تبادل و انتقال گازها",
+        "terms": 16,
+        "facts": 19
+      },
+      {
+        "n": 8,
+        "name": "کنترل تنفس",
+        "terms": 16,
+        "facts": 13
+      },
+      {
+        "n": 9,
+        "name": "هیپوکسی و اختلالات تنفسی",
+        "terms": 6,
+        "facts": 11
+      },
+      {
+        "n": 10,
+        "name": "فیلتراسیون و ارزیابی کلیه",
+        "terms": 17,
+        "facts": 16
+      },
+      {
+        "n": 11,
+        "name": "عملکرد توبول و دفع ادرار",
+        "terms": 17,
+        "facts": 14
+      },
+      {
+        "n": 12,
+        "name": "هورمون، آب، الکترولیت و اسید-باز",
+        "terms": 29,
+        "facts": 24
+      }
+    ]
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "L04",
+      "file": "facts/01-cardiac-electrophysiology.json › PY2-048",
+      "msg": "PY2-048: منبع ناقص «Cunningham» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/01-cardiac-electrophysiology.json › PY2-049",
+      "msg": "PY2-049: منبع ناقص «Cunningham» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/02-cardiac-mechanics.json › PY2-047",
+      "msg": "PY2-047: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/02-cardiac-mechanics.json › PY2-069",
+      "msg": "PY2-069: منبع ناقص «Cunningham's Textbook of Veterinary Physiology 5th (فصل فیزیولوژی قلب)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/05-heart-failure-shock.json › PY2-066",
+      "msg": "PY2-066: منبع ناقص «Cunningham's Textbook of Veterinary Physiology 5th (فصل فیزیولوژی قلب)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/05-heart-failure-shock.json › PY2-070",
+      "msg": "PY2-070: منبع ناقص «Guyton 13th (فصل گردش ریوی، ادم ریوی و مایع جنب)» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-lung-mechanics.json › PY2-112",
+      "msg": "PY2-112: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/06-lung-mechanics.json › PY2-113",
+      "msg": "PY2-113: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/07-gas-exchange-transport.json › PY2-114",
+      "msg": "PY2-114: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/07-gas-exchange-transport.json › PY2-135",
+      "msg": "PY2-135: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/08-respiratory-control.json › PY2-136",
+      "msg": "PY2-136: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/10-kidney-filtration-assessment.json › PY2-169",
+      "msg": "PY2-169: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-tubular-function-urine.json › PY2-170",
+      "msg": "PY2-170: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    },
+    {
+      "code": "L04",
+      "file": "facts/11-tubular-function-urine.json › PY2-190",
+      "msg": "PY2-190: منبع ناقص «Guyton 1» (فصل ندارد) — به شکل «Book 13th, ch.4»"
+    }
+  ],
+  "changes": []
+}

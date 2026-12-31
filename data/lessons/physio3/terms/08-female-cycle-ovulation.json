@@ -1,0 +1,1356 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s8",
+ "terms": [
+  {
+   "id": "T-PY3-072",
+   "en": "Granulosa cell",
+   "fa": "سلول گرانولوزا",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول پوشاننده‌ی تخمک در فولیکول که با FSH آروماتاز می‌سازد، آندروژن را به استروژن تبدیل می‌کند و اینهیبین ترشح می‌کند.",
+   "usage": "Granulosa cells acquire LH receptors as the follicle approaches ovulation.",
+   "dict": {
+    "granulosa": "گرانولوزا",
+    "cells": "سلول‌ها",
+    "acquire": "به دست می‌آورند",
+    "lh": "LH",
+    "receptors": "گیرنده‌ها",
+    "follicle": "فولیکول",
+    "approaches": "نزدیک می‌شود",
+    "ovulation": "تخمک‌گذاری"
+   },
+   "factIds": [
+    "PY3-129",
+    "PY3-187",
+    "PY3-123"
+   ],
+   "audit": {
+    "rank": 22,
+    "why": "سلول استروژن‌ساز فولیکول؛ فکت رشد فولیکول",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-075",
+   "en": "Follicular wave",
+   "fa": "موج فولیکولی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "رشد هم‌زمان گروهی از فولیکول‌های آنترال که یکی برنده می‌شود و بقیه تحلیل می‌روند؛ در گاو دو یا سه موج در هر چرخه است.",
+   "usage": "Ultrasound tracking shows several follicular waves during one bovine cycle.",
+   "dict": {
+    "ultrasound": "سونوگرافی",
+    "tracking": "پایش",
+    "shows": "نشان می‌دهد",
+    "several": "چندین",
+    "follicular": "فولیکولی",
+    "waves": "موج‌ها",
+    "one": "یک",
+    "bovine": "گاوی",
+    "cycle": "چرخه"
+   },
+   "factIds": [
+    "PY3-129",
+    "PY3-187"
+   ],
+   "audit": {
+    "rank": 56,
+    "why": "الگوی رشد فولیکول؛ فکت مراحل رشد",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "prereq": [
+     "T-PY3-072"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-076",
+   "en": "Dominant follicle",
+   "fa": "فولیکول غالب",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فولیکولی که در انتخاب برنده می‌شود، با استروژن و اینهیبین FSH را پایین می‌آورد و هم‌ردیف‌هایش را به تحلیل می‌برد.",
+   "usage": "Only the dominant follicle usually ovulates in a cow.",
+   "dict": {
+    "only": "فقط",
+    "dominant": "غالب",
+    "follicle": "فولیکول",
+    "usually": "معمولاً",
+    "ovulates": "تخمک‌گذاری می‌کند",
+    "cow": "گاو"
+   },
+   "factIds": [
+    "PY3-129",
+    "PY3-187"
+   ],
+   "audit": {
+    "rank": 23,
+    "why": "نتیجه‌ی انتخاب با FSH؛ فکت فولیکول غالب",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "prereq": [
+     "T-PY3-075"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-077",
+   "en": "LH surge",
+   "fa": "موج LH",
+   "type": "semi",
+   "tier": 1,
+   "definition": "افزایش ناگهانی و کوتاه LH که با اوج استرادیول (بازخورد مثبت) رخ می‌دهد و تخمک‌گذاری را آغاز می‌کند.",
+   "usage": "Progesterone must be low before the LH surge can occur.",
+   "dict": {
+    "progesterone": "پروژسترون",
+    "must": "باید",
+    "low": "پایین",
+    "lh": "LH",
+    "surge": "موج",
+    "occur": "رخ دهد"
+   },
+   "factIds": [
+    "PY3-188",
+    "PY3-191",
+    "PY3-192",
+    "PY3-014"
+   ],
+   "faAliases": [
+    "اوج LH"
+   ],
+   "audit": {
+    "rank": 24,
+    "why": "رویداد کلیدی پیش از تخمک‌گذاری؛ فکت LH",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "prereq": [
+     "T-PY3-076"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-078",
+   "en": "Luteinization",
+   "fa": "لوتئینی‌زاسیون",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "تبدیل سلول‌های گرانولوزا و تکا، پس از موج LH، به سلول‌های لوتئال پرچربی و پروژسترون‌ساز جسم زرد.",
+   "usage": "Luteinization begins before the follicle even ruptures.",
+   "dict": {
+    "luteinization": "لوتئینی‌زاسیون",
+    "begins": "آغاز می‌شود",
+    "follicle": "فولیکول",
+    "even": "حتی",
+    "ruptures": "پاره می‌شود"
+   },
+   "factIds": [
+    "PY3-188"
+   ],
+   "variants": [
+    "luteinisation"
+   ],
+   "audit": {
+    "rank": 87,
+    "why": "تبدیل فولیکول به جسم زرد؛ فکت لوتئینی‌زاسیون",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "prereq": [
+     "T-PY3-077"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-079",
+   "en": "Luteolysis",
+   "fa": "لوتئولیز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نابودی عملکردی و ساختاری جسم زرد که با افت پروژسترون، چرخه‌ی تازه را ممکن می‌کند.",
+   "usage": "Uterine prostaglandin released around day sixteen triggers luteolysis in the cow.",
+   "dict": {
+    "uterine": "رحمی",
+    "prostaglandin": "پروستاگلاندین",
+    "released": "آزادشده",
+    "around": "حدود",
+    "day": "روز",
+    "sixteen": "شانزدهم",
+    "triggers": "برمی‌انگیزد",
+    "luteolysis": "لوتئولیز",
+    "cow": "گاو"
+   },
+   "factIds": [
+    "PY3-189",
+    "PY3-190",
+    "PY3-139"
+   ],
+   "audit": {
+    "rank": 25,
+    "why": "پایان فاز لوتئال؛ فکت لوتئولیز",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "prereq": [
+     "T-PY3-078"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-081",
+   "en": "Estrous cycle",
+   "fa": "چرخه‌ی فحلی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "الگوی تکرارشونده‌ی رویدادهای تخمدانی و رفتاری ماده از یک فحلی تا فحلی بعد، که با لقاح و آبستنی قطع می‌شود.",
+   "usage": "Cows complete an estrous cycle about every twenty-one days.",
+   "dict": {
+    "cows": "گاوها",
+    "complete": "کامل می‌کنند",
+    "estrous": "فحلی",
+    "cycle": "چرخه",
+    "about": "حدود",
+    "every": "هر",
+    "twenty-one": "بیست‌ویک",
+    "days": "روز"
+   },
+   "factIds": [
+    "PY3-133",
+    "PY3-134",
+    "PY3-135",
+    "PY3-136",
+    "PY3-153"
+   ],
+   "aliases": [
+    "oestrous cycle"
+   ],
+   "audit": {
+    "rank": 26,
+    "why": "قالب سازمان‌دهنده‌ی فصل تولیدمثل؛ فکت‌های چرخه",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "prereq": [
+     "T-PY3-079"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-082",
+   "en": "Proestrus",
+   "fa": "پرواستروس",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مرحله‌ی پیش از فحلی که فولیکول‌ها رشد می‌کنند و استروژن بالا می‌رود ولی ماده هنوز جفت‌گیری را نمی‌پذیرد.",
+   "usage": "Bitches show vulvar swelling and bloody discharge during proestrus.",
+   "dict": {
+    "bitches": "سگ‌های ماده",
+    "show": "نشان می‌دهند",
+    "vulvar": "ولوی",
+    "swelling": "تورم",
+    "bloody": "خونی",
+    "discharge": "ترشح",
+    "proestrus": "پرواستروس"
+   },
+   "factIds": [
+    "PY3-133",
+    "PY3-136"
+   ],
+   "mnemonic": "pro = پیش",
+   "variants": [
+    "pro-oestrus"
+   ],
+   "audit": {
+    "rank": 45,
+    "why": "نخستین فاز چرخه؛ فکت فازها",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "prereq": [
+     "T-PY3-081"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-083",
+   "en": "Estrus",
+   "fa": "فحلی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مرحله‌ی پذیرش جفت‌گیری که با استرادیول بالا و نزدیک‌شدن تخمک‌گذاری همراه است.",
+   "usage": "Estrus lasts only twelve to eighteen hours in the cow.",
+   "dict": {
+    "estrus": "فحلی",
+    "lasts": "طول می‌کشد",
+    "only": "فقط",
+    "twelve": "دوازده",
+    "eighteen": "هجده",
+    "hours": "ساعت",
+    "cow": "گاو"
+   },
+   "factIds": [
+    "PY3-133",
+    "PY3-134",
+    "PY3-163",
+    "PY3-192",
+    "PY3-193"
+   ],
+   "mnemonic": "oistros = خرمگس؛ ماده‌ی بی‌قرار",
+   "aliases": [
+    "heat"
+   ],
+   "faAliases": [
+    "استروس"
+   ],
+   "variants": [
+    "oestrus"
+   ],
+   "audit": {
+    "rank": 1,
+    "why": "مرحله‌ی پذیرش؛ فکت فحلی گاو",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "prereq": [
+     "T-PY3-082"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY3-061",
+   "en": "Gonadotropin-releasing hormone",
+   "fa": "هورمون آزادکننده‌ی گنادوتروپین",
+   "type": "semi",
+   "tier": 1,
+   "definition": "دکاپپتید هیپوتالاموس که به‌صورت پالسی ترشح می‌شود و هیپوفیز قدامی را به ساخت و آزادسازی FSH و LH وامی‌دارد.",
+   "usage": "Continuous GnRH exposure, unlike pulses, shuts down gonadotropin release.",
+   "dict": {
+    "continuous": "پیوسته",
+    "gnrh": "GnRH",
+    "exposure": "تماس",
+    "unlike": "برخلاف",
+    "pulses": "پالس‌ها",
+    "shuts": "می‌بندد",
+    "down": "پایین",
+    "gonadotropin": "گنادوتروپین",
+    "release": "آزادسازی"
+   },
+   "factIds": [
+    "PY3-054",
+    "PY3-055",
+    "PY3-172",
+    "PY3-191",
+    "PY3-027"
+   ],
+   "abbr": "GnRH",
+   "audit": {
+    "rank": 16,
+    "why": "فرمانده‌ی محور تولیدمثل؛ فکت‌های پالسی و بازخورد",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-091",
+   "en": "Maternal recognition of pregnancy",
+   "fa": "شناسایی مادری آبستنی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "پیام جنین در آغاز آبستنی که از لوتئولیز جلوگیری می‌کند و جسم زرد را برای ادامه‌ی ترشح پروژسترون نگه می‌دارد.",
+   "usage": "In cows this signal must arrive before day sixteen to rescue the corpus luteum.",
+   "dict": {
+    "cows": "گاوها",
+    "signal": "پیام",
+    "must": "باید",
+    "arrive": "برسد",
+    "day": "روز",
+    "sixteen": "شانزدهم",
+    "rescue": "نجات دهد",
+    "corpus": "جسم",
+    "luteum": "زرد"
+   },
+   "factIds": [
+    "PY3-190",
+    "PY3-170"
+   ],
+   "audit": {
+    "rank": 27,
+    "why": "مرحله‌ی حساس آبستنی؛ فکت اینترفرون-تاو",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-090"
+    ],
+    "learnedEarlier": [
+     "T-PY3-079"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-080",
+   "en": "Endometrial oxytocin receptor",
+   "fa": "گیرنده‌ی اکسی‌توسین آندومتر",
+   "type": "semi",
+   "tier": 1,
+   "definition": "گیرنده‌ای در آندومتر نشخوارکنندگان که با اکسی‌توسین، ترشح ضربه‌ای PGF2α و لیز جسم زرد را راه می‌اندازد.",
+   "usage": "Interferon-tau suppresses the endometrial oxytocin receptor and spares the corpus luteum.",
+   "dict": {
+    "interferon-tau": "اینترفرون-تاو",
+    "suppresses": "سرکوب می‌کند",
+    "endometrial": "آندومتری",
+    "oxytocin": "اکسی‌توسین",
+    "receptor": "گیرنده",
+    "spares": "حفظ می‌کند",
+    "corpus": "جسم",
+    "luteum": "زرد"
+   },
+   "factIds": [
+    "PY3-189",
+    "PY3-190",
+    "PY3-170"
+   ],
+   "audit": {
+    "rank": 44,
+    "why": "حلقه‌ی اکسی‌توسین-PGF2α در لوتئولیز؛ فکت‌های لوتئولیز و اینترفرون-تاو",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "prereq": [
+     "T-PY3-079"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-084",
+   "en": "Diestrus",
+   "fa": "دی‌استروس",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مرحله‌ی میانی چرخه که جسم زرد فعال و پروژسترون بالاست؛ ماده جفت‌گیری را نمی‌پذیرد.",
+   "usage": "Diestrus in the bitch lasts about two months whether or not she is pregnant.",
+   "dict": {
+    "diestrus": "دی‌استروس",
+    "bitch": "سگ ماده",
+    "lasts": "طول می‌کشد",
+    "about": "حدود",
+    "two": "دو",
+    "months": "ماه",
+    "whether": "چه",
+    "she": "او",
+    "pregnant": "آبستن"
+   },
+   "factIds": [
+    "PY3-133",
+    "PY3-198"
+   ],
+   "mnemonic": "di = میان",
+   "variants": [
+    "dioestrus"
+   ],
+   "audit": {
+    "rank": 46,
+    "why": "طولانی‌ترین فاز در سگ؛ فکت دی‌استروس سگ",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "prereq": [
+     "T-PY3-083"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-073",
+   "en": "Theca cell",
+   "fa": "سلول تکا",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول لایه‌ی بیرونی فولیکول که با تحریک LH کلسترول را به آندروژن تبدیل می‌کند؛ آندروژن به گرانولوزا می‌رسد.",
+   "usage": "Theca cells lack aromatase and therefore cannot make estrogen alone.",
+   "dict": {
+    "theca": "تکا",
+    "cells": "سلول‌ها",
+    "lack": "ندارند",
+    "aromatase": "آروماتاز",
+    "therefore": "بنابراین",
+    "cannot": "نمی‌توانند",
+    "make": "بسازند",
+    "estrogen": "استروژن",
+    "alone": "به‌تنهایی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 55,
+    "why": "شریک گرانولوزا در ساخت استروژن",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "prereq": [
+     "T-PY3-072"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-085",
+   "en": "Induced ovulator",
+   "fa": "تخمک‌گذار القایی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "گونه‌ای که تخمک‌گذاری در آن تنها با محرک جفت‌گیری و آزادشدن LH رخ می‌دهد؛ مانند گربه و خرگوش.",
+   "usage": "Queens that are not mated often show repeated estrus periods during the breeding season.",
+   "dict": {
+    "queens": "گربه‌های ماده",
+    "mated": "جفت‌گیری‌کرده",
+    "often": "اغلب",
+    "show": "نشان می‌دهند",
+    "repeated": "مکرر",
+    "estrus": "فحلی",
+    "periods": "دوره‌ها",
+    "breeding": "جفت‌گیری",
+    "season": "فصل"
+   },
+   "factIds": [
+    "PY3-136",
+    "PY3-137"
+   ],
+   "aliases": [
+    "reflex ovulator"
+   ],
+   "audit": {
+    "rank": 67,
+    "why": "تفاوت گونه‌ای تخمک‌گذاری؛ فکت القایی/خودبه‌خودی",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "prereq": [
+     "T-PY3-083"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-074",
+   "en": "Two-cell, two-gonadotropin model",
+   "fa": "مدل دوسلولی-دوگنادوتروپینی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مدل ساخت استروژن: تکا با LH آندروژن می‌سازد و گرانولوزا با FSH آن را آروماتیزه می‌کند و استرادیول می‌دهد.",
+   "usage": "Blocking either cell type in the two-cell, two-gonadotropin model halts estradiol output.",
+   "dict": {
+    "blocking": "مسدودکردن",
+    "either": "هر یک",
+    "cell": "سلول",
+    "type": "نوع",
+    "two-cell": "دوسلولی",
+    "two-gonadotropin": "دوگنادوتروپینی",
+    "model": "مدل",
+    "halts": "متوقف می‌کند",
+    "estradiol": "استرادیول",
+    "output": "خروجی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 86,
+    "why": "چارچوب ساخت استروژن",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "prereq": [
+     "T-PY3-073"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-096",
+   "en": "Mammogenesis",
+   "fa": "ماموژنز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رشد و تمایز بافت پستان از بلوغ تا اواخر آبستنی؛ استروژن مجاری و پروژسترون آلوئول‌ها را پرورش می‌دهند.",
+   "usage": "Excess feeding of heifers before puberty can impair mammogenesis.",
+   "dict": {
+    "excess": "زیاد",
+    "feeding": "خوراندن",
+    "heifers": "تلیسه‌ها",
+    "puberty": "بلوغ",
+    "impair": "مختل کند",
+    "mammogenesis": "ماموژنز"
+   },
+   "factIds": [
+    "PY3-131",
+    "PY3-145"
+   ],
+   "audit": {
+    "rank": 93,
+    "why": "مرحله‌ی رشد پستان؛ فکت استروژن و پروژسترون",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-176",
+   "en": "Corpus luteum",
+   "fa": "جسم زرد",
+   "type": "semi",
+   "tier": 2,
+   "definition": "ساختار موقت و هورمون‌ساز ناشی از فولیکول پاره‌شده که پروژسترون می‌سازد و در آبستنی حفظ می‌شود.",
+   "usage": "In the bitch the corpus luteum persists for about two months.",
+   "dict": {
+    "bitch": "سگ ماده",
+    "corpus": "جسم",
+    "luteum": "زرد",
+    "persists": "باقی می‌ماند",
+    "about": "حدود",
+    "two": "دو",
+    "months": "ماه"
+   },
+   "factIds": [
+    "PY3-132",
+    "PY3-184"
+   ],
+   "mnemonic": "corpus = جسم، luteum = زرد",
+   "plural": "corpora lutea",
+   "audit": {
+    "rank": 105,
+    "why": "منبع پروژسترون؛ فکت جسم زرد",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-078"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-178",
+   "en": "Anestrus",
+   "fa": "آنستروس",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "دوره‌ی بی‌فعالیتی تخمدان بدون فحلی، مانند فصل غیرتولیدمثلی گوسفند، دوره‌ی پس از زایمان یا کم‌تغذیه‌ای.",
+   "usage": "Prolonged anestrus after calving is common in thin cows.",
+   "dict": {
+    "prolonged": "طولانی",
+    "anestrus": "آنستروس",
+    "calving": "زایمان گاو",
+    "common": "شایع",
+    "thin": "لاغر",
+    "cows": "گاوها"
+   },
+   "factIds": [
+    "PY3-136",
+    "PY3-153",
+    "PY3-173"
+   ],
+   "mnemonic": "an = بدون",
+   "variants": [
+    "anoestrus"
+   ],
+   "forms": [
+    "anestrous"
+   ],
+   "audit": {
+    "rank": 174,
+    "why": "فاز سکون؛ فکت نور و تغذیه",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-084"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-180",
+   "en": "Seasonal breeder",
+   "fa": "دام فصلی‌زا",
+   "type": "semi",
+   "tier": 2,
+   "definition": "گونه‌ای که فعالیت تولیدمثل را به فصل‌های معین محدود می‌کند تا زایمان در فصل مناسب باشد؛ مانند گوسفند و اسب.",
+   "usage": "Mares are long-day breeders and ewes are short-day breeders.",
+   "dict": {
+    "mares": "مادیان‌ها",
+    "long-day": "روز‌بلند",
+    "breeders": "زاینده‌ها",
+    "ewes": "میش‌ها",
+    "short-day": "روز‌کوتاه"
+   },
+   "factIds": [
+    "PY3-153"
+   ],
+   "faAliases": [
+    "تولیدمثل فصلی"
+   ],
+   "audit": {
+    "rank": 106,
+    "why": "الگوی فصلی چرخه؛ فکت نور و فحلی",
+    "sources": [
+     "Cunningham ch.37*",
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.22"
+    ],
+    "prereq": [
+     "T-PY3-178"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    },
+    "review": "⚠️ بازبینی: «دام فصلی‌زا» ساخته‌ی خودم است؛ معادل رایج‌تر «تولیدمثل فصلی» است و در faAliases آمد."
+   }
+  },
+  {
+   "id": "T-PY3-182",
+   "en": "Standing estrus",
+   "fa": "فحلی ایستا",
+   "type": "semi",
+   "tier": 2,
+   "definition": "پذیرش بی‌حرکت سوارشدن توسط گاو دیگر یا نر که قابل‌اعتمادترین نشانه‌ی فحلی در گاو است.",
+   "usage": "Tail paint wears off when a cow shows standing estrus repeatedly.",
+   "dict": {
+    "tail": "دم",
+    "paint": "رنگ",
+    "wears": "ساییده می‌شود",
+    "off": "از بین",
+    "cow": "گاو",
+    "shows": "نشان می‌دهد",
+    "standing": "ایستا",
+    "estrus": "فحلی",
+    "repeatedly": "مکرر"
+   },
+   "factIds": [
+    "PY3-163",
+    "PY3-193"
+   ],
+   "aliases": [
+    "standing heat"
+   ],
+   "audit": {
+    "rank": 107,
+    "why": "نشانه‌ی عملی فحلی؛ فکت تشخیص فحلی",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-083"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    },
+    "review": "⚠️ بازبینی: «فحلی ایستا» معادل رایج و ثابتی ندارد؛ در منابع «رفتار ایستادن برای سوارشدن» هم آمده است."
+   }
+  },
+  {
+   "id": "T-PY3-175",
+   "en": "Estradiol",
+   "fa": "استرادیول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "قوی‌ترین استروژن طبیعی فولیکول که با اوج خود بازخورد مثبت روی LH می‌دهد و علائم فحلی را برمی‌انگیزد.",
+   "usage": "A rising estradiol peak precedes the LH surge by a few hours.",
+   "dict": {
+    "rising": "رو‌به‌افزایش",
+    "estradiol": "استرادیول",
+    "peak": "اوج",
+    "precedes": "پیش از می‌آید",
+    "lh": "LH",
+    "surge": "موج",
+    "few": "چند",
+    "hours": "ساعت"
+   },
+   "factIds": [
+    "PY3-130",
+    "PY3-192"
+   ],
+   "variants": [
+    "oestradiol"
+   ],
+   "audit": {
+    "rank": 127,
+    "why": "استروژن اصلی؛ فکت استروژن و فحلی",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-072"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY3-170",
+   "en": "Follicular atresia",
+   "fa": "آترزی فولیکولی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "تحلیل و مرگ برنامه‌ریزی‌شده‌ی فولیکول‌هایی که انتخاب نشده‌اند و به تخمک‌گذاری نمی‌رسند؛ سرنوشت بیشتر فولیکول‌هاست.",
+   "usage": "Most antral follicles end in follicular atresia rather than ovulation.",
+   "dict": {
+    "most": "بیشتر",
+    "antral": "آنترال",
+    "follicles": "فولیکول‌ها",
+    "end": "پایان می‌یابند",
+    "follicular": "فولیکولی",
+    "atresia": "آترزی",
+    "rather": "به‌جای",
+    "ovulation": "تخمک‌گذاری"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 168,
+    "why": "سرنوشت فولیکول‌های غیرغالب",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-076"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-171",
+   "en": "Cumulus-oocyte complex",
+   "fa": "کمپلکس کومولوس-اووسیت",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "تخمک همراه با لایه‌ی سلول‌های کومولوس اطراف که پس از موج LH گسترش می‌یابد و در رهایش و لقاح تخمک نقش دارد.",
+   "usage": "The cumulus-oocyte complex is collected from follicles for in vitro maturation.",
+   "dict": {
+    "cumulus-oocyte": "کومولوس-اووسیت",
+    "complex": "کمپلکس",
+    "collected": "جمع‌آوری می‌شود",
+    "follicles": "فولیکول‌ها",
+    "vitro": "آزمایشگاه",
+    "maturation": "بلوغ"
+   },
+   "factIds": [],
+   "abbr": "COC",
+   "audit": {
+    "rank": 169,
+    "why": "واحد تخمک در فولیکول؛ مفهوم لقاح آزمایشگاهی",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*",
+     "Cunningham ch.36*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-088"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-173",
+   "en": "Kisspeptin",
+   "fa": "کیس‌پپتین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پپتید نورون‌های هیپوتالاموس که ترشح هورمون آزادکننده‌ی گنادوتروپین (GnRH) را تحریک می‌کند.",
+   "usage": "Kisspeptin neurons respond to estradiol and control the GnRH pulse generator.",
+   "dict": {
+    "kisspeptin": "کیس‌پپتین",
+    "neurons": "نورون‌ها",
+    "respond": "پاسخ می‌دهند",
+    "estradiol": "استرادیول",
+    "control": "کنترل می‌کنند",
+    "gnrh": "GnRH",
+    "pulse": "پالس",
+    "generator": "مولد"
+   },
+   "factIds": [
+    "PY3-054"
+   ],
+   "audit": {
+    "rank": 171,
+    "why": "دروازه‌ی GnRH؛ فکت کیس‌پپتین",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-061"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-174",
+   "en": "Leptin",
+   "fa": "لپتین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون سلول‌های چربی که ذخیره‌ی انرژی را به هیپوتالاموس گزارش می‌کند و برای آغاز و ادامه‌ی چرخه‌های تولیدمثل لازم است.",
+   "usage": "Low leptin after calving delays the first postpartum estrus in dairy cows.",
+   "dict": {
+    "low": "پایین",
+    "leptin": "لپتین",
+    "calving": "زایمان گاو",
+    "delays": "به تأخیر می‌اندازد",
+    "first": "نخستین",
+    "postpartum": "پس از زایمان",
+    "estrus": "فحلی",
+    "dairy": "شیری",
+    "cows": "گاوها"
+   },
+   "factIds": [
+    "PY3-055",
+    "PY3-173"
+   ],
+   "audit": {
+    "rank": 172,
+    "why": "پیوند تغذیه و تولیدمثل؛ فکت لپتین",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.35*"
+    ],
+    "prereq": [
+     "T-PY3-173"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-177",
+   "en": "Metestrus",
+   "fa": "متاستروس",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مرحله‌ی پس از فحلی که تخمک‌گذاری انجام شده و جسم زرد در حال تشکیل است و پروژسترون بالا می‌رود.",
+   "usage": "Slight bloody discharge can appear in cows during metestrus.",
+   "dict": {
+    "slight": "اندک",
+    "bloody": "خونی",
+    "discharge": "ترشح",
+    "appear": "پدیدار شود",
+    "cows": "گاوها",
+    "metestrus": "متاستروس"
+   },
+   "factIds": [
+    "PY3-133"
+   ],
+   "mnemonic": "meta = پس",
+   "variants": [
+    "metoestrus"
+   ],
+   "audit": {
+    "rank": 173,
+    "why": "فاز تشکیل جسم زرد؛ فکت فازها",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "prereq": [
+     "T-PY3-176"
+    ],
+    "learnedEarlier": [
+     "T-PY3-083"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-179",
+   "en": "Spontaneous ovulator",
+   "fa": "تخمک‌گذار خودبه‌خودی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "گونه‌ای که تخمک‌گذاری در چرخه‌اش بدون محرک جفت‌گیری و با موج LH درونی رخ می‌دهد، مانند گاو، اسب و سگ.",
+   "usage": "Cattle, horses and dogs are spontaneous ovulators.",
+   "dict": {
+    "cattle": "گاو",
+    "horses": "اسب‌ها",
+    "dogs": "سگ‌ها",
+    "spontaneous": "خودبه‌خودی",
+    "ovulators": "تخمک‌گذارها"
+   },
+   "factIds": [
+    "PY3-137"
+   ],
+   "audit": {
+    "rank": 175,
+    "why": "تقابل با القایی؛ فکت تخمک‌گذاری",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-085"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-188",
+   "en": "Uteroferrin",
+   "fa": "اوتروفرین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گلیکوپروتئین آهن‌دار که غدد رحم خوک زیر اثر پروژسترون ترشح می‌کنند و آهن را به جنین می‌رسانند.",
+   "usage": "Progesterone drives uteroferrin secretion, which supplies iron to the porcine fetus.",
+   "dict": {
+    "progesterone": "پروژسترون",
+    "drives": "برمی‌انگیزد",
+    "uteroferrin": "اوتروفرین",
+    "secretion": "ترشح",
+    "supplies": "تأمین می‌کند",
+    "iron": "آهن",
+    "porcine": "خوکی",
+    "fetus": "جنین"
+   },
+   "factIds": [
+    "PY3-131",
+    "PY3-179"
+   ],
+   "aliases": [
+    "purple acid phosphatase"
+   ],
+   "audit": {
+    "rank": 180,
+    "why": "منبع آهن جنین خوک؛ فکت پروژسترون و انواع جفت",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-186"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-183",
+   "en": "Pseudopregnancy",
+   "fa": "آبستنی کاذب",
+   "type": "semi",
+   "tier": 2,
+   "definition": "حالت بدون آبستنی واقعی که پروژسترون بالای جسم زرد نشانه‌های آبستنی و گاهی شیردهی ایجاد می‌کند، مانند سگ.",
+   "usage": "Pseudopregnancy is frequent in bitches after diestrus.",
+   "dict": {
+    "pseudopregnancy": "آبستنی کاذب",
+    "frequent": "مکرر",
+    "bitches": "سگ‌های ماده",
+    "diestrus": "دی‌استروس"
+   },
+   "factIds": [
+    "PY3-198"
+   ],
+   "aliases": [
+    "false pregnancy"
+   ],
+   "audit": {
+    "rank": 194,
+    "why": "پیامد دی‌استروس سگ؛ فکت دی‌استروس سگ",
+    "sources": [
+     "Guyton 13th ch.82",
+     "Ganong 25th ch.22",
+     "Cunningham ch.37*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-084"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 17
+    }
+   }
+  }
+ ]
+}

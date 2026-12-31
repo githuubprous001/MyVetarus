@@ -1,0 +1,1293 @@
+{
+ "schema": 1,
+ "lesson": "physio1",
+ "topic": "physio1.s2",
+ "facts": [
+  {
+   "id": "PY1-060",
+   "level": "basic",
+   "q": "ساختار فیبر عضلانی اسکلتی",
+   "a": "فیبر عضلانی = سلول چندهسته‌ای استوانه‌ای؛ از رشته‌های موازی میوفیبریل پر شده که هر میوفیبریل زنجیره‌ای از سارکومرهاست؛ غشای آن = سارکولم",
+   "anchor": "فیبر = چندهسته‌ای / میوفیبریل = سارکومر",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [
+    "عضلهٔ صاف: تک‌هسته‌ای و فاقد سارکومر"
+   ],
+   "similar": [],
+   "children": [
+    "میوفیبریل ← سارکومر ← رشتهٔ اکتین و میوزین"
+   ],
+   "clinical": [],
+   "exception": [],
+   "rev": 2
+  },
+  {
+   "id": "PY1-061",
+   "level": "basic",
+   "q": "نقش سارکومر به‌عنوان واحد انقباضی",
+   "a": "بین دو خط Z — شامل اکتین، میوزین، تروپومیوزین، تروپونین",
+   "anchor": "سارکومر = واحد",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [],
+   "exception": [
+    "در عضله صاف، سارکومر وجود ندارد"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-062",
+   "level": "basic",
+   "q": "تفاوت رشته نازک و ضخیم",
+   "a": "نازک: اکتین + تروپومیوزین + تروپونین / ضخیم: میوزین",
+   "anchor": "نازک = اکتین / ضخیم = میوزین",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [
+    "هر دو در سارکومر"
+   ],
+   "children": [],
+   "clinical": [
+    "تروپونین قلبی = نشانگر سکته"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-063",
+   "level": "basic",
+   "q": "نقش تروپومیوزین و تروپونین در انقباض",
+   "a": "تروپومیوزین: پوشش اکتین / تروپونین: با اتصال Ca، تروپومیوزین را کنار می‌زند",
+   "anchor": "تروپونین = کلید",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [
+    "کالمودولین در عضله صاف"
+   ],
+   "similar": [],
+   "children": [
+    "TnC",
+    "TnI",
+    "TnT"
+   ],
+   "clinical": [
+    "تروپونین قلبی = نشانگر سکته"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-064",
+   "level": "basic",
+   "q": "چرخه پل متقاطع (Cross-bridge cycling)",
+   "a": "اتصال سر میوزین به اکتین ← ضربه قدرت (آزاد شدن Pi/ADP) ← اتصال ATP و جدا شدن ← هیدرولیز ATP و آماده شدن مجدد سر میوزین",
+   "anchor": "چسبیدن-کشیدن-جدا",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کمبود ATP = جمود"
+   ],
+   "exception": [
+    "در عضله صاف، Latch mechanism"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "aac71303"
+   ]
+  },
+  {
+   "id": "PY1-065",
+   "level": "basic",
+   "q": "نظریه لغزش رشته‌ها",
+   "a": "رشته‌های نازک روی ضخیم می‌لغزند و سارکومر کوتاه می‌شود",
+   "anchor": "لغزش = کوتاه شدن",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کشش بیش‌ازحد = اختلال در همپوشانی"
+   ],
+   "exception": [
+    "در عضله صاف، بدون سارکومر"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-066",
+   "level": "basic",
+   "q": "نقش شبکه سارکوپلاسمی (SR)",
+   "a": "ذخیره کلسیم در سلول عضلانی",
+   "anchor": "SR = انبار Ca",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "SERCA هدف داروهای قلبی"
+   ],
+   "exception": [
+    "در عضله صاف، SR کمتر است"
+   ],
+   "rev": 1,
+   "termOrder": [
+    "PY1-T038",
+    "PY1-T143",
+    "PY1-T116"
+   ]
+  },
+  {
+   "id": "PY1-067",
+   "level": "basic",
+   "q": "نقش لوله T (T-tubule)",
+   "a": "پیام را از سطح به عمق عضله می‌برد",
+   "anchor": "T = عمقی",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "DHP receptor در لوله T"
+   ],
+   "exception": [
+    "در عضله صاف، T-tubule کم است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-068",
+   "level": "basic",
+   "q": "جفت‌شدگی تحریک-انقباض در عضله اسکلتی",
+   "a": "تغییر ولتاژ لوله T ← آزادسازی Ca از SR ← انقباض",
+   "anchor": "ولتاژ ← Ca",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هایپرترمی بدخیم"
+   ],
+   "exception": [
+    "در عضله قلبی، Ca از خارج هم می‌آید"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "5ba0d97b"
+   ]
+  },
+  {
+   "id": "PY1-069",
+   "level": "basic",
+   "q": "نقش واحد حرکتی (Motor unit)",
+   "a": "یک نورون حرکتی + تمام فیبرهایی که کنترل می‌کند",
+   "anchor": "واحد = نورون + فیبر",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بیماری‌های نورون حرکتی"
+   ],
+   "exception": [
+    "در عضلات ظریف، واحد کوچک (چشم)"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-070",
+   "level": "basic",
+   "q": "تفاوت فیبر کندانقباض و تندانقباض",
+   "a": "کند: مقاوم به خستگی، هوازی (نوع I) / تند: سریع خسته، بی‌هوازی (نوع II)",
+   "anchor": "کند = مقاوم / تند = سریع",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [
+    "نوع I",
+    "IIa",
+    "IIb",
+    "IIx"
+   ],
+   "clinical": [
+    "عضلات وضعیتی = کند"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-071",
+   "level": "basic",
+   "q": "تون عضلانی (Muscle tone)",
+   "a": "حالت انقباض خفیف و مداوم عضله در استراحت؛ ناشی از تخلیهٔ پایهٔ نورون‌های حرکتی α که توسط رفلکس کششی و دوک‌ها تنظیم می‌شود؛ قطع عصب ← هیپوتونی",
+   "anchor": "تون = فعالیت پایهٔ نورون حرکتی / دوک",
+   "sources": [
+    "Guyton 13th, ch.55",
+    "Cunningham 5th, ch.9"
+   ],
+   "contrast": [
+    "هیپرتونی (اسپاستیسیته)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "ضایعهٔ نورون حرکتی تحتانی (LMN) ← کاهش تون و آتروفی؛ ضایعهٔ UMN ← افزایش تون"
+   ],
+   "exception": [],
+   "rev": 2,
+   "hashAliases": [
+    "217e1972"
+   ]
+  },
+  {
+   "id": "PY1-072",
+   "level": "basic",
+   "q": "تفاوت تتانی و تکان عضلانی",
+   "a": "تتانی: انقباض پیوسته با تحریک‌های مکرر / تکان: یک انقباض کوتاه",
+   "anchor": "تتانی = پیوسته",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [
+    "تکان = تنها"
+   ],
+   "similar": [],
+   "children": [
+    "تتانی کامل",
+    "ناقص"
+   ],
+   "clinical": [
+    "با کزاز (بیماری) اشتباه نشود"
+   ],
+   "exception": [
+    "در عضله قلبی، تتانی ممکن نیست"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-073",
+   "level": "basic",
+   "q": "تفاوت انقباض کانسنتریک و اکسنتریک",
+   "a": "کانسنتریک: عضله کوتاه می‌شود / اکسنتریک: عضله بلند می‌شود (با نیرو)",
+   "anchor": "کان = کوتاه / اکس = بلند",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [
+    "ایزوتونیک"
+   ],
+   "children": [],
+   "clinical": [
+    "آسیب اکسنتریک"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-074",
+   "level": "basic",
+   "q": "نقش دوک عضلانی (Muscle spindle)",
+   "a": "گیرنده کشش در عضله — حس عمقی",
+   "anchor": "دوک = حس کشش",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [
+    "گیرنده تاندونی گلژی"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "رفلکس کششی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-075",
+   "level": "basic",
+   "q": "نقش گیرنده تاندونی گلژی",
+   "a": "کشش تاندون را حس می‌کند و از آسیب جلوگیری می‌کند",
+   "anchor": "گلژی = محافظ",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [
+    "دوک عضلانی (کشش عضله)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "رفلکس معکوس"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-076",
+   "level": "basic",
+   "q": "نقش نورون حرکتی گاما (γ) در دوک عضلانی",
+   "a": "γ-نورون‌ها فیبرهای داخل‌دوکی را عصب‌دهی و هنگام انقباض عضله کشش دوک را حفظ می‌کنند؛ هم‌فعال‌سازی α-γ حساسیت دوک را در طول انقباض نگه می‌دارد",
+   "anchor": "γ = تنظیم دوک / هم‌فعالی α-γ",
+   "sources": [
+    "Guyton 13th, ch.55"
+   ],
+   "contrast": [
+    "نورون حرکتی α (فیبرهای خارج‌دوکی، ایجاد نیرو)"
+   ],
+   "similar": [],
+   "children": [
+    "فیبرهای داخل‌دوکی (کیسهٔ هسته‌ای و زنجیرهٔ هسته‌ای)"
+   ],
+   "clinical": [],
+   "exception": [],
+   "rev": 2
+  },
+  {
+   "id": "PY1-077",
+   "level": "basic",
+   "q": "مکانیزم انقباض عضله صاف",
+   "a": "Ca ← کالمودولین ← فعال شدن MLCK ← فسفریله شدن میوزین ← انقباض",
+   "anchor": "Ca-کالمودولین-MLCK",
+   "sources": [
+    "Guyton 13th, ch.8"
+   ],
+   "contrast": [
+    "مکانیزم عضله اسکلتی"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کلسیم بلاکرها"
+   ],
+   "exception": [
+    "در عضله صاف، Latch mechanism"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "c9b5fe38"
+   ]
+  },
+  {
+   "id": "PY1-078",
+   "level": "basic",
+   "q": "نقش کلسیم در عضله صاف",
+   "a": "از خارج سلول + SR — طولانی‌تر از عضله اسکلتی",
+   "anchor": "صاف = کندتر",
+   "sources": [
+    "Guyton 13th, ch.8"
+   ],
+   "contrast": [
+    "عضله اسکلتی (فقط از SR)"
+   ],
+   "similar": [
+    "عضله قلبی (از هر دو)"
+   ],
+   "children": [],
+   "clinical": [
+    "کلسیم بلاکرها"
+   ],
+   "exception": [
+    "در عضله صاف عروق"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-079",
+   "level": "basic",
+   "q": "تفاوت عضله قلبی با اسکلتی",
+   "a": "قلبی: خودکار، سین‌سیشیوم عملکردی، فاز پلاتو، سلول‌های منفرد متصل با دیسک بینابینی / اسکلتی: ارادی، فیبر چندهسته‌ای، بدون پلاتو",
+   "anchor": "قلب = خودکار",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "اسکلتی = ارادی"
+   ],
+   "similar": [
+    "عضله صاف در خودکاری"
+   ],
+   "children": [],
+   "clinical": [
+    "قلب نمی‌تواند تتانی کند"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-080",
+   "level": "basic",
+   "q": "علت خستگی عضلانی",
+   "a": "تجمع H⁺ و فسفات معدنی + کاهش ATP/کراتین فسفات + اختلال آزادسازی Ca از SR",
+   "anchor": "لاکتیک = خستگی",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "در فعالیت شدید"
+   ],
+   "exception": [
+    "در عضله قلبی، خستگی کمتر"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-081",
+   "level": "basic",
+   "q": "نقش کراتین فسفات در عضله",
+   "a": "ذخیره انرژی سریع برای چند ثانیه اول فعالیت شدید",
+   "anchor": "کراتین = فوری",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [
+    "گلیکولیز (کندتر)"
+   ],
+   "similar": [
+    "ATP"
+   ],
+   "children": [],
+   "clinical": [
+    "مکمل ورزشی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-082",
+   "level": "basic",
+   "q": "علت جمود نعشی (Rigor mortis)",
+   "a": "کاهش ATP ← میوزین از اکتین جدا نمی‌شود",
+   "anchor": "ATP کم = جمود",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تعیین زمان مرگ"
+   ],
+   "exception": [
+    "در عضله صاف، Latch"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "3ed4e52a"
+   ]
+  },
+  {
+   "id": "PY1-083",
+   "level": "basic",
+   "q": "نقش سلول‌های اقماری (Satellite cells) در عضله اسکلتی",
+   "a": "بین غشا و بازال لامینا — ترمیم و بازسازی عضله",
+   "anchor": "اقماری = ترمیم",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "دیستروفی عضلانی"
+   ],
+   "exception": [
+    "در عضله قلبی، بازسازی ضعیف"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-084",
+   "level": "basic",
+   "q": "نقش استیل‌کولین در صفحه انتهایی حرکتی",
+   "a": "ACh به گیرنده نیکوتینیک متصل ← دپلاریزاسیون عضله",
+   "anchor": "ACh = تحریک",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "میاستنی گراویس"
+   ],
+   "exception": [
+    "در عضله صاف، اتصالات متغیر"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "b84f6475"
+   ]
+  },
+  {
+   "id": "PY1-085",
+   "level": "basic",
+   "q": "نقش استیل‌کولین‌استراز (AChE)",
+   "a": "آنزیمی که ACh را در شکاف سیناپسی تجزیه می‌کند",
+   "anchor": "AChE = تجزیه ACh",
+   "sources": [
+    "Guyton 13th, ch.7"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "مهار با ارگانوفسفات"
+   ],
+   "exception": [
+    "در گربه، AChE"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-086",
+   "level": "basic",
+   "q": "تفاوت گیرنده نیکوتینیک و موکارینیک",
+   "a": "نیکوتینیک: کانال یونی (عضله، گانگلیون) / موکارینیک: G-protein (عضله صاف، قلب)",
+   "anchor": "نیکوتین = کانال / موکارین = G-protein",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [
+    "Nn",
+    "Nm",
+    "M1-M5"
+   ],
+   "clinical": [
+    "آتروپین = آنتاگونیست موکارینیک"
+   ],
+   "exception": [
+    "در صفحه انتهایی، نیکوتینیک"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-087",
+   "level": "basic",
+   "q": "آزادسازی Ca در عضله قلبی",
+   "a": "Ca از SR + خارج سلول (Ca-induced Ca release)",
+   "anchor": "قلبی = از هر دو",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "اسکلتی (فقط SR)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کلسیم بلاکرها در قلب"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-088",
+   "level": "basic",
+   "q": "نقش Latch mechanism در عضله صاف",
+   "a": "انقباض طولانی با مصرف ATP کم — برای حفظ تونوس",
+   "anchor": "Latch = تونوس",
+   "sources": [
+    "Guyton 13th, ch.8"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "اسپاسم عضله صاف"
+   ],
+   "exception": [
+    "در عضله صاف احشایی"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-089",
+   "level": "basic",
+   "q": "تفاوت عضله صاف تک‌واحدی و چندواحدی",
+   "a": "تک‌واحدی: اتصال شکافی، خودکار (روده) / چندواحدی: جدا (عضله صاف چشم)",
+   "anchor": "تک‌واحدی = خودکار",
+   "sources": [
+    "Guyton 13th, ch.8"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هماهنگی انقباض روده"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-090",
+   "level": "basic",
+   "q": "تفاوت هیپرتروفی و هیپرپلازی عضله",
+   "a": "هیپرتروفی: افزایش اندازه فیبر (اسکلتی) / هیپرپلازی: افزایش تعداد (صاف رحم)",
+   "anchor": "تروفی = اندازه / پلازی = تعداد",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "رحم آبستنی (هیپرپلازی)"
+   ],
+   "exception": [
+    "در عضله اسکلتی بالغ، هیپرپلازی محدود"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-091",
+   "level": "basic",
+   "q": "رابطه نیرو-سرعت در عضله",
+   "a": "هرچه بار بیشتر، سرعت کوتاه‌شدن کمتر",
+   "anchor": "بار ↑ = سرعت ↓",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تفاوت تمرین قدرتی و سرعتی"
+   ],
+   "exception": [
+    "در عضله قلبی، رابطه متفاوت"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-092",
+   "level": "basic",
+   "q": "اصل اندازه هِنِمان (Henneman size principle)",
+   "a": "واحدهای حرکتی کوچک ابتدا، سپس بزرگ‌ترها",
+   "anchor": "کوچک ← بزرگ",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کنترل تدریجی نیرو"
+   ],
+   "exception": [
+    "در عضلات ظریف، واحد کوچک"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "c4e3db27"
+   ]
+  },
+  {
+   "id": "PY1-093",
+   "level": "basic",
+   "q": "نقش نبوین (Nebulin)",
+   "a": "پروتئین طویل که طول اکتین را تنظیم می‌کند",
+   "anchor": "نبوین = متر اکتین",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "تیتین (برای میوزین)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "جهش = میوپاتی"
+   ],
+   "exception": [
+    "در عضله اسکلتی"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-094",
+   "level": "basic",
+   "q": "نقش آلفا-اکتینین",
+   "a": "اکتین را به خط Z وصل می‌کند",
+   "anchor": "آلفا = چسب خط Z",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [
+    "دسموزوم در سلول"
+   ],
+   "children": [],
+   "clinical": [
+    "استحکام سارکومر"
+   ],
+   "exception": [
+    "در عضله قلبی"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-095",
+   "level": "basic",
+   "q": "نقش کاوئول‌ها در عضله صاف",
+   "a": "فرورفتگی غشا — تجمع کانال‌های Ca و گیرنده‌ها",
+   "anchor": "کاوئول = تنظیم",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تنظیم انقباض عضله صاف"
+   ],
+   "exception": [
+    "در عضله اسکلتی، T-tubule"
+   ],
+   "rev": 1,
+   "termOrder": [
+    "PY1-T148",
+    "PY1-T037"
+   ]
+  },
+  {
+   "id": "PY1-096",
+   "level": "basic",
+   "q": "نقش CK (کراتین کیناز) در تشخیص",
+   "a": "CK-MM (اسکلتی)، CK-MB (قلبی)، CK-BB (مغز)",
+   "anchor": "CK = آسیب عضله",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "تروپونین (اختصاصی‌تر قلبی)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "رابدومیولیز، سکته"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-097",
+   "level": "basic",
+   "q": "هیپوکلسمی و عضله — تفاوت گونه‌ای",
+   "a": "گاو (تب شیر): فلج شل (کاهش آزادسازی ACh و تون) / سگ و گربه (اکلامپسی): تتانی و لرزش",
+   "anchor": "Ca↓: گاو = شل / سگ و گربه = تتانی",
+   "sources": [
+    "Guyton 13th, ch.5",
+    "Cunningham 5th, ch.34"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "گاو افتاده پس از زایمان: Ca وریدی آهسته"
+   ],
+   "exception": [
+    "سگ شیرده: اکلامپسی با لرزش و تشنج"
+   ],
+   "rev": 2
+  },
+  {
+   "id": "PY1-098",
+   "level": "challenge",
+   "q": "نقش DHP receptor در لوله T عضله اسکلتی",
+   "a": "گیرنده ولتاژی که به RyR1 متصل می‌شود و آزادسازی Ca را تحریک می‌کند",
+   "anchor": "DHP-RyR1 = جفت",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هدف داروهای فشار خون"
+   ],
+   "exception": [
+    "در عضله قلبی، DHP کانال Ca است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-099",
+   "level": "challenge",
+   "q": "تفاوت ایزوفرم‌های RyR",
+   "a": "RyR1: عضله اسکلتی / RyR2: عضله قلبی / RyR3: مغز",
+   "anchor": "RyR1 = اسکلتی / RyR2 = قلبی",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هایپرترمی بدخیم (RyR1)"
+   ],
+   "exception": [
+    "در عضله صاف، IP3 receptor"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-100",
+   "level": "challenge",
+   "q": "نقش کالسکوئسترین در شبکهٔ سارکوپلاسمی",
+   "a": "پروتئین متصل‌شونده به Ca²⁺ با ظرفیت بالا و میل ترکیبی کم در سیسترن انتهایی SR؛ ذخیرهٔ Ca²⁺ برای آزادسازی سریع از کانال RyR",
+   "anchor": "کالسکوئسترین = ذخیرهٔ Ca / سیسترن انتهایی",
+   "sources": [
+    "Guyton 13th, ch.7",
+    "Cunningham 5th, ch.6"
+   ],
+   "contrast": [
+    "SERCA (بازجذب Ca به SR)"
+   ],
+   "similar": [],
+   "children": [
+    "کانال RyR در سیسترن انتهایی"
+   ],
+   "clinical": [],
+   "exception": [],
+   "rev": 2
+  },
+  {
+   "id": "PY1-101",
+   "level": "challenge",
+   "q": "تفاوت ایزوفرم‌های SERCA",
+   "a": "SERCA1: عضله اسکلتی تند / SERCA2a: قلبی / SERCA2b: بافت‌های دیگر",
+   "anchor": "SERCA1 = تند / SERCA2a = قلبی",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "SERCA2a هدف درمان نارسایی قلب"
+   ],
+   "exception": [
+    "در عضله صاف، SERCA کمتر"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-102",
+   "level": "challenge",
+   "q": "تفاوت ایزوفرم‌های تروپونین",
+   "a": "TnC، TnI، TnT — ایزوفرم قلبی (cTn) اختصاصی‌تر است",
+   "anchor": "cTn = قلبی",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "cTnI/cTnT نشانگر انفارکتوس"
+   ],
+   "exception": [
+    "در عضله اسکلتی، TnI متفاوت"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-103",
+   "level": "challenge",
+   "q": "تفاوت ایزوفرم‌های میوزین (MHC)",
+   "a": "MYH1/2/4/7 اسکلتی / MYH6 قلبی — سرعت ATPase متفاوت",
+   "anchor": "MYH6 = قلبی",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تغییر ایزوفرم در نارسایی قلب"
+   ],
+   "exception": [
+    "در عضله صاف، MHC متفاوت"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-104",
+   "level": "challenge",
+   "q": "تغییر نوع فیبر عضلانی با تمرین",
+   "a": "تمرین استقامتی ← افزایش نوع I / تمرین قدرتی ← افزایش نوع IIa",
+   "anchor": "استقامتی = I / قدرتی = IIa",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "توان‌بخشی عضلانی"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "84d3b711"
+   ]
+  },
+  {
+   "id": "PY1-105",
+   "level": "challenge",
+   "q": "رسانایی کلر (ClC-1) در عضلهٔ اسکلتی و میوتونی",
+   "a": "کانال ClC-1 بخش عمدهٔ رسانایی غشای عضله در استراحت است و پتانسیل را تثبیت می‌کند؛ کاهش آن ← میوتونی (شل‌شدن تأخیری پس از انقباض)",
+   "anchor": "ClC-1 = رسانایی Cl⁻ / میوتونی",
+   "sources": [
+    "Guyton 13th, ch.5",
+    "Cunningham 5th, ch.6"
+   ],
+   "contrast": [
+    "کانال Na⁺ (دپلاریزه‌کننده)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "میوتونی مادرزادی در بز میوتونیک (fainting goat) و میکروسنوزر مینیاتوری"
+   ],
+   "exception": [],
+   "rev": 2,
+   "hashAliases": [
+    "0c8bd33b"
+   ]
+  },
+  {
+   "id": "PY1-106",
+   "level": "challenge",
+   "q": "درد عضلانی تأخیری (DOMS)",
+   "a": "۲۴-۷۲ ساعت پس از تمرین اکسنتریک — التهاب و آسیب میکروفیبر",
+   "anchor": "DOMS = تأخیری",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [],
+   "exception": [
+    "در اسب، رابدومیولیز"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-107",
+   "level": "challenge",
+   "q": "اساس یونی فاز پلاتو در عضله قلبی",
+   "a": "ورود Ca از کانال L-type + کاهش خروج K ← پلاتو و دوره تحریک‌ناپذیری طولانی",
+   "anchor": "Ca L-type = پلاتو",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کلسیم بلاکرها"
+   ],
+   "exception": [
+    "در عضله اسکلتی، پلاتو وجود ندارد"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "cd2a9941"
+   ]
+  },
+  {
+   "id": "PY1-108",
+   "level": "challenge",
+   "q": "نقش فسفریلاسیون زنجیره سبک تنظیمی میوزین (MLC2) در عضله قلبی",
+   "a": "فسفریلاسیون MLC2 ← افزایش حساسیت به Ca و قدرت انقباض",
+   "anchor": "MLC2 = قدرت",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هدف درمان نارسایی قلب"
+   ],
+   "exception": [
+    "در عضله صاف، MLCK اصلی است"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "9b87fb00"
+   ]
+  },
+  {
+   "id": "PY1-109",
+   "level": "challenge",
+   "q": "نقش Rho-kinase در عضله صاف",
+   "a": "مهار MLC phosphatase ← انقباض طولانی‌تر",
+   "anchor": "Rho = تونیک",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "MLCK (کوتاه‌کننده)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "داروهای ضد فشار خون"
+   ],
+   "exception": [
+    "در عضله صاف عروق"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "b9f75442"
+   ]
+  },
+  {
+   "id": "PY1-110",
+   "level": "challenge",
+   "q": "نقش پروتئین کیناز C در عضله صاف",
+   "a": "با فعال شدن، حساسیت به Ca را افزایش می‌دهد (Ca sensitization)",
+   "anchor": "PKC = حساس‌تر",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "MLCK"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "اسپاسم عروق"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-111",
+   "level": "challenge",
+   "q": "نقش اتصال شکافی در عضله صاف تک‌واحدی",
+   "a": "انتقال الکتریکی بین سلول‌ها ← انقباض هماهنگ",
+   "anchor": "شکافی = هماهنگ",
+   "sources": [
+    "Guyton 13th, ch.8"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هماهنگی انقباض روده"
+   ],
+   "exception": [
+    "در عضله صاف چندواحدی، اتصال کم"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "f952b5ca"
+   ]
+  },
+  {
+   "id": "PY1-112",
+   "level": "challenge",
+   "q": "نقش Myosin light chain phosphatase (MLCP)",
+   "a": "فسفات میوزین را برمی‌دارد ← شل شدن؛ مهار آن = انقباض پایدار",
+   "anchor": "MLCP = شل",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "MLCK"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تونوس عضله صاف"
+   ],
+   "exception": [
+    "در عضله صاف، Latch"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "845c9111"
+   ]
+  },
+  {
+   "id": "PY1-113",
+   "level": "challenge",
+   "q": "نقش تیتین (Titin) در سارکومر",
+   "a": "پروتئین الاستیک که سارکومر را در حالت کشیده نگه می‌دارد",
+   "anchor": "تیتین = فنر",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "کلاژن (سختی)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "جهش = کاردیومیوپاتی"
+   ],
+   "exception": [
+    "بزرگ‌ترین پروتئین بدن"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-114",
+   "level": "challenge",
+   "q": "نقش دیستروفین (Dystrophin)",
+   "a": "اتصال اسکلت داخلی به غشا — محافظت در برابر کشش",
+   "anchor": "دیستروفین = محافظ عضله",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [
+    "اسپکترین در گلبول قرمز"
+   ],
+   "children": [],
+   "clinical": [
+    "دیستروفی عضلانی دوشن"
+   ],
+   "exception": [
+    "در سگ Golden Retriever هم دیده می‌شود"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-115",
+   "level": "challenge",
+   "q": "تفاوت فیبرهای داخل دوک عضلانی",
+   "a": "Nuclear bag: حس سرعت کشش / Nuclear chain: حس طول",
+   "anchor": "bag = سرعت / chain = طول",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "رفلکس کششی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-116",
+   "level": "challenge",
+   "q": "تفاوت ایزوفرم‌های LDH در عضله",
+   "a": "LDH-5 در عضله اسکلتی / LDH-1 در عضله قلبی",
+   "anchor": "LDH-5 = اسکلتی",
+   "sources": [
+    "Ganong 25th, ch.3"
+   ],
+   "contrast": [
+    "CK-MB در قلب"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تشخیص آسیب عضلانی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-117",
+   "level": "challenge",
+   "q": "سیستم‌های انرژی عضله",
+   "a": "فسفاژن (ثانیه) ← گلیکولیز (دقیقه) ← اکسیداتیو (طولانی)",
+   "anchor": "فسفاژن = فوری",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "خستگی در فعالیت شدید"
+   ],
+   "exception": [
+    "در عضله قلبی، هوازی غالب"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "2349d192"
+   ]
+  },
+  {
+   "id": "PY1-118",
+   "level": "challenge",
+   "q": "ترکیب فیبرهای عضله در نژادهای ورزشی",
+   "a": "اسب Quarter و Greyhound: غلبه فیبر تند نوع IIx/IIa؛ اسب استقامتی: نوع I و IIa بیشتر",
+   "anchor": "سرعتی = II / استقامتی = I",
+   "sources": [
+    "Ganong 25th, ch.5",
+    "Cunningham 5th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بیوپسی عضله برای ارزیابی توان ورزشی"
+   ],
+   "exception": [],
+   "rev": 2
+  },
+  {
+   "id": "PY1-119",
+   "level": "challenge",
+   "q": "طول بهینه سارکومر",
+   "a": "تنش حداکثر در طول سارکومر ≈ ۲.۰-۲.۲ میکرومتر؛ کوتاه‌تر یا کشیده‌تر ← تنش کمتر",
+   "anchor": "سارکومر بهینه ≈ ۲٫۱ µm",
+   "sources": [
+    "Guyton 13th, ch.6"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "قلب: کشش بیش‌ازحد (اتساع) خارج از ناحیه بهینه"
+   ],
+   "exception": [],
+   "rev": 2,
+   "hashAliases": [
+    "d52b7d0d"
+   ]
+  }
+ ]
+}

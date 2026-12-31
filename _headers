@@ -1,0 +1,9 @@
+# تولیدی: node scripts/build-headers.mjs (make build) — دستی ویرایش نشود
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=86400
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'sha256-BdIgL4wg9p9dir9K0yKQG9DizSGeWjnhhsQYe/BKHDg=' 'sha256-h47eqBP81ruajrlyhcjqIiVBfbYMxaSH0we61xCl1SA=' 'sha256-2Tz3GmAaf9RpKiq7ist0FE/GWAliFcuGzdEvzd7RTQA=' 'sha256-UlHFiFYcEs2LMV5R3g2hqT5lmMgH+ii2GmPWvNGK7NI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.mistral.ai; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; report-uri /api/csp-report

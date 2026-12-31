@@ -1,0 +1,1287 @@
+{
+ "schema": 1,
+ "lesson": "physio1",
+ "topic": "physio1.s2",
+ "terms": [
+  {
+   "id": "PY1-T031",
+   "en": "Sarcomere",
+   "fa": "سارکومر",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کوچک‌ترین واحد انقباضی عضله؛ فاصله‌ی بین دو خط Z که رشته‌های اکتین و میوزین در آن قرار دارند.",
+   "usage": "Striations in the muscle fiber reflect the repeating pattern of sarcomeres.",
+   "contextMeaning": "سارکومر",
+   "mnemonic": "",
+   "dict": {
+    "striations": "مخطط‌بودن",
+    "muscle": "عضله",
+    "fiber": "فیبر",
+    "reflect": "بازتاب می‌دهند",
+    "repeating": "تکرارشونده",
+    "pattern": "الگو",
+    "sarcomeres": "سارکومرها"
+   },
+   "factIds": [
+    "PY1-060",
+    "PY1-061",
+    "PY1-065",
+    "PY1-113",
+    "PY1-119"
+   ]
+  },
+  {
+   "id": "PY1-T032",
+   "en": "Tropomyosin",
+   "fa": "تروپومیوزین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئین نواری که در حالت استراحت جایگاه اتصال میوزین روی اکتین را می‌پوشاند.",
+   "usage": "Tropomyosin lies in the groove of the actin double helix.",
+   "contextMeaning": "تروپومیوزین",
+   "mnemonic": "",
+   "dict": {
+    "tropomyosin": "تروپومیوزین",
+    "lies": "قرار دارد",
+    "groove": "شیار",
+    "actin": "اکتین",
+    "double": "دوگانه",
+    "helix": "مارپیچ"
+   },
+   "factIds": [
+    "PY1-061",
+    "PY1-062",
+    "PY1-063"
+   ]
+  },
+  {
+   "id": "PY1-T033",
+   "en": "Troponin",
+   "fa": "تروپونین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئین رشته‌ی نازک که کلسیم به آن می‌چسبد و باعث کنار رفتن تروپومیوزین می‌شود.",
+   "usage": "Troponin has three subunits that bind actin, tropomyosin and calcium.",
+   "contextMeaning": "تروپونین",
+   "mnemonic": "",
+   "dict": {
+    "troponin": "تروپونین",
+    "has": "دارد",
+    "three": "سه",
+    "subunits": "زیرواحدها",
+    "bind": "متصل می‌شوند",
+    "actin": "اکتین",
+    "tropomyosin": "تروپومیوزین",
+    "calcium": "کلسیم"
+   },
+   "factIds": [
+    "PY1-061",
+    "PY1-062",
+    "PY1-063",
+    "PY1-102"
+   ]
+  },
+  {
+   "id": "PY1-T034",
+   "en": "Neuromuscular junction",
+   "fa": "پیوستگاه عصبی-عضلانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "محل تماس انتهای یک عصب حرکتی با فیبر عضلانی که پیام عصب را به عضله می‌رساند.",
+   "usage": "Each twitch fiber usually has a single neuromuscular junction.",
+   "contextMeaning": "پیوستگاه عصبی-عضلانی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "NMJ",
+    "full": "neuromuscular junction"
+   },
+   "dict": {
+    "twitch": "تکان",
+    "fiber": "فیبر",
+    "usually": "معمولاً",
+    "has": "دارد",
+    "single": "تک",
+    "neuromuscular": "عصبی-عضلانی",
+    "junction": "اتصال"
+   },
+   "factIds": [
+    "PY1-084",
+    "PY1-136"
+   ]
+  },
+  {
+   "id": "PY1-T035",
+   "en": "Motor end plate",
+   "fa": "صفحه‌ی انتهایی حرکتی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "ناحیه‌ی ویژه‌ی غشای فیبر عضلانی زیر انتهای عصب که گیرنده‌های استیل‌کولین را در خود دارد.",
+   "usage": "Folds of the motor end plate enlarge the surface for receptors.",
+   "contextMeaning": "صفحه‌ی انتهایی حرکتی",
+   "mnemonic": "",
+   "dict": {
+    "folds": "چین‌ها",
+    "motor": "حرکتی",
+    "end": "انتهایی",
+    "plate": "صفحه",
+    "enlarge": "بزرگ می‌کنند",
+    "surface": "سطح",
+    "receptors": "گیرنده‌ها"
+   },
+   "factIds": [
+    "PY1-084",
+    "PY1-133",
+    "PY1-136"
+   ]
+  },
+  {
+   "id": "PY1-T036",
+   "en": "Miniature end-plate potential",
+   "fa": "پتانسیل مینیاتوری صفحه‌ی انتهایی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "پتانسیل بسیار کوچک غشای فیبر عضلانی که از آزاد شدن استیل‌کولین یک وزیکول پدید می‌آید، بی‌آنکه پتانسیل عمل عصبی رخ دهد.",
+   "usage": "A miniature end-plate potential reflects the release of one acetylcholine vesicle.",
+   "contextMeaning": "پتانسیل مینیاتوری صفحه‌ی انتهایی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "MEPP",
+    "full": "miniature end-plate potential"
+   },
+   "dict": {
+    "miniature": "مینیاتوری",
+    "end-plate": "صفحه‌ی انتهایی",
+    "potential": "پتانسیل",
+    "reflects": "نشان می‌دهد",
+    "release": "آزادسازی",
+    "one": "یک",
+    "acetylcholine": "استیل‌کولین",
+    "vesicle": "وزیکول"
+   },
+   "factIds": [
+    "PY1-084",
+    "PY1-136",
+    "PY1-170"
+   ]
+  },
+  {
+   "id": "PY1-T037",
+   "en": "T-tubule",
+   "fa": "لوله‌ی T",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فرورفتگی‌های لوله‌ای غشای فیبر عضلانی که پتانسیل عمل را از سطح به عمق فیبر می‌رسانند.",
+   "usage": "T-tubules are deeper and more numerous in fast fibers.",
+   "contextMeaning": "لوله‌ی T",
+   "mnemonic": "",
+   "aliases": [
+    "transverse tubule"
+   ],
+   "dict": {
+    "t-tubules": "لوله‌های T",
+    "deeper": "عمیق‌تر",
+    "more": "بیشتر",
+    "numerous": "فراوان",
+    "fast": "سریع",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-067",
+    "PY1-068",
+    "PY1-095",
+    "PY1-098"
+   ],
+   "proposedFactIds": [
+    "PY1-095"
+   ]
+  },
+  {
+   "id": "PY1-T038",
+   "en": "Sarcoplasmic reticulum",
+   "fa": "شبکه‌ی سارکوپلاسمی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "شبکه‌ی غشایی درون فیبر عضلانی که کلسیم را ذخیره می‌کند و هنگام تحریک آزاد می‌کند.",
+   "usage": "Calcium pumps fill the sarcoplasmic reticulum between contractions.",
+   "contextMeaning": "شبکه‌ی سارکوپلاسمی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "SR",
+    "full": "sarcoplasmic reticulum"
+   },
+   "dict": {
+    "calcium": "کلسیم",
+    "pumps": "پمپ‌ها",
+    "fill": "پر می‌کنند",
+    "sarcoplasmic": "سارکوپلاسمی",
+    "reticulum": "شبکه",
+    "contractions": "انقباض‌ها"
+   },
+   "factIds": [
+    "PY1-037",
+    "PY1-066",
+    "PY1-068",
+    "PY1-078",
+    "PY1-080",
+    "PY1-087",
+    "PY1-100"
+   ]
+  },
+  {
+   "id": "PY1-T039",
+   "en": "Dihydropyridine receptor",
+   "fa": "گیرنده‌ی دی‌هیدروپیریدین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ی حساس به ولتاژ در لوله‌ی T که با تغییر ولتاژ، کانال رایانودین شبکه‌ی سارکوپلاسمی را باز می‌کند.",
+   "usage": "In skeletal muscle the dihydropyridine receptor touches the ryanodine receptor directly.",
+   "contextMeaning": "گیرنده‌ی دی‌هیدروپیریدین",
+   "mnemonic": "",
+   "abbr": {
+    "short": "DHPR",
+    "full": "dihydropyridine receptor"
+   },
+   "dict": {
+    "skeletal": "اسکلتی",
+    "muscle": "عضله",
+    "dihydropyridine": "دی‌هیدروپیریدین",
+    "receptor": "گیرنده",
+    "touches": "تماس دارد",
+    "ryanodine": "رایانودین",
+    "directly": "مستقیم"
+   },
+   "factIds": [
+    "PY1-098"
+   ]
+  },
+  {
+   "id": "PY1-T040",
+   "en": "Ryanodine receptor",
+   "fa": "گیرنده‌ی رایانودین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کانال آزادکننده‌ی کلسیم در غشای شبکه‌ی سارکوپلاسمی که با سیگنال لوله‌ی T باز می‌شود.",
+   "usage": "Mutations in the ryanodine receptor are linked to some inherited muscle disorders.",
+   "contextMeaning": "گیرنده‌ی رایانودین",
+   "mnemonic": "",
+   "abbr": {
+    "short": "RyR",
+    "full": "ryanodine receptor"
+   },
+   "dict": {
+    "mutations": "جهش‌ها",
+    "ryanodine": "رایانودین",
+    "receptor": "گیرنده",
+    "linked": "مرتبط",
+    "some": "برخی",
+    "inherited": "ارثی",
+    "muscle": "عضله",
+    "disorders": "اختلالات"
+   },
+   "factIds": [
+    "PY1-099",
+    "PY1-100"
+   ]
+  },
+  {
+   "id": "PY1-T041",
+   "en": "Excitation-contraction coupling",
+   "fa": "جفت‌شدگی تحریک-انقباض",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "زنجیره‌ی رویدادهایی که پتانسیل عمل عضله را به آزاد شدن کلسیم و در نهایت به انقباض تبدیل می‌کند.",
+   "usage": "Excitation-contraction coupling fails when calcium release is blocked.",
+   "contextMeaning": "جفت‌شدگی تحریک-انقباض",
+   "mnemonic": "",
+   "aliases": [
+    "E-C coupling"
+   ],
+   "variants": [
+    "excitation contraction coupling"
+   ],
+   "dict": {
+    "excitation-contraction": "تحریک-انقباض",
+    "coupling": "جفت‌شدگی",
+    "fails": "شکست می‌خورد",
+    "calcium": "کلسیم",
+    "release": "آزادسازی",
+    "blocked": "مسدود شده"
+   },
+   "factIds": [
+    "PY1-068"
+   ]
+  },
+  {
+   "id": "PY1-T042",
+   "en": "Sliding filament theory",
+   "fa": "نظریه‌ی لغزش رشته‌ها",
+   "type": "semi",
+   "tier": 1,
+   "definition": "توضیح می‌دهد که رشته‌های نازک روی رشته‌های ضخیم می‌لغزند و سارکومر کوتاه می‌شود، بی‌آنکه طول رشته‌ها عوض شود.",
+   "usage": "In the sliding filament theory the A band keeps a constant length.",
+   "contextMeaning": "نظریه‌ی لغزش رشته‌ها",
+   "mnemonic": "",
+   "dict": {
+    "sliding": "لغزش",
+    "filament": "رشته",
+    "theory": "نظریه",
+    "band": "نوار",
+    "keeps": "نگه می‌دارد",
+    "constant": "ثابت",
+    "length": "طول"
+   },
+   "factIds": [
+    "PY1-062",
+    "PY1-065"
+   ]
+  },
+  {
+   "id": "PY1-T043",
+   "en": "Cross-bridge cycle",
+   "fa": "چرخه‌ی پل متقاطع",
+   "type": "semi",
+   "tier": 1,
+   "definition": "چرخه‌ی تکرارشونده‌ی اتصال سر میوزین به اکتین، کشیدن آن و جدا شدن، با مصرف ATP.",
+   "usage": "ATP is needed to end each cross-bridge cycle.",
+   "contextMeaning": "چرخه‌ی پل متقاطع",
+   "mnemonic": "",
+   "variants": [
+    "crossbridge cycle",
+    "cross bridge cycle"
+   ],
+   "dict": {
+    "atp": "ATP",
+    "needed": "لازم است",
+    "end": "انتهایی",
+    "cross-bridge": "پل متقاطع",
+    "cycle": "چرخه"
+   },
+   "factIds": [
+    "PY1-064"
+   ]
+  },
+  {
+   "id": "PY1-T044",
+   "en": "Titin",
+   "fa": "تیتین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "بزرگ‌ترین پروتئین بدن؛ پروتئینی فنری که میوزین را به خط Z وصل می‌کند و به سارکومر کشسانی می‌دهد.",
+   "usage": "Titin explains much of the passive tension of stretched muscle.",
+   "contextMeaning": "تیتین",
+   "mnemonic": "",
+   "dict": {
+    "titin": "تیتین",
+    "explains": "توضیح می‌دهد",
+    "much": "زیاد",
+    "passive": "غیرفعال",
+    "tension": "تنش",
+    "stretched": "کشیده‌شده",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY1-113"
+   ]
+  },
+  {
+   "id": "PY1-T045",
+   "en": "Length-tension relationship",
+   "fa": "رابطه‌ی طول-تنش",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رابطه‌ی بین طول اولیه‌ی عضله و نیروی انقباض؛ بیشترین نیرو در طول بهینه‌ی سارکومر پدید می‌آید.",
+   "usage": "The length-tension relationship explains why overstretching weakens force.",
+   "contextMeaning": "رابطه‌ی طول-تنش",
+   "mnemonic": "",
+   "dict": {
+    "length-tension": "طول-تنش",
+    "relationship": "رابطه",
+    "explains": "توضیح می‌دهد",
+    "why": "چرا",
+    "overstretching": "کشش بیش‌ازحد",
+    "weakens": "ضعیف می‌کند",
+    "force": "نیرو"
+   },
+   "factIds": [
+    "PY1-119"
+   ]
+  },
+  {
+   "id": "PY1-T046",
+   "en": "Force-velocity relationship",
+   "fa": "رابطه‌ی نیرو-سرعت",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رابطه‌ی معکوس بین سرعت کوتاه شدن عضله و نیروی تولیدی؛ بیشترین نیرو در سرعت صفر (ایزومتریک) به دست می‌آید.",
+   "usage": "A heavy load shortens the muscle more slowly than a light one.",
+   "contextMeaning": "رابطه‌ی نیرو-سرعت",
+   "mnemonic": "",
+   "dict": {
+    "heavy": "سنگین",
+    "load": "بار",
+    "shortens": "کوتاه می‌شود",
+    "muscle": "عضله",
+    "more": "بیشتر",
+    "slowly": "آهسته",
+    "light": "سبک",
+    "one": "یک"
+   },
+   "factIds": [
+    "PY1-091"
+   ]
+  },
+  {
+   "id": "PY1-T047",
+   "en": "Isometric contraction",
+   "fa": "انقباض ایزومتریک",
+   "type": "semi",
+   "tier": 1,
+   "definition": "انقباضی که در آن عضله نیرو تولید می‌کند ولی طولش تقریباً ثابت می‌ماند.",
+   "usage": "Pushing against a wall causes isometric contraction.",
+   "contextMeaning": "انقباض ایزومتریک",
+   "mnemonic": "",
+   "dict": {
+    "pushing": "هل دادن",
+    "against": "علیه",
+    "wall": "دیواره",
+    "causes": "ایجاد می‌کند",
+    "isometric": "ایزومتریک",
+    "contraction": "انقباض"
+   },
+   "factIds": [
+    "PY1-073"
+   ]
+  },
+  {
+   "id": "PY1-T048",
+   "en": "Muscle twitch",
+   "fa": "تکان عضلانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "انقباض و استراحت کوتاه یک عضله در پاسخ به یک محرک یا یک پتانسیل عمل.",
+   "usage": "The latent period precedes the rise of tension in a muscle twitch.",
+   "contextMeaning": "تکان عضلانی",
+   "mnemonic": "",
+   "dict": {
+    "latent": "نهفته",
+    "period": "دوره",
+    "precedes": "پیش از آن می‌آید",
+    "rise": "افزایش",
+    "tension": "تنش",
+    "muscle": "عضله",
+    "twitch": "تکان"
+   },
+   "factIds": [
+    "PY1-072"
+   ]
+  },
+  {
+   "id": "PY1-T049",
+   "en": "Wave summation",
+   "fa": "جمع‌بندی موجی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "افزایش نیروی انقباض وقتی محرک‌های بعدی پیش از پایان استراحت انقباض قبلی برسند.",
+   "usage": "Skeletal muscle gains graded force through wave summation.",
+   "contextMeaning": "جمع‌بندی موجی",
+   "mnemonic": "",
+   "dict": {
+    "skeletal": "اسکلتی",
+    "muscle": "عضله",
+    "gains": "به دست می‌آورد",
+    "graded": "تدریجی",
+    "force": "نیرو",
+    "through": "از طریق",
+    "wave": "موج",
+    "summation": "جمع‌بندی"
+   },
+   "factIds": [
+    "PY1-072"
+   ]
+  },
+  {
+   "id": "PY1-T050",
+   "en": "Tetanus",
+   "fa": "تتانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "انقباض پیوسته‌ی عضله در اثر تحریک‌های بسیار پی‌درپی، بدون فرصت استراحت.",
+   "usage": "Rapid repeated stimuli lead to tetanus in the muscle.",
+   "contextMeaning": "تتانی",
+   "mnemonic": "",
+   "senseLabel": "در فیزیولوژی عضله",
+   "moreSenses": [
+    {
+     "label": "بیماری کزاز",
+     "fa": "کزاز",
+     "definition": "بیماری عصبی ناشی از سم باکتری کلستریدیوم تتانی که باعث سفتی و گرفتگی عضلات می‌شود.",
+     "usage": "Horses are very sensitive to tetanus.",
+     "contextMeaning": "کزاز",
+     "dict": {
+      "horses": "اسب‌ها",
+      "very": "بسیار",
+      "sensitive": "حساس",
+      "tetanus": "تتانی"
+     }
+    }
+   ],
+   "dict": {
+    "rapid": "سریع",
+    "repeated": "مکرر",
+    "stimuli": "محرک‌ها",
+    "lead": "منجر شدن",
+    "tetanus": "تتانی",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY1-072",
+    "PY1-097",
+    "PY1-159"
+   ]
+  },
+  {
+   "id": "PY1-T051",
+   "en": "Motor unit",
+   "fa": "واحد حرکتی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "یک نورون حرکتی همراه با تمام فیبرهای عضلانی که آن نورون عصب‌دهی می‌کند.",
+   "usage": "Fine movements of the eye use very small motor units.",
+   "contextMeaning": "واحد حرکتی",
+   "mnemonic": "",
+   "dict": {
+    "fine": "ظریف",
+    "movements": "حرکات",
+    "eye": "چشم",
+    "use": "استفاده می‌کند",
+    "very": "بسیار",
+    "small": "کوچک",
+    "motor": "حرکتی",
+    "units": "واحدها"
+   },
+   "factIds": [
+    "PY1-069"
+   ]
+  },
+  {
+   "id": "PY1-T052",
+   "en": "Slow-twitch fiber",
+   "fa": "فیبر کندانقباض",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فیبر عضلانی با انقباض آهسته، هوازی و مقاوم به خستگی (نوع I).",
+   "usage": "Postural muscles contain many slow-twitch fibers.",
+   "contextMeaning": "فیبر کندانقباض",
+   "mnemonic": "",
+   "aliases": [
+    "Type I fiber"
+   ],
+   "variants": [
+    "slow twitch fiber",
+    "slow-twitch fibre"
+   ],
+   "dict": {
+    "postural": "وضعیتی",
+    "muscles": "عضلات",
+    "contain": "دارند",
+    "many": "بسیاری از",
+    "slow-twitch": "کندانقباض",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-070",
+    "PY1-104",
+    "PY1-118"
+   ]
+  },
+  {
+   "id": "PY1-T053",
+   "en": "Fast-twitch fiber",
+   "fa": "فیبر تندانقباض",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فیبر عضلانی با انقباض سریع و قوی که معمولاً زودتر خسته می‌شود (نوع II).",
+   "usage": "Sprinting relies on fast-twitch fibers.",
+   "contextMeaning": "فیبر تندانقباض",
+   "mnemonic": "",
+   "aliases": [
+    "Type II fiber"
+   ],
+   "variants": [
+    "fast twitch fiber",
+    "fast-twitch fibre"
+   ],
+   "dict": {
+    "sprinting": "دویدن سریع",
+    "relies": "متکی است",
+    "fast-twitch": "تندانقباض",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-070",
+    "PY1-104",
+    "PY1-118"
+   ]
+  },
+  {
+   "id": "PY1-T054",
+   "en": "Muscle spindle",
+   "fa": "دوک عضلانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "گیرنده‌ی کشش درون عضله که تغییر طول و سرعت تغییر طول عضله را حس می‌کند.",
+   "usage": "Gamma motor neurons adjust the sensitivity of the muscle spindle.",
+   "contextMeaning": "دوک عضلانی",
+   "mnemonic": "",
+   "aliases": [
+    "neuromuscular spindle"
+   ],
+   "dict": {
+    "gamma": "گاما",
+    "motor": "حرکتی",
+    "neurons": "نورون‌ها",
+    "adjust": "تنظیم می‌کنند",
+    "sensitivity": "حساسیت",
+    "muscle": "عضله",
+    "spindle": "دوک"
+   },
+   "factIds": [
+    "PY1-071",
+    "PY1-074",
+    "PY1-076",
+    "PY1-115",
+    "PY1-181"
+   ]
+  },
+  {
+   "id": "PY1-T055",
+   "en": "Golgi tendon organ",
+   "fa": "گیرنده‌ی تاندونی گلژی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ی کشش در تاندون که تنش عضله را حس می‌کند و با مهار عضله از آسیب جلوگیری می‌کند.",
+   "usage": "The Golgi tendon organ lies in series with the muscle fibers.",
+   "contextMeaning": "گیرنده‌ی تاندونی گلژی",
+   "mnemonic": "",
+   "dict": {
+    "golgi": "گلژی",
+    "tendon": "تاندون",
+    "organ": "اندام",
+    "lies": "قرار دارد",
+    "series": "متوالی",
+    "muscle": "عضله",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-075"
+   ]
+  },
+  {
+   "id": "PY1-T056",
+   "en": "Calmodulin",
+   "fa": "کالمودولین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئین متصل‌شونده به کلسیم که در عضله‌ی صاف پس از اتصال به کلسیم، آنزیم MLCK را فعال می‌کند.",
+   "usage": "Calmodulin has four calcium binding sites.",
+   "contextMeaning": "کالمودولین",
+   "mnemonic": "",
+   "dict": {
+    "calmodulin": "کالمودولین",
+    "has": "دارد",
+    "four": "چهار",
+    "calcium": "کلسیم",
+    "binding": "اتصال",
+    "sites": "جایگاه‌ها"
+   },
+   "factIds": [
+    "PY1-077",
+    "PY1-078"
+   ]
+  },
+  {
+   "id": "PY1-T057",
+   "en": "Myosin light-chain kinase",
+   "fa": "کیناز زنجیره‌ی سبک میوزین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آنزیمی که میوزین را فسفریله می‌کند و انقباض عضله‌ی صاف را آغاز می‌کند.",
+   "usage": "Phosphorylation by myosin light-chain kinase is slow compared with troponin switching.",
+   "contextMeaning": "کیناز زنجیره‌ی سبک میوزین",
+   "mnemonic": "",
+   "abbr": {
+    "short": "MLCK",
+    "full": "myosin light-chain kinase"
+   },
+   "dict": {
+    "phosphorylation": "فسفوریلاسیون",
+    "myosin": "میوزین",
+    "light-chain": "زنجیره‌ی سبک",
+    "kinase": "کیناز",
+    "slow": "آهسته",
+    "compared": "در مقایسه",
+    "troponin": "تروپونین",
+    "switching": "سوییچ شدن"
+   },
+   "factIds": [
+    "PY1-077",
+    "PY1-078",
+    "PY1-108"
+   ]
+  },
+  {
+   "id": "PY1-T058",
+   "en": "Latch mechanism",
+   "fa": "مکانیسم لچ",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "حالتی در عضله‌ی صاف که انقباض طولانی را با مصرف بسیار کم ATP حفظ می‌کند.",
+   "usage": "Sphincters rely on the latch mechanism for sustained closure.",
+   "contextMeaning": "مکانیسم لچ",
+   "mnemonic": "",
+   "dict": {
+    "sphincters": "اسفنکترها",
+    "rely": "متکی‌اند",
+    "latch": "لچ",
+    "mechanism": "مکانیسم",
+    "sustained": "پایدار",
+    "closure": "بسته‌شدن"
+   },
+   "factIds": [
+    "PY1-064",
+    "PY1-077",
+    "PY1-088"
+   ],
+   "proposedFactIds": [
+    "PY1-064",
+    "PY1-077"
+   ]
+  },
+  {
+   "id": "PY1-T059",
+   "en": "Single-unit smooth muscle",
+   "fa": "عضله‌ی صاف تک‌واحدی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "عضله‌ی صاف که سلول‌هایش با اتصال شکافی به هم وصل‌اند و مانند یک واحد هماهنگ منقبض می‌شوند.",
+   "usage": "Single-unit smooth muscle forms the wall of the intestine.",
+   "contextMeaning": "عضله‌ی صاف تک‌واحدی",
+   "mnemonic": "",
+   "aliases": [
+    "visceral smooth muscle"
+   ],
+   "dict": {
+    "single-unit": "تک‌واحدی",
+    "smooth": "صاف",
+    "muscle": "عضله",
+    "forms": "تشکیل می‌دهد",
+    "wall": "دیواره",
+    "intestine": "روده"
+   },
+   "factIds": [
+    "PY1-089",
+    "PY1-111"
+   ]
+  },
+  {
+   "id": "PY1-T060",
+   "en": "Multi-unit smooth muscle",
+   "fa": "عضله‌ی صاف چندواحدی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "عضله‌ی صاف که هر فیبرش جداگانه عصب‌دهی می‌شود و اتصال شکافی کمی دارد؛ پاسخ آن دقیق و ظریف است.",
+   "usage": "Muscles of the iris are multi-unit smooth muscle.",
+   "contextMeaning": "عضله‌ی صاف چندواحدی",
+   "mnemonic": "",
+   "dict": {
+    "muscles": "عضلات",
+    "iris": "عنبیه",
+    "multi-unit": "چندواحدی",
+    "smooth": "صاف",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY1-089"
+   ]
+  },
+  {
+   "id": "PY1-T141",
+   "en": "Z line",
+   "fa": "خط Z",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مرز دو سارکومر پشت‌سرهم؛ رشته‌های نازک اکتین به آن وصل می‌شوند.",
+   "usage": "The Z line looks like a dark zigzag in electron micrographs.",
+   "contextMeaning": "خط Z",
+   "mnemonic": "",
+   "aliases": [
+    "Z disc"
+   ],
+   "dict": {
+    "z": "Z",
+    "line": "خط",
+    "looks": "به نظر می‌رسد",
+    "like": "مانند",
+    "dark": "تاریک",
+    "zigzag": "زیگزاگ",
+    "electron": "الکترونی",
+    "micrographs": "میکروگراف‌ها"
+   },
+   "factIds": [
+    "PY1-061",
+    "PY1-094"
+   ]
+  },
+  {
+   "id": "PY1-T142",
+   "en": "Triad",
+   "fa": "تریاد",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ساختاری شامل یک لوله‌ی T و دو کیسه‌ی انتهایی شبکه‌ی سارکوپلاسمی در دو سوی آن؛ محل جفت‌شدگی تحریک-انقباض.",
+   "usage": "Skeletal muscle has two triads in every sarcomere.",
+   "contextMeaning": "تریاد",
+   "mnemonic": "",
+   "dict": {
+    "skeletal": "اسکلتی",
+    "muscle": "عضله",
+    "has": "دارد",
+    "two": "دو",
+    "triads": "تریادها",
+    "every": "هر",
+    "sarcomere": "سارکومر"
+   },
+   "factIds": [
+    "PY1-067",
+    "PY1-098"
+   ]
+  },
+  {
+   "id": "PY1-T143",
+   "en": "Terminal cisterna",
+   "fa": "سیسترن انتهایی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "بخش متسع شبکه‌ی سارکوپلاسمی کنار لوله‌ی T که کلسیم فراوان دارد و کانال‌های رایانودین روی آن است.",
+   "usage": "Calsequestrin buffers calcium inside the terminal cisterna.",
+   "contextMeaning": "سیسترن انتهایی",
+   "mnemonic": "",
+   "dict": {
+    "calsequestrin": "کالسکوئسترین",
+    "buffers": "بافر می‌کند",
+    "calcium": "کلسیم",
+    "inside": "درون",
+    "terminal": "پایانه",
+    "cisterna": "سیسترن"
+   },
+   "factIds": [
+    "PY1-066",
+    "PY1-100"
+   ]
+  },
+  {
+   "id": "PY1-T144",
+   "en": "Nebulin",
+   "fa": "نبولین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین بلند و ریسمانی که در طول رشته‌ی نازک کشیده شده و طول آن را تعیین می‌کند.",
+   "usage": "Nebulin acts as a molecular ruler for the thin filament.",
+   "contextMeaning": "نبولین",
+   "mnemonic": "",
+   "dict": {
+    "nebulin": "نبولین",
+    "acts": "اثر می‌کند",
+    "molecular": "مولکولی",
+    "ruler": "خط‌کش",
+    "thin": "نازک",
+    "filament": "رشته"
+   },
+   "factIds": [
+    "PY1-093"
+   ]
+  },
+  {
+   "id": "PY1-T145",
+   "en": "Alpha-actinin",
+   "fa": "آلفا-اکتینین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئینی در خط Z که رشته‌های نازک اکتین سارکومرهای مجاور را به هم وصل می‌کند.",
+   "usage": "Alpha-actinin also helps anchor actin in smooth muscle dense bodies.",
+   "contextMeaning": "آلفا-اکتینین",
+   "mnemonic": "",
+   "dict": {
+    "alpha-actinin": "آلفا-اکتینین",
+    "helps": "کمک می‌کند",
+    "anchor": "لنگر انداختن",
+    "actin": "اکتین",
+    "smooth": "صاف",
+    "muscle": "عضله",
+    "dense": "متراکم",
+    "bodies": "جسم‌ها"
+   },
+   "factIds": [
+    "PY1-094"
+   ]
+  },
+  {
+   "id": "PY1-T146",
+   "en": "Dystrophin",
+   "fa": "دیستروفین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئینی که اسکلت درونی فیبر عضلانی را به غشا وصل می‌کند و فیبر را در برابر آسیب انقباض محافظت می‌کند.",
+   "usage": "Loss of dystrophin makes the sarcolemma fragile during contraction.",
+   "contextMeaning": "دیستروفین",
+   "mnemonic": "",
+   "dict": {
+    "loss": "از دست رفتن",
+    "dystrophin": "دیستروفین",
+    "makes": "می‌کند",
+    "sarcolemma": "سارکولم",
+    "fragile": "شکننده",
+    "contraction": "انقباض"
+   },
+   "factIds": [
+    "PY1-114"
+   ]
+  },
+  {
+   "id": "PY1-T147",
+   "en": "Myosin heavy chain",
+   "fa": "زنجیره‌ی سنگین میوزین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "بخش اصلی مولکول میوزین؛ ایزوفرم آن نوع فیبر و سرعت انقباض را تعیین می‌کند (نوع I، IIa و IIx).",
+   "usage": "Fiber types are classified by their myosin heavy chain isoform.",
+   "contextMeaning": "زنجیره‌ی سنگین میوزین",
+   "mnemonic": "",
+   "abbr": {
+    "short": "MHC",
+    "full": "myosin heavy chain"
+   },
+   "dict": {
+    "fiber": "فیبر",
+    "types": "انواع",
+    "classified": "طبقه‌بندی می‌شوند",
+    "their": "آن‌ها",
+    "myosin": "میوزین",
+    "heavy": "سنگین",
+    "chain": "زنجیره",
+    "isoform": "ایزوفرم"
+   },
+   "factIds": [
+    "PY1-103",
+    "PY1-104"
+   ]
+  },
+  {
+   "id": "PY1-T148",
+   "en": "Caveola",
+   "fa": "کاوئول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "فرورفتگی کوچک و فلاسکی‌شکل غشا که در عضله‌ی صاف کلسیم و پیام‌رسانی را سازمان‌دهی می‌کند.",
+   "usage": "Smooth muscle membranes are rich in caveolae.",
+   "contextMeaning": "کاوئول",
+   "mnemonic": "",
+   "plural": "caveolae",
+   "dict": {
+    "smooth": "صاف",
+    "muscle": "عضله",
+    "membranes": "غشاها",
+    "rich": "غنی",
+    "caveolae": "کاوئول‌ها"
+   },
+   "factIds": [
+    "PY1-095"
+   ]
+  },
+  {
+   "id": "PY1-T149",
+   "en": "Satellite cell",
+   "fa": "سلول اقماری",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "سلول بنیادی کوچک کنار فیبر عضلانی، زیر لایه‌ی بازال، که پس از آسیب تکثیر می‌یابد و بازسازی عضله را ممکن می‌کند.",
+   "usage": "Satellite cells fuse with injured muscle fibers.",
+   "contextMeaning": "سلول اقماری",
+   "mnemonic": "",
+   "dict": {
+    "satellite": "اقماری",
+    "cells": "سلول‌ها",
+    "fuse": "ادغام شوند",
+    "injured": "آسیب‌دیده",
+    "muscle": "عضله",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-083"
+   ]
+  },
+  {
+   "id": "PY1-T150",
+   "en": "Muscle plasticity",
+   "fa": "شکل‌پذیری عضله",
+   "type": "semi",
+   "tier": 2,
+   "definition": "توانایی عضله در تغییر نوع فیبر و ویژگی‌های متابولیک در پاسخ به تمرین یا بی‌حرکتی.",
+   "usage": "Endurance training shifts the muscle toward oxidative fibers.",
+   "contextMeaning": "شکل‌پذیری عضله",
+   "mnemonic": "",
+   "dict": {
+    "endurance": "استقامتی",
+    "training": "تمرین",
+    "shifts": "جابه‌جا می‌کند",
+    "muscle": "عضله",
+    "toward": "به سمت",
+    "oxidative": "اکسیداتیو",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-104",
+    "PY1-118"
+   ]
+  },
+  {
+   "id": "PY1-T151",
+   "en": "Concentric contraction",
+   "fa": "انقباض کانسنتریک",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انقباضی که در آن عضله هنگام تولید نیرو کوتاه می‌شود.",
+   "usage": "Curling a weight uses concentric contraction of the biceps.",
+   "contextMeaning": "انقباض کانسنتریک",
+   "mnemonic": "concentric = کوتاه‌شدن؛ eccentric = بلندشدن",
+   "dict": {
+    "curling": "بالا آوردن (خم کردن)",
+    "weight": "وزنه",
+    "uses": "استفاده می‌کند",
+    "concentric": "کانسنتریک",
+    "contraction": "انقباض",
+    "biceps": "دوسر بازویی"
+   },
+   "factIds": [
+    "PY1-073"
+   ]
+  },
+  {
+   "id": "PY1-T152",
+   "en": "Eccentric contraction",
+   "fa": "انقباض اکسنتریک",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انقباضی که در آن عضله هنگام تولید نیرو در برابر یک بار بیرونی کشیده و بلند می‌شود.",
+   "usage": "Walking downhill involves eccentric contraction of the thigh muscles.",
+   "contextMeaning": "انقباض اکسنتریک",
+   "mnemonic": "",
+   "dict": {
+    "walking": "راه رفتن",
+    "downhill": "سرازیری",
+    "involves": "شامل می‌شود",
+    "eccentric": "اکسنتریک",
+    "contraction": "انقباض",
+    "thigh": "ران",
+    "muscles": "عضلات"
+   },
+   "factIds": [
+    "PY1-073",
+    "PY1-106"
+   ]
+  },
+  {
+   "id": "PY1-T153",
+   "en": "Series elastic element",
+   "fa": "عنصر کشسان متوالی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "اجزای کشسان، مثل تاندون، که در راستای عنصر انقباضی قرار دارند و بخشی از کوتاه‌شدن را جذب می‌کنند.",
+   "usage": "The tendon serves as a series elastic element and stores energy.",
+   "contextMeaning": "عنصر کشسان متوالی",
+   "mnemonic": "",
+   "dict": {
+    "tendon": "تاندون",
+    "serves": "عمل می‌کند",
+    "series": "متوالی",
+    "elastic": "کشسان",
+    "element": "عنصر",
+    "stores": "ذخیره می‌کند",
+    "energy": "انرژی"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T154",
+   "en": "Motor unit recruitment",
+   "fa": "فراخوانی واحد حرکتی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "فعال شدن واحدهای حرکتی بیشتر برای افزایش نیرو؛ معمولاً از واحدهای کوچک و کندانقباض شروع می‌شود.",
+   "usage": "Motor unit recruitment explains smooth increases in force.",
+   "contextMeaning": "فراخوانی واحد حرکتی",
+   "mnemonic": "",
+   "dict": {
+    "motor": "حرکتی",
+    "unit": "واحد",
+    "recruitment": "فراخوانی",
+    "explains": "توضیح می‌دهد",
+    "smooth": "صاف",
+    "increases": "افزایش می‌دهد",
+    "force": "نیرو"
+   },
+   "factIds": [
+    "PY1-069",
+    "PY1-092"
+   ]
+  },
+  {
+   "id": "PY1-T155",
+   "en": "Henneman size principle",
+   "fa": "اصل اندازه‌ی هنمان",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "قاعده‌ای که می‌گوید واحدهای حرکتی از کوچک به بزرگ فعال می‌شوند، چون نورون‌های کوچک‌تر آستانه‌ی پایین‌تری دارند.",
+   "usage": "The Henneman size principle keeps fine control at low force levels.",
+   "contextMeaning": "اصل اندازه‌ی هنمان",
+   "mnemonic": "",
+   "dict": {
+    "henneman": "هنمان",
+    "size": "اندازه",
+    "principle": "اصل",
+    "keeps": "نگه می‌دارد",
+    "fine": "ظریف",
+    "control": "کنترل",
+    "low": "پایین",
+    "force": "نیرو",
+    "levels": "سطوح"
+   },
+   "factIds": [
+    "PY1-092"
+   ]
+  },
+  {
+   "id": "PY1-T156",
+   "en": "Phosphagen system",
+   "fa": "سیستم فسفاژن",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "تأمین سریع ATP از کراتین فسفات و ATP ذخیره که در چند ثانیه‌ی اول فعالیت شدید تمام می‌شود.",
+   "usage": "Sprinters depend on the phosphagen system at the start.",
+   "contextMeaning": "سیستم فسفاژن",
+   "mnemonic": "",
+   "dict": {
+    "sprinters": "دوندگان سرعتی",
+    "depend": "بستگی دارند",
+    "phosphagen": "فسفاژن",
+    "system": "سیستم",
+    "start": "آغاز کردن"
+   },
+   "factIds": [
+    "PY1-081",
+    "PY1-117"
+   ]
+  },
+  {
+   "id": "PY1-T157",
+   "en": "Intrafusal fiber",
+   "fa": "فیبر درون‌دوکی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "فیبر ویژه‌ی داخل دوک عضلانی که گیرنده‌ی کشش دارد و با نورون گاما تنظیم می‌شود.",
+   "usage": "Intrafusal fibers lie inside the capsule of the spindle.",
+   "contextMeaning": "فیبر درون‌دوکی",
+   "mnemonic": "",
+   "dict": {
+    "intrafusal": "درون‌دوکی",
+    "fibers": "فیبرها",
+    "lie": "قرار دارند",
+    "inside": "درون",
+    "capsule": "کپسول",
+    "spindle": "دوک"
+   },
+   "factIds": [
+    "PY1-076",
+    "PY1-115"
+   ]
+  },
+  {
+   "id": "PY1-T158",
+   "en": "Nuclear bag fiber",
+   "fa": "فیبر کیسه‌ی هسته‌ای",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "یکی از دو نوع فیبر درون‌دوکی که هسته‌هایش در ناحیه‌ی میانی تجمع می‌یابند و به سرعت تغییر طول حساس است.",
+   "usage": "Dynamic changes in length are sensed by the nuclear bag fiber.",
+   "contextMeaning": "فیبر کیسه‌ی هسته‌ای",
+   "mnemonic": "",
+   "dict": {
+    "dynamic": "پویا",
+    "changes": "تغییرات",
+    "length": "طول",
+    "sensed": "حس می‌شود",
+    "nuclear": "هسته‌ای",
+    "bag": "کیسه",
+    "fiber": "فیبر"
+   },
+   "factIds": [
+    "PY1-115"
+   ]
+  },
+  {
+   "id": "PY1-T159",
+   "en": "Rho kinase",
+   "fa": "رو-کیناز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیمی که MLCP را مهار می‌کند و حساسیت عضله‌ی صاف به کلسیم را زیاد می‌کند.",
+   "usage": "Rho kinase inhibitors relax blood vessels in experiments.",
+   "contextMeaning": "رو-کیناز",
+   "mnemonic": "",
+   "aliases": [
+    "ROCK"
+   ],
+   "dict": {
+    "rho": "رو",
+    "kinase": "کیناز",
+    "inhibitors": "مهارکننده‌ها",
+    "relax": "شل شود",
+    "blood": "خون",
+    "vessels": "رگ‌ها",
+    "experiments": "آزمایش‌ها"
+   },
+   "factIds": [
+    "PY1-109"
+   ]
+  },
+  {
+   "id": "PY1-T160",
+   "en": "Myosin light-chain phosphatase",
+   "fa": "فسفاتاز زنجیره‌ی سبک میوزین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیمی که فسفات را از زنجیره‌ی سبک میوزین برمی‌دارد و موجب شل شدن عضله‌ی صاف می‌شود.",
+   "usage": "Inhibiting myosin light-chain phosphatase keeps smooth muscle contracted.",
+   "contextMeaning": "فسفاتاز زنجیره‌ی سبک میوزین",
+   "mnemonic": "",
+   "abbr": {
+    "short": "MLCP",
+    "full": "myosin light-chain phosphatase"
+   },
+   "dict": {
+    "inhibiting": "مهار کردن",
+    "myosin": "میوزین",
+    "light-chain": "زنجیره‌ی سبک",
+    "phosphatase": "فسفاتاز",
+    "keeps": "نگه می‌دارد",
+    "smooth": "صاف",
+    "muscle": "عضله",
+    "contracted": "منقبض"
+   },
+   "factIds": [
+    "PY1-108",
+    "PY1-112"
+   ]
+  }
+ ]
+}

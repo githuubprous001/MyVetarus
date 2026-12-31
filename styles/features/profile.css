@@ -1,0 +1,19 @@
+/* ==========================================================================
+   styles/features/profile.css — صفحه‌ی «پروفایل کاربر» (features/profile.js)
+   فهرست بخش‌ها: ۱) کارت‌ها  ۲) فرم نام  ۳) پیوندها
+   ========================================================================== */
+
+/* ───── ۱) کارت‌ها ───── */
+.pf-card { display: block; padding: 16px; margin-bottom: 12px; border-radius: 18px; background: var(--v64-glass); border: 1px solid var(--v64-glass-border); }
+
+/* ───── ۲) فرم نام ───── */
+.pf-label { display: block; font-weight: 800; margin-bottom: 8px; }
+.pf-row { display: flex; gap: 8px; }
+.pf-input { flex: 1; min-width: 0; min-height: 48px; padding: 0 12px; border-radius: 12px; font: inherit; font-size: 16px; color: inherit; background: transparent; border: 1px solid var(--v64-glass-border); }
+.pf-input:focus-visible, .pf-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pf-save { min-height: 48px; }
+.pf-hint { display: block; margin-top: 8px; color: var(--text-3); font-size: 12px; }
+
+/* ───── ۳) پیوندها ───── */
+.pf-link { display: flex; align-items: center; gap: 12px; min-height: 64px; color: inherit; text-decoration: none; }
+.pf-link small { display: block; color: var(--text-3); font-size: 12px; }

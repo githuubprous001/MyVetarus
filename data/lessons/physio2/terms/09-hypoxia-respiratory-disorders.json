@@ -1,0 +1,264 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s9",
+ "terms": [
+  {
+   "id": "T-PY2-152",
+   "en": "Hypoxic hypoxia",
+   "fa": "هیپوکسی هیپوکسیک",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کمبود اکسیژن به‌علت پایین بودن فشار اکسیژن شریانی، مثلاً در ارتفاع زیاد یا تهویه‌ی ناکافی؛ هموگلوبین کم‌اشباع است.",
+   "usage": "High altitude causes hypoxic hypoxia in cattle.",
+   "dict": {
+    "high": "زیاد",
+    "altitude": "ارتفاع",
+    "causes": "ایجاد می‌کند",
+    "hypoxic": "هیپوکسیک",
+    "hypoxia": "هیپوکسی",
+    "cattle": "گاو"
+   },
+   "factIds": [
+    "PY2-125"
+   ],
+   "aliases": [
+    "hypoxemic hypoxia"
+   ],
+   "audit": {
+    "rank": 117,
+    "why": "فکت ۱۲۵",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-153",
+   "en": "Anemic hypoxia",
+   "fa": "هیپوکسی کم‌خونی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کمبود اکسیژن بافتی با فشار اکسیژن شریانی طبیعی، چون هموگلوبین کافی یا کارآمد نیست، مثل کم‌خونی یا مسمومیت با CO.",
+   "usage": "Severe anemia leads to anemic hypoxia despite normal oxygen pressure.",
+   "dict": {
+    "severe": "شدید",
+    "anemia": "کم‌خونی",
+    "leads": "منجر می‌شود",
+    "anemic": "کم‌خونی",
+    "hypoxia": "هیپوکسی",
+    "despite": "با وجود",
+    "normal": "طبیعی",
+    "oxygen": "اکسیژن",
+    "pressure": "فشار"
+   },
+   "factIds": [
+    "PY2-126"
+   ],
+   "variants": [
+    "anaemic hypoxia"
+   ],
+   "audit": {
+    "rank": 118,
+    "why": "فکت ۱۲۶",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-152"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-154",
+   "en": "Stagnant hypoxia",
+   "fa": "هیپوکسی ایسکمیک",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کمبود اکسیژن بافتی به‌علت کم بودن جریان خون، با فشار اکسیژن و هموگلوبین طبیعی، مانند شوک یا انسداد رگ.",
+   "usage": "Poor circulation causes stagnant hypoxia in the limb.",
+   "dict": {
+    "poor": "ضعیف",
+    "circulation": "گردش خون",
+    "causes": "ایجاد می‌کند",
+    "stagnant": "راکد",
+    "hypoxia": "هیپوکسی",
+    "limb": "اندام"
+   },
+   "factIds": [
+    "PY2-111"
+   ],
+   "aliases": [
+    "ischemic hypoxia"
+   ],
+   "audit": {
+    "rank": 119,
+    "why": "فکت ۱۱۱",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-153"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-155",
+   "en": "Histotoxic hypoxia",
+   "fa": "هیپوکسی هیستوتوکسیک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ناتوانی سلول‌ها در مصرف اکسیژنِ رسیده، مثل مسمومیت با سیانید؛ اکسیژن وریدی بالا می‌ماند.",
+   "usage": "Cyanide poisoning produces histotoxic hypoxia despite adequate oxygen delivery.",
+   "dict": {
+    "cyanide": "سیانید",
+    "poisoning": "مسمومیت",
+    "produces": "ایجاد می‌کند",
+    "histotoxic": "هیستوتوکسیک",
+    "hypoxia": "هیپوکسی",
+    "despite": "با وجود",
+    "adequate": "کافی",
+    "oxygen": "اکسیژن",
+    "delivery": "رساندن"
+   },
+   "factIds": [
+    "PY2-127"
+   ],
+   "audit": {
+    "rank": 120,
+    "why": "فکت ۱۲۷",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-154"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-157",
+   "en": "Acclimatization",
+   "fa": "سازگاری",
+   "type": "semi",
+   "tier": 2,
+   "definition": "تغییرات تدریجی بدن، مانند تهویه‌ی بیشتر، گلبول قرمز بیشتر و ۲،۳-BPG بیشتر، برای تحمل کم‌اکسیژنی ارتفاع.",
+   "usage": "Acclimatization to altitude takes days to weeks.",
+   "dict": {
+    "acclimatization": "سازگاری",
+    "altitude": "ارتفاع",
+    "takes": "طول می‌کشد",
+    "days": "روزها",
+    "weeks": "هفته‌ها"
+   },
+   "factIds": [
+    "PY2-128"
+   ],
+   "variants": [
+    "acclimatisation"
+   ],
+   "forms": [
+    "acclimatize"
+   ],
+   "audit": {
+    "rank": 122,
+    "why": "فکت ۱۲۸",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY2-151",
+   "en": "Hypocapnia",
+   "fa": "هایپوکاپنی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کاهش CO2 شریانی در اثر تهویه‌ی بیش از نیاز که pH خون را بالا می‌برد و رگ‌های مغز را تنگ می‌کند.",
+   "usage": "Panting lowers arterial carbon dioxide and causes hypocapnia.",
+   "dict": {
+    "panting": "له‌له زدن",
+    "lowers": "کاهش می‌دهد",
+    "arterial": "شریانی",
+    "carbon": "کربن",
+    "dioxide": "دی‌اکسید",
+    "causes": "ایجاد می‌کند",
+    "hypocapnia": "هایپوکاپنی"
+   },
+   "factIds": [],
+   "aliases": [
+    "hypocarbia"
+   ],
+   "audit": {
+    "rank": 184,
+    "why": "جفت هایپرکاپنی؛ علت آلکالوز تنفسی",
+    "sources": [
+     "Cunningham 5th ch.45–49 (تأییدشده)",
+     "Ganong 25th ch.34–36 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-150"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

@@ -1,0 +1,1880 @@
+{
+ "schema": 1,
+ "lesson": "physio1",
+ "topic": "physio1.s3",
+ "terms": [
+  {
+   "id": "PY1-T061",
+   "en": "Threshold potential",
+   "fa": "پتانسیل آستانه",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کمترین سطح دپلاریزاسیون غشا که برای شروع پتانسیل عمل لازم است.",
+   "usage": "A weak stimulus fails to reach the threshold potential.",
+   "contextMeaning": "پتانسیل آستانه",
+   "mnemonic": "",
+   "faAliases": [
+    "آستانه"
+   ],
+   "dict": {
+    "weak": "ضعیف",
+    "stimulus": "محرک",
+    "fails": "شکست می‌خورد",
+    "reach": "رسیدن به",
+    "threshold": "آستانه",
+    "potential": "پتانسیل"
+   },
+   "factIds": [
+    "PY1-124"
+   ]
+  },
+  {
+   "id": "PY1-T062",
+   "en": "All-or-none law",
+   "fa": "قانون همه یا هیچ",
+   "type": "transparent",
+   "tier": 1,
+   "definition": "پتانسیل عمل یا کامل ایجاد می‌شود یا اصلاً ایجاد نمی‌شود؛ قدرت محرک اندازه‌ی آن را تغییر نمی‌دهد.",
+   "usage": "Stronger stimuli produce more action potentials, not larger ones.",
+   "contextMeaning": "قانون همه یا هیچ",
+   "mnemonic": "",
+   "dict": {
+    "stronger": "قوی‌تر",
+    "stimuli": "محرک‌ها",
+    "produce": "ایجاد می‌کنند",
+    "more": "بیشتر",
+    "action": "عمل",
+    "potentials": "پتانسیل‌ها",
+    "larger": "بزرگ‌تر",
+    "ones": "آن‌ها"
+   },
+   "factIds": [
+    "PY1-125",
+    "PY1-126"
+   ]
+  },
+  {
+   "id": "PY1-T063",
+   "en": "Graded potential",
+   "fa": "پتانسیل تدریجی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "تغییر پتانسیل غشا که اندازه‌اش با شدت محرک تغییر می‌کند و با فاصله ضعیف می‌شود، برخلاف پتانسیل عمل.",
+   "usage": "Receptor potentials are graded potentials rather than action potentials.",
+   "contextMeaning": "پتانسیل تدریجی",
+   "mnemonic": "",
+   "dict": {
+    "receptor": "گیرنده",
+    "potentials": "پتانسیل‌ها",
+    "graded": "تدریجی",
+    "rather": "به‌جای",
+    "action": "عمل"
+   },
+   "factIds": [
+    "PY1-134"
+   ]
+  },
+  {
+   "id": "PY1-T064",
+   "en": "Voltage-gated sodium channel",
+   "fa": "کانال سدیم دریچه‌دار ولتاژی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کانالی که با دپلاریزاسیون باز می‌شود و ورود سریع سدیم، فاز صعودی پتانسیل عمل را می‌سازد.",
+   "usage": "Local anesthetics block the voltage-gated sodium channel.",
+   "contextMeaning": "کانال سدیم دریچه‌دار ولتاژی",
+   "mnemonic": "",
+   "dict": {
+    "local": "موضعی",
+    "anesthetics": "بی‌حس‌کننده‌ها",
+    "block": "مسدود کردن",
+    "voltage-gated": "دریچه‌دار ولتاژی",
+    "sodium": "سدیم",
+    "channel": "کانال"
+   },
+   "factIds": [
+    "PY1-166"
+   ]
+  },
+  {
+   "id": "PY1-T065",
+   "en": "Inactivation gate",
+   "fa": "دریچه‌ی غیرفعال‌کننده",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "دریچه‌ی دومی در کانال سدیم که چند میلی‌ثانیه پس از باز شدن کانال، آن را می‌بندد و ورود سدیم را متوقف می‌کند.",
+   "usage": "The inactivation gate closes before the membrane has repolarized.",
+   "contextMeaning": "دریچه‌ی غیرفعال‌کننده",
+   "mnemonic": "",
+   "dict": {
+    "inactivation": "غیرفعال‌سازی",
+    "gate": "دروازه",
+    "closes": "می‌بندد",
+    "membrane": "غشا",
+    "has": "دارد",
+    "repolarized": "ریپلاریزه شده"
+   },
+   "factIds": [
+    "PY1-166"
+   ]
+  },
+  {
+   "id": "PY1-T066",
+   "en": "Delayed rectifier potassium channel",
+   "fa": "کانال پتاسیم تأخیری",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کانال پتاسیمی که با تأخیر باز می‌شود و خروج پتاسیم، ریپلاریزاسیون را پدید می‌آورد.",
+   "usage": "Tetraethylammonium blocks the delayed rectifier potassium channel in experiments.",
+   "contextMeaning": "کانال پتاسیم تأخیری",
+   "mnemonic": "",
+   "dict": {
+    "tetraethylammonium": "تترااتیل‌آمونیوم",
+    "blocks": "مسدود می‌کند",
+    "delayed": "تأخیری",
+    "rectifier": "یکسوکننده",
+    "potassium": "پتاسیم",
+    "channel": "کانال",
+    "experiments": "آزمایش‌ها"
+   },
+   "factIds": [
+    "PY1-167"
+   ]
+  },
+  {
+   "id": "PY1-T067",
+   "en": "Absolute refractory period",
+   "fa": "دوره‌ی تحریک‌ناپذیری مطلق",
+   "type": "semi",
+   "tier": 1,
+   "definition": "بخشی از دوره‌ی تحریک‌ناپذیری که در آن هیچ محرکی، حتی بسیار قوی، پتانسیل عمل تازه نمی‌سازد؛ کانال‌های سدیم غیرفعال‌اند.",
+   "usage": "No stimulus can trigger a second spike during the absolute refractory period.",
+   "contextMeaning": "دوره‌ی تحریک‌ناپذیری مطلق",
+   "mnemonic": "",
+   "dict": {
+    "stimulus": "محرک",
+    "trigger": "برانگیختن",
+    "second": "دوم",
+    "spike": "اسپایک",
+    "absolute": "مطلق",
+    "refractory": "تحریک‌ناپذیری",
+    "period": "دوره"
+   },
+   "factIds": [
+    "PY1-126"
+   ]
+  },
+  {
+   "id": "PY1-T068",
+   "en": "Relative refractory period",
+   "fa": "دوره‌ی تحریک‌ناپذیری نسبی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "بخشی از تحریک‌ناپذیری که فقط محرک قوی‌تر از معمول می‌تواند پتانسیل عمل بسازد؛ بعضی کانال‌های سدیم بازیافته‌اند.",
+   "usage": "A strong stimulus can fire the axon during the relative refractory period.",
+   "contextMeaning": "دوره‌ی تحریک‌ناپذیری نسبی",
+   "mnemonic": "",
+   "dict": {
+    "strong": "قوی",
+    "stimulus": "محرک",
+    "fire": "شلیک کنند",
+    "axon": "آکسون",
+    "relative": "نسبی",
+    "refractory": "تحریک‌ناپذیری",
+    "period": "دوره"
+   },
+   "factIds": [
+    "PY1-126"
+   ]
+  },
+  {
+   "id": "PY1-T069",
+   "en": "Saltatory conduction",
+   "fa": "هدایت جهشی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پرش پتانسیل عمل از یک گره‌ی رانویه به گره‌ی بعدی در آکسون میلین‌دار که هدایت را سریع می‌کند.",
+   "usage": "Saltatory conduction saves energy because ion flow occurs only at the nodes.",
+   "contextMeaning": "هدایت جهشی",
+   "mnemonic": "",
+   "dict": {
+    "saltatory": "جهشی",
+    "conduction": "هدایت",
+    "saves": "صرفه‌جویی می‌کند",
+    "energy": "انرژی",
+    "because": "چون",
+    "ion": "یون",
+    "flow": "جریان",
+    "occurs": "رخ می‌دهد",
+    "only": "فقط",
+    "nodes": "گره‌ها"
+   },
+   "factIds": [
+    "PY1-127",
+    "PY1-128"
+   ]
+  },
+  {
+   "id": "PY1-T070",
+   "en": "Node of Ranvier",
+   "fa": "گره‌ی رانویه",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "شکاف‌های بدون میلین بین بخش‌های میلین‌دار آکسون که کانال‌های سدیم در آن‌ها متمرکزند.",
+   "usage": "Action potentials are regenerated at each node of Ranvier.",
+   "contextMeaning": "گره‌ی رانویه",
+   "mnemonic": "",
+   "dict": {
+    "action": "عمل",
+    "potentials": "پتانسیل‌ها",
+    "regenerated": "بازسازی می‌شود",
+    "node": "گره",
+    "ranvier": "رانویه"
+   },
+   "factIds": [
+    "PY1-128",
+    "PY1-129"
+   ]
+  },
+  {
+   "id": "PY1-T071",
+   "en": "Chemical synapse",
+   "fa": "سیناپس شیمیایی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "سیناپسی که پیام را با آزاد کردن ناقل عصبی منتقل می‌کند و کمی تأخیر دارد.",
+   "usage": "Most synapses in the brain are chemical synapses.",
+   "contextMeaning": "سیناپس شیمیایی",
+   "mnemonic": "",
+   "dict": {
+    "most": "بیشتر",
+    "synapses": "سیناپس‌ها",
+    "brain": "مغز",
+    "chemical": "شیمیایی"
+   },
+   "factIds": [
+    "PY1-130",
+    "PY1-131",
+    "PY1-132"
+   ]
+  },
+  {
+   "id": "PY1-T072",
+   "en": "Electrical synapse",
+   "fa": "سیناپس الکتریکی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "سیناپسی که با اتصال شکافی جریان یونی را مستقیم و سریع از سلولی به سلول دیگر می‌رساند.",
+   "usage": "Electrical synapses have almost no delay and conduct in both directions.",
+   "contextMeaning": "سیناپس الکتریکی",
+   "mnemonic": "",
+   "dict": {
+    "electrical": "الکتریکی",
+    "synapses": "سیناپس‌ها",
+    "have": "دارند",
+    "almost": "تقریباً",
+    "delay": "تأخیر",
+    "conduct": "هدایت می‌کنند",
+    "directions": "جهت‌ها"
+   },
+   "factIds": [
+    "PY1-130"
+   ]
+  },
+  {
+   "id": "PY1-T073",
+   "en": "Voltage-gated calcium channel",
+   "fa": "کانال کلسیم دریچه‌دار ولتاژی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کانالی در پایانه‌ی پیش‌سیناپسی که با رسیدن پتانسیل عمل باز می‌شود و کلسیم لازم برای اگزوسیتوز ناقل را وارد می‌کند.",
+   "usage": "Blocking the voltage-gated calcium channel stops transmitter release.",
+   "contextMeaning": "کانال کلسیم دریچه‌دار ولتاژی",
+   "mnemonic": "",
+   "dict": {
+    "blocking": "مسدود کردن",
+    "voltage-gated": "دریچه‌دار ولتاژی",
+    "calcium": "کلسیم",
+    "channel": "کانال",
+    "stops": "متوقف می‌شود",
+    "transmitter": "ناقل",
+    "release": "آزادسازی"
+   },
+   "factIds": [
+    "PY1-169"
+   ]
+  },
+  {
+   "id": "PY1-T074",
+   "en": "Synaptic vesicle",
+   "fa": "وزیکول سیناپسی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کیسه‌ی کوچک غشادار در پایانه‌ی آکسون که ناقل عصبی را ذخیره می‌کند.",
+   "usage": "Each synaptic vesicle holds many transmitter molecules.",
+   "contextMeaning": "وزیکول سیناپسی",
+   "mnemonic": "",
+   "dict": {
+    "synaptic": "سیناپسی",
+    "vesicle": "وزیکول",
+    "holds": "نگه می‌دارد",
+    "many": "بسیاری از",
+    "transmitter": "ناقل",
+    "molecules": "مولکول‌ها"
+   },
+   "factIds": [
+    "PY1-170"
+   ]
+  },
+  {
+   "id": "PY1-T075",
+   "en": "SNARE complex",
+   "fa": "کمپلکس SNARE",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مجموعه‌ی پروتئینی که وزیکول سیناپسی را به غشای پایانه نزدیک و با آن ادغام می‌کند.",
+   "usage": "Cutting SNARE proteins with a toxin blocks transmitter release.",
+   "contextMeaning": "کمپلکس SNARE",
+   "mnemonic": "",
+   "dict": {
+    "cutting": "بریدن",
+    "snare": "SNARE",
+    "proteins": "پروتئین‌ها",
+    "toxin": "سم",
+    "blocks": "مسدود می‌کند",
+    "transmitter": "ناقل",
+    "release": "آزادسازی"
+   },
+   "factIds": [
+    "PY1-171"
+   ]
+  },
+  {
+   "id": "PY1-T076",
+   "en": "Quantal release",
+   "fa": "آزادسازی کوانتومی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آزاد شدن ناقل عصبی به‌صورت بسته‌های مساوی؛ محتوای هر وزیکول یک کوانتوم است.",
+   "usage": "Quantal release occurs even without a nerve impulse.",
+   "contextMeaning": "آزادسازی کوانتومی",
+   "mnemonic": "",
+   "dict": {
+    "quantal": "کوانتومی",
+    "release": "آزادسازی",
+    "occurs": "رخ می‌دهد",
+    "even": "حتی",
+    "without": "بدون",
+    "nerve": "عصب",
+    "impulse": "تکانه (پیام)"
+   },
+   "factIds": [
+    "PY1-170"
+   ]
+  },
+  {
+   "id": "PY1-T077",
+   "en": "Excitatory postsynaptic potential",
+   "fa": "پتانسیل پس‌سیناپسی تحریکی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "دپلاریزاسیون کوچک و تدریجی غشای پس‌سیناپسی که احتمال ایجاد پتانسیل عمل را بیشتر می‌کند.",
+   "usage": "Sodium entry produces an excitatory postsynaptic potential.",
+   "contextMeaning": "پتانسیل پس‌سیناپسی تحریکی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "EPSP",
+    "full": "excitatory postsynaptic potential"
+   },
+   "dict": {
+    "sodium": "سدیم",
+    "entry": "ورود",
+    "produces": "ایجاد می‌کند",
+    "excitatory": "تحریکی",
+    "postsynaptic": "پس‌سیناپسی",
+    "potential": "پتانسیل"
+   },
+   "factIds": [
+    "PY1-134",
+    "PY1-135"
+   ]
+  },
+  {
+   "id": "PY1-T078",
+   "en": "Inhibitory postsynaptic potential",
+   "fa": "پتانسیل پس‌سیناپسی مهاری",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "تغییر تدریجی پتانسیل پس‌سیناپسی، معمولاً هایپرپلاریزاسیون، که احتمال پتانسیل عمل را کم می‌کند.",
+   "usage": "Chloride entry produces an inhibitory postsynaptic potential.",
+   "contextMeaning": "پتانسیل پس‌سیناپسی مهاری",
+   "mnemonic": "",
+   "abbr": {
+    "short": "IPSP",
+    "full": "inhibitory postsynaptic potential"
+   },
+   "dict": {
+    "chloride": "کلر",
+    "entry": "ورود",
+    "produces": "ایجاد می‌کند",
+    "inhibitory": "مهاری",
+    "postsynaptic": "پس‌سیناپسی",
+    "potential": "پتانسیل"
+   },
+   "factIds": [
+    "PY1-134",
+    "PY1-150"
+   ]
+  },
+  {
+   "id": "PY1-T079",
+   "en": "Spatial summation",
+   "fa": "جمع‌بندی مکانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "جمع شدن پتانسیل‌های پس‌سیناپسی که هم‌زمان از چند سیناپس مختلف می‌رسند.",
+   "usage": "Spatial summation allows weak inputs on different dendrites to fire the neuron.",
+   "contextMeaning": "جمع‌بندی مکانی",
+   "mnemonic": "",
+   "dict": {
+    "spatial": "مکانی",
+    "summation": "جمع‌بندی",
+    "allows": "اجازه می‌دهد",
+    "weak": "ضعیف",
+    "inputs": "ورودی‌ها",
+    "different": "متفاوت",
+    "dendrites": "دندریت‌ها",
+    "fire": "شلیک کنند",
+    "neuron": "نورون"
+   },
+   "factIds": [
+    "PY1-135"
+   ]
+  },
+  {
+   "id": "PY1-T080",
+   "en": "Temporal summation",
+   "fa": "جمع‌بندی زمانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "جمع شدن پتانسیل‌های پس‌سیناپسی که در فاصله‌ی زمانی بسیار کوتاه پشت‌سرهم از یک سیناپس می‌رسند.",
+   "usage": "A slow membrane time constant favors temporal summation.",
+   "contextMeaning": "جمع‌بندی زمانی",
+   "mnemonic": "",
+   "dict": {
+    "slow": "آهسته",
+    "membrane": "غشا",
+    "time": "زمان",
+    "constant": "ثابت",
+    "favors": "ترجیح می‌دهد",
+    "temporal": "زمانی",
+    "summation": "جمع‌بندی"
+   },
+   "factIds": [
+    "PY1-135",
+    "PY1-168"
+   ]
+  },
+  {
+   "id": "PY1-T081",
+   "en": "Presynaptic inhibition",
+   "fa": "مهار پیش‌سیناپسی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کاهش آزادسازی ناقل از پایانه‌ی پیش‌سیناپسی، بر اثر اتصال یک نورون مهاری به همان پایانه.",
+   "usage": "Presynaptic inhibition often involves axoaxonic synapses.",
+   "contextMeaning": "مهار پیش‌سیناپسی",
+   "mnemonic": "",
+   "dict": {
+    "presynaptic": "پیش‌سیناپسی",
+    "inhibition": "مهار",
+    "often": "اغلب",
+    "involves": "شامل می‌شود",
+    "axoaxonic": "آکسو-آکسونی",
+    "synapses": "سیناپس‌ها"
+   },
+   "factIds": [
+    "PY1-172"
+   ]
+  },
+  {
+   "id": "PY1-T082",
+   "en": "Postsynaptic inhibition",
+   "fa": "مهار پس‌سیناپسی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "مهار با ایجاد IPSP در غشای پس‌سیناپسی که نورون را از آستانه دورتر می‌کند.",
+   "usage": "Chloride channels mediate most postsynaptic inhibition.",
+   "contextMeaning": "مهار پس‌سیناپسی",
+   "mnemonic": "",
+   "dict": {
+    "chloride": "کلر",
+    "channels": "کانال‌ها",
+    "mediate": "واسطه می‌شوند",
+    "most": "بیشتر",
+    "postsynaptic": "پس‌سیناپسی",
+    "inhibition": "مهار"
+   },
+   "factIds": [
+    "PY1-134",
+    "PY1-172"
+   ]
+  },
+  {
+   "id": "PY1-T083",
+   "en": "Ionotropic receptor",
+   "fa": "گیرنده‌ی یونوتروپیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ای که خودش کانال یونی است و اثر سریع و کوتاه دارد.",
+   "usage": "The nicotinic receptor works as an ionotropic receptor.",
+   "contextMeaning": "گیرنده‌ی یونوتروپیک",
+   "mnemonic": "",
+   "dict": {
+    "nicotinic": "نیکوتینیک",
+    "receptor": "گیرنده",
+    "works": "کار می‌کند",
+    "ionotropic": "یونوتروپیک"
+   },
+   "factIds": [
+    "PY1-176"
+   ]
+  },
+  {
+   "id": "PY1-T084",
+   "en": "Metabotropic receptor",
+   "fa": "گیرنده‌ی متابوتروپیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ای که با پروتئین G و پیام‌رسان دوم کار می‌کند و اثر کند و طولانی دارد.",
+   "usage": "Muscarinic receptors are metabotropic receptors.",
+   "contextMeaning": "گیرنده‌ی متابوتروپیک",
+   "mnemonic": "",
+   "dict": {
+    "muscarinic": "موکارینیک",
+    "receptors": "گیرنده‌ها",
+    "metabotropic": "متابوتروپیک"
+   },
+   "factIds": [
+    "PY1-176"
+   ]
+  },
+  {
+   "id": "PY1-T085",
+   "en": "Neuromodulator",
+   "fa": "تعدیل‌کننده‌ی عصبی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "ماده‌ای که با اثر طولانی‌مدت و منتشر، پاسخ نورون‌ها به ناقل‌های سریع را تغییر می‌دهد.",
+   "usage": "Neuropeptides often act as neuromodulators.",
+   "contextMeaning": "تعدیل‌کننده‌ی عصبی",
+   "mnemonic": "",
+   "dict": {
+    "neuropeptides": "نوروپپتیدها",
+    "often": "اغلب",
+    "act": "عمل می‌کنند",
+    "neuromodulators": "تعدیل‌کننده‌های عصبی"
+   },
+   "factIds": [
+    "PY1-146",
+    "PY1-152"
+   ]
+  },
+  {
+   "id": "PY1-T086",
+   "en": "Glycine receptor",
+   "fa": "گیرنده‌ی گلایسین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ی مهاری‌ای که با گلایسین کانال کلر را باز می‌کند و نورون‌های نخاع و ساقه‌ی مغز را هایپرپلاریزه می‌کند.",
+   "usage": "Strychnine blocks the glycine receptor and removes spinal inhibition.",
+   "contextMeaning": "گیرنده‌ی گلایسین",
+   "mnemonic": "",
+   "dict": {
+    "strychnine": "استریکنین",
+    "blocks": "مسدود می‌کند",
+    "glycine": "گلایسین",
+    "receptor": "گیرنده",
+    "removes": "برمی‌دارد",
+    "spinal": "نخاعی",
+    "inhibition": "مهار"
+   },
+   "factIds": [
+    "PY1-150",
+    "PY1-151",
+    "PY1-159"
+   ]
+  },
+  {
+   "id": "PY1-T087",
+   "en": "NMDA receptor",
+   "fa": "گیرنده‌ی NMDA",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ی کانال‌دار گلوتامات که در حالت استراحت با منیزیم بسته است و با دپلاریزاسیون به ورود کلسیم اجازه می‌دهد.",
+   "usage": "The NMDA receptor acts as a coincidence detector in learning.",
+   "contextMeaning": "گیرنده‌ی NMDA",
+   "mnemonic": "",
+   "abbr": {
+    "short": "NMDA",
+    "full": "N-methyl-D-aspartate"
+   },
+   "dict": {
+    "nmda": "NMDA",
+    "receptor": "گیرنده",
+    "acts": "اثر می‌کند",
+    "coincidence": "هم‌زمانی",
+    "detector": "آشکارساز",
+    "learning": "یادگیری"
+   },
+   "factIds": [
+    "PY1-160",
+    "PY1-173",
+    "PY1-174",
+    "PY1-176"
+   ]
+  },
+  {
+   "id": "PY1-T088",
+   "en": "AMPA receptor",
+   "fa": "گیرنده‌ی AMPA",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گیرنده‌ی کانال‌دار گلوتامات که به‌سرعت سدیم را وارد می‌کند و بیشتر انتقال تحریکی سریع را می‌سازد.",
+   "usage": "Adding AMPA receptors to a synapse strengthens its response.",
+   "contextMeaning": "گیرنده‌ی AMPA",
+   "mnemonic": "",
+   "abbr": {
+    "short": "AMPA",
+    "full": "α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid"
+   },
+   "dict": {
+    "adding": "افزودن",
+    "ampa": "AMPA",
+    "receptors": "گیرنده‌ها",
+    "synapse": "سیناپس",
+    "strengthens": "تقویت می‌کند",
+    "response": "پاسخ"
+   },
+   "factIds": [
+    "PY1-174",
+    "PY1-176"
+   ]
+  },
+  {
+   "id": "PY1-T089",
+   "en": "Reciprocal inhibition",
+   "fa": "مهار متقابل",
+   "type": "semi",
+   "tier": 1,
+   "definition": "مهار هم‌زمان عضلات آنتاگونیست هنگام انقباض عضله‌ی آگونیست، از راه نورون‌های مهاری بینابینی.",
+   "usage": "Reciprocal inhibition lets the flexor contract while the extensor relaxes.",
+   "contextMeaning": "مهار متقابل",
+   "mnemonic": "",
+   "dict": {
+    "reciprocal": "متقابل",
+    "inhibition": "مهار",
+    "lets": "اجازه می‌دهد",
+    "flexor": "فلکسور",
+    "contract": "منقبض شود",
+    "extensor": "اکستانسور",
+    "relaxes": "شل می‌کند"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T090",
+   "en": "Renshaw cell",
+   "fa": "سلول رنشاو",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نورون مهاری نخاع که از شاخه‌ی برگشتی آکسون نورون حرکتی تحریک می‌شود و همان نورون را مهار می‌کند.",
+   "usage": "Renshaw cells provide negative feedback to motor neurons.",
+   "contextMeaning": "سلول رنشاو",
+   "mnemonic": "",
+   "dict": {
+    "renshaw": "رنشاو",
+    "cells": "سلول‌ها",
+    "provide": "فراهم می‌کنند",
+    "negative": "منفی",
+    "feedback": "بازخورد",
+    "motor": "حرکتی",
+    "neurons": "نورون‌ها"
+   },
+   "factIds": [
+    "PY1-179"
+   ]
+  },
+  {
+   "id": "PY1-T091",
+   "en": "Monosynaptic reflex",
+   "fa": "رفلکس تک‌سیناپسی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "رفلکسی که فقط یک سیناپس بین نورون حسی و نورون حرکتی دارد؛ مثل رفلکس کششی.",
+   "usage": "The patellar tap tests a monosynaptic reflex.",
+   "contextMeaning": "رفلکس تک‌سیناپسی",
+   "mnemonic": "",
+   "dict": {
+    "patellar": "کشکک",
+    "tap": "ضربه",
+    "tests": "آزمایش می‌کند",
+    "monosynaptic": "تک‌سیناپسی",
+    "reflex": "رفلکس"
+   },
+   "factIds": [
+    "PY1-137",
+    "PY1-164"
+   ]
+  },
+  {
+   "id": "PY1-T092",
+   "en": "Polysynaptic reflex",
+   "fa": "رفلکس چندسیناپسی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "رفلکسی که یک یا چند نورون بینابینی دارد و پاسخ آن گسترده‌تر و با تأخیر بیشتر است؛ مثل رفلکس برداشتن.",
+   "usage": "Interneurons make a polysynaptic reflex slower but more flexible.",
+   "contextMeaning": "رفلکس چندسیناپسی",
+   "mnemonic": "",
+   "dict": {
+    "interneurons": "نورون‌های بینابینی",
+    "make": "می‌کنند",
+    "polysynaptic": "چندسیناپسی",
+    "reflex": "رفلکس",
+    "slower": "کندتر",
+    "but": "ولی",
+    "more": "بیشتر",
+    "flexible": "انعطاف‌پذیر"
+   },
+   "factIds": [
+    "PY1-164"
+   ]
+  },
+  {
+   "id": "PY1-T093",
+   "en": "Upper motor neuron",
+   "fa": "نورون حرکتی فوقانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "نورونی که از قشر مغز یا ساقه‌ی مغز می‌آید و نورون‌های حرکتی تحتانی را کنترل می‌کند.",
+   "usage": "Damage to the upper motor neuron increases muscle tone.",
+   "contextMeaning": "نورون حرکتی فوقانی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "UMN",
+    "full": "upper motor neuron"
+   },
+   "dict": {
+    "damage": "آسیب",
+    "upper": "فوقانی",
+    "motor": "حرکتی",
+    "neuron": "نورون",
+    "increases": "افزایش می‌دهد",
+    "muscle": "عضله",
+    "tone": "تون"
+   },
+   "factIds": [
+    "PY1-165"
+   ]
+  },
+  {
+   "id": "PY1-T094",
+   "en": "Lower motor neuron",
+   "fa": "نورون حرکتی تحتانی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "نورونی در نخاع یا ساقه‌ی مغز که مستقیماً عضله را عصب‌دهی می‌کند؛ آسیب آن فلج شل ایجاد می‌کند.",
+   "usage": "Lower motor neuron damage causes rapid muscle wasting.",
+   "contextMeaning": "نورون حرکتی تحتانی",
+   "mnemonic": "",
+   "abbr": {
+    "short": "LMN",
+    "full": "lower motor neuron"
+   },
+   "dict": {
+    "lower": "تحتانی",
+    "motor": "حرکتی",
+    "neuron": "نورون",
+    "damage": "آسیب",
+    "causes": "ایجاد می‌کند",
+    "rapid": "سریع",
+    "muscle": "عضله",
+    "wasting": "تحلیل"
+   },
+   "factIds": [
+    "PY1-165"
+   ]
+  },
+  {
+   "id": "PY1-T095",
+   "en": "Preganglionic neuron",
+   "fa": "نورون پیش‌گانگلیونی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "اولین نورون مسیر خودکار؛ جسم سلولی‌اش در دستگاه عصبی مرکزی است و در گانگلیون روی نورون بعدی سیناپس می‌دهد.",
+   "usage": "Sympathetic preganglionic fibers are usually short.",
+   "contextMeaning": "نورون پیش‌گانگلیونی",
+   "mnemonic": "",
+   "dict": {
+    "sympathetic": "سمپاتیک",
+    "preganglionic": "پیش‌گانگلیونی",
+    "fibers": "فیبرها",
+    "usually": "معمولاً",
+    "short": "کوتاه"
+   },
+   "factIds": [
+    "PY1-138",
+    "PY1-139",
+    "PY1-143"
+   ]
+  },
+  {
+   "id": "PY1-T096",
+   "en": "Postganglionic neuron",
+   "fa": "نورون پس‌گانگلیونی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "دومین نورون مسیر خودکار که از گانگلیون به اندام هدف می‌رود.",
+   "usage": "Postganglionic fibers are mostly unmyelinated.",
+   "contextMeaning": "نورون پس‌گانگلیونی",
+   "mnemonic": "",
+   "dict": {
+    "postganglionic": "پس‌گانگلیونی",
+    "fibers": "فیبرها",
+    "mostly": "بیشتر",
+    "unmyelinated": "بدون میلین"
+   },
+   "factIds": [
+    "PY1-139",
+    "PY1-140"
+   ]
+  },
+  {
+   "id": "PY1-T097",
+   "en": "Cholinergic fiber",
+   "fa": "رشته‌ی کولینرژیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رشته‌ای که استیل‌کولین آزاد می‌کند؛ شامل همه‌ی پیش‌گانگلیونی‌ها و پس‌گانگلیونی‌های پاراسمپاتیک.",
+   "usage": "Sweat glands are supplied by cholinergic sympathetic fibers.",
+   "contextMeaning": "رشته‌ی کولینرژیک",
+   "mnemonic": "",
+   "dict": {
+    "sweat": "عرق",
+    "glands": "غدد",
+    "supplied": "عصب‌دهی می‌شود",
+    "cholinergic": "کولینرژیک",
+    "sympathetic": "سمپاتیک",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-140",
+    "PY1-143"
+   ]
+  },
+  {
+   "id": "PY1-T098",
+   "en": "Adrenergic fiber",
+   "fa": "رشته‌ی آدرنرژیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رشته‌ای که نوراپی‌نفرین آزاد می‌کند؛ بیشتر پس‌گانگلیونی‌های سمپاتیک این‌گونه‌اند.",
+   "usage": "Adrenergic fibers release norepinephrine from varicosities.",
+   "contextMeaning": "رشته‌ی آدرنرژیک",
+   "mnemonic": "",
+   "dict": {
+    "adrenergic": "آدرنرژیک",
+    "fibers": "فیبرها",
+    "release": "آزادسازی",
+    "norepinephrine": "نوراپی‌نفرین",
+    "varicosities": "واریکوزیته‌ها"
+   },
+   "factIds": [
+    "PY1-140"
+   ]
+  },
+  {
+   "id": "PY1-T099",
+   "en": "Proprioception",
+   "fa": "حس عمقی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "حس وضعیت و حرکت اندام‌ها که از دوک عضلانی، گیرنده‌ی تاندونی و مفصلی می‌آید.",
+   "usage": "Loss of proprioception causes an unsteady gait.",
+   "contextMeaning": "حس عمقی",
+   "mnemonic": "",
+   "dict": {
+    "loss": "از دست رفتن",
+    "proprioception": "حس عمقی",
+    "causes": "ایجاد می‌کند",
+    "unsteady": "ناپایدار",
+    "gait": "راه رفتن"
+   },
+   "factIds": [
+    "PY1-074",
+    "PY1-144"
+   ]
+  },
+  {
+   "id": "PY1-T100",
+   "en": "Spinothalamic tract",
+   "fa": "مسیر اسپاینوتالامیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مسیر صعودی نخاع به تالاموس که درد و دما را منتقل می‌کند.",
+   "usage": "The spinothalamic tract crosses the midline soon after entering the cord.",
+   "contextMeaning": "مسیر اسپاینوتالامیک",
+   "mnemonic": "",
+   "dict": {
+    "spinothalamic": "اسپاینوتالامیک",
+    "tract": "مسیر",
+    "crosses": "عبور می‌کند",
+    "midline": "خط وسط",
+    "soon": "به‌زودی",
+    "entering": "وارد شدن",
+    "cord": "طناب (نخاع)"
+   },
+   "factIds": [
+    "PY1-182"
+   ]
+  },
+  {
+   "id": "PY1-T161",
+   "en": "Conduction velocity",
+   "fa": "سرعت هدایت",
+   "type": "transparent",
+   "tier": 2,
+   "definition": "سرعت حرکت پتانسیل عمل در طول آکسون؛ با ضخیم‌تر شدن آکسون و وجود میلین بیشتر می‌شود.",
+   "usage": "Conduction velocity is measured clinically with nerve stimulation.",
+   "contextMeaning": "سرعت هدایت",
+   "mnemonic": "",
+   "dict": {
+    "conduction": "هدایت",
+    "velocity": "سرعت",
+    "measured": "اندازه‌گیری می‌شود",
+    "clinically": "به‌صورت بالینی",
+    "nerve": "عصب",
+    "stimulation": "تحریک"
+   },
+   "factIds": [
+    "PY1-127",
+    "PY1-158"
+   ]
+  },
+  {
+   "id": "PY1-T162",
+   "en": "Axon hillock",
+   "fa": "تپه‌ی آکسونی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ناحیه‌ی شروع آکسون روی جسم سلولی که آستانه‌ی پایینی دارد و پتانسیل عمل معمولاً از آنجا آغاز می‌شود.",
+   "usage": "The axon hillock has a high density of sodium channels.",
+   "contextMeaning": "تپه‌ی آکسونی",
+   "mnemonic": "",
+   "dict": {
+    "axon": "آکسون",
+    "hillock": "تپه",
+    "has": "دارد",
+    "high": "بالا",
+    "density": "تراکم",
+    "sodium": "سدیم",
+    "channels": "کانال‌ها"
+   },
+   "factIds": [
+    "PY1-124"
+   ]
+  },
+  {
+   "id": "PY1-T163",
+   "en": "Axonal transport",
+   "fa": "انتقال آکسونی",
+   "type": "transparent",
+   "tier": 2,
+   "definition": "جابه‌جایی پروتئین‌ها و اندامک‌ها در طول آکسون بین جسم سلولی و پایانه‌ی عصبی.",
+   "usage": "Rabies virus uses retrograde axonal transport to reach the brain.",
+   "contextMeaning": "انتقال آکسونی",
+   "mnemonic": "",
+   "aliases": [
+    "axoplasmic transport"
+   ],
+   "dict": {
+    "rabies": "هاری",
+    "virus": "ویروس",
+    "uses": "استفاده می‌کند",
+    "retrograde": "برگشتی",
+    "axonal": "آکسونی",
+    "transport": "انتقال",
+    "reach": "رسیدن به",
+    "brain": "مغز"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T164",
+   "en": "Kinesin",
+   "fa": "کینزین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین موتوری که بار را روی ریزلوله‌ها به سمت انتهای آکسون (انتقال پیش‌رو) می‌برد.",
+   "usage": "Kinesin uses ATP to walk along microtubules.",
+   "contextMeaning": "کینزین",
+   "mnemonic": "",
+   "dict": {
+    "kinesin": "کینزین",
+    "uses": "استفاده می‌کند",
+    "atp": "ATP",
+    "walk": "راه رفتن",
+    "along": "در طول",
+    "microtubules": "ریزلوله‌ها"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T165",
+   "en": "Dynein",
+   "fa": "داینئین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین موتوری که بار را روی ریزلوله‌ها به سمت جسم سلولی (انتقال برگشتی) می‌برد.",
+   "usage": "Retrograde transport in neurons depends mainly on dynein.",
+   "contextMeaning": "داینئین",
+   "mnemonic": "کینزین = رفتن به پایانه؛ داینئین = برگشت به جسم سلولی",
+   "dict": {
+    "retrograde": "برگشتی",
+    "transport": "انتقال",
+    "neurons": "نورون‌ها",
+    "depends": "بستگی دارد",
+    "mainly": "عمدتاً",
+    "dynein": "داینئین"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T166",
+   "en": "Length constant",
+   "fa": "ثابت طول",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "فاصله‌ای که یک پتانسیل تدریجی در طول غشا می‌پیماید تا به حدود یک‌سوم مقدار اولیه برسد.",
+   "usage": "A thicker axon has a larger length constant.",
+   "contextMeaning": "ثابت طول",
+   "mnemonic": "",
+   "dict": {
+    "thicker": "ضخیم‌تر",
+    "axon": "آکسون",
+    "has": "دارد",
+    "larger": "بزرگ‌تر",
+    "length": "طول",
+    "constant": "ثابت"
+   },
+   "factIds": [
+    "PY1-168"
+   ]
+  },
+  {
+   "id": "PY1-T167",
+   "en": "Time constant",
+   "fa": "ثابت زمان",
+   "type": "semi",
+   "tier": 2,
+   "definition": "معیار سرعت تغییر پتانسیل غشا که به مقاومت و ظرفیت خازنی غشا بستگی دارد.",
+   "usage": "The membrane time constant limits how fast voltage changes.",
+   "contextMeaning": "ثابت زمان",
+   "mnemonic": "",
+   "dict": {
+    "membrane": "غشا",
+    "time": "زمان",
+    "constant": "ثابت",
+    "limits": "محدود می‌کند",
+    "how": "چگونه",
+    "fast": "سریع",
+    "voltage": "ولتاژ",
+    "changes": "تغییرات"
+   },
+   "factIds": [
+    "PY1-168"
+   ]
+  },
+  {
+   "id": "PY1-T168",
+   "en": "Tetrodotoxin",
+   "fa": "تترودوتوکسین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "سم ماهی بادکنکی که کانال‌های سدیم ولتاژی را از بیرون مسدود می‌کند و پتانسیل عمل را از بین می‌برد.",
+   "usage": "Tetrodotoxin abolishes the action potential but not the resting potential.",
+   "contextMeaning": "تترودوتوکسین",
+   "mnemonic": "",
+   "abbr": {
+    "short": "TTX",
+    "full": "tetrodotoxin"
+   },
+   "dict": {
+    "tetrodotoxin": "تترودوتوکسین",
+    "abolishes": "از بین می‌برد",
+    "action": "عمل",
+    "potential": "پتانسیل",
+    "but": "ولی",
+    "resting": "استراحت"
+   },
+   "factIds": [
+    "PY1-166"
+   ]
+  },
+  {
+   "id": "PY1-T169",
+   "en": "Compound action potential",
+   "fa": "پتانسیل عمل مرکب",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مجموع پتانسیل‌های عمل رشته‌های یک عصب که با افزایش شدت محرک بزرگ‌تر می‌شود.",
+   "usage": "A nerve recording shows several peaks in the compound action potential.",
+   "contextMeaning": "پتانسیل عمل مرکب",
+   "mnemonic": "",
+   "dict": {
+    "nerve": "عصب",
+    "recording": "ثبت",
+    "shows": "نشان می‌دهد",
+    "several": "چند",
+    "peaks": "قله‌ها",
+    "compound": "مرکب",
+    "action": "عمل",
+    "potential": "پتانسیل"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T170",
+   "en": "Erlanger-Gasser classification",
+   "fa": "طبقه‌بندی ارلانگر-گاسر",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "طبقه‌بندی رشته‌های عصبی بر پایه‌ی قطر و سرعت هدایت (گروه‌های A، B و C).",
+   "usage": "Pain is carried by thin fibers in the Erlanger-Gasser classification.",
+   "contextMeaning": "طبقه‌بندی ارلانگر-گاسر",
+   "mnemonic": "",
+   "dict": {
+    "pain": "درد",
+    "carried": "حمل می‌شود",
+    "thin": "نازک",
+    "fibers": "فیبرها",
+    "erlanger-gasser": "ارلانگر-گاسر",
+    "classification": "طبقه‌بندی"
+   },
+   "factIds": [
+    "PY1-158"
+   ]
+  },
+  {
+   "id": "PY1-T171",
+   "en": "Long-term potentiation",
+   "fa": "تقویت طولانی‌مدت",
+   "type": "semi",
+   "tier": 2,
+   "definition": "تقویت پایدار انتقال در یک سیناپس پس از تحریک شدید؛ مبنای سلولی یادگیری و حافظه.",
+   "usage": "Researchers use long-term potentiation in the hippocampus as a model of memory.",
+   "contextMeaning": "تقویت طولانی‌مدت",
+   "mnemonic": "",
+   "abbr": {
+    "short": "LTP",
+    "full": "long-term potentiation"
+   },
+   "dict": {
+    "researchers": "پژوهشگران",
+    "use": "استفاده می‌کند",
+    "long-term": "طولانی‌مدت",
+    "potentiation": "تقویت",
+    "hippocampus": "هیپوکامپ",
+    "model": "مدل",
+    "memory": "حافظه"
+   },
+   "factIds": [
+    "PY1-160",
+    "PY1-174"
+   ]
+  },
+  {
+   "id": "PY1-T172",
+   "en": "Long-term depression",
+   "fa": "ضعیف‌سازی طولانی‌مدت",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کاهش پایدار قدرت انتقال در یک سیناپس؛ سازوکاری برای تنظیم یادگیری و حافظه.",
+   "usage": "Long-term depression weakens a synapse after weak stimulation.",
+   "contextMeaning": "ضعیف‌سازی طولانی‌مدت",
+   "mnemonic": "",
+   "abbr": {
+    "short": "LTD",
+    "full": "long-term depression"
+   },
+   "dict": {
+    "long-term": "طولانی‌مدت",
+    "depression": "ضعیف‌سازی",
+    "weakens": "ضعیف می‌کند",
+    "synapse": "سیناپس",
+    "weak": "ضعیف",
+    "stimulation": "تحریک"
+   },
+   "factIds": [
+    "PY1-161"
+   ]
+  },
+  {
+   "id": "PY1-T173",
+   "en": "Post-tetanic potentiation",
+   "fa": "تقویت پس از تتانی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "افزایش موقت پاسخ پس‌سیناپسی پس از تحریک تتانیک پیش‌سیناپسی، به‌دلیل تجمع کلسیم در پایانه.",
+   "usage": "Post-tetanic potentiation lasts for seconds to minutes.",
+   "contextMeaning": "تقویت پس از تتانی",
+   "mnemonic": "",
+   "dict": {
+    "post-tetanic": "پس از تتانی",
+    "potentiation": "تقویت",
+    "lasts": "ادامه می‌یابد",
+    "seconds": "ثانیه‌ها",
+    "minutes": "دقیقه‌ها"
+   },
+   "factIds": [
+    "PY1-169"
+   ]
+  },
+  {
+   "id": "PY1-T174",
+   "en": "Synaptic delay",
+   "fa": "تأخیر سیناپسی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "تأخیر کوتاه، حدود نیم میلی‌ثانیه، بین رسیدن پتانسیل عمل به پایانه و شروع پاسخ پس‌سیناپسی.",
+   "usage": "Synaptic delay is absent in electrical synapses.",
+   "contextMeaning": "تأخیر سیناپسی",
+   "mnemonic": "",
+   "dict": {
+    "synaptic": "سیناپسی",
+    "delay": "تأخیر",
+    "absent": "وجود ندارد",
+    "electrical": "الکتریکی",
+    "synapses": "سیناپس‌ها"
+   },
+   "factIds": [
+    "PY1-130",
+    "PY1-169"
+   ]
+  },
+  {
+   "id": "PY1-T175",
+   "en": "Kainate receptor",
+   "fa": "گیرنده‌ی کاینات",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گیرنده‌ی یونوتروپیک گلوتامات سوم، کنار AMPA و NMDA، که در تعدیل انتقال سیناپسی نقش دارد.",
+   "usage": "Kainate receptors can act on both sides of the synapse.",
+   "contextMeaning": "گیرنده‌ی کاینات",
+   "mnemonic": "",
+   "dict": {
+    "kainate": "کاینات",
+    "receptors": "گیرنده‌ها",
+    "act": "عمل می‌کنند",
+    "sides": "طرف‌ها",
+    "synapse": "سیناپس"
+   },
+   "factIds": [
+    "PY1-176"
+   ]
+  },
+  {
+   "id": "PY1-T176",
+   "en": "GABA-B receptor",
+   "fa": "گیرنده‌ی GABA-B",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گیرنده‌ی متابوتروپیک گابا که با باز کردن کانال پتاسیم و بستن کانال کلسیم اثر مهاری کند و طولانی دارد.",
+   "usage": "The GABA-B receptor works through a G protein.",
+   "contextMeaning": "گیرنده‌ی GABA-B",
+   "mnemonic": "",
+   "dict": {
+    "gaba-b": "گابا-B",
+    "receptor": "گیرنده",
+    "works": "کار می‌کند",
+    "through": "از طریق",
+    "g": "G",
+    "protein": "پروتئین"
+   },
+   "factIds": [
+    "PY1-175"
+   ]
+  },
+  {
+   "id": "PY1-T177",
+   "en": "Dopamine D2 receptor",
+   "fa": "گیرنده‌ی دوپامین D2",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گیرنده‌ی متابوتروپیک دوپامین که آدنیلات سیکلاز را مهار می‌کند و در مسیر غیرمستقیم عقده‌های قاعده‌ای نقش دارد.",
+   "usage": "The dopamine D2 receptor lowers cAMP in the target cell.",
+   "contextMeaning": "گیرنده‌ی دوپامین D2",
+   "mnemonic": "",
+   "dict": {
+    "dopamine": "دوپامین",
+    "d": "D",
+    "receptor": "گیرنده",
+    "lowers": "کاهش می‌دهد",
+    "camp": "AMP حلقوی",
+    "target": "هدف",
+    "cell": "سلول"
+   },
+   "factIds": [
+    "PY1-149",
+    "PY1-177"
+   ]
+  },
+  {
+   "id": "PY1-T178",
+   "en": "Neuropeptide Y",
+   "fa": "نوروپپتید Y",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پپتیدی که در مغز اشتها را تحریک می‌کند و در پاسخ به استرس نقش دارد؛ همراه نوراپی‌نفرین آزاد می‌شود.",
+   "usage": "Neuropeptide Y is released together with norepinephrine.",
+   "contextMeaning": "نوروپپتید Y",
+   "mnemonic": "",
+   "abbr": {
+    "short": "NPY",
+    "full": "neuropeptide Y"
+   },
+   "dict": {
+    "neuropeptide": "نوروپپتید",
+    "y": "Y",
+    "released": "آزاد می‌شود",
+    "together": "با هم",
+    "norepinephrine": "نوراپی‌نفرین"
+   },
+   "factIds": [
+    "PY1-152"
+   ]
+  },
+  {
+   "id": "PY1-T179",
+   "en": "Autoreceptor",
+   "fa": "اتوریسپتور",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گیرنده‌ی روی خود پایانه‌ی عصبی که با ناقل همان نورون فعال می‌شود و آزادسازی بعدی را مهار می‌کند.",
+   "usage": "The alpha-2 autoreceptor limits further release of norepinephrine.",
+   "contextMeaning": "اتوریسپتور",
+   "mnemonic": "",
+   "dict": {
+    "alpha-": "آلفا",
+    "autoreceptor": "اتوریسپتور",
+    "limits": "محدود می‌کند",
+    "further": "بیشتر",
+    "release": "آزادسازی",
+    "norepinephrine": "نوراپی‌نفرین"
+   },
+   "factIds": [
+    "PY1-162"
+   ]
+  },
+  {
+   "id": "PY1-T180",
+   "en": "Neurotransmitter reuptake",
+   "fa": "بازجذب ناقل عصبی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "برگشت ناقل از شکاف سیناپسی به پایانه یا سلول‌های گلیا با ناقل‌های اختصاصی؛ راه مهم خاتمه‌ی اثر ناقل‌های آمینی.",
+   "usage": "Reuptake removes norepinephrine from the synaptic cleft.",
+   "contextMeaning": "بازجذب ناقل عصبی",
+   "mnemonic": "",
+   "dict": {
+    "reuptake": "بازجذب",
+    "removes": "حذف می‌کند",
+    "norepinephrine": "نوراپی‌نفرین",
+    "synaptic": "سیناپسی",
+    "cleft": "شکاف"
+   },
+   "factIds": []
+  },
+  {
+   "id": "PY1-T181",
+   "en": "Alpha motor neuron",
+   "fa": "نورون حرکتی آلفا",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نورون حرکتی بزرگ نخاع که فیبرهای عضلانی خارج‌دوکی را عصب‌دهی می‌کند و انقباض ایجاد می‌کند.",
+   "usage": "Each alpha motor neuron supplies many extrafusal fibers.",
+   "contextMeaning": "نورون حرکتی آلفا",
+   "mnemonic": "",
+   "dict": {
+    "alpha": "آلفا",
+    "motor": "حرکتی",
+    "neuron": "نورون",
+    "supplies": "تأمین می‌کند",
+    "many": "بسیاری از",
+    "extrafusal": "خارج‌دوکی",
+    "fibers": "فیبرها"
+   },
+   "factIds": [
+    "PY1-069",
+    "PY1-071",
+    "PY1-165",
+    "PY1-179"
+   ]
+  },
+  {
+   "id": "PY1-T182",
+   "en": "Gamma motor neuron",
+   "fa": "نورون حرکتی گاما",
+   "type": "semi",
+   "tier": 2,
+   "definition": "نورون حرکتی کوچک که فیبرهای درون‌دوکی را عصب‌دهی می‌کند و حساسیت دوک عضلانی را تنظیم می‌کند.",
+   "usage": "Gamma motor neurons keep the spindle taut during shortening.",
+   "contextMeaning": "نورون حرکتی گاما",
+   "mnemonic": "",
+   "dict": {
+    "gamma": "گاما",
+    "motor": "حرکتی",
+    "neurons": "نورون‌ها",
+    "keep": "نگه می‌دارد",
+    "spindle": "دوک",
+    "taut": "کشیده",
+    "shortening": "کوتاه‌شدن"
+   },
+   "factIds": [
+    "PY1-074",
+    "PY1-076",
+    "PY1-115"
+   ]
+  },
+  {
+   "id": "PY1-T183",
+   "en": "Withdrawal reflex",
+   "fa": "رفلکس برداشتن",
+   "type": "semi",
+   "tier": 2,
+   "definition": "رفلکس چندسیناپسی محافظ که محرک دردناک را با انقباض خم‌کننده‌ها و دور کردن اندام پاسخ می‌دهد.",
+   "usage": "The withdrawal reflex outlasts the stimulus because of reverberating circuits.",
+   "contextMeaning": "رفلکس برداشتن",
+   "mnemonic": "",
+   "aliases": [
+    "flexor reflex"
+   ],
+   "dict": {
+    "withdrawal": "برداشتن",
+    "reflex": "رفلکس",
+    "outlasts": "بیشتر از آن ادامه می‌یابد",
+    "stimulus": "محرک",
+    "because": "چون",
+    "reverberating": "بازتابنده",
+    "circuits": "مدارها"
+   },
+   "factIds": [
+    "PY1-164"
+   ]
+  },
+  {
+   "id": "PY1-T184",
+   "en": "Crossed extensor reflex",
+   "fa": "رفلکس اکستانسور متقاطع",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پاسخ همراه رفلکس برداشتن که اندام سمت مقابل را منبسط می‌کند تا بدن را نگه دارد.",
+   "usage": "The crossed extensor reflex appears later than the withdrawal reflex.",
+   "contextMeaning": "رفلکس اکستانسور متقاطع",
+   "mnemonic": "",
+   "dict": {
+    "crossed": "متقاطع",
+    "extensor": "اکستانسور",
+    "reflex": "رفلکس",
+    "appears": "ظاهر می‌شود",
+    "later": "دیرتر",
+    "withdrawal": "برداشتن"
+   },
+   "factIds": [
+    "PY1-164"
+   ]
+  },
+  {
+   "id": "PY1-T185",
+   "en": "Shiff-Sherrington posture",
+   "fa": "وضعیت شیف-شرینگتون",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "سفتی اکستانسوری اندام‌های جلویی همراه با فلج اندام‌های عقبی پس از ضایعه‌ی شدید نخاع سینه‌ای-کمری.",
+   "usage": "The Shiff-Sherrington posture looks alarming but the forelimb neurons are intact.",
+   "contextMeaning": "وضعیت شیف-شرینگتون",
+   "mnemonic": "",
+   "dict": {
+    "shiff-sherrington": "شیف-شرینگتون",
+    "posture": "وضعیت",
+    "looks": "به نظر می‌رسد",
+    "alarming": "نگران‌کننده",
+    "but": "ولی",
+    "forelimb": "اندام جلویی",
+    "neurons": "نورون‌ها",
+    "intact": "سالم"
+   },
+   "factIds": [
+    "PY1-191"
+   ]
+  },
+  {
+   "id": "PY1-T186",
+   "en": "Spinal shock",
+   "fa": "شوک نخاعی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "فلج شل و قطع رفلکس‌ها در زیر ناحیه‌ی ضایعه‌ی ناگهانی نخاع که با گذشت زمان جای خود را به رفلکس‌های تشدیدشده می‌دهد.",
+   "usage": "Reflexes return gradually after the period of spinal shock.",
+   "contextMeaning": "شوک نخاعی",
+   "mnemonic": "",
+   "dict": {
+    "reflexes": "رفلکس‌ها",
+    "return": "بازمی‌گردند",
+    "gradually": "به‌تدریج",
+    "period": "دوره",
+    "spinal": "نخاعی",
+    "shock": "شوک"
+   },
+   "factIds": [
+    "PY1-191"
+   ]
+  },
+  {
+   "id": "PY1-T187",
+   "en": "Denervation supersensitivity",
+   "fa": "حساسیت افزایش‌یافته پس از دنرواسیون",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "افزایش حساسیت عضله یا اندام به ناقل پس از قطع عصب، به‌علت زیاد شدن گیرنده‌ها.",
+   "usage": "Denervation supersensitivity develops over several weeks after nerve section.",
+   "contextMeaning": "حساسیت افزایش‌یافته پس از دنرواسیون",
+   "mnemonic": "",
+   "dict": {
+    "denervation": "قطع عصب",
+    "supersensitivity": "بیش‌حساسی",
+    "develops": "ایجاد می‌شود",
+    "over": "طی",
+    "several": "چند",
+    "weeks": "هفته‌ها",
+    "nerve": "عصب",
+    "section": "قطع"
+   },
+   "factIds": [
+    "PY1-178"
+   ]
+  },
+  {
+   "id": "PY1-T188",
+   "en": "Substantia nigra",
+   "fa": "جسم سیاه",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هسته‌ی میان‌مغز با نورون‌های دوپامینی که به جسم مخطط می‌روند و حرکت را تنظیم می‌کنند.",
+   "usage": "Loss of cells in the substantia nigra reduces dopamine in the striatum.",
+   "contextMeaning": "جسم سیاه",
+   "mnemonic": "",
+   "dict": {
+    "loss": "از دست رفتن",
+    "cells": "سلول‌ها",
+    "substantia": "ماده",
+    "nigra": "سیاه",
+    "reduces": "کاهش می‌دهد",
+    "dopamine": "دوپامین",
+    "striatum": "جسم مخطط"
+   },
+   "factIds": [
+    "PY1-149"
+   ]
+  },
+  {
+   "id": "PY1-T189",
+   "en": "Direct and indirect pathways",
+   "fa": "مسیرهای مستقیم و غیرمستقیم",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "دو مسیر عقده‌های قاعده‌ای؛ مسیر مستقیم حرکت را تسهیل و مسیر غیرمستقیم آن را مهار می‌کند.",
+   "usage": "Dopamine excites the direct pathway and inhibits the indirect one.",
+   "contextMeaning": "مسیرهای مستقیم و غیرمستقیم",
+   "mnemonic": "",
+   "dict": {
+    "dopamine": "دوپامین",
+    "excites": "تحریک می‌کند",
+    "direct": "مستقیم",
+    "pathway": "مسیر",
+    "inhibits": "مهار می‌کند",
+    "indirect": "غیرمستقیم",
+    "one": "یک"
+   },
+   "factIds": [
+    "PY1-148",
+    "PY1-177"
+   ]
+  },
+  {
+   "id": "PY1-T190",
+   "en": "Purkinje cell",
+   "fa": "سلول پورکنژ",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نورون بزرگ مهاری قشر مخچه که تنها خروجی قشر مخچه است و گابا آزاد می‌کند.",
+   "usage": "Purkinje cells fire at high rates even at rest.",
+   "contextMeaning": "سلول پورکنژ",
+   "mnemonic": "",
+   "dict": {
+    "purkinje": "پورکنژ",
+    "cells": "سلول‌ها",
+    "fire": "شلیک کنند",
+    "high": "بالا",
+    "rates": "آهنگ‌ها",
+    "even": "حتی",
+    "rest": "استراحت"
+   },
+   "factIds": [
+    "PY1-147"
+   ]
+  },
+  {
+   "id": "PY1-T191",
+   "en": "Dorsal column-medial lemniscus pathway",
+   "fa": "مسیر ستون خلفی-لمنیسکوس داخلی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مسیر صعودی لمس دقیق و حس عمقی که از ستون خلفی نخاع می‌گذرد و در بصل‌النخاع از وسط عبور می‌کند.",
+   "usage": "Vibration is carried by the dorsal column-medial lemniscus pathway.",
+   "contextMeaning": "مسیر ستون خلفی-لمنیسکوس داخلی",
+   "mnemonic": "",
+   "dict": {
+    "vibration": "ارتعاش",
+    "carried": "حمل می‌شود",
+    "dorsal": "خلفی",
+    "column-medial": "ستون-داخلی",
+    "lemniscus": "لمنیسکوس",
+    "pathway": "مسیر"
+   },
+   "factIds": [
+    "PY1-144",
+    "PY1-145"
+   ]
+  },
+  {
+   "id": "PY1-T192",
+   "en": "Spinoreticular tract",
+   "fa": "مسیر اسپاینورتیکولار",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مسیر صعودی درد کند و عمیق که به تشکیلات مشبک ساقه‌ی مغز می‌رود و با بیداری و هیجان ناشی از درد مرتبط است.",
+   "usage": "Dull aching pain is carried partly by the spinoreticular tract.",
+   "contextMeaning": "مسیر اسپاینورتیکولار",
+   "mnemonic": "",
+   "dict": {
+    "dull": "کند",
+    "aching": "کشنده (دردناک)",
+    "pain": "درد",
+    "carried": "حمل می‌شود",
+    "partly": "تا حدی",
+    "spinoreticular": "اسپاینورتیکولار",
+    "tract": "مسیر"
+   },
+   "factIds": [
+    "PY1-182"
+   ]
+  },
+  {
+   "id": "PY1-T193",
+   "en": "Referred pain",
+   "fa": "درد ارجاعی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "دردی که منشأ آن یک اندام داخلی است ولی در ناحیه‌ای از پوست حس می‌شود.",
+   "usage": "Heart pain may appear as referred pain in the arm.",
+   "contextMeaning": "درد ارجاعی",
+   "mnemonic": "",
+   "dict": {
+    "heart": "قلب",
+    "pain": "درد",
+    "appear": "ظاهر شدن",
+    "referred": "ارجاعی",
+    "arm": "بازو"
+   },
+   "factIds": [
+    "PY1-183"
+   ]
+  },
+  {
+   "id": "PY1-T194",
+   "en": "Gate control theory",
+   "fa": "نظریه‌ی کنترل دروازه‌ای",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نظریه‌ای که می‌گوید فعالیت فیبرهای لمسی می‌تواند ورود سیگنال درد را در نخاع مهار کند.",
+   "usage": "The gate control theory explains why rubbing eases pain.",
+   "contextMeaning": "نظریه‌ی کنترل دروازه‌ای",
+   "mnemonic": "",
+   "dict": {
+    "gate": "دروازه",
+    "control": "کنترل",
+    "theory": "نظریه",
+    "explains": "توضیح می‌دهد",
+    "why": "چرا",
+    "rubbing": "مالیدن",
+    "eases": "کاهش می‌دهد",
+    "pain": "درد"
+   },
+   "factIds": [
+    "PY1-184"
+   ]
+  },
+  {
+   "id": "PY1-T195",
+   "en": "Descending analgesic pathway",
+   "fa": "مسیر نزولی ضد درد",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مسیر نزولی از ساقه‌ی مغز به شاخ خلفی نخاع که با ترشح اندورفین و سروتونین درد را مهار می‌کند.",
+   "usage": "Stress can activate the descending analgesic pathway.",
+   "contextMeaning": "مسیر نزولی ضد درد",
+   "mnemonic": "",
+   "dict": {
+    "stress": "استرس",
+    "activate": "فعال می‌کنند",
+    "descending": "نزولی",
+    "analgesic": "ضد درد",
+    "pathway": "مسیر"
+   },
+   "factIds": [
+    "PY1-157",
+    "PY1-185",
+    "PY1-186"
+   ]
+  },
+  {
+   "id": "PY1-T196",
+   "en": "Reticular activating system",
+   "fa": "سیستم فعال‌کننده‌ی مشبک",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "شبکه‌ای از نورون‌ها در ساقه‌ی مغز که قشر مغز را فعال نگه می‌دارد و بیداری را حفظ می‌کند.",
+   "usage": "Damage to the reticular activating system can cause coma.",
+   "contextMeaning": "سیستم فعال‌کننده‌ی مشبک",
+   "mnemonic": "",
+   "abbr": {
+    "short": "RAS",
+    "full": "reticular activating system"
+   },
+   "dict": {
+    "damage": "آسیب",
+    "reticular": "مشبک",
+    "activating": "فعال‌کننده",
+    "system": "سیستم",
+    "cause": "ایجاد کردن",
+    "coma": "کما"
+   },
+   "factIds": [
+    "PY1-154",
+    "PY1-155",
+    "PY1-188"
+   ]
+  },
+  {
+   "id": "PY1-T197",
+   "en": "Electroencephalogram",
+   "fa": "الکتروانسفالوگرام",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ثبت فعالیت الکتریکی قشر مغز از روی سر که مراحل خواب و بیداری را نشان می‌دهد.",
+   "usage": "The electroencephalogram shows slow waves during deep sleep.",
+   "contextMeaning": "الکتروانسفالوگرام",
+   "mnemonic": "",
+   "abbr": {
+    "short": "EEG",
+    "full": "electroencephalogram"
+   },
+   "dict": {
+    "electroencephalogram": "الکتروانسفالوگرام",
+    "shows": "نشان می‌دهد",
+    "slow": "آهسته",
+    "waves": "امواج",
+    "deep": "عمیق",
+    "sleep": "خواب"
+   },
+   "factIds": [
+    "PY1-187"
+   ]
+  },
+  {
+   "id": "PY1-T198",
+   "en": "Slow-wave sleep",
+   "fa": "خواب موج‌آهسته",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مرحله‌ی خواب عمیق با امواج کند و پرولتاژ در EEG که با بازسازی بدن همراه است.",
+   "usage": "Muscle tone is reduced but not lost in slow-wave sleep.",
+   "contextMeaning": "خواب موج‌آهسته",
+   "mnemonic": "",
+   "dict": {
+    "muscle": "عضله",
+    "tone": "تون",
+    "reduced": "کاهش‌یافته",
+    "but": "ولی",
+    "lost": "از دست رفته",
+    "slow-wave": "موج‌آهسته",
+    "sleep": "خواب"
+   },
+   "factIds": [
+    "PY1-153",
+    "PY1-187"
+   ]
+  },
+  {
+   "id": "PY1-T199",
+   "en": "Choroid plexus",
+   "fa": "شبکه‌ی کوروئید",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "شبکه‌ی مویرگی با پوشش اپاندیمی در بطن‌های مغز که مایع مغزی-نخاعی را می‌سازد.",
+   "usage": "Blood flow through the choroid plexus influences the rate of CSF production.",
+   "contextMeaning": "شبکه‌ی کوروئید",
+   "mnemonic": "",
+   "dict": {
+    "blood": "خون",
+    "flow": "جریان",
+    "through": "از طریق",
+    "choroid": "کوروئید",
+    "plexus": "شبکه",
+    "influences": "تأثیر می‌گذارد",
+    "rate": "ضربان",
+    "csf": "مایع مغزی-نخاعی",
+    "production": "تولید"
+   },
+   "factIds": [
+    "PY1-190"
+   ]
+  },
+  {
+   "id": "PY1-T200",
+   "en": "Circumventricular organ",
+   "fa": "اندام دور بطنی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ناحیه‌ای کنار بطن‌های مغز که سد خونی-مغزی کامل ندارد و ترکیب خون را حس می‌کند، مثل ناحیه‌ی پستریما.",
+   "usage": "Blood-borne toxins can act on a circumventricular organ such as the area postrema.",
+   "contextMeaning": "اندام دور بطنی",
+   "mnemonic": "",
+   "dict": {
+    "blood-borne": "منتقل‌شونده با خون",
+    "toxins": "سموم",
+    "act": "عمل می‌کنند",
+    "circumventricular": "دور بطنی",
+    "organ": "اندام",
+    "such": "مانند",
+    "area": "ناحیه",
+    "postrema": "پستریما"
+   },
+   "factIds": [
+    "PY1-189"
+   ]
+  }
+ ]
+}

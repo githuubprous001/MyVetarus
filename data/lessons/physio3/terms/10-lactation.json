@@ -1,0 +1,380 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s10",
+ "terms": [
+  {
+   "id": "T-PY3-097",
+   "en": "Lactogenesis",
+   "fa": "لاکتوژنز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آغاز ساخت شیر در سلول‌های آلوئولی پستان؛ مرحله‌ی I در اواخر آبستنی و مرحله‌ی II با افت پروژسترون نزدیک زایمان.",
+   "usage": "The fall of progesterone at term releases the brake on lactogenesis.",
+   "dict": {
+    "fall": "افت",
+    "progesterone": "پروژسترون",
+    "term": "پایان آبستنی",
+    "releases": "رها می‌کند",
+    "brake": "ترمز",
+    "lactogenesis": "لاکتوژنز"
+   },
+   "factIds": [
+    "PY3-144",
+    "PY3-166"
+   ],
+   "audit": {
+    "rank": 58,
+    "why": "آغاز شیردهی؛ فکت لاکتوژنز و آغوز",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "prereq": [
+     "T-PY3-096"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-098",
+   "en": "Galactopoiesis",
+   "fa": "گالاکتوپوئزیس",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "حفظ شیردهی پس از آغاز آن که به تخلیه‌ی مرتب شیر و هورمون‌هایی مانند پرولاکتین و GH وابسته است.",
+   "usage": "Frequent milking supports galactopoiesis by keeping the udder from filling up.",
+   "dict": {
+    "frequent": "مکرر",
+    "milking": "دوشیدن",
+    "supports": "حمایت می‌کند",
+    "galactopoiesis": "گالاکتوپوئزیس",
+    "keeping": "نگه داشتن",
+    "udder": "پستان",
+    "filling": "پر شدن",
+    "up": "بالا"
+   },
+   "factIds": [
+    "PY3-143",
+    "PY3-146"
+   ],
+   "audit": {
+    "rank": 94,
+    "why": "ادامه‌ی شیردهی؛ فکت هورمون رشد در شیردهی",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "prereq": [
+     "T-PY3-097"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-099",
+   "en": "Myoepithelial cell",
+   "fa": "سلول میواپی‌تلیال",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول ماهیچه‌مانند دور آلوئول‌ها و مجاری پستان که با اکسی‌توسین منقبض می‌شود و شیر را به مجاری می‌راند.",
+   "usage": "Without functional myoepithelial cells, milk remains trapped in the alveoli.",
+   "dict": {
+    "without": "بدون",
+    "functional": "کارآمد",
+    "myoepithelial": "میواپی‌تلیال",
+    "cells": "سلول‌ها",
+    "milk": "شیر",
+    "remains": "می‌ماند",
+    "trapped": "محبوس",
+    "alveoli": "آلوئول‌ها"
+   },
+   "factIds": [
+    "PY3-143",
+    "PY3-150"
+   ],
+   "audit": {
+    "rank": 95,
+    "why": "سلول مؤثر در خروج شیر",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "prereq": [
+     "T-PY3-098"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-100",
+   "en": "Milk ejection reflex",
+   "fa": "رفلکس خروج شیر",
+   "type": "semi",
+   "tier": 1,
+   "definition": "رفلکس عصبی-هورمونی که با مکیدن یا تحریک نوک پستان اکسی‌توسین را آزاد می‌کند و شیر را از آلوئول‌ها به مجاری می‌رساند.",
+   "usage": "Stress can block the milk ejection reflex by inhibiting oxytocin release.",
+   "dict": {
+    "stress": "استرس",
+    "block": "مسدود کند",
+    "milk": "شیر",
+    "ejection": "خروج",
+    "reflex": "رفلکس",
+    "inhibiting": "مهار کردن",
+    "oxytocin": "اکسی‌توسین",
+    "release": "آزادسازی"
+   },
+   "factIds": [
+    "PY3-143",
+    "PY3-150"
+   ],
+   "aliases": [
+    "milk let-down reflex"
+   ],
+   "audit": {
+    "rank": 28,
+    "why": "رفلکس اکسی‌توسین؛ فکت رفلکس خروج شیر",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "prereq": [
+     "T-PY3-099"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-191",
+   "en": "Colostrum",
+   "fa": "آغوز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نخستین ترشح پستان پس از زایمان، غنی از ایمونوگلوبولین‌ها و مواد مغذی، که ایمنی نوزاد را تأمین می‌کند.",
+   "usage": "Calves should receive colostrum within the first hours of life.",
+   "dict": {
+    "calves": "گوساله‌ها",
+    "should": "باید",
+    "receive": "دریافت کنند",
+    "colostrum": "آغوز",
+    "within": "در عرض",
+    "first": "نخستین",
+    "hours": "ساعت",
+    "life": "زندگی"
+   },
+   "factIds": [
+    "PY3-141",
+    "PY3-142",
+    "PY3-166",
+    "PY3-183"
+   ],
+   "audit": {
+    "rank": 108,
+    "why": "ایمنی نوزاد؛ فکت آغوز",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-097"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-192",
+   "en": "Casein",
+   "fa": "کازئین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین اصلی شیر که به‌صورت میسل‌های کلسیم‌دار است و در معده‌ی نوزاد در پی اسید و آنزیم لخته می‌شود.",
+   "usage": "Casein micelles curdle in the abomasum of the suckling calf.",
+   "dict": {
+    "casein": "کازئین",
+    "micelles": "میسل‌ها",
+    "curdle": "لخته می‌شوند",
+    "abomasum": "شیردان",
+    "suckling": "شیرخوار",
+    "calf": "گوساله"
+   },
+   "factIds": [
+    "PY3-148"
+   ],
+   "audit": {
+    "rank": 182,
+    "why": "پروتئین غالب شیر؛ فکت ترکیب شیر",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-193",
+   "en": "Lactoferrin",
+   "fa": "لاکتوفرین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین شیر و آغوز که آهن را به خود می‌بندد و با ایجاد کمبود آهن برای باکتری‌ها اثر ضدمیکروبی دارد.",
+   "usage": "Lactoferrin levels in milk rise during mastitis.",
+   "dict": {
+    "lactoferrin": "لاکتوفرین",
+    "levels": "سطح‌ها",
+    "milk": "شیر",
+    "rise": "بالا می‌رود",
+    "mastitis": "ورم پستان"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 183,
+    "why": "دفاع ذاتی شیر",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "prereq": [
+     "T-PY3-191"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-194",
+   "en": "Mammary involution",
+   "fa": "پسرفت پستان",
+   "type": "semi",
+   "tier": 2,
+   "definition": "تحلیل سلول‌های ترشحی پستان پس از توقف شیردهی و در دوره‌ی خشکی که بازسازی بافت را برای شیردهی بعد ممکن می‌کند.",
+   "usage": "Dry cows undergo mammary involution before the next calving.",
+   "dict": {
+    "dry": "خشک",
+    "cows": "گاوها",
+    "undergo": "می‌گذرانند",
+    "mammary": "پستانی",
+    "involution": "پسرفت",
+    "next": "بعدی",
+    "calving": "زایمان گاو"
+   },
+   "factIds": [
+    "PY3-151"
+   ],
+   "audit": {
+    "rank": 184,
+    "why": "فاز خشکی؛ فکت دوره‌ی خشکی",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-098"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-195",
+   "en": "Teat cistern",
+   "fa": "مخزن نوک پستان",
+   "type": "semi",
+   "tier": 2,
+   "definition": "حفره‌ی انتهای مجاری پستان در نوک پستان که بخشی از شیر آماده‌ی دوشیدن در آن جمع می‌شود.",
+   "usage": "Cisternal milk can be removed before the milk ejection reflex begins.",
+   "dict": {
+    "cisternal": "مخزنی",
+    "milk": "شیر",
+    "removed": "تخلیه شود",
+    "ejection": "خروج",
+    "reflex": "رفلکس",
+    "begins": "آغاز شود"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 185,
+    "why": "ساختار تخلیه‌ی شیر",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.39*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-100"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

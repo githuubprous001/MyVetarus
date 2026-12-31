@@ -1,0 +1,60 @@
+[
+ {
+  "id": "physio1",
+  "status": "beta",
+  "target": "ready",
+  "pass": false,
+  "checks": [
+   {
+    "name": "Lint: ۰ خطا",
+    "ok": true,
+    "hint": ""
+   },
+   {
+    "name": "Lint: ۰ هشدار منبع (L04)",
+    "ok": true,
+    "hint": "0 منبع ناقص"
+   },
+   {
+    "name": "سطح آمادگی ≥ R3",
+    "ok": true,
+    "hint": "فعلی R3"
+   },
+   {
+    "name": "همه‌ی اصطلاحات core فکت دارند یا extended‌اند (L08)",
+    "ok": false,
+    "hint": "13 اصطلاح بدون فکت"
+   },
+   {
+    "name": "prepareOffline: فایل‌های درس در precache",
+    "ok": true,
+    "hint": "make build"
+   },
+   {
+    "name": "گواهی انسانی: READINESS.json موجود",
+    "ok": false,
+    "hint": "بساز: content/physio1/READINESS.json  (نمونه: docs/READINESS.example.json)"
+   },
+   {
+    "name": "نمونه‌ی ۳۰ فکتی با منبع چاپی بازبینی و خطاها اصلاح شد",
+    "ok": false,
+    "hint": "reports/<sub>.review-sample.md را پر کن"
+   },
+   {
+    "name": "فکت‌های حساس: بازبینی متخصص یا self_reviewed صریح",
+    "ok": false,
+    "hint": "mode=—"
+   },
+   {
+    "name": "جلسه‌ی ۱۰ کارتی دستی (RTL/Bidi) بدون مشکل",
+    "ok": false,
+    "hint": ""
+   },
+   {
+    "name": "شرایط ویژه‌ی برگه‌ی درس (بخش ۲۸)",
+    "ok": false,
+    "hint": "در READINESS.json: lessonSpecific:true بعد از بررسی"
+   }
+  ]
+ }
+]

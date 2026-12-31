@@ -1,0 +1,40 @@
+{
+  "_": "ساخته‌شده با make index؛ دستی ویرایش نشود — ratchet پنج CSS قدیمی: افزایش = قرمز (make style-check)؛ کاهش مجاز (make index پایین می‌آورد، بالا نمی‌برد)",
+  "files": {
+    "fonts/fonts.css": {
+      "rawColors": 0,
+      "important": 0,
+      "dupSelectors": 0
+    },
+    "styles/legacy/styles.css": {
+      "rawColors": 102,
+      "important": 3,
+      "dupSelectors": 285
+    },
+    "styles/legacy/theme-v62.css": {
+      "rawColors": 273,
+      "important": 0,
+      "dupSelectors": 121
+    },
+    "styles/legacy/theme-v62-complete.css": {
+      "rawColors": 237,
+      "important": 17,
+      "dupSelectors": 299
+    },
+    "styles/legacy/theme-v64.css": {
+      "rawColors": 337,
+      "important": 32,
+      "dupSelectors": 34
+    },
+    "styles/legacy/theme-v646-light.css": {
+      "rawColors": 326,
+      "important": 16,
+      "dupSelectors": 1
+    }
+  },
+  "total": {
+    "rawColors": 1275,
+    "important": 68,
+    "dupSelectors": 312
+  }
+}

@@ -1,0 +1,722 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s9",
+ "terms": [
+  {
+   "id": "T-PY3-093",
+   "en": "Parturition",
+   "fa": "زایمان",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فرایند خروج جنین و پرده‌ها از رحم که با افت پروژسترون، افزایش استروژن و PGF2α و انقباض‌های شدید رحم پیش می‌رود.",
+   "usage": "Fetal cortisol rises in late gestation and triggers parturition in ruminants.",
+   "dict": {
+    "fetal": "جنینی",
+    "cortisol": "کورتیزول",
+    "rises": "بالا می‌رود",
+    "late": "پایانی",
+    "gestation": "آبستنی",
+    "triggers": "برمی‌انگیزد",
+    "parturition": "زایمان",
+    "ruminants": "نشخوارکنندگان"
+   },
+   "factIds": [
+    "PY3-138",
+    "PY3-139",
+    "PY3-140",
+    "PY3-171",
+    "PY3-180"
+   ],
+   "aliases": [
+    "birth"
+   ],
+   "audit": {
+    "rank": 2,
+    "why": "رویداد پایان آبستنی؛ فکت‌های هورمونی زایمان",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-079"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY3-094",
+   "en": "Ferguson reflex",
+   "fa": "رفلکس فرگوسن",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "حلقه‌ی بازخورد مثبت زایمان که در آن فشار جنین بر سرویکس اکسی‌توسین بیشتری آزاد می‌کند تا انقباض شدیدتر شود.",
+   "usage": "Cervical stretch drives the Ferguson reflex until the fetus is expelled.",
+   "dict": {
+    "cervical": "سرویکسی",
+    "stretch": "کشش",
+    "drives": "پیش می‌برد",
+    "ferguson": "فرگوسن",
+    "reflex": "رفلکس",
+    "until": "تا",
+    "fetus": "جنین",
+    "expelled": "بیرون رانده شود"
+   },
+   "factIds": [
+    "PY3-138"
+   ],
+   "faAliases": [
+    "فرگوسن"
+   ],
+   "audit": {
+    "rank": 57,
+    "why": "بازخورد مثبت زایمان؛ فکت اکسی‌توسین",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-093"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-086",
+   "en": "Capacitation",
+   "fa": "ظرفیت‌سازی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "تغییرات نهایی اسپرم در دستگاه تناسلی ماده که غشا را بازآرایی و آن را برای واکنش آکروزوم و لقاح آماده می‌کند.",
+   "usage": "In vitro fertilization requires that sperm first undergo capacitation.",
+   "dict": {
+    "vitro": "آزمایشگاه",
+    "fertilization": "لقاح",
+    "requires": "نیاز دارد",
+    "sperm": "اسپرم",
+    "first": "نخست",
+    "undergo": "بگذراند",
+    "capacitation": "ظرفیت‌سازی"
+   },
+   "factIds": [
+    "PY3-160"
+   ],
+   "faAliases": [
+    "ظرفیت‌یابی"
+   ],
+   "audit": {
+    "rank": 68,
+    "why": "آمادگی نهایی اسپرم؛ فکت ظرفیت‌سازی",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Ganong 25th ch.23",
+     "Cunningham ch.38*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-071"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-087",
+   "en": "Acrosome reaction",
+   "fa": "واکنش آکروزوم",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آزادشدن آنزیم‌های کلاهک اسپرم پس از اتصال به ZP3 که نفوذ اسپرم به درون پوشش شفاف را ممکن می‌کند.",
+   "usage": "Only acrosome-reacted sperm can penetrate the zona pellucida.",
+   "dict": {
+    "only": "فقط",
+    "acrosome-reacted": "دچار واکنش آکروزوم",
+    "sperm": "اسپرم",
+    "penetrate": "نفوذ کند",
+    "zona": "زونا",
+    "pellucida": "پلوسیدا"
+   },
+   "factIds": [
+    "PY3-161"
+   ],
+   "audit": {
+    "rank": 88,
+    "why": "مرحله‌ی نفوذ اسپرم؛ فکت واکنش آکروزوم",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Ganong 25th ch.23",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-086"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-088",
+   "en": "Zona pellucida",
+   "fa": "زونا پلوسیدا",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پوشش گلیکوپروتئینی اطراف تخمک که گیرنده‌ی ZP3 برای اسپرم دارد و پس از لقاح برای جلوگیری از چنداسپرمی سخت می‌شود.",
+   "usage": "Zona pellucida proteins are used in wildlife immunocontraception vaccines.",
+   "dict": {
+    "zona": "زونا",
+    "pellucida": "پلوسیدا",
+    "proteins": "پروتئین‌ها",
+    "used": "به‌کار می‌روند",
+    "wildlife": "حیات‌وحش",
+    "immunocontraception": "پیشگیری ایمنی از آبستنی",
+    "vaccines": "واکسن‌ها"
+   },
+   "factIds": [
+    "PY3-161"
+   ],
+   "faAliases": [
+    "پوشش شفاف"
+   ],
+   "audit": {
+    "rank": 89,
+    "why": "پوشش تخمک؛ فکت اتصال اسپرم",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Ganong 25th ch.23",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-087"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-089",
+   "en": "Cortical reaction",
+   "fa": "واکنش قشری",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "تخلیه‌ی گرانول‌های قشری تخمک پس از نفوذ اسپرم که زونا را سخت می‌کند و مانع ورود اسپرم‌های بیشتر می‌شود.",
+   "usage": "Failure of the cortical reaction allows polyspermy.",
+   "dict": {
+    "failure": "شکست",
+    "cortical": "قشری",
+    "reaction": "واکنش",
+    "allows": "اجازه می‌دهد",
+    "polyspermy": "چنداسپرمی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 90,
+    "why": "سد دوم برابر چنداسپرمی",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Ganong 25th ch.23",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-088"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-090",
+   "en": "Blastocyst",
+   "fa": "بلاستوسیست",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "مرحله‌ی جنین پیش از لانه‌گزینی با حفره‌ی پرمایع، توده‌ی سلولی داخلی و لایه‌ی خارجی تروفوبلاست.",
+   "usage": "A blastocyst hatches from the zona pellucida before implantation begins.",
+   "dict": {
+    "blastocyst": "بلاستوسیست",
+    "hatches": "بیرون می‌آید",
+    "zona": "زونا",
+    "pellucida": "پلوسیدا",
+    "implantation": "لانه‌گزینی",
+    "begins": "آغاز شود"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 69,
+    "why": "جنین پیش از لانه‌گزینی",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Ganong 25th ch.23",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-089"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-092",
+   "en": "Interferon-tau",
+   "fa": "اینترفرون-تاو",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئینی که تروفوبلاست نشخوارکنندگان ترشح می‌کند و با مهار گیرنده‌ی اکسی‌توسین رحم لوتئولیز را متوقف می‌کند.",
+   "usage": "Interferon-tau secretion peaks as the conceptus elongates in cattle.",
+   "dict": {
+    "interferon-tau": "اینترفرون-تاو",
+    "secretion": "ترشح",
+    "peaks": "به اوج می‌رسد",
+    "conceptus": "محصول لقاح",
+    "elongates": "دراز می‌شود",
+    "cattle": "گاو"
+   },
+   "factIds": [
+    "PY3-170"
+   ],
+   "audit": {
+    "rank": 91,
+    "why": "پیام جنین نشخوارکننده؛ فکت اینترفرون-تاو",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-091"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-095",
+   "en": "Relaxin",
+   "fa": "ریلکسین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمون پپتیدی جفت و جسم زرد که رباط‌های لگن و سرویکس را برای زایمان شل و نرم می‌کند.",
+   "usage": "In the dog, relaxin measured in blood can help confirm pregnancy.",
+   "dict": {
+    "dog": "سگ",
+    "relaxin": "ریلکسین",
+    "measured": "اندازه‌گیری‌شده",
+    "blood": "خون",
+    "help": "کمک کند",
+    "confirm": "تأیید کند",
+    "pregnancy": "آبستنی"
+   },
+   "factIds": [
+    "PY3-140"
+   ],
+   "audit": {
+    "rank": 92,
+    "why": "هورمون نرم‌کننده‌ی کانال زایمان",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "prereq": [
+     "T-PY3-093"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-164",
+   "en": "Sperm reservoir",
+   "fa": "مخزن اسپرم",
+   "type": "semi",
+   "tier": 2,
+   "definition": "ناحیه‌ای از دستگاه تناسلی ماده، مانند ایستموس لوله‌ی رحمی، که اسپرم‌ها را زنده نگه می‌دارد و کم‌کم آزاد می‌کند.",
+   "usage": "The oviduct sperm reservoir lets fertilization occur hours after mating.",
+   "dict": {
+    "oviduct": "لوله‌ی رحمی",
+    "sperm": "اسپرم",
+    "reservoir": "مخزن",
+    "lets": "اجازه می‌دهد",
+    "fertilization": "لقاح",
+    "occur": "رخ دهد",
+    "hours": "ساعت",
+    "mating": "جفت‌گیری"
+   },
+   "factIds": [
+    "PY3-162"
+   ],
+   "audit": {
+    "rank": 164,
+    "why": "مخزن لقاح؛ فکت محل لقاح",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Ganong 25th ch.23",
+     "Cunningham ch.38*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-086"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-184",
+   "en": "Binucleate trophoblast cell",
+   "fa": "سلول تروفوبلاستی دوهسته‌ای",
+   "type": "semi",
+   "tier": 2,
+   "definition": "سلول دوهسته‌ای جفت نشخوارکنندگان که با سلول‌های رحم ادغام می‌شود و پروتئین‌های مرتبط با آبستنی (PAGs) را آزاد می‌کند.",
+   "usage": "A binucleate trophoblast cell releases PAGs detectable in maternal blood.",
+   "dict": {
+    "binucleate": "دوهسته‌ای",
+    "trophoblast": "تروفوبلاست",
+    "cell": "سلول",
+    "releases": "آزاد می‌کند",
+    "pags": "پروتئین‌های مرتبط با آبستنی",
+    "detectable": "قابل‌تشخیص",
+    "maternal": "مادری",
+    "blood": "خون"
+   },
+   "factIds": [
+    "PY3-179",
+    "PY3-185"
+   ],
+   "aliases": [
+    "binucleate cell"
+   ],
+   "audit": {
+    "rank": 177,
+    "why": "منشأ PAGs در جفت نشخوارکنندگان؛ فکت PAGs و انواع جفت",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    },
+    "review": "⚠️ بازبینی: در فکت PY3-185 عبارت «سلول‌های دوقلو تروفوبلاست» آمده که ظاهراً باید «دوهسته‌ای» باشد؛ اصلاح فکت پیشنهاد می‌شود."
+   }
+  },
+  {
+   "id": "T-PY3-185",
+   "en": "Pregnancy-associated glycoprotein",
+   "fa": "گلیکوپروتئین مرتبط با آبستنی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "گلیکوپروتئین‌های تروفوبلاست دوهسته‌ی نشخوارکنندگان که در خون مادر آبستنی را نشان می‌دهند، از حدود روز ۲۸ در گاو.",
+   "usage": "A blood test for PAGs can confirm pregnancy in cows.",
+   "dict": {
+    "blood": "خون",
+    "test": "آزمایش",
+    "pags": "PAGها",
+    "confirm": "تأیید کند",
+    "pregnancy": "آبستنی",
+    "cows": "گاوها"
+   },
+   "factIds": [
+    "PY3-185"
+   ],
+   "abbr": "PAG",
+   "audit": {
+    "rank": 178,
+    "why": "نشانگر آبستنی گاو؛ فکت PAG",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-186",
+   "en": "Histotroph",
+   "fa": "هیستوتروف",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مایع غنی از مواد مغذی که غدد رحم ترشح می‌کنند و جنین را پیش از اتصال و در جفت اپی‌تلیوکوریال تغذیه می‌کند.",
+   "usage": "Histotroph from the uterine glands nourishes the early conceptus in a sow.",
+   "dict": {
+    "histotroph": "هیستوتروف",
+    "uterine": "رحمی",
+    "glands": "غدد",
+    "nourishes": "تغذیه می‌کند",
+    "early": "اولیه",
+    "conceptus": "محصول لقاح",
+    "sow": "خوک ماده"
+   },
+   "factIds": [
+    "PY3-179"
+   ],
+   "aliases": [
+    "uterine milk"
+   ],
+   "forms": [
+    "histotrophic"
+   ],
+   "audit": {
+    "rank": 179,
+    "why": "تغذیه‌ی جنین در جفت اپی‌تلیوکوریال؛ فکت انواع جفت",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-190",
+   "en": "Fetal hypothalamic-pituitary-adrenal axis",
+   "fa": "محور هیپوتالاموس-هیپوفیز-آدرنال جنین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "محوری که با بلوغ در پایان آبستنی کورتیزول جنین را بالا می‌برد و در نشخوارکنندگان زایمان و بلوغ ریه را راه می‌اندازد.",
+   "usage": "A mature fetal hypothalamic-pituitary-adrenal axis triggers parturition in sheep.",
+   "dict": {
+    "mature": "بالغ",
+    "fetal": "جنینی",
+    "hypothalamic-pituitary-adrenal": "هیپوتالاموس-هیپوفیز-آدرنال",
+    "axis": "محور",
+    "triggers": "برمی‌انگیزد",
+    "parturition": "زایمان",
+    "sheep": "گوسفند"
+   },
+   "factIds": [
+    "PY3-171",
+    "PY3-195"
+   ],
+   "audit": {
+    "rank": 181,
+    "why": "ماشه‌ی زایمان در نشخوارکننده؛ فکت کورتیزول جنین",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-093"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-169",
+   "en": "Endometrial cup",
+   "fa": "کاپ آندومتریال",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "ساختارهای تروفوبلاستی دیواره‌ی رحم مادیان آبستن که eCG ترشح می‌کنند و در میانه‌ی آبستنی تحلیل می‌روند.",
+   "usage": "Endometrial cups produce eCG for a limited period in early pregnancy.",
+   "dict": {
+    "endometrial": "آندومتریال",
+    "cups": "کاپ‌ها",
+    "produce": "تولید می‌کنند",
+    "ecg": "eCG",
+    "limited": "محدود",
+    "period": "دوره",
+    "early": "آغاز",
+    "pregnancy": "آبستنی"
+   },
+   "factIds": [
+    "PY3-169"
+   ],
+   "faAliases": [
+    "کاپ‌های آندومتریال"
+   ],
+   "audit": {
+    "rank": 193,
+    "why": "منبع eCG مادیان؛ فکت eCG",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 17
+    }
+   }
+  },
+  {
+   "id": "T-PY3-189",
+   "en": "Placental lactogen",
+   "fa": "لاکتوژن جفتی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون جفت نشخوارکنندگان و پریمات‌ها که با اثری شبیه GH و پرولاکتین رشد جنین و پستان را تقویت می‌کند.",
+   "usage": "Placental lactogen helps prepare the mammary gland for lactation.",
+   "dict": {
+    "placental": "جفتی",
+    "lactogen": "لاکتوژن",
+    "helps": "کمک می‌کند",
+    "prepare": "آماده کند",
+    "mammary": "پستانی",
+    "gland": "غده",
+    "lactation": "شیردهی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 195,
+    "why": "هورمون جفتی؛ پیوند با شیردهی",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-097"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 17
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-187",
+   "en": "Hippomane",
+   "fa": "هیپومان",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "توده‌ی نرم و شناور در مایع آلانتوئید مادیان که یافته‌ای طبیعی و بی‌خطر است و از رسوب ترشحات ساخته می‌شود.",
+   "usage": "Hippomanes float freely in the allantoic fluid of a normal mare.",
+   "dict": {
+    "hippomanes": "هیپومان‌ها",
+    "float": "شناورند",
+    "freely": "آزادانه",
+    "allantoic": "آلانتوئیدی",
+    "fluid": "مایع",
+    "normal": "طبیعی",
+    "mare": "مادیان"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 200,
+    "why": "یافته‌ی ویژه‌ی پرده‌های جنینی اسب؛ فکتی ندارد",
+    "sources": [
+     "Guyton 13th ch.83",
+     "Ganong 25th ch.22",
+     "Cunningham ch.38*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 1,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 15
+    }
+   },
+   "curriculumRole": "extended"
+  }
+ ]
+}

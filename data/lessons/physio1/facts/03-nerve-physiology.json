@@ -1,0 +1,1513 @@
+{
+ "schema": 1,
+ "lesson": "physio1",
+ "topic": "physio1.s3",
+ "facts": [
+  {
+   "id": "PY1-120",
+   "level": "basic",
+   "q": "پتانسیل استراحت غشا",
+   "a": "حدود -۷۰mV (داخل منفی)؛ در عضله قلبی حدود -۹۰mV",
+   "anchor": "-۷۰ = پتانسیل استراحت",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [
+    "پتانسیل عمل"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هایپرکالمی ← دپلاریزاسیون"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "cda99273"
+   ]
+  },
+  {
+   "id": "PY1-121",
+   "level": "basic",
+   "q": "اثر غلظت K⁺ خارج‌سلولی بر پتانسیل استراحت",
+   "a": "افزایش K⁺ خارج‌سلولی ← کاهش گرادیان ← دپلاریزاسیون و غیرفعال‌شدن کانال Na⁺ / کاهش K⁺ خارج‌سلولی ← هیپرپلاریزاسیون و کاهش تحریک‌پذیری",
+   "anchor": "هیپرکالمی = دپلاریزه / هیپوکالمی = هیپرپلاریزه",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [
+    "هیپرکالمی (دپلاریزاسیون) / هیپوکالمی (هیپرپلاریزاسیون)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "ضعف عضلانی و گردن‌افتادگی در پلی‌میوپاتی هیپوکالمیک گربه"
+   ],
+   "exception": [],
+   "rev": 2,
+   "hashAliases": [
+    "0e17bd75"
+   ]
+  },
+  {
+   "id": "PY1-122",
+   "level": "basic",
+   "q": "پتانسیل عمل (Action potential)",
+   "a": "موج الکتریکی خودتقویت‌شونده در غشای تحریک‌پذیر",
+   "anchor": "پتانسیل = موج",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [
+    "پتانسیل استراحت"
+   ],
+   "similar": [],
+   "children": [
+    "دپلاریزاسیون",
+    "ریپلاریزاسیون"
+   ],
+   "clinical": [
+    "داروهای ضدآریتمی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-123",
+   "level": "basic",
+   "q": "تفاوت دپلاریزاسیون و ریپلاریزاسیون",
+   "a": "دپلاریزاسیون: ورود Na ← کاهش بار منفی / ریپلاریزاسیون: خروج K ← برگشت",
+   "anchor": "Na = دپلاریزاسیون / K = ریپلاریزاسیون",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "اختلال کانال Na یا K = آریتمی"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "45da018e"
+   ]
+  },
+  {
+   "id": "PY1-124",
+   "level": "basic",
+   "q": "آستانه (Threshold)",
+   "a": "حداقل دپلاریزاسیون لازم برای پتانسیل عمل (حدود -۵۵mV)",
+   "anchor": "آستانه = مرز",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کاهش آستانه = تحریک‌پذیری بالا"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-125",
+   "level": "basic",
+   "q": "قانون همه یا هیچ (All-or-none)",
+   "a": "پتانسیل عمل یا کامل ایجاد می‌شود یا اصلاً نه",
+   "anchor": "همه یا هیچ",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [
+    "پتانسیل‌های تدریجی (Graded)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "پتانسیل تدریجی در سیناپس"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-126",
+   "level": "basic",
+   "q": "تفاوت دوره تحریک‌ناپذیری مطلق و نسبی",
+   "a": "مطلق: هیچ محرکی پتانسیل جدید نمی‌سازد / نسبی: فقط محرک قوی‌تر",
+   "anchor": "مطلق = هیچ / نسبی = قوی‌تر",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "دوره طولانی در عضله قلبی = ضدتتانی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-127",
+   "level": "basic",
+   "q": "نقش غلاف میلین",
+   "a": "عایق آکسون — افزایش سرعت هدایت و کاهش مصرف انرژی",
+   "anchor": "میلین = عایق",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [
+    "آکسون بدون میلین"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "دمیلیناسیون = کاهش سرعت"
+   ],
+   "exception": [
+    "در CNS میلین از الیگودندروسیت است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-128",
+   "level": "basic",
+   "q": "هدایت جهشی (Saltatory conduction)",
+   "a": "پرش پیام از یک گره رانویه به گره بعدی — سرعت بالا",
+   "anchor": "سالت = پرش",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "هدایت پیوسته"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "دمیلیناسیون = هدایت پیوسته و کند"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-129",
+   "level": "basic",
+   "q": "گره رانویه (Node of Ranvier)",
+   "a": "فاصله بین بخش‌های میلین — تمرکز کانال‌های Na ولتاژی",
+   "anchor": "گره = فاصله Na",
+   "sources": [
+    "Guyton 13th, ch.5"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هدف آسیب ایمنی در GBS"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-130",
+   "level": "basic",
+   "q": "تفاوت سیناپس شیمیایی و الکتریکی",
+   "a": "شیمیایی: با ناقل و تأخیر / الکتریکی: اتصال شکافی، مستقیم و سریع",
+   "anchor": "شیمیایی = ناقل / الکتریکی = مستقیم",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "اتصال شکافی در عضله قلبی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-131",
+   "level": "basic",
+   "q": "نقش شکاف سیناپسی",
+   "a": "فاصله ۲۰-۴۰ نانومتر بین پایانه پیش‌سیناپسی و غشای پس‌سیناپسی",
+   "anchor": "شکاف = فاصله کوچک",
+   "sources": [
+    "Guyton 13th, ch.45"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تجزیه ناقل در شکاف (AChE)"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-132",
+   "level": "basic",
+   "q": "نقش انتقال‌دهنده عصبی (Neurotransmitter)",
+   "a": "ماده شیمیایی آزادشده از پایانه که پاسخ پس‌سیناپسی ایجاد می‌کند",
+   "anchor": "ناقل = پیام‌بر",
+   "sources": [
+    "Guyton 13th, ch.45"
+   ],
+   "contrast": [
+    "هورمون (دوربرد)"
+   ],
+   "similar": [],
+   "children": [
+    "ACh",
+    "نوراپی‌نفرین",
+    "دوپامین",
+    "GABA",
+    "گلوتامات"
+   ],
+   "clinical": [
+    "هدف داروهای روان‌پزشکی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-133",
+   "level": "basic",
+   "q": "نقش استیل‌کولین (ACh)",
+   "a": "ناقل تحریکی در صفحه انتهایی حرکتی و گانگلیون خودکار",
+   "anchor": "ACh = تحریکی",
+   "sources": [
+    "Guyton 13th, ch.45"
+   ],
+   "contrast": [
+    "GABA (مهاری)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "میاستنی گراویس"
+   ],
+   "exception": [
+    "در بعضی سیناپس‌های خودکار مهاری هم هست"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-134",
+   "level": "basic",
+   "q": "تفاوت EPSP و IPSP",
+   "a": "EPSP: دپلاریزاسیون کوچک (تحریکی) / IPSP: هایپرپلاریزاسیون (مهاری)",
+   "anchor": "EPSP = تحریکی / IPSP = مهاری",
+   "sources": [
+    "Guyton 13th, ch.45"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بنزودیازپین‌ها با GABA سبب IPSP می‌شوند"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-135",
+   "level": "basic",
+   "q": "تفاوت جمع‌بندی مکانی و زمانی",
+   "a": "مکانی: جمع EPSPها از نقاط مختلف / زمانی: جمع EPSPهای پشت سر هم",
+   "anchor": "مکانی = فضا / زمانی = زمان",
+   "sources": [
+    "Guyton 13th, ch.45"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "جمع‌بندی برای رسیدن به آستانه لازم است"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-136",
+   "level": "basic",
+   "q": "نقش صفحه انتهایی حرکتی",
+   "a": "تماس آکسون حرکتی با فیبر عضلانی — انتقال ACh",
+   "anchor": "صفحه = اتصال",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "میاستنی گراویس (کاهش گیرنده ACh)"
+   ],
+   "exception": [
+    "در عضله صاف اتصالات متغیر است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-137",
+   "level": "basic",
+   "q": "نقش قوس بازتابی (Reflex arc)",
+   "a": "گیرنده ← عصب حسی ← مرکز ← عصب حرکتی ← effector",
+   "anchor": "قوس = مسیر",
+   "sources": [
+    "Guyton 13th, ch.55"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "رفلکس زانو"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "413700f4"
+   ]
+  },
+  {
+   "id": "PY1-138",
+   "level": "basic",
+   "q": "تفاوت سیستم عصبی خودکار و سوماتیک",
+   "a": "خودکار: غیرارادی (اعضای داخلی) / سوماتیک: ارادی (عضلات اسکلتی)",
+   "anchor": "خودکار = غیرارادی / سوماتیک = ارادی",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [
+    "سمپاتیک",
+    "پاراسمپاتیک",
+    "انتریک"
+   ],
+   "clinical": [
+    "داروهای خودکار"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-139",
+   "level": "basic",
+   "q": "تفاوت سمپاتیک و پاراسمپاتیک",
+   "a": "سمپاتیک: جنگ و گریز / پاراسمپاتیک: استراحت و گوارش",
+   "anchor": "سمپاتیک = فرار / پارا = آرامش",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [
+    "پاراسمپاتیک"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "آدرنالین، آتروپین"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-140",
+   "level": "basic",
+   "q": "تفاوت ناقل سمپاتیک و پاراسمپاتیک",
+   "a": "سمپاتیک: نوراپی‌نفرین (پس‌گانگلیونی) / پاراسمپاتیک: ACh (هر دو)",
+   "anchor": "سمپاتیک = نورا / پارا = ACh",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هدف داروهای خودکار"
+   ],
+   "exception": [
+    "غده آدرنال سمپاتیک با ACh"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-141",
+   "level": "basic",
+   "q": "نقش گیرنده آلفا-۱",
+   "a": "در عضله صاف عروق — انقباض (وازوکنستریکشن)",
+   "anchor": "آلفا-۱ = انقباض",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [
+    "بتا-۲ (شل)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هدف داروهای فشار خون"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-142",
+   "level": "basic",
+   "q": "نقش گیرنده بتا-۱",
+   "a": "در قلب — افزایش ضربان و قدرت انقباض",
+   "anchor": "بتا-۱ = قلب",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [
+    "بتا-۲ (روده و ریه)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بتا-بلاکر (پروپرانولول)"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-143",
+   "level": "basic",
+   "q": "مدولای آدرنال به‌عنوان گانگلیون سمپاتیک تغییریافته",
+   "a": "الیاف پیش‌گانگلیونی کولینرژیک مستقیماً مدولا را عصب‌دهی می‌کنند؛ ACh (نیکوتینیک) ← ترشح اپی‌نفرین (عمدتاً) و نوراپی‌نفرین به خون",
+   "anchor": "مدولا = پیش‌گانگلیونی مستقیم / اپی‌نفرین",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "فئوکروموسیتوم: ترشح بیش از حد کاتکول‌آمین‌ها"
+   ],
+   "exception": [
+    "تنها اندامی که الیاف پیش‌گانگلیونی سمپاتیک بدون گانگلیون واسط به آن می‌رسند"
+   ],
+   "rev": 2,
+   "hashAliases": [
+    "ce9e1bd8"
+   ]
+  },
+  {
+   "id": "PY1-144",
+   "level": "basic",
+   "q": "سه نوع حس پیکری",
+   "a": "مکانیکی، حرارتی، درد",
+   "anchor": "۳ نوع حس پیکری",
+   "sources": [
+    "Guyton 13th, ch.47"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [
+    "لامسه",
+    "فشار",
+    "درد",
+    "حرارت",
+    "حس عمقی"
+   ],
+   "clinical": [
+    "اختلال حس در آسیب نخاع"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-145",
+   "level": "basic",
+   "q": "مسیر حس لامسه در نخاع",
+   "a": "ستون خلفی-لمنسیکوس داخلی ← قشر حسی",
+   "anchor": "خلفی = لامسه",
+   "sources": [
+    "Guyton 13th, ch.47"
+   ],
+   "contrast": [
+    "اسپاینوتالامیک (درد و حرارت)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "آسیب ستون خلفی = آتاکسی حسی"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "6b75ab07"
+   ]
+  },
+  {
+   "id": "PY1-146",
+   "level": "basic",
+   "q": "تفاوت ناقل عصبی و هورمون",
+   "a": "ناقل: محلی، سریع، سیناپس / هورمون: دوربرد، آهسته، خون",
+   "anchor": "ناقل = سیناپس / هورمون = خون",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [
+    "نوروهورمون هر دو نقش را دارد"
+   ],
+   "children": [],
+   "clinical": [
+    "نوراپی‌نفرین هر دو نقش"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-147",
+   "level": "basic",
+   "q": "نقش مخچه در حرکت",
+   "a": "هماهنگی، تعادل و تنظیم حرکات دقیق",
+   "anchor": "مخچه = هماهنگی",
+   "sources": [
+    "Guyton 13th, ch.57"
+   ],
+   "contrast": [
+    "عقده‌های قاعده‌ای (شروع حرکت)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "آتاکسی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-148",
+   "level": "basic",
+   "q": "نقش عقده‌های قاعده‌ای",
+   "a": "شروع و تنظیم حرکات ارادی و کنترل تون عضلانی",
+   "anchor": "قاعده‌ای = شروع",
+   "sources": [
+    "Guyton 13th, ch.57"
+   ],
+   "contrast": [
+    "مخچه (هماهنگی)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "پارکینسون"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-149",
+   "level": "basic",
+   "q": "نقش دوپامین در جسم سیاه",
+   "a": "مسیر نیگرواستریاتال — کنترل حرکت",
+   "anchor": "جسم سیاه = حرکت",
+   "sources": [
+    "Guyton 13th, ch.57"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "پارکینسون (کمبود دوپامین)"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-150",
+   "level": "basic",
+   "q": "نقش GABA در CNS",
+   "a": "ناقل مهاری اصلی مغز — ایجاد IPSP",
+   "anchor": "GABA = مهاری",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "گلوتامات (تحریکی)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بنزودیازپین و باربیتورات"
+   ],
+   "exception": [
+    "در نخاع گلیسین هم مهاری است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-151",
+   "level": "basic",
+   "q": "نقش گلیسین در نخاع",
+   "a": "ناقل مهاری در نخاع و ساقه مغز",
+   "anchor": "گلیسین = مهاری",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "گلوتامات (تحریکی)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "استریکنین آنتاگونیست گلیسین است"
+   ],
+   "exception": [
+    "در نخاع گلیسین غالب است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-152",
+   "level": "basic",
+   "q": "نقش نوروپپتید Y (NPY)",
+   "a": "ناقل آهسته — تنظیم اشتها و درد",
+   "anchor": "NPY = اشتها",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "لپتین (سیری)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "چاقی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-153",
+   "level": "basic",
+   "q": "نقش سروتونین در خواب",
+   "a": "ناقل در تنظیم خواب و خلق",
+   "anchor": "سروتونین = خواب",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "نوراپی‌نفرین (بیداری)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "ضدافسردگی‌ها"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-154",
+   "level": "basic",
+   "q": "نقش استیل‌کولین در بیداری",
+   "a": "ناقل در سیستم فعال‌کننده مشبک (RAS)",
+   "anchor": "ACh = بیداری",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "GABA (خواب)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بیهوشی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-155",
+   "level": "basic",
+   "q": "نقش نوراپی‌نفرین در بیداری",
+   "a": "ناقل در لوکوس سرولئوس — بیداری و توجه",
+   "anchor": "نورا = بیداری",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "GABA (خواب)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بیهوشی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-156",
+   "level": "basic",
+   "q": "نقش دوپامین در پاداش",
+   "a": "مسیر مزولیمبیک — پاداش و اعتیاد",
+   "anchor": "دوپامین = پاداش",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "آمفتامین و کوکائین مسیر دوپامینی پاداش را فعال می‌کنند"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-157",
+   "level": "basic",
+   "q": "نقش اندورفین در ورزش",
+   "a": "افزایش در ورزش — احساس سرخوشی",
+   "anchor": "اندورفین = ورزش",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [
+    "انکفالین"
+   ],
+   "children": [],
+   "clinical": [],
+   "exception": [
+    "در اسب اندورفین بالا می‌رود"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-158",
+   "level": "basic",
+   "q": "عوامل تعیین‌کننده سرعت هدایت آکسون",
+   "a": "قطر آکسون، میلین، دما و دانسیته کانال Na",
+   "anchor": "قطر + میلین = سرعت",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هیپوترمی = کاهش سرعت هدایت"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-159",
+   "level": "basic",
+   "q": "مکانیزم سم کزاز (Tetanospasmin)",
+   "a": "مهار نورون‌های مهاری نخاع ← اسپاسم",
+   "anchor": "کزاز = بی‌مهار",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "بوتولینوم (فلج شل)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "واکسن کزاز"
+   ],
+   "exception": [
+    "اسب بسیار حساس است"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "1a794cf3"
+   ]
+  },
+  {
+   "id": "PY1-160",
+   "level": "basic",
+   "q": "نقش LTP در یادگیری",
+   "a": "تقویت طولانی‌مدت سیناپس — وابسته به NMDA و ورود Ca",
+   "anchor": "LTP = یادگیری",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "LTD (ضعیف‌سازی)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "آلزایمر"
+   ],
+   "exception": [
+    "در هیپوکامپ بهترین مطالعه شده است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-161",
+   "level": "basic",
+   "q": "نقش LTD در حافظه",
+   "a": "ضعیف‌سازی طولانی‌مدت سیناپس — وابسته به Ca و فسفاتازها",
+   "anchor": "LTD = ضعیف‌سازی",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "LTP"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تنظیم حافظه و یادگیری"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-162",
+   "level": "basic",
+   "q": "نقش autoreceptor آلفا-۲",
+   "a": "مهار آزادسازی نوراپی‌نفرین از پایانه پیش‌سیناپسی",
+   "anchor": "آلفا-۲ = بازخورد منفی",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "آگونیست آلفا-۲ = کاهش فشار خون"
+   ],
+   "exception": [
+    "در بعضی عروق آلفا-۲ انقباض می‌دهد"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-163",
+   "level": "basic",
+   "q": "نقش هیپوتالاموس در تنظیم حرارت",
+   "a": "مرکز تنظیم دما — پاسخ به سرما/گرما با لرز یا تعریق",
+   "anchor": "هیپو = ترموستات",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تب و هایپرترمی"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-164",
+   "level": "basic",
+   "q": "رفلکس‌های تک‌سیناپسی و چندسیناپسی",
+   "a": "کششی (مثل پاتلا): تک‌سیناپسی، عصب حسی ← عصب حرکتی / فلکسور-پس‌کشیدن: چندسیناپسی با بین‌نورون؛ رفلکس اکستانسور متقاطع",
+   "anchor": "کششی = ۱ سیناپس / فلکسور = چند",
+   "sources": [
+    "Ganong 25th, ch.12"
+   ],
+   "contrast": [
+    "رفلکس معکوس گلژی: مهار"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "معاینه عصبی: رفلکس پاتلا و پس‌کشیدن اندام"
+   ],
+   "exception": [],
+   "rev": 2
+  },
+  {
+   "id": "PY1-165",
+   "level": "basic",
+   "q": "نشانه‌های نورون حرکتی فوقانی و تحتانی",
+   "a": "UMN: هیپررفلکسی، اسپاستیسیته، آتروفی کم / LMN: شلی، هیپورفلکسی، آتروفی سریع",
+   "anchor": "UMN = اسپاستیک / LMN = شل + آتروفی",
+   "sources": [
+    "Ganong 25th, ch.12",
+    "Cunningham 5th, ch.9"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "ضایعه T3-L3 سگ: UMN اندام خلفی؛ L4-S3: LMN"
+   ],
+   "exception": [],
+   "rev": 2
+  },
+  {
+   "id": "PY1-166",
+   "level": "challenge",
+   "q": "حالات کانال Na ولتاژی",
+   "a": "استراحت (بسته) ← فعال (باز) ← غیرفعال (بسته)؛ غیرفعالیت تا ریپلاریزاسیون ادامه دارد",
+   "anchor": "Na = باز/غیرفعال",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بی‌حسی موضعی با مهار کانال Na"
+   ],
+   "exception": [
+    "در عضله قلبی کانال Ca فاز پلاتو را می‌سازد"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "9a78902c"
+   ],
+   "termOrder": [
+    "PY1-T017",
+    "PY1-T024",
+    "PY1-T064",
+    "PY1-T065",
+    "PY1-T113",
+    "PY1-T168"
+   ]
+  },
+  {
+   "id": "PY1-167",
+   "level": "challenge",
+   "q": "نقش کانال K تأخیری (Delayed rectifier)",
+   "a": "باز شدن کندتر در دپلاریزاسیون ← خروج K ← ریپلاریزاسیون",
+   "anchor": "K تأخیری = ریپلاریزاسیون",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "داروهای ضدآریتمی"
+   ],
+   "exception": [
+    "در عضله قلبی فاز ۳ را می‌سازد"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "e2b1066f"
+   ]
+  },
+  {
+   "id": "PY1-168",
+   "level": "challenge",
+   "q": "ثابت طول (Length constant) و ثابت زمان (Time constant)",
+   "a": "طول: هرچه مقاومت غشا بیشتر و مقاومت داخلی کمتر ← انتشار بیشتر / زمان: ظرفیت خازنی × مقاومت",
+   "anchor": "طول = انتشار / زمان = سرعت تغییر",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "آکسون ضخیم‌تر = طول ثابت بیشتر"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "7e1f077d"
+   ]
+  },
+  {
+   "id": "PY1-169",
+   "level": "challenge",
+   "q": "وابستگی آزادسازی ناقل به Ca",
+   "a": "ورود Ca از کانال ولتاژی پیش‌سیناپسی ← اگزوسیتوز وزیکول",
+   "anchor": "Ca = آزادسازی",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "کاهش Ca = کاهش آزادسازی ناقل"
+   ],
+   "exception": [
+    "در سیناپس الکتریکی Ca لازم نیست"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "3109e2ed"
+   ]
+  },
+  {
+   "id": "PY1-170",
+   "level": "challenge",
+   "q": "آزادسازی کوانتومی ناقل",
+   "a": "هر وزیکول = یک کوانتوم؛ mEPP ناشی از آزادسازی تصادفی تک وزیکول است",
+   "anchor": "کوانتوم = وزیکول",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "میاستنی گراویس کاهش گیرنده پس‌سیناپسی است"
+   ],
+   "exception": [
+    "در صفحه انتهایی حرکتی کوانتوم واضح است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-171",
+   "level": "challenge",
+   "q": "مکانیزم سم بوتولینوم",
+   "a": "تجزیه SNARE ← مهار آزادسازی ACh ← فلج شل",
+   "anchor": "بوتولینوم = SNARE",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "سم کزاز (مهار مهاری)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بوتولیسم در دام و بوتاکس"
+   ],
+   "exception": [
+    "نوع A در درمان اسپاسم"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "1ffa5108"
+   ]
+  },
+  {
+   "id": "PY1-172",
+   "level": "challenge",
+   "q": "تفاوت مهار پیش‌سیناپسی و پس‌سیناپسی",
+   "a": "پیش: کاهش آزادسازی ناقل / پس: هایپرپلاریزاسیون یا کاهش تحریک‌پذیری",
+   "anchor": "پیش = آزادسازی / پس = پاسخ",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "GABA-B در مهار پیش‌سیناپسی"
+   ],
+   "exception": [
+    "در نخاع هر دو دیده می‌شود"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-173",
+   "level": "challenge",
+   "q": "نقش مهار Mg در گیرنده NMDA",
+   "a": "در حالت استراحت کانال با Mg مسدود است؛ دپلاریزاسیون + گلوتامات ← باز شدن",
+   "anchor": "NMDA = Mg block",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "صرع و آلزایمر"
+   ],
+   "exception": [
+    "AMPA چنین مهار Mg ندارد"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "33005837"
+   ]
+  },
+  {
+   "id": "PY1-174",
+   "level": "challenge",
+   "q": "نقش AMPA در LTP",
+   "a": "کانال Na سریع — دپلاریزاسیون اولیه برای رفع مهار Mg از NMDA",
+   "anchor": "AMPA = سریع",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "NMDA (آهسته)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هدف داروهای تقویت شناخت"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-175",
+   "level": "challenge",
+   "q": "تفاوت GABA-A و GABA-B",
+   "a": "GABA-A: کانال Cl / GABA-B: G-protein و کانال K/Ca",
+   "anchor": "A = Cl / B = G-protein",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بنزودیازپین روی GABA-A"
+   ],
+   "exception": [
+    "GABA-B در مهار پیش‌سیناپسی"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-176",
+   "level": "challenge",
+   "q": "زیرگروه‌های گیرنده گلوتامات",
+   "a": "یونوتروپیک: NMDA، AMPA، کاینات / متابوتروپیک: mGluR",
+   "anchor": "گلوتامات = NMDA/AMPA",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "صرع و آسیب ایسکمی"
+   ],
+   "exception": [
+    "mGluR آهسته است"
+   ],
+   "rev": 1
+  },
+  {
+   "id": "PY1-177",
+   "level": "challenge",
+   "q": "تفاوت سیگنالینگ D1 و D2 دوپامین",
+   "a": "D1: Gs ← افزایش cAMP / D2: Gi ← کاهش cAMP",
+   "anchor": "D1 = تحریکی / D2 = مهاری",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "داروهای پارکینسون و اسکیزوفرنی"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "10a0f706"
+   ]
+  },
+  {
+   "id": "PY1-178",
+   "level": "challenge",
+   "q": "حساسیت افزایش‌یافته پس از دنرواسیون",
+   "a": "قطع عصب ← افزایش گیرنده‌ها ← پاسخ شدید به ناقل",
+   "anchor": "دنرواسیون = حساسیت",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "سندرم هورنر و حساسیت به آگونیست"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "c6c41c06"
+   ]
+  },
+  {
+   "id": "PY1-179",
+   "level": "challenge",
+   "q": "مهار بازگشتی توسط سلول‌های رنشاو",
+   "a": "شاخهٔ کولترال آکسون نورون حرکتی α، سلول رنشاو را فعال می‌کند؛ این بین‌نورون با گلیسین نورون حرکتی را مهار می‌کند؛ مهار گلیسین (استریکنین) ← اسپاسم و تشنج",
+   "anchor": "رنشاو = مهار بازگشتی / گلیسین",
+   "sources": [
+    "Guyton 13th, ch.55",
+    "Ganong 25th, ch.6"
+   ],
+   "contrast": [
+    "مهار متقابل (آنتاگونیست‌ها)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "مسمومیت با استریکنین (گیرندهٔ گلیسین را مهار می‌کند) ← تشنج و اسپاسم عضلانی"
+   ],
+   "exception": [],
+   "rev": 2,
+   "hashAliases": [
+    "403fbde9"
+   ]
+  },
+  {
+   "id": "PY1-180",
+   "level": "challenge",
+   "q": "رفلکس کمو‌رسپتور",
+   "a": "کاهش PO2، افزایش PCO2 و H+ ← تحریک مرکز تنفسی",
+   "anchor": "کمو = تنفس",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هیپوکسی مزمن در بیماری قلبی"
+   ],
+   "exception": [
+    "کمو‌رسپتور مرکزی به PCO2 حساس است"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "c55b027f"
+   ]
+  },
+  {
+   "id": "PY1-181",
+   "level": "challenge",
+   "q": "تطابق گیرنده‌های حسی: فازیک و تونیک",
+   "a": "فازیک (سریع‌تطابق) مثل پاچینی: فقط شروع و پایان تحریک / تونیک (کندتطابق) مثل مرکل و دوک عضلانی: تحریک پایدار را گزارش می‌کنند",
+   "anchor": "فازیک = تغییر / تونیک = پایدار",
+   "sources": [
+    "Guyton 13th, ch.47",
+    "Ganong 25th, ch.8"
+   ],
+   "contrast": [
+    "فازیک (سریع) / تونیک (کند)"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "حس ارتعاش (پاچینی) در معاینهٔ عصبی"
+   ],
+   "exception": [],
+   "rev": 2
+  },
+  {
+   "id": "PY1-182",
+   "level": "challenge",
+   "q": "تفاوت مسیر اسپاینوتالامیک و اسپاینورتیکولار",
+   "a": "اسپاینوتالامیک: درد تیز و موضعی / اسپاینورتیکولار: درد مبهم و عاطفی",
+   "anchor": "تالامیک = تیز / رتیکولار = مبهم",
+   "sources": [
+    "Guyton 13th, ch.47"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "درد مزمن"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-183",
+   "level": "challenge",
+   "q": "مکانیزم درد ارجاعی (Referred pain)",
+   "a": "هم‌گرایی ورودی احشایی و پوستی در نخاع ← مغز محل پوست را حس می‌کند",
+   "anchor": "ارجاعی = هم‌گرایی",
+   "sources": [
+    "Guyton 13th, ch.47"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "درد قلبی در بازوی چپ"
+   ],
+   "exception": [
+    "در دام درد ارجاعی کمتر توصیف می‌شود"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "2a56af35"
+   ]
+  },
+  {
+   "id": "PY1-184",
+   "level": "challenge",
+   "q": "نظریه کنترل دروازه‌ای درد",
+   "a": "تحریک فیبرهای Aβ مهاری interneuron را فعال ← کاهش انتقال درد",
+   "anchor": "دروازه = Aβ",
+   "sources": [
+    "Guyton 13th, ch.47"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "TENS برای درد"
+   ],
+   "exception": [
+    "در فیبرهای C دروازه باز می‌شود"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "c32b3cab"
+   ]
+  },
+  {
+   "id": "PY1-185",
+   "level": "challenge",
+   "q": "مسیر نزولی ضد درد",
+   "a": "PAG ← رافه مگنوس ← نخاع خلفی ← مهار درد",
+   "anchor": "PAG = ضد درد",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [
+    "مسیر صعودی درد"
+   ],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "تحریک الکتریکی PAG"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "f608ea6b"
+   ]
+  },
+  {
+   "id": "PY1-186",
+   "level": "challenge",
+   "q": "تفاوت گیرنده‌های اپیوئیدی mu، kappa و delta",
+   "a": "mu: analgesia و تنفس / kappa: analgesia نخاعی / delta: تعدیل درد",
+   "anchor": "mu = اصلی",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "مورفین آگونیست mu"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-187",
+   "level": "challenge",
+   "q": "مراحل خواب و EEG",
+   "a": "NREM (N1-N3) و REM؛ REM شبیه بیداری با آتونی عضلانی",
+   "anchor": "REM = آتونی",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "اختلال خواب"
+   ],
+   "exception": [],
+   "rev": 1
+  },
+  {
+   "id": "PY1-188",
+   "level": "challenge",
+   "q": "نقش سیستم فعال‌کننده مشبک (RAS)",
+   "a": "تحریک RAS ← بیداری؛ آسیب آن ← coma",
+   "anchor": "RAS = بیداری",
+   "sources": [
+    "Guyton 13th, ch.61"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "بیهوشی با مهار RAS"
+   ],
+   "exception": [],
+   "rev": 1,
+   "hashAliases": [
+    "85d9f6e3"
+   ]
+  },
+  {
+   "id": "PY1-189",
+   "level": "challenge",
+   "q": "نقش سد خونی-مغزی (BBB)",
+   "a": "tight junction اندوتلیوم ← محدودیت عبور مولکول‌های بزرگ",
+   "anchor": "BBB = tight junction",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "مننژیت و داروهای عبورکننده"
+   ],
+   "exception": [
+    "در ناحیه postrema BBB ندارد"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "8a96a827"
+   ]
+  },
+  {
+   "id": "PY1-190",
+   "level": "challenge",
+   "q": "تولید و گردش CSF",
+   "a": "تولید توسط شبکه کوروئید ← بطن‌ها ← فضای زیرآراکنوئید ← جذب در ویلی‌های آراکنوئید",
+   "anchor": "CSF = شبکه کوروئید",
+   "sources": [
+    "Ganong 25th, ch.4"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "هیدروسفالی"
+   ],
+   "exception": [
+    "در برخی نژادهای سگ سندرم CSF شایع است"
+   ],
+   "rev": 1,
+   "hashAliases": [
+    "3f856ec3"
+   ]
+  },
+  {
+   "id": "PY1-191",
+   "level": "challenge",
+   "q": "وضعیت شیف-شرینگتون",
+   "a": "ضایعه حاد T3-L3: اکستانسور شدن اندام قدامی با فلج اندام خلفی؛ فلج نخاعی بدون از دست رفتن حس درد عمقی لزوماً",
+   "anchor": "شیف-شرینگتون = اندام قدامی سفت + خلفی فلج",
+   "sources": [
+    "Ganong 25th, ch.12",
+    "Cunningham 5th, ch.9"
+   ],
+   "contrast": [],
+   "similar": [],
+   "children": [],
+   "clinical": [
+    "علامت ضایعه نخاعی حاد T3-L3؛ پیش‌آگهی به حس درد عمقی وابسته است"
+   ],
+   "exception": [],
+   "rev": 2
+  }
+ ]
+}

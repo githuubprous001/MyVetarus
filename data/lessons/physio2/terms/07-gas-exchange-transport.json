@@ -1,0 +1,677 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s7",
+ "terms": [
+  {
+   "id": "T-PY2-057",
+   "en": "Oxygen–hemoglobin dissociation curve",
+   "fa": "منحنی تفکیک اکسیژن-هموگلوبین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نمودار S‌شکل که نشان می‌دهد درصد اشباع هموگلوبین با اکسیژن چگونه با فشار جزئی اکسیژن تغییر می‌کند.",
+   "usage": "A rightward shift of the dissociation curve releases more oxygen to tissues.",
+   "dict": {
+    "rightward": "به سمت راست",
+    "shift": "جابه‌جایی",
+    "dissociation": "تفکیک",
+    "curve": "منحنی",
+    "releases": "آزاد می‌کند",
+    "more": "بیشتر",
+    "oxygen": "اکسیژن",
+    "tissues": "بافت‌ها"
+   },
+   "factIds": [
+    "PY2-091",
+    "PY2-121"
+   ],
+   "contextMeaning": "منحنی تفکیک اکسیژن",
+   "aliases": [
+    "oxygen dissociation curve",
+    "oxyhemoglobin dissociation curve"
+   ],
+   "audit": {
+    "rank": 17,
+    "why": "نمودار کلیدی تنفس؛ در همه‌ی طرح‌ها",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-062",
+   "en": "Carbonic anhydrase",
+   "fa": "آنهیدراز کربنیک",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آنزیمی که واکنش دی‌اکسید کربن و آب را به اسید کربنیک (و برعکس) بسیار سریع می‌کند.",
+   "usage": "Carbonic anhydrase in red cells speeds carbon dioxide transport.",
+   "dict": {
+    "carbonic": "کربنیک",
+    "anhydrase": "آنهیدراز",
+    "red": "قرمز",
+    "cells": "سلول‌ها",
+    "speeds": "سرعت می‌بخشد",
+    "carbon": "کربن",
+    "dioxide": "دی‌اکسید",
+    "transport": "انتقال"
+   },
+   "factIds": [
+    "PY2-109",
+    "PY2-119",
+    "PY2-147"
+   ],
+   "abbr": "CA",
+   "audit": {
+    "rank": 18,
+    "why": "پل میان تنفس و تعادل اسید-باز کلیه",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-056",
+   "en": "Ventilation–perfusion ratio",
+   "fa": "نسبت تهویه به جریان خون",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نسبت هوای رسیده به آلوئول‌ها به خون رسیده به همان ناحیه؛ در حالت طبیعی نزدیک ۰٫۸ است.",
+   "usage": "A low ventilation-perfusion ratio causes poor oxygenation of blood.",
+   "dict": {
+    "low": "کم",
+    "ventilation-perfusion": "تهویه به جریان خون",
+    "ratio": "نسبت",
+    "causes": "باعث می‌شود",
+    "poor": "ضعیف",
+    "oxygenation": "اکسیژن‌رسانی",
+    "blood": "خون"
+   },
+   "factIds": [
+    "PY2-124",
+    "PY2-122"
+   ],
+   "abbr": "V/Q",
+   "aliases": [
+    "V/Q ratio"
+   ],
+   "audit": {
+    "rank": 44,
+    "why": "توضیح شنت و فضای مرده‌ی فیزیولوژیک",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "prereq": [
+     "T-PY2-052"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-059",
+   "en": "Bohr effect",
+   "fa": "اثر بور",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "کاهش تمایل هموگلوبین به اکسیژن در اثر افزایش CO2 یا کاهش pH که آزادسازی اکسیژن در بافت را بیشتر می‌کند.",
+   "usage": "The Bohr effect helps active muscle receive more oxygen.",
+   "dict": {
+    "bohr": "بور",
+    "effect": "اثر",
+    "helps": "کمک می‌کند",
+    "active": "فعال",
+    "muscle": "عضله",
+    "receive": "دریافت کند",
+    "more": "بیشتر",
+    "oxygen": "اکسیژن"
+   },
+   "factIds": [
+    "PY2-093"
+   ],
+   "audit": {
+    "rank": 45,
+    "why": "سازوکار آزادسازی اکسیژن در بافت",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-057"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-053",
+   "en": "Dalton's law",
+   "fa": "قانون دالتون",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فشار کل مخلوطی از گازها برابر مجموع فشارهای جزئی هر گاز در آن مخلوط است.",
+   "usage": "Dalton predicts that nitrogen contributes most to atmospheric pressure.",
+   "dict": {
+    "dalton": "دالتون",
+    "predicts": "پیش‌بینی می‌کند",
+    "nitrogen": "نیتروژن",
+    "contributes": "سهم دارد",
+    "most": "بیشترین",
+    "atmospheric": "جوی",
+    "pressure": "فشار"
+   },
+   "factIds": [
+    "PY2-114"
+   ],
+   "audit": {
+    "rank": 63,
+    "why": "فکت ۱۱۴",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-055",
+   "en": "Diffusing capacity",
+   "fa": "ظرفیت انتشار",
+   "type": "semi",
+   "tier": 1,
+   "definition": "حجم گازی که در هر دقیقه به‌ازای هر میلی‌متر جیوه اختلاف فشار از غشای تنفسی عبور می‌کند؛ شاخص سهولت تبادل گاز.",
+   "usage": "Lung fibrosis lowers diffusing capacity and limits oxygen uptake.",
+   "dict": {
+    "lung": "ریه",
+    "fibrosis": "فیبروز",
+    "lowers": "کاهش می‌دهد",
+    "diffusing": "انتشاری",
+    "capacity": "ظرفیت",
+    "limits": "محدود می‌کند",
+    "oxygen": "اکسیژن",
+    "uptake": "جذب"
+   },
+   "factIds": [
+    "PY2-086"
+   ],
+   "aliases": [
+    "diffusion capacity"
+   ],
+   "audit": {
+    "rank": 64,
+    "why": "فکت ۰۸۶؛ Guyton ch.40",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-058",
+   "en": "P50",
+   "fa": "P50",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "فشار جزئی اکسیژنی که در آن نیمی از هموگلوبین اشباع است؛ شاخص تمایل هموگلوبین به اکسیژن.",
+   "usage": "A higher P50 means hemoglobin releases oxygen more easily.",
+   "dict": {
+    "higher": "بیشتر",
+    "p": "P50",
+    "means": "یعنی",
+    "hemoglobin": "هموگلوبین",
+    "releases": "آزاد می‌کند",
+    "oxygen": "اکسیژن",
+    "more": "بیشتر",
+    "easily": "به‌آسانی"
+   },
+   "factIds": [
+    "PY2-092"
+   ],
+   "audit": {
+    "rank": 65,
+    "why": "شاخص مقایسه‌ی تمایل Hb در گونه‌ها",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-057"
+    ],
+    "review": "⚠️ بازبینی لازم: معادل فارسی خاصی همان «P50» نوشته شد",
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-063",
+   "en": "Chloride shift",
+   "fa": "جابه‌جایی کلرید",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ورود کلرید به گلبول قرمز در برابر خروج بی‌کربنات برای حفظ بار الکتریکی؛ بخشی از انتقال CO2.",
+   "usage": "The chloride shift keeps red cells electrically balanced.",
+   "dict": {
+    "chloride": "کلرید",
+    "shift": "جابه‌جایی",
+    "keeps": "نگه می‌دارد",
+    "red": "قرمز",
+    "cells": "سلول‌ها",
+    "electrically": "از نظر الکتریکی",
+    "balanced": "متعادل"
+   },
+   "factIds": [
+    "PY2-118"
+   ],
+   "aliases": [
+    "Hamburger shift"
+   ],
+   "audit": {
+    "rank": 66,
+    "why": "تکمیل سازوکار حمل CO2",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-062"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-054",
+   "en": "Henry's law",
+   "fa": "قانون هنری",
+   "type": "semi",
+   "tier": 1,
+   "definition": "قانونی که می‌گوید مقدار گاز حل‌شده در مایع با فشار جزئی آن و ضریب انحلالش متناسب است.",
+   "usage": "Henry predicts that more gas dissolves at higher partial pressure.",
+   "dict": {
+    "henry": "هنری",
+    "predicts": "پیش‌بینی می‌کند",
+    "more": "بیشتر",
+    "gas": "گاز",
+    "dissolves": "حل می‌شود",
+    "higher": "بالاتر",
+    "partial": "جزئی",
+    "pressure": "فشار"
+   },
+   "factIds": [
+    "PY2-114"
+   ],
+   "audit": {
+    "rank": 88,
+    "why": "توضیح انحلال CO2 در مقایسه با O2 (فکت ۱۱۴)",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-060",
+   "en": "2,3-Bisphosphoglycerate",
+   "fa": "۲،۳-بیس‌فسفوگلیسرات",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ترکیبی در گلبول قرمز که با اتصال به هموگلوبین، تمایل آن به اکسیژن را کم و آزادسازی اکسیژن را بیشتر می‌کند.",
+   "usage": "Higher BPG in red cells helps hemoglobin release oxygen.",
+   "dict": {
+    "higher": "بیشتر",
+    "bpg": "BPG",
+    "red": "قرمز",
+    "cells": "سلول‌ها",
+    "helps": "کمک می‌کند",
+    "hemoglobin": "هموگلوبین",
+    "release": "آزاد کند",
+    "oxygen": "اکسیژن"
+   },
+   "factIds": [
+    "PY2-094",
+    "PY2-128"
+   ],
+   "abbr": "2,3-BPG",
+   "aliases": [
+    "2,3-diphosphoglycerate"
+   ],
+   "audit": {
+    "rank": 89,
+    "why": "عامل جابه‌جایی منحنی تفکیک؛ سازگاری با هیپوکسی مزمن",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-057"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-061",
+   "en": "Haldane effect",
+   "fa": "اثر هالدین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "اکسیژن‌گیری هموگلوبین در ریه تمایل آن به CO2 را کم و آزادسازی CO2 را بیشتر می‌کند.",
+   "usage": "The Haldane effect helps the lungs release carbon dioxide.",
+   "dict": {
+    "haldane": "هالدین",
+    "effect": "اثر",
+    "helps": "کمک می‌کند",
+    "lungs": "ریه‌ها",
+    "release": "آزاد کنند",
+    "carbon": "کربن",
+    "dioxide": "دی‌اکسید"
+   },
+   "factIds": [
+    "PY2-135"
+   ],
+   "audit": {
+    "rank": 90,
+    "why": "جفت اثر بور برای CO2",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "prereq": [
+     "T-PY2-059"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-064",
+   "en": "Carbaminohemoglobin",
+   "fa": "کاربامینوهموگلوبین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "ترکیب CO2 با بخش پروتئینی هموگلوبین که پس از بی‌کربنات، دومین سهم را در حمل CO2 خون دارد.",
+   "usage": "Some carbon dioxide travels bound to hemoglobin as carbaminohemoglobin.",
+   "dict": {
+    "some": "مقداری",
+    "carbon": "کربن",
+    "dioxide": "دی‌اکسید",
+    "travels": "حمل می‌شود",
+    "bound": "متصل",
+    "hemoglobin": "هموگلوبین",
+    "carbaminohemoglobin": "کاربامینوهموگلوبین"
+   },
+   "factIds": [
+    "PY2-090"
+   ],
+   "audit": {
+    "rank": 91,
+    "why": "سهم دوم حمل CO2 پس از بی‌کربنات",
+    "sources": [
+     "Cunningham 5th ch.48 (تأییدشده)",
+     "Ganong 25th ch.35 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit VII (ch.38–43)"
+    ],
+    "review": "⚠️ بازبینی لازم: فکت ۰۹۰ سهم ۲۳٪ را آورده ولی درصدها در کتاب‌ها فرق دارد (مثلاً حدود ۳۰٪ در برخی منابع)؛ عدد در تعریف نیامد",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-145",
+   "en": "Respiratory membrane",
+   "fa": "غشای تنفسی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "لایه‌ی بسیار نازک شامل دیواره‌ی آلوئول و مویرگ که گازها از آن منتشر می‌شوند.",
+   "usage": "Fluid in the lungs thickens the respiratory membrane.",
+   "dict": {
+    "fluid": "مایع",
+    "lungs": "ریه‌ها",
+    "thickens": "ضخیم می‌کند",
+    "respiratory": "تنفسی",
+    "membrane": "غشا"
+   },
+   "factIds": [
+    "PY2-086"
+   ],
+   "audit": {
+    "rank": 109,
+    "why": "سد انتشار گاز؛ عنوان در فصل تبادل گاز",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-147",
+   "en": "Alveolar–arterial oxygen gradient",
+   "fa": "شیب اکسیژن آلوئولی-شریانی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "اختلاف فشار اکسیژن هوای آلوئول و خون شریانی؛ بالا رفتن آن نشانه‌ی اختلال انتشار، عدم تطابق V/Q یا شنت است.",
+   "usage": "A wide alveolar-arterial oxygen gradient suggests impaired gas exchange.",
+   "dict": {
+    "wide": "وسیع",
+    "alveolar-arterial": "آلوئولی-شریانی",
+    "oxygen": "اکسیژن",
+    "gradient": "شیب",
+    "suggests": "نشان می‌دهد",
+    "impaired": "مختل",
+    "gas": "گاز",
+    "exchange": "تبادل"
+   },
+   "factIds": [
+    "PY2-087",
+    "PY2-124"
+   ],
+   "contextMeaning": "شیب آلوئولی-شریانی",
+   "aliases": [
+    "A-a gradient"
+   ],
+   "audit": {
+    "rank": 149,
+    "why": "شاخص بالینی تبادل گاز",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-146",
+   "en": "Respiratory exchange ratio",
+   "fa": "نسبت تبادل تنفسی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "نسبت CO2 تولیدشده به O2 مصرف‌شده در یک دقیقه؛ بسته به سوخت مصرفی، بین حدود ۰٫۷ (چربی) و ۱ (قند) است.",
+   "usage": "Carbohydrate metabolism gives a higher respiratory exchange ratio than fat.",
+   "dict": {
+    "carbohydrate": "کربوهیدرات",
+    "metabolism": "متابولیسم",
+    "gives": "می‌دهد",
+    "higher": "بالاتر",
+    "respiratory": "تنفسی",
+    "exchange": "تبادل",
+    "ratio": "نسبت",
+    "than": "تا",
+    "fat": "چربی"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 182,
+    "why": "Guyton ch.40؛ در فکت‌ها نیست",
+    "sources": [
+     "Cunningham 5th ch.47 (تأییدشده)",
+     "Guyton 13th ch.40 (تأییدشده: Principles of Gas Exchange)",
+     "Ganong 25th ch.35"
+    ],
+    "review": "⚠️ بازبینی لازم: «respiratory quotient» در تعریف نیامد چون تعریف دقیقش (سطح بافتی) با R تفاوت دارد",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-148",
+   "en": "Hypoxic pulmonary vasoconstriction",
+   "fa": "انقباض عروق ریوی ناشی از هیپوکسی",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "تنگ شدن سرخرگ‌های ریه در نواحی کم‌اکسیژن که خون را به نواحی با تهویه‌ی بهتر هدایت می‌کند.",
+   "usage": "Hypoxic pulmonary vasoconstriction redirects blood toward better ventilated alveoli.",
+   "dict": {
+    "hypoxic": "هیپوکسیک",
+    "pulmonary": "ریوی",
+    "vasoconstriction": "انقباض عروق",
+    "redirects": "منحرف می‌کند",
+    "blood": "خون",
+    "toward": "به سمت",
+    "better": "بهتر",
+    "ventilated": "دارای تهویه",
+    "alveoli": "آلوئول‌ها"
+   },
+   "factIds": [
+    "PY2-124",
+    "PY2-122"
+   ],
+   "contextMeaning": "انقباض عروق ریوی",
+   "abbr": "HPV",
+   "audit": {
+    "rank": 183,
+    "why": "سازوکار هماهنگی V/Q؛ از سرفصل Guyton فصل گردش خون ریوی",
+    "sources": [
+     "Cunningham 5th ch.46 (تأییدشده)",
+     "Guyton 13th ch.39 (تأییدشده: Pulmonary Circulation, Edema, Pleural Fluid)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  }
+ ]
+}

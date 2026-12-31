@@ -1,0 +1,1004 @@
+{
+ "schema": 1,
+ "lesson": "physio2",
+ "topic": "physio2.s1",
+ "terms": [
+  {
+   "id": "T-PY2-001",
+   "en": "Automaticity",
+   "fa": "خودکاری",
+   "type": "semi",
+   "tier": 1,
+   "definition": "توانایی سلول‌های قلبی در تولید خودبه‌خودی تحریک، بدون نیاز به پیام عصبی.",
+   "usage": "Pacemaker cells show automaticity without any nerve signal.",
+   "dict": {
+    "pacemaker": "ضربان‌ساز",
+    "cells": "سلول‌ها",
+    "show": "نشان می‌دهند",
+    "automaticity": "خودکاری",
+    "without": "بدون",
+    "any": "هیچ",
+    "nerve": "عصبی",
+    "signal": "پیام"
+   },
+   "factIds": [
+    "PY2-001",
+    "PY2-050",
+    "PY2-051",
+    "PY2-052"
+   ],
+   "audit": {
+    "rank": 4,
+    "why": "پایه‌ی هدایت و ریتم قلب",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-009",
+   "en": "QRS complex",
+   "fa": "کمپلکس QRS",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گروهی از موج‌ها در ECG که دپلاریزاسیون سریع بطن‌ها را نشان می‌دهد.",
+   "usage": "A wide QRS complex suggests slow conduction through the ventricles.",
+   "dict": {
+    "wide": "پهن",
+    "qrs": "QRS",
+    "complex": "کمپلکس",
+    "suggests": "نشان می‌دهد",
+    "slow": "کند",
+    "conduction": "هدایت",
+    "through": "در سراسر",
+    "ventricles": "بطن‌ها"
+   },
+   "factIds": [
+    "PY2-010",
+    "PY2-012"
+   ],
+   "audit": {
+    "rank": 5,
+    "why": "نشانگر بلوک شاخه‌ای و هیپرتروفی بطن",
+    "sources": [
+     "Cunningham 5th ch.20 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 29
+    }
+   }
+  },
+  {
+   "id": "T-PY2-002",
+   "en": "Internodal pathway",
+   "fa": "مسیر بین‌گره‌ای",
+   "type": "semi",
+   "tier": 1,
+   "definition": "مسیرهای هدایتی دهلیز که تحریک گره سینوسی-دهلیزی را سریع‌تر از عضله‌ی دهلیز به گره دهلیزی-بطنی می‌رسانند.",
+   "usage": "Conduction along the internodal pathway is faster than through atrial muscle.",
+   "dict": {
+    "conduction": "هدایت",
+    "along": "در امتداد",
+    "internodal": "بین‌گره‌ای",
+    "pathway": "مسیر",
+    "faster": "سریع‌تر",
+    "through": "از میان",
+    "atrial": "دهلیزی",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY2-001",
+    "PY2-002"
+   ],
+   "aliases": [
+    "internodal tract",
+    "internodal tracts"
+   ],
+   "audit": {
+    "rank": 76,
+    "why": "مسیر رساندن تحریک از گره SA به گره AV؛ فکت‌های ۰۰۱ و ۰۰۲",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-001"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY2-003",
+   "en": "Atrioventricular node",
+   "fa": "گره دهلیزی-بطنی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "گره‌ای میان دهلیز و بطن که تحریک را اندکی به تأخیر می‌اندازد و سپس به بطن‌ها می‌رساند.",
+   "usage": "The atrioventricular node delays the signal before ventricular contraction.",
+   "dict": {
+    "atrioventricular": "دهلیزی-بطنی",
+    "node": "گره",
+    "delays": "به تأخیر می‌اندازد",
+    "signal": "پیام",
+    "ventricular": "بطنی",
+    "contraction": "انقباض"
+   },
+   "factIds": [
+    "PY2-001",
+    "PY2-002"
+   ],
+   "aliases": [
+    "AV node"
+   ],
+   "audit": {
+    "rank": 28,
+    "why": "تأخیر AV پایه‌ی پر شدن بطن و بلوک‌های قلبی",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-002"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-004",
+   "en": "Purkinje fibers",
+   "fa": "الیاف پورکنژ",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "رشته‌های هدایتی سریع در بطن‌ها که تحریک را به‌سرعت در تمام عضله‌ی بطن پخش می‌کنند.",
+   "usage": "Purkinje fibers spread the signal quickly through the ventricles.",
+   "dict": {
+    "purkinje": "پورکنژ",
+    "fibers": "الیاف",
+    "spread": "پخش می‌کنند",
+    "signal": "پیام",
+    "quickly": "سریع",
+    "through": "در سراسر",
+    "ventricles": "بطن‌ها"
+   },
+   "factIds": [
+    "PY2-003"
+   ],
+   "variants": [
+    "Purkinje fibres"
+   ],
+   "audit": {
+    "rank": 29,
+    "why": "بخش پایانی سیستم هدایتی؛ مرتبط با QRS",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-003"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-006",
+   "en": "Plateau phase",
+   "fa": "فاز پلاتو",
+   "type": "semi",
+   "tier": 1,
+   "definition": "مرحله‌ای از پتانسیل عمل سلول قلبی که غشا مدتی دپلاریزه می‌ماند، به‌دلیل ورود آهسته‌ی کلسیم.",
+   "usage": "Slow calcium entry maintains the plateau phase in ventricular muscle.",
+   "dict": {
+    "slow": "آهسته",
+    "calcium": "کلسیم",
+    "entry": "ورود",
+    "maintains": "حفظ می‌کند",
+    "plateau": "پلاتو",
+    "phase": "فاز",
+    "ventricular": "بطنی",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY2-004",
+    "PY2-005",
+    "PY2-053"
+   ],
+   "mnemonic": "پلاتو = فاز ۲ = ورود کلسیم",
+   "audit": {
+    "rank": 30,
+    "why": "تفاوت اصلی پتانسیل عمل قلب با عضله‌ی اسکلتی؛ جلوگیری از تتانی",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-007",
+   "en": "Vagal tone",
+   "fa": "تون واگ",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "فعالیت پایه‌ی عصب واگ روی قلب که ضربان را آهسته نگه می‌دارد.",
+   "usage": "High vagal tone keeps the resting heart rate low in horses.",
+   "dict": {
+    "high": "بالا",
+    "vagal": "واگی",
+    "tone": "تون",
+    "keeps": "نگه می‌دارد",
+    "resting": "استراحت",
+    "heart": "قلب",
+    "rate": "ضربان",
+    "low": "پایین",
+    "horses": "اسب‌ها"
+   },
+   "factIds": [
+    "PY2-048",
+    "PY2-049",
+    "PY2-052",
+    "PY2-074"
+   ],
+   "audit": {
+    "rank": 31,
+    "why": "توضیح آریتمی سینوسی و بلوک AV فیزیولوژیک در دام‌ها",
+    "sources": [
+     "Cunningham 5th ch.25 (تأییدشده)",
+     "Ganong 25th ch.32 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit IV (ch.14–24)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-012",
+   "en": "Premature ventricular complex",
+   "fa": "کمپلکس زودرس بطنی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "ضربان زودرسی که از کانونی در بطن شروع می‌شود و روی ECG با QRS پهن و بدون موج P پیش از آن دیده می‌شود.",
+   "usage": "Digoxin toxicity can cause a premature ventricular complex in a dog.",
+   "dict": {
+    "digoxin": "دیگوکسین",
+    "toxicity": "مسمومیت",
+    "cause": "ایجاد کردن",
+    "premature": "زودرس",
+    "ventricular": "بطنی",
+    "complex": "کمپلکس",
+    "dog": "سگ"
+   },
+   "factIds": [
+    "PY2-012",
+    "PY2-067"
+   ],
+   "abbr": "PVC",
+   "aliases": [
+    "VPC",
+    "premature ventricular contraction",
+    "ventricular premature complex"
+   ],
+   "faAliases": [
+    "انقباض زودرس بطنی"
+   ],
+   "audit": {
+    "rank": 32,
+    "why": "ضربان بطنی زودرس؛ فکت‌های QRS پهن و مسمومیت دیگوکسین (۰۱۲ و ۰۶۷)",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "prereq": [
+     "T-PY2-009"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-008",
+   "en": "Sinus arrhythmia",
+   "fa": "آریتمی سینوسی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "تغییر ریتمیک ضربان قلب با تنفس (سریع‌تر در دم، کندتر در بازدم) که در سگ سالم طبیعی است.",
+   "usage": "Sinus arrhythmia is common in healthy resting dogs.",
+   "dict": {
+    "sinus": "سینوسی",
+    "arrhythmia": "آریتمی",
+    "common": "شایع",
+    "healthy": "سالم",
+    "resting": "در حال استراحت",
+    "dogs": "سگ‌ها"
+   },
+   "factIds": [
+    "PY2-048"
+   ],
+   "audit": {
+    "rank": 52,
+    "why": "مثال ویژه‌ی دامپزشکی؛ تفکیک آریتمی طبیعی از بیماری",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "prereq": [
+     "T-PY2-007"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 3,
+     "central": 3,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 26
+    }
+   }
+  },
+  {
+   "id": "T-PY2-010",
+   "en": "PR interval",
+   "fa": "فاصله PR",
+   "type": "semi",
+   "tier": 1,
+   "definition": "فاصله‌ی زمانی از آغاز موج P تا آغاز QRS که زمان هدایت از دهلیز به بطن را نشان می‌دهد.",
+   "usage": "A long PR interval suggests slow atrioventricular conduction.",
+   "dict": {
+    "long": "طولانی",
+    "pr": "PR",
+    "interval": "فاصله",
+    "suggests": "نشان می‌دهد",
+    "slow": "کند",
+    "atrioventricular": "دهلیزی-بطنی",
+    "conduction": "هدایت"
+   },
+   "factIds": [
+    "PY2-010",
+    "PY2-011"
+   ],
+   "audit": {
+    "rank": 53,
+    "why": "معیار تشخیص بلوک AV",
+    "sources": [
+     "Cunningham 5th ch.20 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-005",
+   "en": "Pacemaker potential",
+   "fa": "پتانسیل پیس‌میکری",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "افزایش تدریجی و خودبه‌خودی پتانسیل غشا در فاز ۴ سلول‌های ضربان‌ساز که آن‌ها را به آستانه‌ی پتانسیل عمل می‌رساند.",
+   "usage": "Pacemaker potential slowly drifts upward between two heartbeats.",
+   "dict": {
+    "pacemaker": "ضربان‌ساز",
+    "potential": "پتانسیل",
+    "slowly": "آهسته",
+    "drifts": "بالا می‌رود",
+    "upward": "به سمت بالا",
+    "two": "دو",
+    "heartbeats": "ضربان‌ها"
+   },
+   "factIds": [
+    "PY2-050",
+    "PY2-051"
+   ],
+   "aliases": [
+    "diastolic depolarization"
+   ],
+   "audit": {
+    "rank": 77,
+    "why": "جریان If و کانال T (فکت‌های ۰۵۰–۰۵۱) زیرمجموعه‌ی این مفهوم‌اند",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-001"
+    ],
+    "review": "⚠️ بازبینی لازم: معادل فارسی «پتانسیل پیس‌میکری» برگرفته از رایج‌ترین ترجمه است؛ در فکت‌ها معادل مستقیمی نیست",
+    "scores": {
+     "syllabus": 2,
+     "hub": 3,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-011",
+   "en": "Mean electrical axis",
+   "fa": "محور الکتریکی قلب",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "جهت کلی دپلاریزاسیون بطن‌ها در ECG؛ انحراف آن به چپ یا راست به بزرگی بطن مربوط اشاره دارد.",
+   "usage": "A shifted mean electrical axis suggests ventricular enlargement.",
+   "dict": {
+    "shifted": "منحرف‌شده",
+    "mean": "میانگین",
+    "electrical": "الکتریکی",
+    "axis": "محور",
+    "suggests": "نشان می‌دهد",
+    "ventricular": "بطنی",
+    "enlargement": "بزرگ‌شدگی"
+   },
+   "factIds": [
+    "PY2-035"
+   ],
+   "audit": {
+    "rank": 85,
+    "why": "تفسیر پیشرفته‌ی ECG",
+    "sources": [
+     "Cunningham 5th ch.20 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "prereq": [
+     "T-PY2-009"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-109",
+   "en": "Ventricular tachycardia",
+   "fa": "تاکی‌کاردی بطنی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "ریتم سریع و منظمی که از بطن شروع می‌شود، پرشدن بطن را کم می‌کند و می‌تواند به فیبریلاسیون بطنی برسد.",
+   "usage": "Ventricular tachycardia can degenerate into ventricular fibrillation and cardiac arrest.",
+   "dict": {
+    "ventricular": "بطنی",
+    "tachycardia": "تاکی‌کاردی",
+    "degenerate": "به‌تدریج تبدیل می‌شود",
+    "fibrillation": "فیبریلاسیون",
+    "cardiac": "قلبی",
+    "arrest": "ایست"
+   },
+   "factIds": [
+    "PY2-060",
+    "PY2-061"
+   ],
+   "abbr": "VT",
+   "aliases": [
+    "V-tach"
+   ],
+   "audit": {
+    "rank": 102,
+    "why": "ریتم سریع بطنی و پیش‌ساز فیبریلاسیون بطنی؛ فکت‌های ۰۶۰ و ۰۶۱",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-110",
+   "en": "Ventricular fibrillation",
+   "fa": "فیبریلاسیون بطنی",
+   "type": "semi",
+   "tier": 2,
+   "definition": "انقباض سریع، نامنظم و بی‌اثر عضله‌ی بطن که خون را پمپ نمی‌کند و به ایست قلبی می‌انجامد.",
+   "usage": "Ventricular fibrillation causes immediate cardiac arrest.",
+   "dict": {
+    "ventricular": "بطنی",
+    "fibrillation": "فیبریلاسیون",
+    "causes": "ایجاد می‌کند",
+    "immediate": "فوری",
+    "cardiac": "قلبی",
+    "arrest": "ایست"
+   },
+   "factIds": [
+    "PY2-060"
+   ],
+   "abbr": "VF",
+   "audit": {
+    "rank": 103,
+    "why": "اورژانس قلبی؛ پایه‌ی دفیبریلاسیون",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "prereq": [
+     "T-PY2-109"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY2-108",
+   "en": "Bundle branch block",
+   "fa": "بلوک شاخه‌ای",
+   "type": "semi",
+   "tier": 2,
+   "definition": "اختلال هدایت در یکی از شاخه‌های راست یا چپ سیستم هدایتی بطن که QRS را پهن می‌کند.",
+   "usage": "Bundle branch block widens the QRS complex.",
+   "dict": {
+    "bundle": "دسته",
+    "branch": "شاخه",
+    "block": "بلوک",
+    "widens": "پهن می‌کند",
+    "qrs": "QRS",
+    "complex": "کمپلکس"
+   },
+   "factIds": [
+    "PY2-012"
+   ],
+   "audit": {
+    "rank": 106,
+    "why": "کاربرد تفسیر QRS",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-111",
+   "en": "Defibrillation",
+   "fa": "دفیبریلاسیون",
+   "type": "semi",
+   "tier": 2,
+   "definition": "شوک الکتریکی قوی و بدون هماهنگی با QRS که فیبریلاسیون بطن را قطع می‌کند تا ریتم طبیعی از سر گرفته شود.",
+   "usage": "Defibrillation can restore a normal rhythm in ventricular fibrillation.",
+   "dict": {
+    "defibrillation": "دفیبریلاسیون",
+    "restore": "بازگرداند",
+    "normal": "طبیعی",
+    "rhythm": "ریتم",
+    "ventricular": "بطنی",
+    "fibrillation": "فیبریلاسیون"
+   },
+   "factIds": [
+    "PY2-060",
+    "PY2-061"
+   ],
+   "forms": [
+    "defibrillator"
+   ],
+   "audit": {
+    "rank": 107,
+    "why": "درمان فیبریلاسیون؛ جفت کاردیوورژن",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "prereq": [
+     "T-PY2-110"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY2-105",
+   "en": "ST segment",
+   "fa": "قطعه ST",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بخش ECG بین پایان QRS و آغاز موج T که در حالت طبیعی هم‌سطح خط پایه است و بطن‌ها در آن کاملاً دپلاریزه‌اند.",
+   "usage": "A depressed ST segment can indicate poor myocardial oxygen supply.",
+   "dict": {
+    "depressed": "فرورفته",
+    "st": "ST",
+    "segment": "قطعه",
+    "indicate": "نشان دهد",
+    "poor": "ضعیف",
+    "myocardial": "میوکاردی",
+    "oxygen": "اکسیژن",
+    "supply": "تأمین"
+   },
+   "factIds": [
+    "PY2-010"
+   ],
+   "audit": {
+    "rank": 134,
+    "why": "تفسیر ECG",
+    "sources": [
+     "Cunningham 5th ch.20 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-106",
+   "en": "QT interval",
+   "fa": "فاصله QT",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مدت زمان از آغاز QRS تا پایان موج T که کل دپلاریزاسیون و ریپلاریزاسیون بطن‌ها را نشان می‌دهد.",
+   "usage": "A long QT interval predisposes the ventricles to dangerous arrhythmias.",
+   "dict": {
+    "long": "طولانی",
+    "qt": "QT",
+    "interval": "فاصله",
+    "predisposes": "مستعد می‌کند",
+    "ventricles": "بطن‌ها",
+    "dangerous": "خطرناک",
+    "arrhythmias": "آریتمی‌ها"
+   },
+   "factIds": [
+    "PY2-010"
+   ],
+   "audit": {
+    "rank": 135,
+    "why": "تفسیر ECG",
+    "sources": [
+     "Cunningham 5th ch.20 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY2-101",
+   "en": "Funny current",
+   "fa": "جریان If",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "جریان ورودی کاتیونی که با کانال‌های فعال‌شده با هایپرپلاریزاسیون در گره SA، دپلاریزاسیون تدریجی فاز ۴ را آغاز می‌کند.",
+   "usage": "The funny current starts the slow drift toward threshold.",
+   "dict": {
+    "funny": "عجیب",
+    "current": "جریان",
+    "starts": "آغاز می‌کند",
+    "slow": "آهسته",
+    "drift": "رانش",
+    "toward": "به سوی",
+    "threshold": "آستانه"
+   },
+   "factIds": [
+    "PY2-050"
+   ],
+   "abbr": "If",
+   "aliases": [
+    "pacemaker current"
+   ],
+   "audit": {
+    "rank": 164,
+    "why": "فکت ۰۵۰",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-102",
+   "en": "T-type calcium channel",
+   "fa": "کانال کلسیمی نوع T",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "کانال کلسیمی گذرا که در پایان فاز ۴ سلول‌های ضربان‌ساز باز می‌شود و دپلاریزاسیون خودبه‌خودی را به آستانه می‌رساند.",
+   "usage": "The T-type calcium channel opens late in diastolic depolarization.",
+   "dict": {
+    "t-type": "نوع T",
+    "calcium": "کلسیم",
+    "channel": "کانال",
+    "opens": "باز می‌شود",
+    "late": "دیر",
+    "diastolic": "دیاستولی",
+    "depolarization": "دپلاریزاسیون"
+   },
+   "factIds": [
+    "PY2-051"
+   ],
+   "audit": {
+    "rank": 165,
+    "why": "فکت ۰۵۱",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-103",
+   "en": "L-type calcium channel",
+   "fa": "کانال کلسیمی نوع L",
+   "type": "semi",
+   "tier": 2,
+   "definition": "کانال کلسیمی با بازماندن طولانی که ورود کلسیم در فاز پلاتو را برقرار می‌کند و انقباض سلول قلبی را آغاز می‌کند.",
+   "usage": "The L-type calcium channel sustains the plateau of ventricular muscle.",
+   "dict": {
+    "l-type": "نوع L",
+    "calcium": "کلسیم",
+    "channel": "کانال",
+    "sustains": "پایدار نگه می‌دارد",
+    "plateau": "پلاتو",
+    "ventricular": "بطنی",
+    "muscle": "عضله"
+   },
+   "factIds": [
+    "PY2-004",
+    "PY2-005"
+   ],
+   "audit": {
+    "rank": 166,
+    "why": "فکت ۰۰۵؛ تکمیل فاز پلاتو",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-104",
+   "en": "Overdrive suppression",
+   "fa": "سرکوب اوردرایو",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مهار خودکاری پیس‌میکرهای کندتر به‌دست پیس‌میکر سریع‌تر؛ با توقف ناگهانی گره SA، مکثی پیش از ظهور ضربان جانشین می‌افتد.",
+   "usage": "Overdrive suppression delays the escape beat after sinus arrest.",
+   "dict": {
+    "overdrive": "اوردرایو",
+    "suppression": "سرکوب",
+    "delays": "به تأخیر می‌اندازد",
+    "escape": "جانشین",
+    "beat": "ضربان",
+    "after": "پس از",
+    "sinus": "سینوسی",
+    "arrest": "توقف"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 167,
+    "why": "سلسله‌مراتب پیس‌میکرها؛ در فکت‌ها نیست (از Ganong ch.29)",
+    "sources": [
+     "Cunningham 5th ch.19 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "review": "⚠️ بازبینی لازم: معادل فارسی «سرکوب اوردرایو» برداشت من است نه فکت‌ها",
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY2-107",
+   "en": "Einthoven's triangle",
+   "fa": "مثلث آینتهوون",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مثلث فرضی ساخته‌شده از سه الکترود دوقطبی اندام که پایه‌ی محاسبه‌ی جهت و اندازه‌ی بردار قلب در ECG است.",
+   "usage": "Einthoven triangle explains how limb leads record electrical axis.",
+   "dict": {
+    "einthoven": "آینتهوون",
+    "triangle": "مثلث",
+    "explains": "توضیح می‌دهد",
+    "how": "چگونه",
+    "limb": "اندام",
+    "leads": "لیدها",
+    "record": "ثبت می‌کنند",
+    "electrical": "الکتریکی",
+    "axis": "محور"
+   },
+   "factIds": [
+    "PY2-035"
+   ],
+   "audit": {
+    "rank": 168,
+    "why": "پایه‌ی لیدهای ECG و محور الکتریکی؛ Guyton Unit III",
+    "sources": [
+     "Cunningham 5th ch.20 (تأییدشده)",
+     "Ganong 25th ch.29 (طبق فهرست ویرایش‌های ۲۴ و ۲۶)",
+     "Guyton 13th Unit III (ch.9–13)"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY2-112",
+   "en": "Cardioversion",
+   "fa": "کاردیوورژن",
+   "type": "semi",
+   "tier": 2,
+   "definition": "شوک الکتریکی هم‌زمان با موج R برای تبدیل ریتم نامنظم، مثلاً فیبریلاسیون دهلیزی، به ریتم سینوسی.",
+   "usage": "Cardioversion is timed with the R wave of the electrocardiogram.",
+   "dict": {
+    "cardioversion": "کاردیوورژن",
+    "timed": "هم‌زمان‌شده",
+    "r": "R",
+    "wave": "موج",
+    "electrocardiogram": "الکتروکاردیوگرام"
+   },
+   "factIds": [
+    "PY2-061"
+   ],
+   "audit": {
+    "rank": 169,
+    "why": "تمایز با دفیبریلاسیون در فکت ۰۶۱",
+    "sources": [
+     "Cunningham 5th ch.18–21 (تأییدشده)",
+     "Guyton 13th Unit III–IV (ch.9–24)",
+     "Ganong 25th ch.29–30"
+    ],
+    "prereq": [
+     "T-PY2-111"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  }
+ ]
+}

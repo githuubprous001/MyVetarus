@@ -1,0 +1,28 @@
+name = "vet-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# پاک‌سازی روزانه‌ی داده‌ی قدیمی (مورد ۲۷؛ مدت‌ها: RETENTION_DAYS در src/index.js)
+[triggers]
+crons = ["0 3 * * *"]
+
+# لاگ‌ها در داشبورد Cloudflare بماند (گزارش‌های CSP: evt=csp)
+[observability]
+enabled = true
+
+# D1: ساخت → wrangler d1 create vet-db ؛ سپس database_id را اینجا بگذار
+[[d1_databases]]
+binding = "DB"
+database_name = "vet-db"
+database_id = "REPLACE_WITH_D1_ID"
+
+[vars]
+AI_ENABLED = "true"                                   # kill switch: "false" → همه‌ی /api/chat با 503
+DEFAULT_MODEL = "ministral-8b-latest"
+ALLOWED_MODELS = "ministral-8b-latest,ministral-3b-latest"
+MODEL_FALLBACKS = "ministral-3b-latest"               # اگر مدل اصلی حذف/خراب شد
+MONTHLY_TOKEN_CAP = "2000000"                         # قطع‌کننده‌ی سراسری ماهانه (توکن)
+ALLOWED_ORIGIN = ""                                   # فقط اگر Worker روی دامنه‌ی جدا از PWA است: https://vet.example.com
+ANON_REPORTS = "false"                                # گزارش بدون توکن (۵/روز/IP) فقط اگر "true"
+EVENTS_ENABLED = "false"
+# Secret (نه اینجا):  wrangler secret put MISTRAL_API_KEY

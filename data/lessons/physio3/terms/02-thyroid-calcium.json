@@ -1,0 +1,857 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s2",
+ "terms": [
+  {
+   "id": "T-PY3-011",
+   "en": "Iodide trapping",
+   "fa": "به‌دام‌اندازی یدید",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "برداشت فعال یدید خون به درون سلول فولیکولی تیروئید با ناقل سدیم-ید؛ نخستین گام ساخت هورمون‌های تیروئید.",
+   "usage": "Perchlorate blocks iodide trapping and therefore lowers thyroid hormone production.",
+   "dict": {
+    "perchlorate": "پرکلرات",
+    "blocks": "مسدود می‌کند",
+    "iodide": "یدید",
+    "trapping": "به‌دام‌اندازی",
+    "therefore": "بنابراین",
+    "lowers": "کم می‌کند",
+    "thyroid": "تیروئید",
+    "hormone": "هورمون",
+    "production": "تولید"
+   },
+   "factIds": [
+    "PY3-031"
+   ],
+   "aliases": [
+    "iodide uptake"
+   ],
+   "audit": {
+    "rank": 47,
+    "why": "گام آغازین سنتز؛ فکت ید و تیروگلوبولین",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 24
+    }
+   }
+  },
+  {
+   "id": "T-PY3-012",
+   "en": "Thyroglobulin",
+   "fa": "تیروگلوبولین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گلیکوپروتئین بزرگی که تیروزین‌هایش ید می‌گیرند و T3 و T4 هنگام نیاز از شکستن آن آزاد می‌شوند.",
+   "usage": "Colloid in thyroid follicles consists mainly of stored thyroglobulin.",
+   "dict": {
+    "colloid": "کلوئید",
+    "thyroid": "تیروئید",
+    "follicles": "فولیکول‌ها",
+    "consists": "تشکیل شده است",
+    "mainly": "عمدتاً",
+    "stored": "ذخیره‌شده",
+    "thyroglobulin": "تیروگلوبولین"
+   },
+   "factIds": [
+    "PY3-031"
+   ],
+   "audit": {
+    "rank": 5,
+    "why": "پروتئین داربست و مخزن هورمون تیروئید",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-011"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-028",
+   "en": "Calcitriol",
+   "fa": "کلسیتریول",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "شکل فعال ویتامین D که با دو هیدروکسیلاسیون (کبد و کلیه) ساخته می‌شود و جذب روده‌ای کلسیم و فسفر را بالا می‌برد.",
+   "usage": "Kidney disease reduces calcitriol production and weakens calcium absorption.",
+   "dict": {
+    "kidney": "کلیه",
+    "disease": "بیماری",
+    "reduces": "کم می‌کند",
+    "calcitriol": "کلسیتریول",
+    "production": "تولید",
+    "weakens": "تضعیف می‌کند",
+    "calcium": "کلسیم",
+    "absorption": "جذب"
+   },
+   "factIds": [
+    "PY3-006",
+    "PY3-029",
+    "PY3-085"
+   ],
+   "faAliases": [
+    "کلسی‌تریول"
+   ],
+   "audit": {
+    "rank": 7,
+    "why": "هورمون فعال ویتامین D؛ فکت فعال‌سازی ویتامین D",
+    "sources": [
+     "Guyton 13th ch.80",
+     "Ganong 25th ch.21",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-029",
+   "en": "Parathyroid hormone",
+   "fa": "پاراتورمون",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمون پپتیدی غده‌ی پاراتیروئید که با افت کلسیم یونیزه آزاد می‌شود و با اثر بر استخوان و کلیه کلسیم خون را بالا می‌برد.",
+   "usage": "Removing the parathyroid glands causes a rapid drop in blood calcium.",
+   "dict": {
+    "removing": "برداشتن",
+    "parathyroid": "پاراتیروئید",
+    "glands": "غده‌ها",
+    "causes": "ایجاد می‌کند",
+    "rapid": "سریع",
+    "drop": "افت",
+    "blood": "خون",
+    "calcium": "کلسیم"
+   },
+   "factIds": [
+    "PY3-006",
+    "PY3-029",
+    "PY3-061",
+    "PY3-062"
+   ],
+   "abbr": "PTH",
+   "faAliases": [
+    "هورمون پاراتیروئید"
+   ],
+   "audit": {
+    "rank": 8,
+    "why": "هورمون اصلی تنظیم کلسیم؛ پیوند با تب شیر",
+    "sources": [
+     "Guyton 13th ch.80",
+     "Ganong 25th ch.21",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-028"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-015",
+   "en": "Deiodinase",
+   "fa": "دیودیناز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "خانواده‌ی آنزیم‌های سلنیوم‌دار که ید را از هورمون تیروئید جدا می‌کنند؛ D1 و D2 فعال‌ساز و D3 غیرفعال‌ساز است.",
+   "usage": "Selenium deficiency can impair deiodinase activity and slow T3 formation.",
+   "dict": {
+    "selenium": "سلنیوم",
+    "deficiency": "کمبود",
+    "impair": "مختل کند",
+    "deiodinase": "دیودیناز",
+    "activity": "فعالیت",
+    "slow": "کند کند",
+    "t": "T3",
+    "formation": "تشکیل"
+   },
+   "factIds": [
+    "PY3-002",
+    "PY3-047"
+   ],
+   "faAliases": [
+    "دی‌یودیناز"
+   ],
+   "audit": {
+    "rank": 32,
+    "why": "تنظیم موضعی هورمون تیروئید؛ فکت دیودینازها",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-016",
+   "en": "Calorigenic effect",
+   "fa": "اثر کالری‌زایی",
+   "type": "semi",
+   "tier": 1,
+   "definition": "افزایش مصرف اکسیژن و تولید گرما در بافت‌ها زیر اثر هورمون‌های تیروئید که سوخت‌وساز پایه را بالا می‌برد.",
+   "usage": "Hyperthyroid cats often lose weight despite eating more because of the calorigenic effect.",
+   "dict": {
+    "hyperthyroid": "پرکار تیروئید",
+    "cats": "گربه‌ها",
+    "often": "اغلب",
+    "lose": "از دست می‌دهند",
+    "weight": "وزن",
+    "despite": "با وجود",
+    "eating": "خوردن",
+    "more": "بیشتر",
+    "because": "به‌علت",
+    "calorigenic": "کالری‌زا",
+    "effect": "اثر"
+   },
+   "factIds": [
+    "PY3-016"
+   ],
+   "audit": {
+    "rank": 62,
+    "why": "پیامد اصلی هورمون تیروئید؛ فکت متابولیسم",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-015"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 23
+    }
+   }
+  },
+  {
+   "id": "T-PY3-013",
+   "en": "Thyroid peroxidase",
+   "fa": "تیروپراکسیداز",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "آنزیمی در رأس سلول تیروئید که یدید را اکسید می‌کند، به تیروزین‌های تیروگلوبولین می‌چسباند و آن‌ها را جفت می‌کند.",
+   "usage": "Autoimmune thyroiditis often produces antibodies against thyroid peroxidase.",
+   "dict": {
+    "autoimmune": "خودایمنی",
+    "thyroiditis": "تیروئیدیت",
+    "often": "اغلب",
+    "produces": "تولید می‌کند",
+    "antibodies": "آنتی‌بادی‌ها",
+    "against": "علیه",
+    "thyroid": "تیروئید",
+    "peroxidase": "پراکسیداز"
+   },
+   "factIds": [
+    "PY3-031"
+   ],
+   "abbr": "TPO",
+   "audit": {
+    "rank": 72,
+    "why": "آنزیم کلیدی سنتز؛ فکت تیروپراکسیداز",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-012"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-014",
+   "en": "Colloid",
+   "fa": "کلوئید",
+   "type": "semi",
+   "tier": 1,
+   "definition": "ماده‌ی غلیظ و پروتئینی درون حفره‌ی فولیکول‌های تیروئید که ذخیره‌ی هورمون را در خود دارد.",
+   "usage": "Thyroid follicles filled with colloid hold a large reserve of hormone.",
+   "dict": {
+    "thyroid": "تیروئید",
+    "follicles": "فولیکول‌ها",
+    "filled": "پر از",
+    "colloid": "کلوئید",
+    "hold": "نگه می‌دارند",
+    "large": "بزرگ",
+    "reserve": "ذخیره",
+    "hormone": "هورمون"
+   },
+   "factIds": [
+    "PY3-031"
+   ],
+   "audit": {
+    "rank": 73,
+    "why": "مخزن بیرون‌سلولی هورمون تیروئید",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-012"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-030",
+   "en": "Calcitonin",
+   "fa": "کلسی‌تونین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمون سلول‌های C تیروئید (در پرندگان جسم اولتیموبرانشیال) که با مهار استئوکلاست‌ها کلسیم خون را می‌کاهد.",
+   "usage": "Calcitonin is stored in C cells scattered between the thyroid follicles.",
+   "dict": {
+    "calcitonin": "کلسی‌تونین",
+    "stored": "ذخیره شده",
+    "c": "C",
+    "cells": "سلول‌ها",
+    "scattered": "پراکنده",
+    "thyroid": "تیروئید",
+    "follicles": "فولیکول‌ها"
+   },
+   "factIds": [
+    "PY3-003",
+    "PY3-006"
+   ],
+   "audit": {
+    "rank": 77,
+    "why": "تقابل با PTH؛ تفاوت پرندگان",
+    "sources": [
+     "Guyton 13th ch.80",
+     "Ganong 25th ch.21",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-029"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-116",
+   "en": "Goiter",
+   "fa": "گواتر",
+   "type": "semi",
+   "tier": 2,
+   "definition": "بزرگی تیروئید در پی تحریک مداوم TSH، مثلاً از کمبود ید؛ غده ممکن است کم‌کار، پرکار یا طبیعی باشد.",
+   "usage": "Iodine-deficient mare diets can produce a goiter in the newborn foal.",
+   "dict": {
+    "iodine-deficient": "کم‌ید",
+    "mare": "مادیان",
+    "diets": "جیره‌ها",
+    "produce": "ایجاد کنند",
+    "goiter": "گواتر",
+    "newborn": "نوزاد",
+    "foal": "کره‌اسب"
+   },
+   "factIds": [
+    "PY3-031"
+   ],
+   "variants": [
+    "goitre"
+   ],
+   "audit": {
+    "rank": 97,
+    "why": "بزرگی تیروئید؛ فکت ید",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-014"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 2,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-126",
+   "en": "Parathyroid hormone-related protein",
+   "fa": "پروتئین وابسته به پاراتورمون",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پپتید شبیه PTH که برخی تومورها ترشح می‌کنند و کلسیم خون را بالا می‌برند؛ در پستان شیرده هم به‌طور طبیعی ساخته می‌شود.",
+   "usage": "In dogs, lymphoma can raise calcium by secreting PTHrP.",
+   "dict": {
+    "dogs": "سگ‌ها",
+    "lymphoma": "لنفوم",
+    "raise": "بالا ببرد",
+    "calcium": "کلسیم",
+    "secreting": "ترشح کردن",
+    "pthrp": "PTHrP"
+   },
+   "factIds": [
+    "PY3-062"
+   ],
+   "abbr": "PTHrP",
+   "audit": {
+    "rank": 110,
+    "why": "هیپرکلسمی بدخیمی؛ فکت PTHrP",
+    "sources": [
+     "Guyton 13th ch.80",
+     "Ganong 25th ch.21",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-029"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 3,
+     "reading": 1,
+     "weighted": 21
+    }
+   }
+  },
+  {
+   "id": "T-PY3-101",
+   "en": "Permissive effect",
+   "fa": "اثر مجازکننده",
+   "type": "semi",
+   "tier": 2,
+   "definition": "حالتی که یک هورمون خودش اثر چندانی ندارد ولی پاسخ بافت به هورمون دیگر را ممکن یا قوی‌تر می‌کند.",
+   "usage": "Thyroid hormone has a permissive effect on the cardiac response to catecholamines.",
+   "dict": {
+    "thyroid": "تیروئید",
+    "hormone": "هورمون",
+    "has": "دارد",
+    "permissive": "مجازکننده",
+    "effect": "اثر",
+    "cardiac": "قلبی",
+    "response": "پاسخ",
+    "catecholamines": "کاتکول‌آمین‌ها"
+   },
+   "factIds": [
+    "PY3-036"
+   ],
+   "audit": {
+    "rank": 116,
+    "why": "تعامل هورمون‌ها؛ فکت اثر تیروئید بر قلب",
+    "sources": [
+     "Guyton 13th ch.75",
+     "Ganong 25th ch.16",
+     "Cunningham ch.33*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    },
+    "review": "⚠️ بازبینی: معادل فارسی رایج «اثر مجازکننده/اجازه‌دهنده» تأیید نشد."
+   }
+  },
+  {
+   "id": "T-PY3-103",
+   "en": "Prohormone",
+   "fa": "پیش‌هورمون",
+   "type": "semi",
+   "tier": 2,
+   "definition": "مولکول غیرفعال یا کم‌فعال که با برش پروتئولیتیک یا تغییر آنزیمی به هورمون فعال تبدیل می‌شود.",
+   "usage": "Thyroxine acts partly as a prohormone because tissues convert it to T3.",
+   "dict": {
+    "thyroxine": "تیروکسین",
+    "acts": "عمل می‌کند",
+    "partly": "تا حدی",
+    "prohormone": "پیش‌هورمون",
+    "because": "چون",
+    "tissues": "بافت‌ها",
+    "convert": "تبدیل می‌کنند",
+    "t": "T3"
+   },
+   "factIds": [
+    "PY3-002",
+    "PY3-047"
+   ],
+   "audit": {
+    "rank": 118,
+    "why": "پیش‌ساز فعال‌شونده؛ فکت T4 و T3",
+    "sources": [
+     "Guyton 13th ch.75",
+     "Ganong 25th ch.16",
+     "Cunningham ch.33*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 20
+    }
+   }
+  },
+  {
+   "id": "T-PY3-104",
+   "en": "Thyroxine-binding globulin",
+   "fa": "گلوبولین متصل‌شونده به تیروکسین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین حامل خون که بیشتر هورمون‌های تیروئید را می‌برد و فقط بخش آزادشان فعال است؛ ذخیره‌ی گردشی هورمون‌هاست.",
+   "usage": "Low TBG lowers total T4 but may leave free T4 normal.",
+   "dict": {
+    "low": "پایین",
+    "tbg": "TBG",
+    "lowers": "پایین می‌آورد",
+    "total": "کل",
+    "t": "T4",
+    "but": "اما",
+    "leave": "وامی‌گذارد",
+    "free": "آزاد",
+    "normal": "طبیعی"
+   },
+   "factIds": [
+    "PY3-023"
+   ],
+   "abbr": "TBG",
+   "audit": {
+    "rank": 134,
+    "why": "پروتئین‌های حامل؛ فکت TBG",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-113",
+   "en": "Reverse triiodothyronine",
+   "fa": "تری‌یدوتیرونین معکوس",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "شکل غیرفعال T3 که دیودیناز نوع ۳ از T4 می‌سازد؛ در بیماری شدید و گرسنگی بالا می‌رود.",
+   "usage": "Reverse T3 rises when the body conserves energy during illness.",
+   "dict": {
+    "reverse": "معکوس",
+    "t": "T3",
+    "rises": "بالا می‌رود",
+    "body": "بدن",
+    "conserves": "حفظ می‌کند",
+    "energy": "انرژی",
+    "illness": "بیماری"
+   },
+   "factIds": [
+    "PY3-047"
+   ],
+   "abbr": "rT3",
+   "audit": {
+    "rank": 137,
+    "why": "مسیر غیرفعال‌سازی T4؛ فکت دیودینازها",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-015"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-114",
+   "en": "Wolff-Chaikoff effect",
+   "fa": "اثر وولف-چایکوف",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "مهار موقت ساخت هورمون تیروئید با مقدار بسیار زیاد ید؛ تیروئید پس از چند روز از آن «می‌گریزد».",
+   "usage": "Thyroid hormone synthesis resumes after escape from the Wolff-Chaikoff effect.",
+   "dict": {
+    "thyroid": "تیروئید",
+    "hormone": "هورمون",
+    "synthesis": "ساخت",
+    "resumes": "از سر گرفته می‌شود",
+    "escape": "گریز",
+    "wolff-chaikoff": "وولف-چایکوف",
+    "effect": "اثر"
+   },
+   "factIds": [
+    "PY3-060"
+   ],
+   "audit": {
+    "rank": 138,
+    "why": "تنظیم دوری از ید زیاد؛ فکت وولف-چایکوف",
+    "sources": [
+     "Guyton 13th ch.77",
+     "Ganong 25th ch.19",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-011"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-115",
+   "en": "Parafollicular cell",
+   "fa": "سلول پارافولیکولار",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "سلول بین فولیکول‌های تیروئید، از منشأ تاج عصبی، که کلسی‌تونین می‌سازد و با بالارفتن کلسیم خون تحریک می‌شود.",
+   "usage": "Medullary thyroid tumors arise from parafollicular cells.",
+   "dict": {
+    "medullary": "مدولری",
+    "thyroid": "تیروئید",
+    "tumors": "تومورها",
+    "arise": "ناشی می‌شوند",
+    "parafollicular": "پارافولیکولار",
+    "cells": "سلول‌ها"
+   },
+   "factIds": [
+    "PY3-003"
+   ],
+   "aliases": [
+    "C cell"
+   ],
+   "faAliases": [
+    "سلول C"
+   ],
+   "audit": {
+    "rank": 139,
+    "why": "منبع کلسی‌تونین؛ فکت کلسی‌تونین",
+    "sources": [
+     "Guyton 13th ch.80",
+     "Ganong 25th ch.21",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-030"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-124",
+   "en": "1α-hydroxylase",
+   "fa": "۱-آلفا-هیدروکسیلاز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیم کلیه که با تحریک PTH، ۲۵-هیدروکسی‌ویتامین D را به کلسیتریول فعال تبدیل می‌کند.",
+   "usage": "Low calcium raises PTH, which switches on renal 1α-hydroxylase.",
+   "dict": {
+    "low": "پایین",
+    "calcium": "کلسیم",
+    "raises": "بالا می‌برد",
+    "pth": "PTH",
+    "switches": "روشن می‌کند",
+    "renal": "کلیوی",
+    "-hydroxylase": "هیدروکسیلاز"
+   },
+   "factIds": [
+    "PY3-029"
+   ],
+   "audit": {
+    "rank": 147,
+    "why": "گام کلیوی فعال‌سازی ویتامین D؛ فکت فعال‌سازی",
+    "sources": [
+     "Guyton 13th ch.80",
+     "Ganong 25th ch.21",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-028"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-125",
+   "en": "RANK ligand",
+   "fa": "لیگاند RANK",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین سطحی استئوبلاست که با گیرنده‌ی RANK پیش‌سازهای استئوکلاست را فعال می‌کند؛ PTH بیان آن را زیاد می‌کند.",
+   "usage": "PTH acts on osteoblasts, which then use RANKL to recruit osteoclasts.",
+   "dict": {
+    "pth": "PTH",
+    "acts": "اثر می‌کند",
+    "osteoblasts": "استئوبلاست‌ها",
+    "then": "سپس",
+    "use": "به‌کار می‌برند",
+    "rankl": "RANKL",
+    "recruit": "جذب کنند",
+    "osteoclasts": "استئوکلاست‌ها"
+   },
+   "factIds": [],
+   "abbr": "RANKL",
+   "audit": {
+    "rank": 148,
+    "why": "پیوند PTH و استئوکلاست؛ فکت PTH",
+    "sources": [
+     "Guyton 13th ch.80",
+     "Ganong 25th ch.21",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-029"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-127",
+   "en": "Medullary bone",
+   "fa": "استخوان مدولاری",
+   "type": "semi",
+   "tier": 2,
+   "definition": "استخوان موقتِ پرکلسیم در حفره‌ی استخوان‌های بلند مرغ تخم‌گذار که با استروژن ساخته می‌شود و کلسیم پوسته را تأمین می‌کند.",
+   "usage": "Laying hens mobilize medullary bone rapidly during eggshell formation.",
+   "dict": {
+    "laying": "تخم‌گذار",
+    "hens": "مرغ‌ها",
+    "mobilize": "بسیج می‌کنند",
+    "medullary": "مدولاری",
+    "bone": "استخوان",
+    "rapidly": "به‌سرعت",
+    "eggshell": "پوسته‌ی تخم",
+    "formation": "تشکیل"
+   },
+   "factIds": [
+    "PY3-003",
+    "PY3-011"
+   ],
+   "audit": {
+    "rank": 189,
+    "why": "ذخیره‌ی کلسیم پرندگان؛ فکت استروژن و کلسیم",
+    "sources": [
+     "Cunningham (فکت‌ها؛ فصل مشخص نشد)",
+     "Ganong 25th ch.18",
+     "Guyton 13th ch.76"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 1,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 17
+    }
+   }
+  }
+ ]
+}

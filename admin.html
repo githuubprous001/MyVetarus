@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#08071f">
+<script>
+/* V6.4.6: همان تم برنامه (vet-theme در localStorage همین origin)؛ پیش‌فرض تاریک */
+(function(){var t='dark';try{var v=localStorage.getItem('vet-theme');if(v==='light'||v==='dark')t=v}catch(e){}
+document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='light'?'#f4f5fb':'#08071f'})();
+</script>
+<title>مدیریت وِت</title>
+<style>
+:root{color-scheme:dark;--bg:#08071f;--panel:#15133b;--panel2:#0e102e;--line:rgba(158,135,255,.2);--text:#f5f2ff;--muted:#a9a3c8;--violet:#a987ff;--cyan:#57d7fa;--red:#ff7898;--gold:#ffc16e;--green:#55ddb7;--radius:22px;--shadow:0 18px 48px rgba(0,0,0,.28)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:clamp(14px,3vw,34px);font:14px/1.8 Vazirmatn,IRANSans,system-ui,sans-serif;color:var(--text);background:radial-gradient(ellipse at 5% 0%,rgba(108,68,220,.2),transparent 34%),radial-gradient(ellipse at 100% 25%,rgba(20,132,190,.13),transparent 30%),var(--bg)}
+.admin-shell{width:min(100%,1000px);margin:0 auto}.admin-header{padding:clamp(19px,4vw,32px);border:1px solid var(--line);border-radius:28px;background:linear-gradient(135deg,rgba(36,28,91,.95),rgba(10,13,40,.96));box-shadow:var(--shadow);position:relative;overflow:hidden}.admin-header:after{content:"";position:absolute;left:-50px;bottom:-125px;width:240px;height:240px;border-radius:50%;background:#7545f0;filter:blur(75px);opacity:.22}.brand{display:flex;align-items:center;gap:12px;position:relative;z-index:1}.brand-mark{width:48px;height:48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(140deg,#4e30d5,#a34ef0);font-weight:950;font-size:19px;box-shadow:0 8px 22px rgba(110,68,230,.3)}h1{font-size:clamp(21px,3vw,29px);margin:0;font-weight:950}.subtitle{margin:2px 0 0;color:var(--muted);font-size:12px}.intro{position:relative;z-index:1;margin:19px 0 0;color:#c9c3e3;max-width:72ch;font-size:12px}.admin-panel{margin:15px 0;padding:clamp(16px,3vw,23px);border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(21,20,59,.95),rgba(10,12,37,.96));box-shadow:var(--shadow)}.panel-title{font-size:15px;font-weight:900;margin:0 0 14px;display:flex;align-items:center;gap:9px}.panel-title:before{content:"";width:7px;height:20px;border-radius:8px;background:linear-gradient(#c18dff,#3ac8f2);box-shadow:0 0 14px rgba(148,101,255,.3)}.form-grid{display:grid;grid-template-columns:1fr 1fr auto;gap:9px;align-items:end}.field label{display:block;color:var(--muted);font-size:11px;font-weight:800;margin-bottom:5px}.field input{width:100%;min-height:47px;padding:10px 13px;border-radius:13px;border:1px solid var(--line);background:#090b29;color:var(--text);font:13px ui-monospace,monospace;outline:none}.field input:focus{border-color:var(--violet);box-shadow:0 0 0 3px rgba(151,112,255,.14)}button{min-height:46px;padding:10px 19px;border-radius:14px;border:1px solid rgba(191,164,255,.35);background:linear-gradient(110deg,#4e2ed7,#9146ef);color:white;font:800 13px system-ui,sans-serif;cursor:pointer;box-shadow:0 7px 20px rgba(85,48,208,.25);transition:.18s}button:hover{transform:translateY(-1px);filter:brightness(1.08)}button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}#out:empty{display:none}.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px;margin:14px 0}.summary-card{padding:12px;border:1px solid var(--line);border-radius:15px;background:rgba(81,67,157,.12)}.summary-card span{display:block;color:var(--muted);font-size:10px;font-weight:800}.summary-card b{display:block;margin-top:3px;font-size:18px;color:var(--cyan);direction:ltr;text-align:right}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:15px;margin:8px 0 16px}table{border-collapse:collapse;width:100%;min-width:520px;background:rgba(5,8,28,.35)}td,th{padding:10px 12px;text-align:right;border-bottom:1px solid rgba(156,134,245,.12);font-size:11px;max-width:320px;overflow-wrap:anywhere}th{position:sticky;top:0;background:#211b57;color:#e7dcff;font-weight:900;white-space:nowrap}tbody tr:nth-child(even){background:rgba(123,98,206,.055)}tbody tr:hover{background:rgba(119,82,221,.12)}tr:last-child td{border-bottom:0}.warn{color:var(--gold)!important}.error{padding:12px 14px;border:1px solid rgba(255,120,152,.25);border-radius:13px;background:rgba(164,48,85,.13);color:var(--red)}code{direction:ltr;unicode-bidi:isolate;border-radius:6px;padding:2px 5px;background:rgba(147,108,246,.15);color:#d4c0ff}
+@media(max-width:650px){body{padding:12px}.form-grid{grid-template-columns:1fr}.form-grid button{width:100%}.admin-header{border-radius:22px}.admin-panel{border-radius:18px}.summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- V6.4.6 — حالت روشن (همان پالت Clinical Light برنامه) ---------- */
+.theme-btn{position:absolute;top:clamp(14px,3vw,22px);left:clamp(14px,3vw,22px);z-index:2;width:44px;min-height:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:14px;background:rgba(120,96,220,.18);border:1px solid var(--line);color:var(--text);box-shadow:none;font-size:18px;line-height:1}
+.theme-btn:hover{filter:none;background:rgba(120,96,220,.3)}
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f5fb;--panel:#ffffff;--panel2:#f7f7fc;--line:rgba(38,36,102,.14);--text:#14122e;--muted:#5a5879;--violet:#5b30d6;--cyan:#0a6a96;--red:#bf1d46;--gold:#8a5200;--green:#0b7a5a;--shadow:0 1px 2px rgba(28,26,84,.05),0 10px 28px rgba(28,26,84,.08)}
+:root[data-theme="light"] body{background:radial-gradient(ellipse 70% 38% at 100% 0%,rgba(91,48,214,.055),transparent 70%),radial-gradient(ellipse 60% 34% at 0% 0%,rgba(10,108,158,.04),transparent 70%),var(--bg)}
+:root[data-theme="light"] .admin-header{background:#fff;border-color:var(--line)}
+:root[data-theme="light"] .admin-header:after{opacity:.08}
+:root[data-theme="light"] .brand-mark{color:#fff;background:linear-gradient(140deg,#4b24d1,#7a36d8);box-shadow:0 4px 12px rgba(91,48,214,.28)}
+:root[data-theme="light"] .intro{color:#3a385c}
+:root[data-theme="light"] .admin-panel{background:#fff}
+:root[data-theme="light"] .panel-title:before{box-shadow:none}
+:root[data-theme="light"] .field input{background:#fff;color:var(--text);border-color:rgba(38,36,102,.26);box-shadow:inset 0 1px 2px rgba(28,26,84,.05)}
+:root[data-theme="light"] .field input::placeholder{color:#6c6a8e;opacity:1}
+:root[data-theme="light"] .field input:focus{border-color:var(--violet);box-shadow:0 0 0 3px rgba(91,48,214,.16)}
+:root[data-theme="light"] button:not(.theme-btn){background:linear-gradient(110deg,#4b24d1,#6232dc 55%,#7a36d8);border-color:rgba(75,36,209,.55);color:#fff;box-shadow:0 6px 16px rgba(75,36,209,.24)}
+:root[data-theme="light"] button:disabled{background:#eceef8;color:#6a6888;border-color:var(--line);box-shadow:none;cursor:not-allowed}
+:root[data-theme="light"] .theme-btn{background:#fff;color:var(--text);border-color:var(--line);box-shadow:0 1px 2px rgba(28,26,84,.06)}
+:root[data-theme="light"] .theme-btn:hover{background:#f1effd}
+:root[data-theme="light"] button:focus-visible{outline-color:var(--violet)}
+:root[data-theme="light"] .summary-card{background:#f7f7fc}
+:root[data-theme="light"] .table-wrap{background:#fff}
+:root[data-theme="light"] table{background:#fff}
+:root[data-theme="light"] td,:root[data-theme="light"] th{border-bottom-color:rgba(38,36,102,.10)}
+:root[data-theme="light"] th{background:#eceef8;color:var(--text)}
+:root[data-theme="light"] tbody tr:nth-child(even){background:#f7f7fc}
+:root[data-theme="light"] tbody tr:hover{background:#f1effd}
+:root[data-theme="light"] .error{background:rgba(191,29,70,.08);border-color:rgba(191,29,70,.34);color:var(--red)}
+:root[data-theme="light"] code{background:rgba(91,48,214,.09);color:var(--violet)}
+:root[data-theme="light"] ::selection{color:#fff;background:rgba(91,48,214,.72)}
+</style></head>
+<body><main class="admin-shell">
+<header class="admin-header"><button type="button" class="theme-btn" id="themeBtn" aria-label="تغییر تم" title="تغییر تم"></button><div class="brand"><div class="brand-mark">وِت</div><div><h1>پنل مدیریت وِت</h1><p class="subtitle">پایش مصرف، کاربران و گزارش‌های محتوایی</p></div></div><p class="intro">توکن مدیر فقط در حافظه‌ی همین تب نگه‌داری می‌شود. گزارش‌های برگشتی با <code>textContent</code> نمایش داده می‌شوند و به‌عنوان HTML اجرا نخواهند شد.</p></header>
+<section class="admin-panel"><h2 class="panel-title">اتصال امن به سرویس</h2><div class="form-grid"><div class="field"><label for="tok">توکن مدیر</label><input id="tok" type="password" placeholder="ADMIN_TOKEN" autocomplete="off"></div><div class="field"><label for="api">نشانی API</label><input id="api" value="/api" dir="ltr" spellcheck="false"></div><button id="go">بارگذاری گزارش‌ها</button></div></section>
+<div id="out" aria-live="polite"></div>
+</main>
+<script>
+const $ = s => document.querySelector(s), out = $('#out');
+const el = (t, txt, cls) => { const e = document.createElement(t); if (txt != null) e.textContent = txt; if (cls) e.className = cls; return e; };
+function table(rows, cols) { const wrap = el('div', null, 'table-wrap'), t = el('table'), h = el('tr'), head = el('thead'), body = el('tbody'); cols.forEach(c => h.append(el('th', c))); head.append(h); rows.forEach(r => { const tr = el('tr'); cols.forEach(c => tr.append(el('td', r[c] ?? ''))); body.append(tr); }); t.append(head, body); wrap.append(t); return wrap; }
+function panel(title, content) { const p=el('section',null,'admin-panel'); p.append(el('h2',title,'panel-title')); p.append(content); return p; }
+function summaryCard(label,value){const c=el('div',null,'summary-card');c.append(el('span',label),el('b',String(value)));return c;}
+
+const root = document.documentElement, themeBtn = $('#themeBtn');
+const paintTheme = () => { const light = root.getAttribute('data-theme') === 'light'; themeBtn.textContent = light ? '☾' : '☀'; themeBtn.title = light ? 'حالت تاریک' : 'حالت روشن'; };
+themeBtn.onclick = () => { const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light'; root.setAttribute('data-theme', next); try { localStorage.setItem('vet-theme', next); } catch (e) {} const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = next === 'light' ? '#f4f5fb' : '#08071f'; paintTheme(); };
+paintTheme();
+$('#tok').value = sessionStorage.getItem('adm') || '';
+$('#go').onclick = async () => {
+  out.replaceChildren(); sessionStorage.setItem('adm', $('#tok').value);
+  $('#go').disabled = true; $('#go').textContent = 'در حال دریافت…';
+  let d; try { const r = await fetch($('#api').value.replace(/\/$/, '') + '/admin/summary', { headers: { Authorization: 'Bearer ' + $('#tok').value } }); if (!r.ok) throw new Error(r.status); d = await r.json(); } catch (e) { out.append(panel('خطا در دریافت داده',el('p','ارتباط با سرویس برقرار نشد: '+e.message,'error'))); $('#go').disabled=false; $('#go').textContent='بارگذاری گزارش‌ها'; return; }
+  const overview=el('div',null,'summary');
+  overview.append(summaryCard('تاریخ گزارش',d.day),summaryCard('کل کاربران',d.users.c),summaryCard('کاربران فعال امروز',(d.usage7d.find(r=>r.day===d.day)||{}).users||0),summaryCard('مصرف توکن ماه',d.month.tokens),summaryCard('درخواست‌های ماه',d.month.requests),summaryCard('وضعیت دستیار',d.aiEnabled?'روشن':'خاموش'),summaryCard('گزارش‌های باز',d.reportsOpen));
+  out.append(overview);
+  const cap = el('p',`مصرف ماه: ${d.month.tokens} توکن از سقف ${d.monthlyCap || '—'} (${d.month.requests} درخواست)`,d.monthlyCap && d.month.tokens > d.monthlyCap * .8 ? 'warn' : '');
+  out.append(panel('خلاصه مصرف',cap));
+  out.append(panel('۷ روز اخیر',table(d.usage7d,['day','users','requests','tokens'])));
+  out.append(panel('بیشترین مصرف امروز',table(d.topToday,['label','requests','tokens'])));
+  out.append(panel(`گزارش‌های باز — نیازمند بازبینی (۳ گزارش‌دهنده یا بیشتر)`,table(d.needsReview,['content_type','content_id','reporters','reports'])));
+  out.append(panel('گزارش‌های اخیر',table(d.recentReports.map(r=>({...r,created_at:new Date(r.created_at).toLocaleString('fa-IR')})),['id','content_id','content_rev','kind','message','created_at'])));
+  $('#go').disabled=false; $('#go').textContent='بارگذاری مجدد';
+};
+</script></body></html>

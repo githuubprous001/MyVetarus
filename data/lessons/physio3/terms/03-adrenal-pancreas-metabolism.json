@@ -1,0 +1,894 @@
+{
+ "schema": 1,
+ "lesson": "physio3",
+ "topic": "physio3.s3",
+ "terms": [
+  {
+   "id": "T-PY3-022",
+   "en": "Corticotropin-releasing hormone",
+   "fa": "هورمون آزادکننده‌ی کورتیکوتروپین",
+   "type": "semi",
+   "tier": 1,
+   "definition": "پپتید هیپوتالاموس که از راه سیستم باب ACTH را آزاد می‌کند و با بازخورد منفی کورتیزول مهار می‌شود.",
+   "usage": "Prolonged stress keeps corticotropin-releasing hormone elevated in the hypothalamus.",
+   "dict": {
+    "prolonged": "طولانی‌مدت",
+    "stress": "استرس",
+    "keeps": "نگه می‌دارد",
+    "corticotropin-releasing": "آزادکننده‌ی کورتیکوتروپین",
+    "hormone": "هورمون",
+    "elevated": "بالا",
+    "hypothalamus": "هیپوتالاموس"
+   },
+   "factIds": [
+    "PY3-037"
+   ],
+   "abbr": "CRH",
+   "audit": {
+    "rank": 6,
+    "why": "آغازگر محور HPA؛ فکت HPA",
+    "sources": [
+     "Guyton 13th ch.78",
+     "Ganong 25th ch.20",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-009"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 27
+    }
+   }
+  },
+  {
+   "id": "T-PY3-017",
+   "en": "Zona glomerulosa",
+   "fa": "گلومرولوزا",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "لایه‌ی خارجی قشر آدرنال که آلدوسترون سینتاز دارد و آلدوسترون می‌سازد؛ بیشتر با آنژیوتانسین II و پتاسیم تنظیم می‌شود.",
+   "usage": "ACTH deficiency spares the zona glomerulosa because angiotensin maintains it.",
+   "dict": {
+    "acth": "ACTH",
+    "deficiency": "کمبود",
+    "spares": "حفظ می‌کند",
+    "zona": "منطقه",
+    "glomerulosa": "گلومرولوزا",
+    "because": "زیرا",
+    "angiotensin": "آنژیوتانسین",
+    "maintains": "حفظ می‌کند"
+   },
+   "factIds": [
+    "PY3-004",
+    "PY3-051"
+   ],
+   "faAliases": [
+    "منطقه‌ی گلومرولوزا"
+   ],
+   "audit": {
+    "rank": 33,
+    "why": "لایه‌ی آلدوسترون‌ساز؛ فکت سه لایه‌ی قشر",
+    "sources": [
+     "Guyton 13th ch.78",
+     "Ganong 25th ch.20",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-018",
+   "en": "Zona fasciculata",
+   "fa": "فاسیکولاتا",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "لایه‌ی میانی و ضخیم قشر آدرنال، با سلول‌های پرچربی، که کورتیزول می‌سازد و زیر فرمان ACTH است.",
+   "usage": "Long-term corticosteroid drugs make the zona fasciculata atrophy.",
+   "dict": {
+    "long-term": "درازمدت",
+    "corticosteroid": "کورتیکواستروئید",
+    "drugs": "داروها",
+    "make": "باعث می‌شوند",
+    "zona": "منطقه",
+    "fasciculata": "فاسیکولاتا",
+    "atrophy": "تحلیل برود"
+   },
+   "factIds": [
+    "PY3-004",
+    "PY3-028"
+   ],
+   "faAliases": [
+    "منطقه‌ی فاسیکولاتا"
+   ],
+   "audit": {
+    "rank": 34,
+    "why": "لایه‌ی کورتیزول‌ساز؛ فکت سه لایه‌ی قشر",
+    "sources": [
+     "Guyton 13th ch.78",
+     "Ganong 25th ch.20",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-017"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-019",
+   "en": "Chromaffin cell",
+   "fa": "سلول کرومافین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "سلول مدولای آدرنال، همانند نورون سمپاتیک تغییرشکل‌یافته، که با تحریک عصبی کاتکول‌آمین‌ها را به خون آزاد می‌کند.",
+   "usage": "Tumors of chromaffin cells cause episodic hypertension and rapid heartbeat.",
+   "dict": {
+    "tumors": "تومورها",
+    "chromaffin": "کرومافین",
+    "cells": "سلول‌ها",
+    "cause": "ایجاد می‌کنند",
+    "episodic": "حمله‌ای",
+    "hypertension": "فشارخون بالا",
+    "rapid": "تند",
+    "heartbeat": "ضربان قلب"
+   },
+   "factIds": [
+    "PY3-004",
+    "PY3-049",
+    "PY3-050"
+   ],
+   "audit": {
+    "rank": 35,
+    "why": "سلول مدولای آدرنال؛ فکت فئوکروموسیتوما",
+    "sources": [
+     "Guyton 13th ch.61",
+     "Ganong 25th ch.20",
+     "Cunningham ch.13*",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-018"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-025",
+   "en": "Incretin",
+   "fa": "اینکرتین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "گروه هورمون‌های روده که پس از غذا آزاد می‌شوند و ترشح انسولین را بیش از اثر خودِ گلوکز افزایش می‌دهند.",
+   "usage": "Oral glucose raises insulin more than the same glucose given intravenously because of incretins.",
+   "dict": {
+    "oral": "خوراکی",
+    "glucose": "گلوکز",
+    "raises": "بالا می‌برد",
+    "insulin": "انسولین",
+    "more": "بیشتر",
+    "same": "همان",
+    "given": "داده‌شده",
+    "intravenously": "وریدی",
+    "because": "به‌علت",
+    "incretins": "اینکرتین‌ها"
+   },
+   "factIds": [
+    "PY3-042",
+    "PY3-043",
+    "PY3-044"
+   ],
+   "audit": {
+    "rank": 36,
+    "why": "پیوند روده و پانکراس؛ فکت GLP-1 و GIP",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-027",
+   "en": "Insulin resistance",
+   "fa": "مقاومت به انسولین",
+   "type": "semi",
+   "tier": 1,
+   "definition": "کم‌شدن پاسخ بافت‌های هدف به انسولین در حد طبیعی؛ ترشح بیشتر انسولین جبران می‌کند تا سلول بتا خسته شود.",
+   "usage": "Obese cats and horses often develop insulin resistance after weight gain.",
+   "dict": {
+    "obese": "چاق",
+    "cats": "گربه‌ها",
+    "horses": "اسب‌ها",
+    "often": "اغلب",
+    "develop": "پیدا می‌کنند",
+    "insulin": "انسولین",
+    "resistance": "مقاومت",
+    "weight": "وزن",
+    "gain": "افزایش"
+   },
+   "factIds": [
+    "PY3-040",
+    "PY3-045"
+   ],
+   "audit": {
+    "rank": 37,
+    "why": "پایه‌ی دیابت نوع ۲ و سندرم متابولیک؛ فکت‌های مقاومت",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-025"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 3,
+     "exam": 2,
+     "reading": 2,
+     "weighted": 25
+    }
+   }
+  },
+  {
+   "id": "T-PY3-020",
+   "en": "Steroidogenic acute regulatory protein",
+   "fa": "پروتئین تنظیمی حاد استروئیدسازی",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پروتئین میتوکندری که کلسترول را به غشای داخلی می‌رساند؛ گام محدودکننده‌ی ساخت همه‌ی هورمون‌های استروئیدی.",
+   "usage": "Mutations in StAR block steroid hormone synthesis in the adrenals and gonads.",
+   "dict": {
+    "mutations": "جهش‌ها",
+    "star": "StAR",
+    "block": "مسدود می‌کنند",
+    "steroid": "استروئید",
+    "hormone": "هورمون",
+    "synthesis": "ساخت",
+    "adrenals": "آدرنال‌ها",
+    "gonads": "گناد‌ها"
+   },
+   "factIds": [],
+   "abbr": "StAR",
+   "audit": {
+    "rank": 74,
+    "why": "گام محدودکننده‌ی استروئیدسازی",
+    "sources": [
+     "Guyton 13th ch.78",
+     "Ganong 25th ch.20",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-018"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-021",
+   "en": "Pregnenolone",
+   "fa": "پرگننولون",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "نخستین استروئید ساخته‌شده از کلسترول در میتوکندری، پیش‌ساز مشترک هورمون‌های قشر آدرنال و گناد.",
+   "usage": "Enzyme defects downstream of pregnenolone lead to different steroid hormone deficiencies.",
+   "dict": {
+    "enzyme": "آنزیم",
+    "defects": "نقص‌ها",
+    "downstream": "پایین‌دست",
+    "pregnenolone": "پرگننولون",
+    "lead": "منجر می‌شوند",
+    "different": "متفاوت",
+    "steroid": "استروئید",
+    "hormone": "هورمون",
+    "deficiencies": "کمبودها"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 75,
+    "why": "پیش‌ساز مشترک استروئیدها",
+    "sources": [
+     "Guyton 13th ch.78",
+     "Ganong 25th ch.20",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-020"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 3,
+     "central": 2,
+     "exam": 1,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-023",
+   "en": "Proinsulin",
+   "fa": "پروانسولین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "پیش‌ساز تک‌زنجیره‌ی انسولین در سلول بتا که با جدا‌شدن پپتید C به انسولین فعال تبدیل می‌شود.",
+   "usage": "Prohormone convertases cleave proinsulin inside the beta cell secretory granules.",
+   "dict": {
+    "prohormone": "پیش‌هورمون",
+    "convertases": "کانورتازها",
+    "cleave": "می‌شکنند",
+    "proinsulin": "پروانسولین",
+    "inside": "درون",
+    "beta": "بتا",
+    "cell": "سلول",
+    "secretory": "ترشحی",
+    "granules": "گرانول‌ها"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 76,
+    "why": "پیش‌ساز انسولین؛ پایه‌ی C-peptide",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-024",
+   "en": "C-peptide",
+   "fa": "پپتید C",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "قطعه‌ای که هنگام تبدیل پروانسولین جدا می‌شود و هم‌مول با انسولین آزاد می‌گردد؛ نشانگر ترشح انسولین خودِ بدن.",
+   "usage": "A low C-peptide level means the pancreas makes little of its own insulin.",
+   "dict": {
+    "low": "پایین",
+    "c-peptide": "پپتید C",
+    "level": "سطح",
+    "means": "یعنی",
+    "pancreas": "پانکراس",
+    "makes": "می‌سازد",
+    "little": "اندک",
+    "own": "خود",
+    "insulin": "انسولین"
+   },
+   "factIds": [],
+   "audit": {
+    "rank": 130,
+    "why": "نشانگر ترشح درونی انسولین",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-023"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   },
+   "curriculumRole": "extended"
+  },
+  {
+   "id": "T-PY3-026",
+   "en": "Amylin",
+   "fa": "آمیلین",
+   "type": "opaque",
+   "tier": 1,
+   "definition": "هورمون پپتیدی سلول بتا که همراه انسولین آزاد می‌شود و تخلیه‌ی معده و ترشح گلوکاگون را کم و سیری را زیاد می‌کند.",
+   "usage": "Amylin aggregates form amyloid deposits in the islets of diabetic cats.",
+   "dict": {
+    "amylin": "آمیلین",
+    "aggregates": "تجمع‌ها",
+    "form": "می‌سازند",
+    "amyloid": "آمیلوئید",
+    "deposits": "رسوب‌ها",
+    "islets": "جزایر",
+    "diabetic": "دیابتی",
+    "cats": "گربه‌ها"
+   },
+   "factIds": [
+    "PY3-041"
+   ],
+   "aliases": [
+    "islet amyloid polypeptide"
+   ],
+   "audit": {
+    "rank": 131,
+    "why": "هورمون همراه انسولین؛ فکت آمیلین",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-023"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-143",
+   "en": "Sodium-glucose cotransporter 1",
+   "fa": "ناقل هم‌سوی سدیم-گلوکز ۱",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین غشای رأسی انتروسیت که گلوکز و گالاکتوز را با شیب سدیم و بدون مصرف مستقیم ATP از روده جذب می‌کند.",
+   "usage": "SGLT1 depends on the sodium gradient set by the sodium-potassium pump.",
+   "dict": {
+    "sglt": "SGLT1",
+    "depends": "وابسته است",
+    "sodium": "سدیم",
+    "gradient": "شیب",
+    "set": "برقرارشده",
+    "sodium-potassium": "سدیم-پتاسیم",
+    "pump": "پمپ"
+   },
+   "factIds": [
+    "PY3-038",
+    "PY3-081"
+   ],
+   "abbr": "SGLT1",
+   "audit": {
+    "rank": 99,
+    "why": "ناقل اصلی جذب گلوکز؛ فکت SGLT1",
+    "sources": [
+     "Guyton 13th ch.66",
+     "Ganong 25th ch.26**",
+     "Cunningham ch.30*"
+    ],
+    "scores": {
+     "syllabus": 3,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 22
+    }
+   }
+  },
+  {
+   "id": "T-PY3-117",
+   "en": "11β-hydroxysteroid dehydrogenase type 2",
+   "fa": "۱۱-بتا-هیدروکسی‌استروئید دهیدروژناز نوع ۲",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیم کلیه که کورتیزول را به کورتیزون غیرفعال تبدیل می‌کند تا گیرنده‌ی مینرالوکورتیکوئید فقط به آلدوسترون پاسخ دهد.",
+   "usage": "Licorice inhibits 11β-hydroxysteroid dehydrogenase and mimics aldosterone excess.",
+   "dict": {
+    "licorice": "شیرین‌بیان",
+    "inhibits": "مهار می‌کند",
+    "-hydroxysteroid": "هیدروکسی‌استروئید",
+    "dehydrogenase": "دهیدروژناز",
+    "mimics": "تقلید می‌کند",
+    "aldosterone": "آلدوسترون",
+    "excess": "مازاد"
+   },
+   "factIds": [
+    "PY3-048"
+   ],
+   "abbr": "11β-HSD2",
+   "audit": {
+    "rank": 140,
+    "why": "محافظ گیرنده‌ی MR؛ فکت 11β-HSD2",
+    "sources": [
+     "Guyton 13th ch.78",
+     "Ganong 25th ch.20",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-018"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-118",
+   "en": "Phenylethanolamine N-methyltransferase",
+   "fa": "فنیل‌اتانول‌آمین N-متیل‌ترانسفراز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیم مدولای آدرنال که نوراپی‌نفرین را به اپی‌نفرین تبدیل می‌کند و بیانش به کورتیزول قشر وابسته است.",
+   "usage": "Cortisol from the cortex induces PNMT in the adrenal medulla.",
+   "dict": {
+    "cortisol": "کورتیزول",
+    "cortex": "قشر",
+    "induces": "القا می‌کند",
+    "pnmt": "PNMT",
+    "adrenal": "آدرنال",
+    "medulla": "مدولا"
+   },
+   "factIds": [
+    "PY3-049"
+   ],
+   "abbr": "PNMT",
+   "audit": {
+    "rank": 141,
+    "why": "آنزیم نهایی سنتز اپی‌نفرین؛ فکت PNMT",
+    "sources": [
+     "Guyton 13th ch.61",
+     "Ganong 25th ch.20",
+     "Cunningham ch.13*",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-019"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-119",
+   "en": "Zona reticularis",
+   "fa": "رتیکولاریس",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "لایه‌ی درونی قشر آدرنال که آندروژن‌های ضعیف مانند DHEA می‌سازد و کمی کورتیزول هم تولید می‌کند.",
+   "usage": "Adrenal androgens come mainly from the zona reticularis.",
+   "dict": {
+    "adrenal": "آدرنال",
+    "androgens": "آندروژن‌ها",
+    "come": "می‌آیند",
+    "mainly": "عمدتاً",
+    "zona": "منطقه",
+    "reticularis": "رتیکولاریس"
+   },
+   "factIds": [
+    "PY3-004",
+    "PY3-020"
+   ],
+   "faAliases": [
+    "منطقه‌ی رتیکولاریس"
+   ],
+   "audit": {
+    "rank": 142,
+    "why": "لایه‌ی آندروژن‌ساز؛ فکت آندروژن‌های آدرنال",
+    "sources": [
+     "Guyton 13th ch.78",
+     "Ganong 25th ch.20",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-018"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-120",
+   "en": "Glucagon-like peptide-1",
+   "fa": "پپتید شبه‌گلوکاگون ۱",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "اینکرتین سلول‌های L روده که انسولین را وابسته به گلوکز بالا می‌برد و گلوکاگون و تخلیه‌ی معده را کم می‌کند.",
+   "usage": "GLP-1 is broken down within minutes by DPP-4.",
+   "dict": {
+    "glp-": "GLP-1",
+    "broken": "شکسته می‌شود",
+    "down": "پایین",
+    "within": "ظرف",
+    "minutes": "دقیقه",
+    "dpp-": "DPP-4"
+   },
+   "factIds": [
+    "PY3-042",
+    "PY3-043"
+   ],
+   "abbr": "GLP-1",
+   "audit": {
+    "rank": 143,
+    "why": "اینکرتین اصلی؛ فکت GLP-1",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-025"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-121",
+   "en": "Glucose-dependent insulinotropic polypeptide",
+   "fa": "پلی‌پپتید انسولینوتروپیک وابسته به گلوکز",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "اینکرتین سلول‌های K دوازدهه که با ورود گلوکز و چربی آزاد می‌شود و ترشح انسولین را وابسته به گلوکز بالا می‌برد.",
+   "usage": "GIP release from K cells follows ingestion of fat and glucose.",
+   "dict": {
+    "gip": "GIP",
+    "release": "رهایش",
+    "k": "K",
+    "cells": "سلول‌ها",
+    "follows": "به دنبال می‌آید",
+    "ingestion": "مصرف",
+    "fat": "چربی",
+    "glucose": "گلوکز"
+   },
+   "factIds": [
+    "PY3-044"
+   ],
+   "abbr": "GIP",
+   "aliases": [
+    "gastric inhibitory polypeptide"
+   ],
+   "audit": {
+    "rank": 144,
+    "why": "اینکرتین دوم؛ فکت GIP",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-120"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-122",
+   "en": "Dipeptidyl peptidase-4",
+   "fa": "دی‌پپتیدیل پپتیداز ۴",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "آنزیم سطح سلول که GLP-1 و GIP را با بریدن دو اسید آمینه‌ی ابتدایی غیرفعال می‌کند.",
+   "usage": "Inhibiting DPP-4 prolongs the action of incretin hormones.",
+   "dict": {
+    "inhibiting": "مهار کردن",
+    "dpp-": "DPP-4",
+    "prolongs": "طولانی می‌کند",
+    "action": "اثر",
+    "incretin": "اینکرتین",
+    "hormones": "هورمون‌ها"
+   },
+   "factIds": [
+    "PY3-043"
+   ],
+   "abbr": "DPP-4",
+   "audit": {
+    "rank": 145,
+    "why": "آنزیم تجزیه‌ی اینکرتین؛ فکت DPP-4",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "prereq": [
+     "T-PY3-121"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-123",
+   "en": "Insulin receptor substrate",
+   "fa": "سوبسترای گیرنده‌ی انسولین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "پروتئین‌های درون‌سلولی که گیرنده‌ی تیروزین‌کینازی انسولین آن‌ها را فسفریله می‌کند و مسیر PI3K و GLUT4 را راه می‌اندازند.",
+   "usage": "Serine phosphorylation of IRS proteins blunts insulin signaling.",
+   "dict": {
+    "serine": "سرین",
+    "phosphorylation": "فسفریلاسیون",
+    "irs": "IRS",
+    "proteins": "پروتئین‌ها",
+    "blunts": "کند می‌کند",
+    "insulin": "انسولین",
+    "signaling": "پیام‌رسانی"
+   },
+   "factIds": [
+    "PY3-045"
+   ],
+   "abbr": "IRS",
+   "audit": {
+    "rank": 146,
+    "why": "حلقه‌ی بعد از گیرنده‌ی انسولین؛ فکت مسیر داخل‌سلولی",
+    "sources": [
+     "Guyton 13th ch.79",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "learnedEarlier": [
+     "T-PY3-027"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-129",
+   "en": "Ghrelin",
+   "fa": "گرلین",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون پپتیدی سلول‌های معده که پیش از غذا بالا می‌رود، اشتها را برمی‌انگیزد و ترشح GH را هم زیاد می‌کند.",
+   "usage": "Ghrelin levels fall soon after a meal is eaten.",
+   "dict": {
+    "ghrelin": "گرلین",
+    "levels": "سطح‌ها",
+    "fall": "افت می‌کنند",
+    "soon": "به‌زودی",
+    "meal": "وعده‌ی غذایی",
+    "eaten": "خورده شود"
+   },
+   "factIds": [
+    "PY3-056"
+   ],
+   "audit": {
+    "rank": 149,
+    "why": "هورمون گرسنگی؛ فکت گرلین",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  },
+  {
+   "id": "T-PY3-130",
+   "en": "Peptide YY",
+   "fa": "پپتید YY",
+   "type": "opaque",
+   "tier": 2,
+   "definition": "هورمون سلول‌های L روده‌ی انتهایی که پس از غذا آزاد می‌شود و با کاهش اشتها و تخلیه‌ی معده سیری می‌آورد.",
+   "usage": "Peptide YY released by the ileum signals fullness to the brain.",
+   "dict": {
+    "peptide": "پپتید",
+    "yy": "YY",
+    "released": "آزادشده",
+    "ileum": "ایلئوم",
+    "signals": "پیام می‌دهد",
+    "fullness": "سیری",
+    "brain": "مغز"
+   },
+   "factIds": [
+    "PY3-057"
+   ],
+   "abbr": "PYY",
+   "audit": {
+    "rank": 150,
+    "why": "هورمون سیری؛ فکت PYY",
+    "sources": [
+     "Guyton 13th ch.81",
+     "Ganong 25th ch.24",
+     "Cunningham ch.34*"
+    ],
+    "scores": {
+     "syllabus": 2,
+     "hub": 2,
+     "central": 2,
+     "exam": 2,
+     "reading": 1,
+     "weighted": 19
+    }
+   }
+  }
+ ]
+}

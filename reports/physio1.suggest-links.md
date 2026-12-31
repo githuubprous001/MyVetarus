@@ -1,0 +1,302 @@
+# پیشنهاد پیوند فکت↔اصطلاح (بازبینی لازم)
+
+- **PY1-001** تفاوت انتقال فعال اولیه و ثانویه
+  - high: Primary active transport
+  - low: سیمپورت
+- **PY1-002** نقش پمپ سدیم-پتاسیم در حجم و پتانسیل سلول
+  - high: Sodium-potassium pump
+  - low: —
+- **PY1-003** تفاوت انتشار ساده و تسهیل‌شده
+  - high: —
+  - low: انتشار تسهیل‌شده
+- **PY1-004** تفاوت اسمز و انتشار
+  - high: —
+  - low: غشای نیمه‌تراوا
+- **PY1-005** تفاوت محلول ایزوتونیک، هیپوتونیک و هایپرتونیک
+  - high: Isotonic
+  - low: —
+- **PY1-012** نقش کلسترول در غشای سلولی
+  - high: —
+  - low: سیالیت غشا
+- **PY1-013** نقش گلیکوکالیکس
+  - high: Glycocalyx
+  - low: —
+- **PY1-015** نقش cAMP به‌عنوان پیام‌رسان دوم
+  - high: cAMP
+  - low: —
+- **PY1-018** تفاوت اتصال شکافی و اتصال محکم
+  - high: Gap junction
+  - low: —
+- **PY1-020** تفاوت اسمولاریته و تونسیته
+  - high: Tonicity
+  - low: —
+- **PY1-024** تفاوت همولیز و کرنیشن (Crenation)
+  - high: Crenation
+  - low: —
+- **PY1-026** نقش کانال‌های نشتی (Leak channels)
+  - high: Leak channel
+  - low: دپلاریزاسیون
+- **PY1-029** تفاوت پمپ Ca غشایی و SERCA
+  - high: SERCA
+  - low: —
+- **PY1-032** تفاوت فاگوسیتوز و پینوسیتوز
+  - high: Pinocytosis
+  - low: —
+- **PY1-033** انتقال واسطه‌دار گیرنده (Receptor-mediated endocytosis)
+  - high: Receptor-mediated endocytosis
+  - low: —
+- **PY1-034** نقش لیزوزوم و اتوفاژی
+  - high: Autophagy
+  - low: —
+- **PY1-039** معادله نرنست و پتانسیل تعادلی یون‌ها
+  - high: Equilibrium potential
+  - low: دپلاریزاسیون
+- **PY1-040** قانون فیک در انتشار
+  - high: Fick's law
+  - low: —
+- **PY1-042** تفاوت سیمپورت و آنتی‌پورت
+  - high: Symport، Antiport
+  - low: —
+- **PY1-043** انواع اتصالات سلولی و نقش هرکدام
+  - high: Gap junction
+  - low: —
+- **PY1-049** مبدل Na⁺/Ca²⁺ (NCX) و خروج کلسیم از سلول
+  - high: —
+  - low: آنتی‌پورت
+- **PY1-050** پایان پیام cAMP و cGMP توسط فسفودی‌استراز (PDE)
+  - high: cAMP
+  - low: —
+- **PY1-052** نقش کانکسین در اتصال شکافی
+  - high: Gap junction، Connexin
+  - low: —
+- **PY1-053** نقش کلادین و اکلودین در اتصال محکم
+  - high: Claudin
+  - low: —
+- **PY1-055** نقش تلومر در پیری سلولی
+  - high: Telomere
+  - low: —
+- **PY1-058** فشار اسمزی هر میلی‌اسمول
+  - high: Osmotic pressure، Milliosmole
+  - low: —
+- **PY1-060** ساختار فیبر عضلانی اسکلتی
+  - high: —
+  - low: سارکومر
+- **PY1-061** نقش سارکومر به‌عنوان واحد انقباضی
+  - high: Sarcomere
+  - low: تروپومیوزین، تروپونین
+- **PY1-062** تفاوت رشته نازک و ضخیم
+  - high: —
+  - low: تروپومیوزین، تروپونین
+- **PY1-063** نقش تروپومیوزین و تروپونین در انقباض
+  - high: Tropomyosin، Troponin
+  - low: —
+- **PY1-064** چرخه پل متقاطع (Cross-bridge cycling)
+  - high: Latch mechanism
+  - low: —
+- **PY1-065** نظریه لغزش رشته‌ها
+  - high: —
+  - low: سارکومر
+- **PY1-066** نقش شبکه سارکوپلاسمی (SR)
+  - high: SERCA
+  - low: —
+- **PY1-067** نقش لوله T (T-tubule)
+  - high: T-tubule
+  - low: —
+- **PY1-068** جفت‌شدگی تحریک-انقباض در عضله اسکلتی
+  - high: Excitation-contraction coupling
+  - low: —
+- **PY1-069** نقش واحد حرکتی (Motor unit)
+  - high: Motor unit
+  - low: —
+- **PY1-070** تفاوت فیبر کندانقباض و تندانقباض
+  - high: Slow-twitch fiber
+  - low: —
+- **PY1-071** تون عضلانی (Muscle tone)
+  - high: —
+  - low: نورون حرکتی تحتانی
+- **PY1-072** تفاوت تتانی و تکان عضلانی
+  - high: Muscle twitch، Tetanus
+  - low: —
+- **PY1-073** تفاوت انقباض کانسنتریک و اکسنتریک
+  - high: Concentric contraction
+  - low: —
+- **PY1-074** نقش دوک عضلانی (Muscle spindle)
+  - high: Muscle spindle
+  - low: حس عمقی
+- **PY1-076** نقش نورون حرکتی گاما (γ) در دوک عضلانی
+  - high: Muscle spindle، Gamma motor neuron
+  - low: —
+- **PY1-077** مکانیزم انقباض عضله صاف
+  - high: Latch mechanism
+  - low: کالمودولین
+- **PY1-079** تفاوت عضله قلبی با اسکلتی
+  - high: —
+  - low: تتانی
+- **PY1-083** نقش سلول‌های اقماری (Satellite cells) در عضله اسکلتی
+  - high: Satellite cell
+  - low: —
+- **PY1-084** نقش استیل‌کولین در صفحه انتهایی حرکتی
+  - high: —
+  - low: دپلاریزاسیون
+- **PY1-088** نقش Latch mechanism در عضله صاف
+  - high: Latch mechanism
+  - low: —
+- **PY1-089** تفاوت عضله صاف تک‌واحدی و چندواحدی
+  - high: —
+  - low: اتصال شکافی
+- **PY1-092** اصل اندازه هِنِمان (Henneman size principle)
+  - high: Henneman size principle
+  - low: —
+- **PY1-093** نقش نبوین (Nebulin)
+  - high: Nebulin
+  - low: —
+- **PY1-094** نقش آلفا-اکتینین
+  - high: Alpha-actinin
+  - low: سارکومر
+- **PY1-095** نقش کاوئول‌ها در عضله صاف
+  - high: T-tubule، Caveola
+  - low: —
+- **PY1-097** هیپوکلسمی و عضله — تفاوت گونه‌ای
+  - high: —
+  - low: تتانی
+- **PY1-100** نقش کالسکوئسترین در شبکهٔ سارکوپلاسمی
+  - high: —
+  - low: سیسترن انتهایی
+- **PY1-101** تفاوت ایزوفرم‌های SERCA
+  - high: SERCA
+  - low: —
+- **PY1-102** تفاوت ایزوفرم‌های تروپونین
+  - high: Troponin
+  - low: —
+- **PY1-110** نقش پروتئین کیناز C در عضله صاف
+  - high: Protein kinase C
+  - low: —
+- **PY1-111** نقش اتصال شکافی در عضله صاف تک‌واحدی
+  - high: Gap junction
+  - low: —
+- **PY1-113** نقش تیتین (Titin) در سارکومر
+  - high: Sarcomere، Titin
+  - low: —
+- **PY1-114** نقش دیستروفین (Dystrophin)
+  - high: Dystrophin
+  - low: —
+- **PY1-115** تفاوت فیبرهای داخل دوک عضلانی
+  - high: Muscle spindle
+  - low: —
+- **PY1-119** طول بهینه سارکومر
+  - high: Sarcomere
+  - low: —
+- **PY1-120** پتانسیل استراحت غشا
+  - high: Resting membrane potential
+  - low: دپلاریزاسیون
+- **PY1-121** اثر غلظت K⁺ خارج‌سلولی بر پتانسیل استراحت
+  - high: —
+  - low: دپلاریزاسیون
+- **PY1-122** پتانسیل عمل (Action potential)
+  - high: Action potential
+  - low: —
+- **PY1-123** تفاوت دپلاریزاسیون و ریپلاریزاسیون
+  - high: Depolarization، Repolarization
+  - low: —
+- **PY1-124** آستانه (Threshold)
+  - high: —
+  - low: دپلاریزاسیون، پتانسیل عمل
+- **PY1-125** قانون همه یا هیچ (All-or-none)
+  - high: All-or-none law
+  - low: پتانسیل عمل، پتانسیل تدریجی
+- **PY1-126** تفاوت دوره تحریک‌ناپذیری مطلق و نسبی
+  - high: —
+  - low: تتانی
+- **PY1-127** نقش غلاف میلین
+  - high: —
+  - low: سرعت هدایت
+- **PY1-128** هدایت جهشی (Saltatory conduction)
+  - high: Saltatory conduction
+  - low: —
+- **PY1-129** گره رانویه (Node of Ranvier)
+  - high: Node of Ranvier
+  - low: —
+- **PY1-130** تفاوت سیناپس شیمیایی و الکتریکی
+  - high: Chemical synapse
+  - low: اتصال شکافی
+- **PY1-134** تفاوت EPSP و IPSP
+  - high: —
+  - low: دپلاریزاسیون، هایپرپلاریزاسیون
+- **PY1-135** تفاوت جمع‌بندی مکانی و زمانی
+  - high: Spatial summation
+  - low: —
+- **PY1-149** نقش دوپامین در جسم سیاه
+  - high: Substantia nigra
+  - low: —
+- **PY1-152** نقش نوروپپتید Y (NPY)
+  - high: Neuropeptide Y
+  - low: —
+- **PY1-158** عوامل تعیین‌کننده سرعت هدایت آکسون
+  - high: Conduction velocity
+  - low: —
+- **PY1-160** نقش LTP در یادگیری
+  - high: —
+  - low: تقویت طولانی‌مدت
+- **PY1-161** نقش LTD در حافظه
+  - high: —
+  - low: ضعیف‌سازی طولانی‌مدت
+- **PY1-162** نقش autoreceptor آلفا-۲
+  - high: Autoreceptor
+  - low: —
+- **PY1-164** رفلکس‌های تک‌سیناپسی و چندسیناپسی
+  - high: —
+  - low: رفلکس اکستانسور متقاطع
+- **PY1-165** نشانه‌های نورون حرکتی فوقانی و تحتانی
+  - high: Upper motor neuron
+  - low: —
+- **PY1-166** حالات کانال Na ولتاژی
+  - high: —
+  - low: ریپلاریزاسیون
+- **PY1-167** نقش کانال K تأخیری (Delayed rectifier)
+  - high: —
+  - low: دپلاریزاسیون، ریپلاریزاسیون
+- **PY1-168** ثابت طول (Length constant) و ثابت زمان (Time constant)
+  - high: Length constant، Time constant
+  - low: —
+- **PY1-169** وابستگی آزادسازی ناقل به Ca
+  - high: —
+  - low: سیناپس الکتریکی
+- **PY1-170** آزادسازی کوانتومی ناقل
+  - high: Quantal release
+  - low: —
+- **PY1-172** تفاوت مهار پیش‌سیناپسی و پس‌سیناپسی
+  - high: Presynaptic inhibition
+  - low: هایپرپلاریزاسیون
+- **PY1-173** نقش مهار Mg در گیرنده NMDA
+  - high: —
+  - low: دپلاریزاسیون
+- **PY1-174** نقش AMPA در LTP
+  - high: —
+  - low: دپلاریزاسیون
+- **PY1-175** تفاوت GABA-A و GABA-B
+  - high: —
+  - low: مهار پیش‌سیناپسی
+- **PY1-177** تفاوت سیگنالینگ D1 و D2 دوپامین
+  - high: cAMP
+  - low: —
+- **PY1-178** حساسیت افزایش‌یافته پس از دنرواسیون
+  - high: Denervation supersensitivity
+  - low: —
+- **PY1-179** مهار بازگشتی توسط سلول‌های رنشاو
+  - high: —
+  - low: سلول رنشاو
+- **PY1-181** تطابق گیرنده‌های حسی: فازیک و تونیک
+  - high: —
+  - low: دوک عضلانی
+- **PY1-182** تفاوت مسیر اسپاینوتالامیک و اسپاینورتیکولار
+  - high: Spinothalamic tract
+  - low: —
+- **PY1-183** مکانیزم درد ارجاعی (Referred pain)
+  - high: Referred pain
+  - low: —
+- **PY1-185** مسیر نزولی ضد درد
+  - high: Descending analgesic pathway
+  - low: —
+- **PY1-191** وضعیت شیف-شرینگتون
+  - high: Shiff-Sherrington posture
+  - low: —

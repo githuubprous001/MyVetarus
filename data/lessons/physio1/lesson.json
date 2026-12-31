@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "lesson": "physio1",
+ "title": "فیزیولوژی ۱",
+ "prefixes": {
+  "term": "PY1",
+  "fact": "PY1"
+ },
+ "topics": [
+  {
+   "slug": "cell-physiology",
+   "name": "مقدمات و فیزیولوژی سلول",
+   "terms": "terms/01-cell-physiology.json",
+   "facts": "facts/01-cell-physiology.json",
+   "counts": {
+    "terms": 70,
+    "facts": 59
+   }
+  },
+  {
+   "slug": "muscle-physiology",
+   "name": "عضله",
+   "factName": "فیزیولوژی عضله",
+   "terms": "terms/02-muscle-physiology.json",
+   "facts": "facts/02-muscle-physiology.json",
+   "counts": {
+    "terms": 50,
+    "facts": 60
+   }
+  },
+  {
+   "slug": "nerve-physiology",
+   "name": "اعصاب",
+   "factName": "فیزیولوژی اعصاب",
+   "terms": "terms/03-nerve-physiology.json",
+   "facts": "facts/03-nerve-physiology.json",
+   "counts": {
+    "terms": 80,
+    "facts": 72
+   }
+  }
+ ],
+ "stories": "stories.json",
+ "counts": {
+  "topics": 3,
+  "terms": 200,
+  "facts": 191
+ }
+}
