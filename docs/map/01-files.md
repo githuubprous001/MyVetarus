@@ -11,7 +11,7 @@
 | `sw.js` | Service Worker؛ **بلوک `/*PRECACHE:START*/…/*PRECACHE:END*/` تولیدی است**؛ باقی دستی (کامنت نسخه در خط ۲) |
 | `server.py` | سرور استاتیک محلی (پورت 8008) |
 | `manifest.json`, `icons/`, `assets/`, `vendor/` | PWA، آیکون، تصویر، Dexie (`vendor/xlsx.full.min.js` اختیاری است و در بسته نیست) |
-| `VERSION`, `CHANGELOG-v6.md`, `README.md`, `CLAUDE.md`, `Makefile`, `content-lock.json` | نسخه، تاریخچه، مستندات، قوانین، ساخت، قفل محتوا (تولیدی) |
+| `VERSION`, `CHANGELOG-v6.md`, `README.md`, `CLAUDE.md`, `AGENTS.md`, `Makefile`, `content-lock.json` | نسخه، تاریخچه، مستندات، قوانین، ساخت، قفل محتوا (تولیدی) |
 
 ## پوشه‌ها
 
