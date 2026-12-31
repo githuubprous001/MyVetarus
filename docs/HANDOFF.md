@@ -2,11 +2,10 @@
 فقط وضعیت فعلی؛ قانون‌ها در `AGENTS.md`.
 
 - **شمارنده‌ی تسک‌ها:** ۰ از ۳
-- **شاخه:** `work` (و `main` با دستور صریح کاربر fast-forward شد؛ بدون تغییر نسخه)
-- **SHA آخرین commit قدم:** `c2fc41e`
-- **تسک و قدم جاری:** هیچ؛ رفع موارد بازبینی CI، تست و یکدست‌کردن قوانین تمام شد (جزو شمارش نیست)
-- **فایل‌های تغییرکرده:** `.github/workflows/ci.yml`، `.gitignore`، `Makefile`، `tests/e2e/run_all.py`، `tests/validate.mjs`، `AGENTS.md`، `CLAUDE.md`، `docs/{HANDOFF,TEST-MAP}.md`، `docs/map/11-discrepancies.md`، `docs/test-map/{01-commands-make-test,03-feature-test-map}.md`
-- **تست‌های اجراشده:** `make build`، `make index`، `make test` (۴۰۰ ✓)، `make lint`، `make eslint`؛ روی Actions: `smoke,v6544,v6546` سبز
-- **اجرانشده:** بقیه‌ی تست‌های مرورگری و `e2e-all`
-- **آخرین Actions:** `53036255430` روی `work` (`c2fc41e`) موفق؛ آزمون عمدی artifact: `53036260572` ناموفق و artifact ساخته شد (شاخه‌ی موقت پاک شد)
-- **قدم بعدی:** `docs/TASKS.md` شماره‌ی ۳
+- **شاخه:** `work`
+- **SHA آخرین commit قدم:** `1c3f840`
+- **تسک و قدم جاری:** درخواست ۶ بندی (اجراکننده‌ی e2e، ESLint 10، دسترسی CI، e2e-all). نقشه‌ی تسک ۱ (بند ۱ و ۲): در `run_all.py` خروجی هر تست مستقیم در فایل لاگ (بدون بافر)، کشتن گروه پردازش هنگام timeout/توقف، و وضعیت `NORESULT` برای فایل بدون نتیجه. سپس: ۲) تست رفتاری اجراکننده در `tests/validate.mjs` ۳) ESLint 10.17.0 ۴) `permissions: contents: read` ۵) `full=true` روی Actions ۶) مستندات و fast-forward `main` (بدون تغییر نسخه؛ دستور صریح کاربر)
+- **فایل‌های تغییرکرده:** —
+- **تست‌های اجراشده:** `make build`، `make index`، `make test` (۴۰۰ ✓)، `make lint`، `make eslint` (۱۷ هشدار) روی همین SHA
+- **آخرین Actions:** `smoke,v6544,v6546` سبز (`c2fc41e`)
+- **قدم بعدی:** تسک ۱
