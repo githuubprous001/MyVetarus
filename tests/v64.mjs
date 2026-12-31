@@ -1829,7 +1829,7 @@ await t('V6.5.4.16 بند ۱۳: «مشاهده کامل» پنجره را فور
 await t('V6.5.4.18 بند ۲: هدف‌گذاری — واحد ۲۵٪ کوچک‌تر و ۶px از لبه‌ی چپ، هم‌خط با «تعداد» (wrapper)، دروپ‌داون‌های نوع مطالعه/بازه وسط‌چین', () => {
   const css = read('../styles/legacy/theme-v64.css'), st = read('../ui/stats.js'); const blk = css.slice(css.indexOf('V6.5.4.18 (۶ دسامبر ۲۰۲۶)'));
   assert.ok(st.includes('<span class="gf-unit-w" aria-hidden="true"><small class="gf-unit" data-gf-unit></small></span>'), 'واحد داخل wrapper');
-  assert.ok(blk.includes('.gf-numbox small.gf-unit { position: static; transform: none; font-size: 12.9375px;'), '17.25 × 0.75 = 12.9375');
+  assert.ok(blk.includes('.gf-numbox small.gf-unit { position: relative; left: 0; top: -4px; transform: none; font-size: 12.9375px;'), '17.25 × 0.75 = 12.9375؛ وسط عمودی');
   assert.ok(blk.includes('.gf-numbox .gf-unit-w { position: absolute; left: 6px;') && blk.includes('font-size: 28.8px') && blk.includes('.gf-numbox.is-empty .gf-unit-w { font-size: 20.7px;'), 'wrapper هم‌اندازه‌ی عدد/«تعداد»، ۶px از چپ');
   assert.ok(blk.includes('.gf-mode .vdd-chev, .gf-period .vdd-chev { position: absolute; inset-inline-end: 10px;'), 'فلش مطلق (از جریان بیرون) در نوع مطالعه و بازه');
   assert.ok(!/\.gf-kind \.vdd-chev/.test(blk), 'نوع هدف دست‌نخورده');

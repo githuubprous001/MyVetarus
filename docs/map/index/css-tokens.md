@@ -52,9 +52,9 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--blf-ease` | `cubic-bezier(.65, 0, .35, 1)` | styles/legacy/theme-v64.css:1427 | 5 |
-| `--blf-orb` | `46px` | styles/legacy/theme-v64.css:1427 | 2 |
-| `--blf-pad` | `5px` | styles/legacy/theme-v64.css:1427 | 1 |
+| `--blf-ease` | `cubic-bezier(.65, 0, .35, 1)` | styles/legacy/theme-v64.css:1429 | 5 |
+| `--blf-orb` | `46px` | styles/legacy/theme-v64.css:1429 | 2 |
+| `--blf-pad` | `5px` | styles/legacy/theme-v64.css:1429 | 1 |
 
 ### border (2)
 
@@ -146,15 +146,15 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--k-ans` | `0.7` | styles/legacy/theme-v64.css:873 | 43 |
+| `--k-ans` | `0.7` | styles/legacy/theme-v64.css:875 | 43 |
 | `--k-card` | `1.5` | styles/legacy/theme-v64.css:281 | 29 |
 | `--k-fact-tool` | `0.65` | styles/legacy/theme-v64.css:548 | 5 |
 | `--k-fc-icons` | `0.85` | styles/legacy/theme-v64.css:574 | 17 |
 | `--k-grade` | `1.35` | styles/legacy/theme-v64.css:247 | 33 |
 | `--k-list` | `0.6` | styles/legacy/theme-v64.css:414 | 9 |
-| `--k-prof` | `1.15` | styles/legacy/theme-v64.css:1341 | 11 |
+| `--k-prof` | `1.15` | styles/legacy/theme-v64.css:1343 | 11 |
 | `--k-sess` | `0.75` | styles/legacy/theme-v64.css:522 ×2 | 1 |
-| `--k-term-fa` | `1.35` | styles/legacy/theme-v64.css:1108 | 1 |
+| `--k-term-fa` | `1.35` | styles/legacy/theme-v64.css:1110 | 1 |
 | `--k-text` | `1.5` | styles/legacy/theme-v64.css:335 | 26 |
 
 ### lh (4)
@@ -187,16 +187,16 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--prof-bar` | `1.92px` | styles/legacy/theme-v64.css:1341 | 5 |
-| `--prof-bar-max` | `4.8px` | styles/legacy/theme-v64.css:1341 | 1 |
-| `--prof-bright` | `#3fe6d4` | styles/legacy/theme-v64.css:1341 | 1 |
+| `--prof-bar` | `1.92px` | styles/legacy/theme-v64.css:1343 | 5 |
+| `--prof-bar-max` | `4.8px` | styles/legacy/theme-v64.css:1343 | 1 |
+| `--prof-bright` | `#3fe6d4` | styles/legacy/theme-v64.css:1343 | 1 |
 
 ### qz (2)
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--qz-ease` | `cubic-bezier(.3,.8,.25,1)` | styles/legacy/theme-v64.css:1214 | 6 |
-| `--qz-spring` | `cubic-bezier(.34,1.56,.64,1)` | styles/legacy/theme-v64.css:1214 | 7 |
+| `--qz-ease` | `cubic-bezier(.3,.8,.25,1)` | styles/legacy/theme-v64.css:1216 | 6 |
+| `--qz-spring` | `cubic-bezier(.34,1.56,.64,1)` | styles/legacy/theme-v64.css:1216 | 7 |
 
 ### r (6)
 
@@ -286,18 +286,18 @@
 |---|---|---|---|
 | `--bottom-tabs-h` | `76px` | styles/legacy/styles.css:77 ×2 | 2 |
 | `--cta-w` | `142px` | styles/legacy/theme-v64.css:595 | 1 |
-| `--fc-gap-fa-usage` | `14px` | styles/legacy/theme-v64.css:873 | 1 |
-| `--fm-line` | `color-mix(in srgb, var(--accent) 30%, transparent)` | styles/legacy/theme-v64.css:1016 | 2 |
+| `--fc-gap-fa-usage` | `14px` | styles/legacy/theme-v64.css:875 | 1 |
+| `--fm-line` | `color-mix(in srgb, var(--accent) 30%, transparent)` | styles/legacy/theme-v64.css:1018 | 2 |
 | `--gh` | `calc(52px * var(--k-grade) * var(--grade-h))` | styles/legacy/theme-v64.css:495 ×2 | 2 |
 | `--grad-accent` | `linear-gradient(135deg, #10b981 0%, #0ea5e9 100%)` | styles/legacy/styles.css:60 ×5 | 9 |
 | `--hg-px` | `17px` | styles/legacy/theme-v64.css:755 ×2 | 2 |
 | `--liquid-grad` | `linear-gradient(to left, #9c1a22 0.00%, #9c1a22 2.50%, #9e1d1f 5.00%,…` | styles/legacy/theme-v64.css:7 ×2 | 1 |
-| `--mk` | `1` | styles/legacy/theme-v64.css:1016 ×2 | 11 |
+| `--mk` | `1` | styles/legacy/theme-v64.css:1018 ×2 | 11 |
 | `--nh` | `calc(48px * var(--k-grade) * var(--nav-h))` | styles/legacy/theme-v64.css:499 | 2 |
-| `--rel-c` | `#ff9f5a` | styles/legacy/theme-v64.css:1066 ×10 | 4 |
+| `--rel-c` | `#ff9f5a` | styles/legacy/theme-v64.css:1068 ×10 | 4 |
 | `--review-w` | `105px` | styles/legacy/theme-v64.css:538 | 1 |
 | `--ring-track` | `rgba(140,130,200,.22)` | styles/legacy/theme-v64.css:11 ×3 | 1 |
-| `--sm-yellow` | `#ffd60a` | styles/legacy/theme-v64.css:978 | 1 |
+| `--sm-yellow` | `#ffd60a` | styles/legacy/theme-v64.css:980 | 1 |
 | `--topbar-h` | `64px` | styles/legacy/styles.css:76 | 0 |
 
 ## بازتعریف‌شده در چند فایل (56 متغیر)
