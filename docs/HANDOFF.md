@@ -2,7 +2,7 @@
 
 ## وضعیت
 - کار جاری: هماهنگ‌سازی قوانین، مستندات و CI (بدون تغییر نسخه؛ جزو شمارش تسک‌ها نیست)
-- قدم جاری: ۲ از ۴ — CI و نگاشت تست
-- نقشه‌ی قدم: `.github/workflows/ci.yml` (push فقط بررسی سریع؛ مرورگری فقط `workflow_dispatch`)، تست CI در `tests/validate.mjs`، نگاشت ثابت در `docs/TEST-MAP.md`
+- قدم جاری: ۳ از ۴ — مستندات قدیمی
+- نقشه‌ی قدم: عدد e2e (۲۹) و مبنای `make test` (۳۹۴)، `docs/MAP.md` و `docs/map/`، معرفی تازه‌ی `README.md` و انتقال تاریخچه به `docs/history/README-history.md`
 - شاخه: `work`
-- قدم بعدی: ۳) مستندات قدیمی · ۴) اجرای smoke روی Actions و رساندن به `main`
+- قدم بعدی: ۴) اجرای smoke روی Actions و رساندن به `main`
