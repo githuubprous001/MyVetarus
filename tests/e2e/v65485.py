@@ -32,7 +32,7 @@ def check_dialog(p, scope):
 def _(s):
     p = s.page; p.goto(s.base + '/index.html#/study/physio1/1'); p.wait_for_selector('.flashcard')
     p.click('[data-study-mode=flashcard]'); p.click('.flashcard .term-en'); p.wait_for_selector('.flashcard.flipped')
-    check_dialog(p, '.flashcard')
+    check_dialog(p, '.flashcard-back')
     p.focus('[data-rp-cancel]'); p.keyboard.press('ArrowLeft'); p.keyboard.press('Escape')
     assert not p.query_selector('[data-sheet=report]') and p.query_selector('.flashcard.flipped'), 'کارت دست نخورد'
     assert not s.errors, s.errors

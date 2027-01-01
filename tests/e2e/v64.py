@@ -386,7 +386,7 @@ with Session(mobile=True) as s:
     tools = lambda face: p.evaluate("(f)=>{const t=document.querySelector(f+' .fc-tools').getBoundingClientRect();const ic=[...document.querySelectorAll(f+' .fc-tool')].map(e=>e.getBoundingClientRect());return {right:Math.max(...ic.map(r=>r.right)),left:Math.min(...ic.map(r=>r.left)),bottom:Math.max(...ic.map(r=>r.bottom)),top:Math.min(...ic.map(r=>r.top)),n:ic.length}}", face)
     # ۸) سه آیکون پایین-راست کارت (روی کارت)
     c = card(); t = tools('.flashcard-front')
-    ok(t['n'] == 3 and 0 < c[2] - t['right'] <= 42, f'8: front icons at the RIGHT edge of the card (gap {c[2] - t["right"]:.0f}px, card padding ≤ 40)')
+    ok(t['n'] == 4 and 0 < c[2] - t['right'] <= 42, f'8: front icons at the RIGHT edge of the card (gap {c[2] - t["right"]:.0f}px, card padding ≤ 40)')
     ok(0 < c[3] - t['bottom'] <= 42, f'8: front icons at the BOTTOM of the card (gap {c[3] - t["bottom"]:.0f}px)')
     wd = p.evaluate("()=>{const w=document.querySelector('.flashcard-front .term-en').getBoundingClientRect();const c=document.querySelector('.flashcard').getBoundingClientRect();return [Math.round((w.left+w.right)/2-(c.left+c.right)/2), w.bottom]}")
     ok(abs(wd[0]) <= 2 and wd[1] <= t['top'], f'8: English word stays horizontally centered and above the icons {wd}')
@@ -791,13 +791,13 @@ for mobile, tag in ((True, 'mobile'), (False, 'desktop')):
         # الف) ردیف ابزار: بلندگو (راست‌ترین، گرد/مربع) ← چکیده‌های مرتبط ← سخت؛ پایین کارت؛ بلندگوی قدیمی بالا نیست
         m = g("""()=>{const q=s=>document.querySelector(s),r=e=>e.getBoundingClientRect();const card=q('[data-sheet=term-full] .term-card');
           const tools=[...card.querySelectorAll('.term-full-tools .fc-tool')];const rects=tools.map(r);
-          return {n:tools.length,cls:tools.map(t=>t.className.split(' ').filter(c=>/fc-(speak|related|hard)/.test(c))[0]),
+          return {n:tools.length,cls:tools.map(t=>t.className.split(' ').filter(c=>/fc-(speak|related|report|hard)/.test(c))[0]),
             xs:rects.map(x=>Math.round(x.right)),w:rects.map(x=>Math.round(x.width*10)/10),h:rects.map(x=>Math.round(x.height*10)/10),
             top:card.querySelectorAll('.card-header .term-pronounce').length,oldHard:card.querySelectorAll('[data-toggle-hard]').length,
             cardR:Math.round(r(card).right),cardB:Math.round(r(card).bottom),toolsB:Math.round(Math.max(...rects.map(x=>x.bottom))),
             dock:getComputedStyle(card.querySelector('.term-full-tools')).direction}}""")
-        ok(m['n'] in (2, 3) and m['cls'][0] == 'fc-speak', f'{T}(الف): speaker first in the row {m["cls"]}')
-        ok(m['cls'] == ['fc-speak', 'fc-related', 'fc-hard'][:m['n']] or m['cls'] == ['fc-speak', 'fc-hard'], f'{T}(الف): order speaker → related facts → hard {m["cls"]}')
+        ok(m['n'] in (3, 4) and m['cls'][0] == 'fc-speak', f'{T}(الف): speaker first in the row {m["cls"]}')
+        ok(m['cls'] == ['fc-speak', 'fc-related', 'fc-report', 'fc-hard'] or m['cls'] == ['fc-speak', 'fc-report', 'fc-hard'], f'{T}(الف): order speaker → related facts → report → hard {m["cls"]}')
         ok(m['xs'] == sorted(m['xs'], reverse=True), f'{T}(الف): right-to-left order on screen {m["xs"]}')
         ok(abs(m['w'][0] - m['h'][0]) < .6, f'{T}(الف): speaker is a square/round button {m["w"][0]}x{m["h"][0]}')
         ok(m['top'] == 0 and m['oldHard'] == 0, f'{T}(الف): old top speaker and old hard button gone')

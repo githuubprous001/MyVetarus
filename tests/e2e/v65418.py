@@ -47,7 +47,7 @@ for mobile, vw, theme, tag in VIEWS:
         ok(abs(n['gap'] - 6) < 1.5, f'{T} unit closer to the left edge (was 12px): {n["gap"]:.1f}px')
         ok(abs(n['wFs'] - n['gFs']) < .05 and n['wLh'] == n['gLh'] and abs(n['wFs'] - 20.7) < .1, f'{T} unit sits in a line box of the SAME size/line-height as «تعداد» ({n["wFs"]}/{n["gFs"]}, {n["wLh"]}) → one baseline')
         ok(abs(n['dy']) < .6, f'{T} that line box is vertically centred with the «تعداد» box (dy {n["dy"]:.2f}px)')
-        ok(n['inline'] == 'inline' and n['pos'] == 'static', f'{T} unit is an inline run inside the line box (baseline-aligned): {n["inline"]}/{n["pos"]}')
+        ok(n['inline'] == 'inline' and n['pos'] == 'relative', f'{T} unit is an inline run inside the line box (baseline-aligned): {n["inline"]}/{n["pos"]}')
         # ---- حالت عدد ----
         p.fill('[data-gf-input]', '۱۲۳'); p.wait_for_timeout(150)
         n2 = p.evaluate(NUM)

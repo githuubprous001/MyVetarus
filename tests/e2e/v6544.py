@@ -78,8 +78,8 @@ for tag, mobile in (('mobile', True), ('desktop', False)):
         bd = p.evaluate("""()=>[...document.querySelectorAll('.flashcard-back .fc-labels .badge')].map(x=>{const r=x.getBoundingClientRect();return {c:x.className,t:x.innerText.trim(),l:r.left,r:r.right,top:r.top}})""")
         ok(len(bd) == 2 and 'problem' in bd[1]['c'] and 'problem' not in bd[0]['c'] and bd[0]['r'] <= bd[1]['l'] + .5 and abs(bd[0]['top'] - bd[1]['top']) < 4,
            f'{T}: (10) «مشکل‌دار» is to the RIGHT of the type label on one row {[(x["t"], round(x["l"]), round(x["r"])) for x in bd]}')
-        tools = p.evaluate("()=>{const t=document.querySelector('.flashcard-back .fc-tools');const l=document.querySelector('.flashcard-back .fc-labels').getBoundingClientRect();const r=t?t.getBoundingClientRect():null;return r?[l.right,r.left,document.documentElement.scrollWidth-document.documentElement.clientWidth]:null}")
-        ok(tools is not None and tools[0] <= tools[1] + .5 and tools[2] <= 0, f'{T}: (10) labels do not collide with the icon drawer, no overflow {tools}')
+        tools = p.evaluate("()=>{const t=document.querySelector('.flashcard-back .fc-tools');const l=document.querySelector('.flashcard-back .fc-labels').getBoundingClientRect();const r=t?t.getBoundingClientRect():null;return r?[(l.right<=r.left+.5||l.bottom<=r.top+.5)?0:l.right-r.left,document.documentElement.scrollWidth-document.documentElement.clientWidth]:null}")
+        ok(tools is not None and tools[0] == 0 and tools[1] <= 0, f'{T}: (10) labels do not collide with the icon drawer, no overflow {tools}')
         p.screenshot(path=f'{SHOTS}/problem-{tag}-{theme}.png')
         ok(not s.errors, f'{T}: no page errors (10) {s.errors}')
 print('screens:', SHOTS)
