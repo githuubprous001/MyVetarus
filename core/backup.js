@@ -21,6 +21,7 @@ export const BACKUP_LOCAL_KEYS = {
   'vet-theme': ['dark', 'light'],
   'vet-study-mode': ['flashcard', 'list'],
   'vet-sidebar-collapsed': ['true', 'false'],
+  'vet-last-study': /^#\/(study|facts)\/[\w\-/]+$/,   // تسک ۱۳: مقصد دکمه‌ی «مطالعه» (مقدار آزاد است، پس با الگو)
 };
 export const BACKUP_REMIND_DAYS = 7;
 export const BACKUP_REMIND_MIN_REVIEWS = 20;
@@ -33,7 +34,7 @@ export function pickSettings(obj) {
 
 export function pickLocal(obj) {
   const out = {};
-  for (const [k, allowed] of Object.entries(BACKUP_LOCAL_KEYS)) if (allowed.includes(obj?.[k])) out[k] = obj[k];
+  for (const [k, allowed] of Object.entries(BACKUP_LOCAL_KEYS)) if (Array.isArray(allowed) ? allowed.includes(obj?.[k]) : typeof obj?.[k] === 'string' && allowed.test(obj[k])) out[k] = obj[k];
   return out;
 }
 

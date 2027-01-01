@@ -1,5 +1,5 @@
 // ============================================================
-// features/home.js — صفحه‌ی خانه (ترکیب‌کننده‌ی `renderHome`: بنر پشتیبان، هدر، جستجو، «ادامه مطالعه»، مرورهای امروز، هدف)؛ استخراج‌شده از app.js در V6.5.4.35 (فاز ۳، جابه‌جایی خالص)
+// features/home.js — صفحه‌ی خانه (ترکیب‌کننده‌ی `renderHome`: بنر پشتیبان، هدر، جستجو، «جلسه‌ی بعدی»، مرورهای امروز، هدف)؛ استخراج‌شده از app.js در V6.5.4.35 (فاز ۳، جابه‌جایی خالص)
 // ============================================================
 // فهرست بخش‌ها: ۱) وابستگی‌ها (importهای مستقیم و `ctx`) · ۲) بدنه‌ی منتقل‌شده (`getContinueInfo`، `continueTrailHtml`، `renderHome`) · ۳) خروجی
 // بدنه از بلوک `HOME` در app.js بدون تورفتگی اضافه آمده است (بنر در app.js ماند و خط `createHomePage(...)` جای بدنه نشست)؛
@@ -30,11 +30,14 @@ async function getContinueInfo() {
   if (!hit) return null;
   const list = lists[0]; let idx = list.findIndex(x => x.ids.includes(last.itemId));
   let target = list[idx], tTopic = hit.t, tModel = hit.m;
-  if (target && isSessionDone(state, target)) {
+  // تسک ۱۳: کارت «جلسه‌ی بعدی» فقط وقتی جلسه‌ی قبلی تمام شده
+  if (!target || !isSessionDone(state, target)) return null;
+  {
+    while (list[idx + 1] && isSessionDone(state, list[idx + 1])) idx++;
     if (list[idx + 1]) { target = list[idx + 1]; idx++; }
     else { const nx = flat[flat.indexOf(hit) + 1]; const nl = nx && (last.kind === 'term' ? nx.t.termSessions : nx.t.factSessions[hit.t.facts.find(x => x.id === last.itemId)?.level || 'basic']); if (nx && nl?.length) { target = nl[0]; idx = 0; tTopic = nx.t; tModel = nx.m; } }
   }
-  if (!target) return null;
+  if (isSessionDone(state, target)) return null;
   const route = target.kind === 'term' ? `#/study/${target.subId}/${target.sessionNum}` : `#/facts/${target.subId}/s${target.section}/${target.level}/sessions/${target.n}`;
   return { route, courseId: tModel.courseId, courseName: tModel.course.name, topicName: tTopic.name, n: idx + 1, kind: target.kind };
 }
@@ -51,10 +54,12 @@ async function renderHome() {
   const backupBanner = await backupBannerHtml();
   const hero = await homeUi.renderHero();
   const goalCard = await statsUi.renderHomeGoal();
+  // هیچ مطالعه‌ای ثبت نشده ← «انتخاب اولین درس»؛ جلسه‌ی نیمه‌تمام ← کارتی نیست (دکمه‌ی «مطالعه» همان‌جا برمی‌گردد)
+  const started = (await getStudyState()).studied.size > 0;
   const cont = continueInfo
     ? `<button class="continue-card" data-continue-route="${esc(continueInfo.route)}" style="--course-art:${courseArtUrl(continueInfo.courseId).replace(/"/g, '&quot;')}"><span class="continue-art" aria-hidden="true"></span><span class="continue-shade" aria-hidden="true"></span>
-        <span class="continue-ic">${ic('bookPlay', 26)}</span><span class="continue-copy"><b>ادامه مطالعه</b><small>${continueTrailHtml(continueInfo)}</small></span></button>`
-    : `<button class="continue-card" data-view="all-courses" style="--course-art:${courseArtUrl('generic').replace(/"/g, '&quot;')}"><span class="continue-art" aria-hidden="true"></span><span class="continue-shade" aria-hidden="true"></span>
+        <span class="continue-ic">${ic('bookPlay', 26)}</span><span class="continue-copy"><b>جلسه‌ی بعدی</b><small>${continueTrailHtml(continueInfo)}</small></span></button>`
+    : started ? '' : `<button class="continue-card" data-view="all-courses" style="--course-art:${courseArtUrl('generic').replace(/"/g, '&quot;')}"><span class="continue-art" aria-hidden="true"></span><span class="continue-shade" aria-hidden="true"></span>
         <span class="continue-ic">${ic('bookPlay', 26)}</span><span class="continue-copy"><b>انتخاب اولین درس</b><small>یک درس انتخاب کن و مسیرت را شروع کن</small></span></button>`;
 
   return `

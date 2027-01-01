@@ -187,6 +187,9 @@ async function handleRouteChange() {
     if (route.view === 'course' && !shownCourses().some(c => c.id === route.courseId)) { location.replace('#/all-courses'); return; }
 
     appState.view = route.view;
+    if (route.subId && (route.view === 'study' || route.view === 'facts')) {
+      try { localStorage.setItem('vet-last-study', location.hash); } catch { /* */ }   // تسک ۱۳: مقصد دکمه‌ی «مطالعه»
+    }
     if (route.sessionNum !== null && route.sessionNum !== undefined) {
       appState.sessionNum = route.sessionNum;
     } else if (route.view === 'study' && appState.sessionNum === undefined) {

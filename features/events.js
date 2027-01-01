@@ -106,13 +106,12 @@ function bindEvents() {
         setDrawerOpen(true);
         return;
       }
-      if (id === 'study' && !appState.currentSub) {
-        toast('اول یک درس انتخاب کن', 'info');
-        navigate('all-courses');
-        return;
-      }
       if (id === 'study') {
-        navigate('study', { subId: appState.currentSub, sessionNum: appState.sessionNum });
+        // تسک ۱۳: آخرین صفحه‌ی مطالعه (بعد از بستن برنامه هم)؛ اگر هنوز چیزی مطالعه نشده، صفحه‌ی درس‌ها
+        let last = null;
+        try { last = localStorage.getItem('vet-last-study'); } catch { /* */ }
+        if (last && /^#\/(study|facts)\//.test(last)) location.hash = last;
+        else navigate('all-courses');
       } else {
         navigate(id);
       }
