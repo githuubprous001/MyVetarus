@@ -14,7 +14,7 @@ with Session(mobile=True) as s:
     p = s.open('#/'); p.wait_for_selector(TAB % 'study'); p.wait_for_timeout(700)
     ok('انتخاب اولین درس' in p.inner_text('.continue-card'), 'new user: first-lesson card')
     go(p, TAB % 'study')
-    ok(h(p) == '#/all-courses', f'nothing studied: study tab opens courses ({h(p)})')
+    ok(h(p).endswith('all-courses') and p.locator('[data-course]').count() > 0, f'nothing studied: study tab opens courses ({h(p)})')
     ok('اول یک درس انتخاب کن' not in p.inner_text('body'), 'no toast')
     p.evaluate("location.hash='#/study/physio1/0'"); p.wait_for_selector('[data-term-open]'); p.wait_for_timeout(500)
     n = p.locator('[data-term-open]').count()
