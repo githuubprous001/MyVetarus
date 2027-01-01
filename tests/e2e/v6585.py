@@ -14,7 +14,9 @@ def pick(p, dd, i):
     p.click(f'[data-vdd="{dd}"] [data-vdd-btn]'); p.wait_for_timeout(300)
     p.click(f'[data-vdd="{dd}"] .vdd-opt >> nth={i}'); p.wait_for_timeout(700)
 def dialog(s):
-    p = s.open('#/quiz/gate1'); p.wait_for_selector('#qzRoot', timeout=6000); p.wait_for_timeout(700)
+    p = s.open('#/study/physio1/0'); p.wait_for_timeout(800)   # آزمون بدون درس بارگذاری‌شده باز نمی‌شود
+    p.evaluate("location.hash='#/'"); p.wait_for_timeout(500)   # تا انتخاب‌ها از صفحه‌ی مطالعه پر نشوند
+    p.evaluate("location.hash='#/quiz/gate1'"); p.wait_for_selector('#qzRoot', timeout=6000); p.wait_for_timeout(700)
     pick(p, 'qzCourse', 0); pick(p, 'qzTopic', 0)
     return p
 def rows(p): return p.evaluate("()=>JSON.parse(localStorage.getItem('dexieShim:VetLearningDB:sessions')||'{\\\"rows\\\":[]}').rows.map(r=>r[1])")
