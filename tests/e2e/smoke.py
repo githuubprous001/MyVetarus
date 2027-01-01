@@ -85,6 +85,15 @@ def _(s):
     assert p.query_selector('.sheet') is None
     assert not s.errors, s.errors
 
+@case('گیت از داخل جلسه‌ی اصطلاحات: درس/مبحث/جلسه از پیش انتخاب شده')
+def _(s):
+    p = s.page; p.goto(s.base + '/index.html#/study/physio1/1'); p.wait_for_timeout(1500)
+    p.eval_on_selector('[data-view=gate1]', 'e=>e.click()'); p.wait_for_selector('#qzRoot [data-vdd=qzSession]', timeout=6000); p.wait_for_timeout(600)
+    labels = [p.inner_text(f'[data-vdd={k}] .vdd-label') for k in ('qzCourse', 'qzTopic', 'qzSession')]
+    assert 'فیزیولوژی' in labels[0] and labels[2].strip()[-1] in '2۲', labels
+    assert p.is_visible('#quizSessionStatusBox'), labels
+    assert not s.errors, s.errors
+
 @case('۶: فیلتر بخش + وضعیت + دارای اصطلاح')
 def _(s):
     p = goto_facts(s, '/list')

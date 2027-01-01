@@ -120,6 +120,8 @@ async function handleRouteChange() {
     if (!KNOWN_VIEWS.has(route.view)) { location.replace('#/'); return; }
     const quizViews = ['gate1', 'gate2', 'gate3', 'bidirectional'];
     const isQuizRoute = quizViews.includes(route.view);
+    // گیت از داخل جلسه‌ی اصطلاحات: مبدأ برای پر کردن درس/مبحث/جلسه نگه داشته می‌شود
+    if (appState.view !== route.view) appState.quizOrigin = isQuizRoute && appState.view === 'study' ? { view: route.view, subId: appState.currentSub, sessionNum: appState.sessionNum } : null;
     if (appState.quizPick && appState.quizPick.view !== route.view) appState.quizPick = null;   // V6.5.4.11: با رفتن به صفحه‌ی دیگر، انتخاب درس/مبحث/جلسه‌ی آزمون پاک می‌شود
 
     if (appState.session && !appState.session.endTime) {

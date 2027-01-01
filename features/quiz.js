@@ -44,6 +44,15 @@ async function renderStartDialog(mode) {
   let pick = appState.quizPick;
   if (pick && (pick.view !== mode || (pick.topicId && quizTopicOf(pick.courseId, pick.topicId)?.subId !== appState.currentSub))) pick = null;
   if (pick && !quizCourses().some(x => x.m.courseId === pick.courseId)) pick = null;
+  const from = appState.quizOrigin;
+  if (!pick && from?.view === mode) {
+    for (const { m, topics } of quizCourses()) {
+      for (const t of topics.filter(x => x.subId === from.subId)) {
+        const local = t.termSessions.findIndex(x => x.sessionNum === from.sessionNum);
+        if (local >= 0) { pick = { view: mode, courseId: m.courseId, topicId: t.id, local }; appState.quizSessionValue = from.sessionNum; }
+      }
+    }
+  }
   appState.quizPick = pick || { view: mode, courseId: null, topicId: null, local: null };
   pick = appState.quizPick;
   const topic = pick.topicId ? quizTopicOf(pick.courseId, pick.topicId) : null;
