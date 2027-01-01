@@ -81,7 +81,7 @@
 ---
 
 ## شماره ۴ — برچسب «گیت n/۳» و رنگ کادر درصدها
-**وضعیت:** انجام نشده
+**وضعیت:** انجام شد (۲۰ فایل مرتبط روی Actions سبز)
 **کجا:** برچسب: `features/card.js` (از `s.gate`)، ذخیره: `features/quiz-logic.js` (حدود خط ۱۶۰)؛ درصدها: `features/session-bar.js` (`gate-chip`, `gateColor`)
 
 **قدم‌ها:**
@@ -235,7 +235,7 @@
 ---
 
 ## شماره ۱۱ — ذخیره‌ی دور فقط با «پایان» و چرخش آیکون دراپ‌داون
-**وضعیت:** انجام نشده
+**وضعیت:** انجام شد (۲۰ فایل مرتبط روی Actions سبز)
 **کجا:** `features/quiz-logic.js` (`exitCurrentQuiz`, `endCurrentQuiz`, `finalizeSession`)؛ دراپ‌داون‌ها در `features/quiz.js` و `ui/`
 
 **قدم‌ها:**
