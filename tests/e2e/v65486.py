@@ -60,5 +60,17 @@ for theme in ('dark', 'light'):
         last = rows(p, 'sessions')[-1]
         ok(last['questions'] == [qs[1]] and last['filterMode'] == 'wrong', f'{theme}: retry asks only the wrong term {last["questions"]}')
         ok(not s.errors, f'{theme}: no console errors {s.errors[:2]}')
+# دور قدیمی (بدون فیلد completed) وارد مقایسه نمی‌شود؛ نتیجه بدون اینترنت هم ساخته می‌شود
+OLD = "localStorage.setItem('dexieShim:VetLearningDB:sessions',JSON.stringify({rows:[[1,{id:1,subId:'physio1',mode:'gate1',sessionNum:0,round:1,startTime:1,endTime:1000,scorePct:90}]],seq:1}))"
+with Session(mobile=True) as s:
+    s.ctx.add_init_script(SEED); s.ctx.add_init_script(OLD)
+    p = start(s, 'gate1')
+    n = rows(p, 'sessions')[-1]['totalQuestions']
+    s.ctx.set_offline(True)
+    for i in range(1, n): go(p, '#quizNext')
+    p.on('dialog', lambda d: d.accept()); go(p, '#quizNext'); p.wait_for_selector('.qr')
+    ok('اولین دور' in p.inner_text('.qr-side'), 'old round without completed is not compared')
+    go(p, '[data-qr-tab=progress]'); ok(p.locator('.qr-chart circle').count() == 1, 'offline: chart has only the new round')
+    ok(not s.errors, f'offline: no console errors {s.errors[:2]}')
 print('FAILS:', len(_fails))
 sys.exit(1 if _fails else 0)
