@@ -20,7 +20,7 @@
 | `sw.js` | Service Worker؛ بلوک `/*PRECACHE:START*/…/*PRECACHE:END*/` تولیدی است |
 | `core/` | شش فایل بالا + `db.js` (Dexie)، `study-store`، `progress`، `migrate-v7`، `term-keys`، `liquid*`، `answer-eval`، `fa-digits`، `periods`، `hash`، `ids` (قالب شناسه)، `course-art`، `version.js` (تولیدی از `VERSION`) |
 | `content/` | `loader`، `lesson-json`، `catalog`، `topics`، `search` |
-| `ui/` | `home`، `stats`، `course-window`، `shared`، `back-to-links`، `overlay-back`، `a11y`، `markdown`، `svg-icons`، `report-sheet` (گزارش مشکل ← تلگرام) |
+| `ui/` | `home`، `stats`، `course-window`، `shared`، `back-to-links`، `overlay-back`، `a11y`، `markdown`، `svg-icons`، `report-sheet` (گزارش مشکل ← تلگرام)، `quiz-result` (نتیجه‌ی آزمون) |
 | `features/` | ۲۶ ماژول (جدول ۲) |
 | `data/` | `courses.js`، `lessons/<id>/`، `exams/<id>/{terms,facts}` (اسکلت خالی)، `general-dict.js`، `topics.js`، `daily-knowledge.js`؛ تولیدی: `content-manifest.js`، `precache.json` |
 | `AGENTS.md` / `CLAUDE.md` | روند کار و ترتیب خواندن (مرجع اصلی) / قوانین فنی دائمی |

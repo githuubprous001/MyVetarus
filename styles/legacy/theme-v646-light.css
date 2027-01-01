@@ -193,10 +193,8 @@
 :root[data-theme="light"] .settings-title .icon { color: var(--accent); }
 :root[data-theme="light"] .stat-value,
 :root[data-theme="light"] .widget-value,
-:root[data-theme="light"] .summary-item-value { color: var(--aurora-cyan); }
 :root[data-theme="light"] .stat-label,
 :root[data-theme="light"] .widget-label,
-:root[data-theme="light"] .summary-item-label { color: var(--text-3); }
 
 /* ---------- ۵) دکمه‌ها و فیلدها ---------- */
 :root[data-theme="light"] .btn {
@@ -480,7 +478,6 @@
 :root[data-theme="light"] .review-item.wrong { background: var(--danger-soft); border-color: var(--danger-border); }
 :root[data-theme="light"] .review-num { background: var(--bg-3); border-color: var(--aurora-line); color: var(--text-2); }
 :root[data-theme="light"] .review-term { color: var(--text); }
-:root[data-theme="light"] .summary-item { background: var(--lt-row); border-color: var(--aurora-line); }
 :root[data-theme="light"] .quiz-review-title,
 :root[data-theme="light"] .gate-adv-label,
 :root[data-theme="light"] .sheet-sec > b { color: var(--accent); }

@@ -9,7 +9,7 @@
     "styles/legacy/styles.css": {
       "rawColors": 102,
       "important": 3,
-      "dupSelectors": 283
+      "dupSelectors": 279
     },
     "styles/legacy/theme-v62.css": {
       "rawColors": 273,
@@ -19,7 +19,7 @@
     "styles/legacy/theme-v62-complete.css": {
       "rawColors": 237,
       "important": 17,
-      "dupSelectors": 297
+      "dupSelectors": 293
     },
     "styles/legacy/theme-v64.css": {
       "rawColors": 337,
@@ -35,6 +35,6 @@
   "total": {
     "rawColors": 1273,
     "important": 68,
-    "dupSelectors": 310
+    "dupSelectors": 306
   }
 }

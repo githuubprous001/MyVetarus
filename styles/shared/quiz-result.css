@@ -1,0 +1,44 @@
+/* ==========================================================================
+   styles/shared/quiz-result.css — صفحه‌ی نتیجه‌ی آزمون (ui/quiz-result.js)
+   فهرست بخش‌ها: ۱) عنوان و تب‌ها  ۲) دونات و مقایسه  ۳) ردیف‌ها  ۴) نمودار
+   ========================================================================== */
+
+/* ───── ۱) عنوان و تب‌ها ───── */
+.qr { text-align: start; }
+.qr-pane:not([hidden]) { display: block; }
+.qr-title { display: flex; align-items: center; justify-content: center; gap: var(--s-2); margin-bottom: var(--s-3); font-size: var(--fs-md); }
+.qr-title svg { color: var(--warning); }
+.qr-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-2); margin-bottom: var(--s-3); }
+.qr-tabs button { min-height: 44px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-2); color: var(--text-3); font: inherit; font-weight: 800; cursor: pointer; }
+.qr-tabs button[aria-selected="true"] { color: var(--accent); border-color: var(--accent); }
+
+/* ───── ۲) دونات (۶۰٪ عرض، چپ) و مقایسه (راست) ───── */
+.qr-hero { display: flex; align-items: center; gap: var(--s-2); margin-bottom: var(--s-3); }
+.qr-side { flex: 1; text-align: center; }
+.qr-donut { position: relative; width: 60%; max-width: 300px; aspect-ratio: 1; }
+.qr-donut svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.qr-donut circle { fill: none; stroke-width: 12; }
+.qr-track { stroke: var(--border); }
+.qr-arc { stroke: var(--success); stroke-linecap: round; }
+.qr-score { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+.qr-score b { font-size: 34px; }
+.qr-score span, .qr-note { color: var(--text-3); font-size: var(--fs-xs); line-height: 1.9; }
+.qr-delta { display: grid; gap: var(--s-2); font-size: var(--fs-xs); }
+.qr-delta b { font-size: var(--fs-md); }
+.qr-delta.up b { color: var(--success); }
+.qr-delta.down b { color: var(--danger); }
+
+/* ───── ۳) ردیف‌ها ───── */
+.qr-rows { border: 1px solid var(--border); border-radius: 16px; background: var(--bg-2); padding: 0 var(--s-3); }
+.qr-row { display: flex; align-items: center; gap: var(--s-2); min-height: 48px; }
+.qr-row + .qr-row { border-top: 1px solid var(--border); }
+.qr-row b { margin-inline-start: auto; }
+.qr-row.good svg { color: var(--success); }
+.qr-row.bad svg { color: var(--danger); }
+.qr-sub { margin: var(--s-3) 0 var(--s-2); font-size: var(--fs-xs); }
+
+/* ───── ۴) نمودار ───── */
+.qr-chart { width: 100%; margin-bottom: var(--s-3); }
+.qr-chart line { stroke: var(--border); }
+.qr-chart polyline { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+.qr-chart circle { fill: var(--accent); }

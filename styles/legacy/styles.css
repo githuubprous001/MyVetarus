@@ -638,11 +638,6 @@ input, select, textarea { color: inherit; }
 
 
 /* ---------- Quiz Review (Summary) ---------- */
-.summary-grid { grid-template-columns: repeat(3, 1fr); }
-@media (max-width: 600px) { .summary-grid { grid-template-columns: repeat(2, 1fr); } }
-.summary-item { background: var(--bg-3); }
-.summary-item-value { margin-bottom: 2px; letter-spacing: -0.3px; }
-.summary-item-label { color: var(--text-3); }
 .round-info { display: inline-flex; align-items: center; gap: 6px; background: var(--accent-soft); color: var(--accent); padding: 4px 11px; border-radius: var(--r-full); margin-bottom: var(--s-2); }
 
 .quiz-review { border-top: 1px solid var(--border); }

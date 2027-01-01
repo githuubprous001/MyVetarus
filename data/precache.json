@@ -1,7 +1,7 @@
 {
- "buildHash": "891262fd",
- "staticCache": "vet-static-891262fd",
- "dataCache": "vet-data-891262fd",
+ "buildHash": "2154c420",
+ "staticCache": "vet-static-2154c420",
+ "dataCache": "vet-data-2154c420",
  "core": [
   "./",
   "./index.html",
@@ -38,6 +38,7 @@
   "./ui/home.js",
   "./ui/markdown.js",
   "./ui/overlay-back.js",
+  "./ui/quiz-result.js",
   "./ui/report-sheet.js",
   "./ui/shared.js",
   "./ui/stats.js",
@@ -75,6 +76,7 @@
   "./styles/legacy/theme-v62.css",
   "./styles/legacy/theme-v64.css",
   "./styles/legacy/theme-v646-light.css",
+  "./styles/shared/quiz-result.css",
   "./styles/shared/report-sheet.css",
   "./styles/tokens.css",
   "./assets/home-horse.webp",

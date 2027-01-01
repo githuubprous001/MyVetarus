@@ -352,10 +352,6 @@ kbd { border: 1px solid var(--aurora-line-strong); background: rgba(100,85,169,.
 .review-num { display: grid; place-items: center; flex: 0 0 28px; width: 28px; height: 28px; border: 1px solid var(--aurora-line); background: var(--aurora-surface-3); border-radius: 10px; }
 .review-term { font-weight: 850; }
 .review-answers { font-size: 11px; color: var(--text-3); }
-.summary-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; margin: 18px 0; }
-.summary-item { padding: 15px 8px; text-align: center; border: 1px solid var(--aurora-line); border-radius: 17px; background: var(--aurora-surface); }
-.summary-item-value { color: var(--aurora-cyan); font-size: 23px; font-weight: 900; line-height: 1.45; }
-.summary-item-label { color: var(--text-3); font-size: 10px; font-weight: 800; }
 .option-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin: 9px 0; padding: 14px; border-radius: 17px; cursor: pointer; transition: border-color .18s,background .18s,transform .18s; }
 .option-row.selected { background: rgba(122,81,225,.16); border-color: var(--aurora-violet); box-shadow: inset 0 0 0 1px rgba(163,130,255,.12); }
 .option-row:hover:not(.disabled) { border-color: var(--aurora-line-strong); transform: translateY(-1px); }
@@ -503,7 +499,6 @@ kbd { border: 1px solid var(--aurora-line-strong); background: rgba(100,85,169,.
   .quiz-view { padding: 15px; border-radius: 22px; border: 1px solid var(--aurora-line); background: linear-gradient(145deg,var(--aurora-surface),var(--aurora-surface-2)); }
   .quiz-top { align-items: flex-start; }
   .quiz-options { grid-template-columns: 1fr; }
-  .summary-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .story-view { border-radius: 20px; padding: 17px; }
   .story-content { font-size: 13px; }
   .filter-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -525,7 +520,6 @@ kbd { border: 1px solid var(--aurora-line-strong); background: rgba(100,85,169,.
 }
 @media (max-width: 380px) {
   .home-hero { min-height: 248px; }
-  .summary-item-value { font-size: 20px; }
 }
 @media (min-width: 900px) {
   .content { padding: 28px clamp(26px,4vw,56px) 54px; }

@@ -15,6 +15,7 @@
 
 import { db } from '../core/db.js';
 import { pctFa } from '../core/fa-digits.js';
+import { comparableRounds, resultHtml } from '../ui/quiz-result.js';
 import { dropdownHtml, onDropdownChange } from '../ui/shared.js';
 
 export function createQuiz(ctx) {
@@ -389,8 +390,8 @@ async function renderSummary() {
   answers.sort((a, b) => a.questionNumber - b.questionNumber);   // با رد کردن و برگشت، ترتیب ثبت با ترتیب سؤال فرق دارد
   const total = session.totalQuestions || answers.length;
   const correct = answers.filter(a => a.correct).length;
-  const wrong = answers.length - correct;
-  const skipped = total - answers.length;
+  const blank = total - answers.length + answers.filter(a => a.userAnswer === '__SKIP__').length;
+  const wrong = total - correct - blank;
   const pct = total ? Math.round((correct / total) * 100) : 0;
   const avg = answers.length ? Math.round(answers.reduce((a, b) => a + b.timeSpentMs, 0) / answers.length) : 0;
   const sessionLabel = (session.sessionNum === 'all-viewed') ? 'همه جلسات' : sessLbl(session.sessionNum ?? 0, true);
@@ -411,24 +412,14 @@ async function renderSummary() {
     };
   });
 
-  return `
-    <div class="container">
-      <div class="quiz-view">
-        <div class="round-info">${sessionLabel} — دور ${session.round || 1}</div>
-        <div class="quiz-question">🎉 آزمون کامل شد!</div>
-        <div class="summary-grid">
-          <div class="summary-item"><div class="summary-item-value">${pctFa(pct)}</div><div class="summary-item-label">درصد درست</div></div>
-          <div class="summary-item"><div class="summary-item-value" style="color:var(--success)">${correct}</div><div class="summary-item-label">درست</div></div>
-          <div class="summary-item"><div class="summary-item-value" style="color:var(--danger)">${wrong}</div><div class="summary-item-label">غلط</div></div>
-          <div class="summary-item"><div class="summary-item-value">${fmtTime(session.durationMs || quizElapsed(session))}</div><div class="summary-item-label">زمان</div></div>
-          <div class="summary-item"><div class="summary-item-value">${avg}ms</div><div class="summary-item-label">میانگین</div></div>
-          <div class="summary-item"><div class="summary-item-value">${total}</div><div class="summary-item-label">کل</div></div>
-        </div>
+  const rounds = comparableRounds(await db.sessions.where('subId').equals(session.subId).toArray(), session);
+  const roundIds = new Set(rounds.map(r => r.id));
+  const misses = {};
+  for (const a of await db.answers.where('subId').equals(session.subId).toArray()) if (!a.correct && roundIds.has(a.sessionId)) misses[a.termEn] = (misses[a.termEn] || 0) + 1;
+  const missed = Object.entries(misses).filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1]).slice(0, 5);
 
-        ${skipped ? `<div style="font-size:var(--fs-xs);color:var(--text-3);margin-bottom:var(--s-3);text-align:center">${skipped} سؤال بی‌پاسخ</div>` : ''}
-
+  const answersHtml = `
         <div class="quiz-review">
-          <div class="quiz-review-title">${ic('fileText', 16)} بازبینی سؤالات</div>
           ${reviewItems.map(r => `
             <div class="review-item ${r.correct ? 'correct' : 'wrong'}">
               <div class="review-num">${r.num}</div>
@@ -441,7 +432,13 @@ async function renderSummary() {
               </div>
             </div>
           `).join('')}
-        </div>
+        </div>`;
+
+  return `
+    <div class="container">
+      <div class="quiz-view">
+        <div class="round-info">${sessionLabel} — دور ${session.round || 1}</div>
+        ${resultHtml({ session, rounds, missed, esc, pct, correct, wrong, blank, total, avgMs: avg, durationMs: fmtTime(session.durationMs || quizElapsed(session)) }, answersHtml)}
 
         <div class="quiz-actions" style="margin-top:var(--s-5)">
           <button class="btn" id="backToStudy">بازگشت به مطالعه</button>

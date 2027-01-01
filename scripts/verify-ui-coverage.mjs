@@ -26,7 +26,7 @@ const requiredComponents = [
   'home-hero','home-shortcut','course-card','lesson-tabs','session-circle','term-card',
   'flashcard','flashcard-face','grade-group','fact-card','fact-filters',
   'fact-row','sheet','quiz-view','quiz-question','quiz-option','quiz-progress',
-  'summary-grid','story-view','filter-grid','chart-container','v62-chart-svg',
+  'story-view','filter-grid','chart-container','v62-chart-svg',
   'progress-block','stat-card','calendar-widget','mastery-overview','settings-group',
   'dev-version','log-viewer','drawer','bottom-tabs','modal','palette','chat-panel',
   'onboarding-step','toast','update-banner'

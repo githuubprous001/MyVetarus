@@ -1,7 +1,7 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-tokens — متغیرهای CSS (custom properties)
-> 148 متغیر، 314 تعریف در 10 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css ← styles/features/quiz.css ← styles/shared/report-sheet.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
+> 148 متغیر، 314 تعریف در 11 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css ← styles/features/quiz.css ← styles/shared/report-sheet.css ← styles/shared/quiz-result.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
 > «تعریف» = فایل:خطِ اولین تعریف (به ترتیب بارگذاری) و مقدار آن؛ «×n» = تعداد کل تعریف‌ها (تم تیره/روشن و @media هم شمرده می‌شود)؛ «استفاده» = تعداد `var(--x)` در CSS.
 
 ## جدول متغیرها (به تفکیک گروه)
@@ -10,7 +10,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--accent` | `#10b981` | styles/legacy/styles.css:46 ×5 | 195 |
+| `--accent` | `#10b981` | styles/legacy/styles.css:46 ×5 | 199 |
 | `--accent-2` | `#0ea5e9` | styles/legacy/styles.css:48 ×4 | 4 |
 | `--accent-border` | `rgba(16, 185, 129, 0.3)` | styles/legacy/styles.css:50 ×5 | 31 |
 | `--accent-glow` | `0 8px 24px rgba(16, 185, 129, 0.25)` | styles/legacy/styles.css:51 ×5 | 6 |
@@ -21,18 +21,18 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--aurora-cyan` | `#4bd8ff` | styles/legacy/theme-v62-complete.css:15 ×2 | 17 |
+| `--aurora-cyan` | `#4bd8ff` | styles/legacy/theme-v62-complete.css:15 ×2 | 15 |
 | `--aurora-ease` | `cubic-bezier(.2,.75,.25,1)` | styles/legacy/theme-v62-complete.css:20 | 4 |
 | `--aurora-field` | `rgba(8, 10, 32, .84)` | styles/legacy/theme-v62-complete.css:11 ×3 | 1 |
 | `--aurora-glow` | `0 0 26px rgba(128,82,255,.17)` | styles/legacy/theme-v62-complete.css:22 ×3 | 3 |
-| `--aurora-line` | `rgba(150, 128, 255, .18)` | styles/legacy/theme-v62-complete.css:12 ×3 | 76 |
+| `--aurora-line` | `rgba(150, 128, 255, .18)` | styles/legacy/theme-v62-complete.css:12 ×3 | 74 |
 | `--aurora-line-strong` | `rgba(166, 139, 255, .35)` | styles/legacy/theme-v62-complete.css:13 ×3 | 34 |
 | `--aurora-mint` | `#45dfbd` | styles/legacy/theme-v62-complete.css:16 ×2 | 1 |
 | `--aurora-pink` | `#f184c7` | styles/legacy/theme-v62-complete.css:17 ×2 | 0 |
 | `--aurora-radius` | `22px` | styles/legacy/theme-v62-complete.css:18 | 1 |
 | `--aurora-radius-lg` | `28px` | styles/legacy/theme-v62-complete.css:19 | 0 |
 | `--aurora-shadow` | `0 16px 42px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.035)` | styles/legacy/theme-v62-complete.css:21 ×3 | 6 |
-| `--aurora-surface` | `rgba(17, 16, 48, .92)` | styles/legacy/theme-v62-complete.css:8 ×3 | 10 |
+| `--aurora-surface` | `rgba(17, 16, 48, .92)` | styles/legacy/theme-v62-complete.css:8 ×3 | 9 |
 | `--aurora-surface-2` | `rgba(12, 12, 37, .96)` | styles/legacy/theme-v62-complete.css:9 ×3 | 4 |
 | `--aurora-surface-3` | `rgba(29, 25, 75, .72)` | styles/legacy/theme-v62-complete.css:10 ×3 | 9 |
 | `--aurora-violet` | `#a889ff` | styles/legacy/theme-v62-complete.css:14 ×2 | 17 |
@@ -42,8 +42,8 @@
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
 | `--bg` | `#070b14` | styles/legacy/styles.css:31 ×5 | 10 |
-| `--bg-2` | `#101827` | styles/legacy/styles.css:33 ×5 | 23 |
-| `--bg-3` | `#1a2536` | styles/legacy/styles.css:34 ×5 | 40 |
+| `--bg-2` | `#101827` | styles/legacy/styles.css:33 ×5 | 25 |
+| `--bg-3` | `#1a2536` | styles/legacy/styles.css:34 ×5 | 39 |
 | `--bg-4` | `#233247` | styles/legacy/styles.css:35 ×5 | 7 |
 | `--bg-elev` | `rgba(26, 37, 54, 0.75)` | styles/legacy/styles.css:36 ×5 | 20 |
 | `--bg-rgb` | `7, 11, 20` | styles/legacy/styles.css:32 ×5 | 1 |
@@ -60,7 +60,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--border` | `rgba(255, 255, 255, 0.08)` | styles/legacy/styles.css:37 ×5 | 72 |
+| `--border` | `rgba(255, 255, 255, 0.08)` | styles/legacy/styles.css:37 ×5 | 77 |
 | `--border-strong` | `rgba(255, 255, 255, 0.15)` | styles/legacy/styles.css:38 ×5 | 13 |
 
 ### crumb (3)
@@ -75,7 +75,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--danger` | `#f43f5e` | styles/legacy/styles.css:56 ×3 | 35 |
+| `--danger` | `#f43f5e` | styles/legacy/styles.css:56 ×3 | 37 |
 | `--danger-border` | `rgba(244, 63, 94, 0.4)` | styles/legacy/styles.css:56 ×3 | 23 |
 | `--danger-soft` | `rgba(244, 63, 94, 0.15)` | styles/legacy/styles.css:56 ×3 | 22 |
 
@@ -110,10 +110,10 @@
 | `--fs-3xl` | `32px` | styles/legacy/styles.css:27 | 1 |
 | `--fs-base` | `15px` | styles/legacy/styles.css:26 | 2 |
 | `--fs-lg` | `18px` | styles/legacy/styles.css:27 | 4 |
-| `--fs-md` | `16px` | styles/legacy/styles.css:27 | 10 |
+| `--fs-md` | `16px` | styles/legacy/styles.css:27 | 12 |
 | `--fs-sm` | `13.5px` | styles/legacy/styles.css:26 | 32 |
 | `--fs-xl` | `22px` | styles/legacy/styles.css:27 | 2 |
-| `--fs-xs` | `12px` | styles/legacy/styles.css:26 | 11 |
+| `--fs-xs` | `12px` | styles/legacy/styles.css:26 | 14 |
 
 ### gf (5)
 
@@ -172,7 +172,7 @@
 |---|---|---|---|
 | `--lt-hover` | `#f1effd` | styles/legacy/theme-v646-light.css:67 | 8 |
 | `--lt-ph` | `#6c6a8e` | styles/legacy/theme-v646-light.css:69 | 1 |
-| `--lt-row` | `#f7f7fc` | styles/legacy/theme-v646-light.css:68 | 10 |
+| `--lt-row` | `#f7f7fc` | styles/legacy/theme-v646-light.css:68 | 9 |
 
 ### nav (4)
 
@@ -224,8 +224,8 @@
 | `--s-10` | `40px` | styles/legacy/styles.css:18 | 1 |
 | `--s-12` | `48px` | styles/legacy/styles.css:19 | 0 |
 | `--s-16` | `64px` | styles/legacy/styles.css:19 | 1 |
-| `--s-2` | `8px` | styles/legacy/styles.css:17 | 44 |
-| `--s-3` | `12px` | styles/legacy/styles.css:17 | 58 |
+| `--s-2` | `8px` | styles/legacy/styles.css:17 | 50 |
+| `--s-3` | `12px` | styles/legacy/styles.css:17 | 64 |
 | `--s-4` | `16px` | styles/legacy/styles.css:17 | 32 |
 | `--s-5` | `20px` | styles/legacy/styles.css:18 | 27 |
 | `--s-6` | `24px` | styles/legacy/styles.css:18 | 6 |
@@ -244,7 +244,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--success` | `#10b981` | styles/legacy/styles.css:54 ×3 | 37 |
+| `--success` | `#10b981` | styles/legacy/styles.css:54 ×3 | 40 |
 | `--success-border` | `rgba(16, 185, 129, 0.4)` | styles/legacy/styles.css:54 ×3 | 15 |
 | `--success-soft` | `rgba(16, 185, 129, 0.15)` | styles/legacy/styles.css:54 ×3 | 19 |
 
@@ -262,7 +262,7 @@
 |---|---|---|---|
 | `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 112 |
 | `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 102 |
-| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 99 |
+| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 98 |
 
 ### v64 (2)
 
@@ -275,7 +275,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--warning` | `#f59e0b` | styles/legacy/styles.css:55 ×3 | 34 |
+| `--warning` | `#f59e0b` | styles/legacy/styles.css:55 ×3 | 35 |
 | `--warning-border` | `rgba(245, 158, 11, 0.4)` | styles/legacy/styles.css:55 ×3 | 27 |
 | `--warning-soft` | `rgba(245, 158, 11, 0.15)` | styles/legacy/styles.css:55 ×3 | 24 |
 
