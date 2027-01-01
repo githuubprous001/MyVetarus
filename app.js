@@ -952,7 +952,7 @@ function closeModal() {
 
 // ============ QUIZ LOGIC ============
 // (بدنه‌ی منطق آزمون — clearSession، startQuiz، ثانیه‌شمار، finalizeSession، پایان/خروج/لغو، ثبت و نمایش پاسخ و دو listener روی document — در features/quiz-logic.js است؛ دو listener همین‌جا هنگام فراخوانی ثبت می‌شوند)
-const { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed, purgeDraftRounds } = createQuizLogic({ $, $$, appState, fmtTime, getAllViewedTerms, getMastery, getSessionProgress, getState, localDateStr, logActivity, PASS_THRESHOLD, putMastery, render: (...a) => render(...a), shuffle, termsOfSession, toast, updateSessionProgress, updateState });
+const { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, quizElapsed, purgeDraftRounds } = createQuizLogic({ $, $$, appState, fmtTime, getAllViewedTerms, getMastery, getSessionProgress, getState, localDateStr, logActivity, PASS_THRESHOLD, putMastery, render: (...a) => render(...a), shuffle, termsOfSession, toast, updateSessionProgress, updateState });
 
 // ============ EXPORT / IMPORT ============
 const { exportJSON, exportXLSX, importJSON } = createExportImport({ APP_VERSION, aiGet, appState, factsView, getModels, invalidateStudy, logActivity, render: (...a) => render(...a), runTermMigration, toast });
@@ -974,7 +974,7 @@ const { bindEvents, openLesson, bindCardActions, backupBannerHtml, showStatus } 
 
 // ============ ROUTE HANDLER ============
 const { renderProfile } = createProfile({ aiSet, esc, getProfile, ic, toast });
-const { render, handleRouteChange } = createRenderer({ $, LESSON_VIEWS, appState, bindDeveloperEvents, bindEvents, cancelCurrentQuiz, clearSession, closeTermFull, courseWindow, drawCharts, esc, factsView, findSub, getModels, homeUi, ic, isTermFullFor, openLesson, openPendingTerm, paintAnswerUi, renderAllCourses, renderBottomNav, renderCharts, renderDeveloper, renderDrawer, renderEmptyState, renderHardOrProblem, renderHome, renderPrivacy, renderProfile, renderProgress, renderQuiz, renderSearch, renderSettings, renderStories, renderStudy, renderTopbar, runSearch, shownCourses, statsUi, toast, updateOnlineStatus });
+const { render, handleRouteChange } = createRenderer({ $, LESSON_VIEWS, appState, bindDeveloperEvents, bindEvents, cancelCurrentQuiz, closeTermFull, courseWindow, drawCharts, esc, factsView, findSub, getModels, homeUi, ic, isTermFullFor, openLesson, openPendingTerm, paintAnswerUi, renderAllCourses, renderBottomNav, renderCharts, renderDeveloper, renderDrawer, renderEmptyState, renderHardOrProblem, renderHome, renderPrivacy, renderProfile, renderProgress, renderQuiz, renderSearch, renderSettings, renderStories, renderStudy, renderTopbar, runSearch, shownCourses, statsUi, toast, updateOnlineStatus });
 
 // ============ UPDATE BANNER ============
 function showUpdateBanner(onApply) {

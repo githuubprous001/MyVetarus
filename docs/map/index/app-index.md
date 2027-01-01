@@ -171,7 +171,7 @@
 ### 947-948 SESSION HELPERS
 ### 950-951 EVENTS
 ### 953-955 QUIZ LOGIC
-- createQuizLogic ⇒ { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed, purgeDraftRounds } 955
+- createQuizLogic ⇒ { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, quizElapsed, purgeDraftRounds } 955
 ### 957-958 EXPORT / IMPORT
 - createExportImport ⇒ { exportJSON, exportXLSX, importJSON } 958
 ### 960-961 CHAT PANEL
