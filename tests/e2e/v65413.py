@@ -35,6 +35,7 @@ for mobile, theme, tag in ((True, 'dark', 'mobile/dark'), (True, 'light', 'mobil
 
         # یک چکیده را «سخت» علامت می‌زنیم تا فقط یک جلسه مطابق فیلتر «دشوار» باشد
         p.goto(s.base + '/index.html#/facts/physio1/s1/basic/list'); p.wait_for_selector('.fact-results .fact-row'); p.wait_for_timeout(500)
+        p.click('[data-pick="all"]'); p.wait_for_timeout(700)
         p.click('.fact-results .fact-row >> nth=34'); p.wait_for_selector('[data-sheet=full]'); p.wait_for_timeout(400)
         p.click('.sheet .fc-hard'); p.wait_for_timeout(250); p.click('.sheet .fc-hard'); p.wait_for_timeout(700)
         p.keyboard.press('Escape'); p.wait_for_timeout(300)

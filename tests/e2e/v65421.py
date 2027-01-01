@@ -41,7 +41,7 @@ def open_fact_sheet(p):
     p.click('.term-chip'); p.wait_for_selector('[data-sheet=term-full]', timeout=6000); p.wait_for_timeout(500)
     p.click('[data-sheet=term-full] .fc-related'); p.wait_for_timeout(450); p.click('[data-sheet=term-full] .fc-related')
     p.wait_for_selector('.sheet-overlay[data-sheet="1"]'); p.wait_for_timeout(300)
-    p.evaluate("()=>document.querySelector('[data-sheet=term-full]')?.remove()")
+    p.evaluate("()=>document.querySelectorAll('[data-sheet=term-full],[data-sheet=full]').forEach(e=>e.remove())")
     p.query_selector('.sheet .fact-row').click(); p.wait_for_selector('[data-sheet-full]'); p.wait_for_timeout(400)
 
 for mobile, theme, tag in ((True, 'dark', 'mobile/dark'), (True, 'light', 'mobile/light'), (False, 'dark', 'desktop/dark'), (False, 'light', 'desktop/light')):

@@ -17,7 +17,7 @@ with Session(mobile=True) as s:
     g = p.evaluate(GEO)
     ok(g['over'] <= 1 and g['rows'] >= 2, f'terms: circles wrap, no horizontal scroll {g}')
     ok(g['left'] < 8, f'terms: dice/book at the left edge {g}')
-    p.evaluate("location.hash='#/facts/physio1/s0/basic/list'"); p.wait_for_timeout(1200)
+    p.evaluate("location.hash='#/facts/physio1/s1/basic/list'"); p.wait_for_timeout(1200)
     g = p.evaluate(GEO)
     ok(g['over'] <= 1 and g['left'] < 8, f'facts: same bar geometry {g}')
     ok(p.evaluate("()=>document.querySelector('.fact-sessions').getBoundingClientRect().bottom <= document.querySelector('.fact-level').getBoundingClientRect().top"), 'facts: circles above level tabs')

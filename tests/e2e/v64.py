@@ -123,8 +123,10 @@ with Session(mobile=True) as s:
     print(p.inner_text('#factsRoot')[:260].replace('\n',' | '))
     p.click('[data-act="tab"][data-tab="list"]'); p.wait_for_timeout(700)
     ok(len(p.query_selector_all('.fact-level .btn')) == 2, 'در لیست: تب‌های پایه | چالشی')
+    p.click('[data-pick="all"]'); p.wait_for_timeout(700)   # تسک ۷: کتاب = همه‌ی جلسه‌ها
     ok(len(p.query_selector_all('.fact-row')) == 40, 'پایه: ۴۰ -> %d' % len(p.query_selector_all('.fact-row')))
     p.click('[data-act="level"][data-level="challenge"]'); p.wait_for_timeout(700)
+    p.click('[data-pick="all"]'); p.wait_for_timeout(700)
     ok(len(p.query_selector_all('.fact-row')) == 19, 'challenge list rows 19 -> %d' % len(p.query_selector_all('.fact-row')))
     p.click('.fact-row >> nth=0'); p.wait_for_timeout(500)
     ok(p.query_selector('.sheet-overlay[data-sheet="full"]') is not None, 'fact full sheet')
@@ -975,6 +977,7 @@ for mobile in (True, False):
         T = f'r ({tag}) V6.4.7.32'
         # --- ۷) ردیف‌های لیست
         p = s.open('#/facts/physio1/s1/basic/list'); p.wait_for_selector('.fact-row'); p.wait_for_timeout(900)
+        p.click('[data-pick="all"]'); p.wait_for_timeout(700)
         d = p.evaluate("""()=>{const r=document.querySelector('.fact-results .fact-row'),R=r.getBoundingClientRect(),i=r.querySelector('.fact-id').getBoundingClientRect();return {left:i.left-R.left, ow:document.documentElement.scrollWidth-document.documentElement.clientWidth}}""")
         ok(near(d['left'], 8, .6), f'{T}: fact-id label is 8px from the left edge (halved from 16) {d["left"]}')
         ok(d['ow'] <= 0, f'{T}: no horizontal overflow')
@@ -1015,6 +1018,7 @@ for mobile in (True, False):
         p.click('.sheet .fc-hard'); p.wait_for_timeout(600); p.keyboard.press('Escape'); p.wait_for_timeout(300)   # کشوی «سخت» بعد از ثبت باز می‌ماند؛ یک کلیک دوباره علامت می‌زند
         # پرچم بعد از بارگذاری دوباره‌ی لیست هم هست (ذخیره‌شده)
         p.reload(); p.wait_for_selector('.fact-results .fact-row'); p.wait_for_timeout(800)
+        p.click('[data-pick="all"]'); p.wait_for_timeout(700)
         ok(p.query_selector('.fact-results .fact-row-hard') is not None, f'{T}: saved hard flag is shown after a reload')
         p.screenshot(path=SHOTS + f'/fact-list-hard-{tag}.png')
         # --- ۶) دایره‌های جلسه

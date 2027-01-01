@@ -116,8 +116,8 @@ for mobile, theme, tag in ((True, 'dark', 'mobile/dark'), (True, 'light', 'mobil
         p.evaluate(REC); chip.click(); p.wait_for_timeout(1900)
         fr, g = gaps(p)
         ok(g == 0, f'{T}: chip in full fact window → term card: never a frame without a window — {len(fr)} frames, {g} empty')
-        ok(p.evaluate("()=>document.querySelectorAll('.sheet-overlay').length") == 1 and p.evaluate("()=>document.querySelector('.sheet-overlay').dataset.tid") == tid, f'{T}: one window left: term card of the chip')
-        ok('study/physio1' in p.url.split('#')[1] and p.query_selector('.term-list .term-row') is not None, f'{T}: terms list behind it ({p.url.split("#")[1]})')
+        ok(p.evaluate("()=>[...document.querySelectorAll('.sheet-overlay')].map(o=>o.dataset.sheet).join()") == 'full,term-full' and p.evaluate("()=>document.querySelector('[data-sheet=term-full]').dataset.tid") == tid, f'{T}: term card of the chip opens over the fact window')
+        ok('facts/physio1' in p.url.split('#')[1], f'{T}: the abstracts page stays behind it ({p.url.split("#")[1]})')
         ok(not s.errors, f'{T}: no errors (chip) {s.errors[:2]}')
 
 print(f'\nscreenshots: {SHOTS}')

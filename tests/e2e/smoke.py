@@ -100,9 +100,10 @@ def _(s):
     num = lambda: int(p.inner_text('.fact-count').split()[0].translate(str.maketrans('۰۱۲۳۴۵۶۷۸۹', '0123456789')))
     total = num(); assert total == 191
     p.goto(s.base + '/index.html#/facts/physio1/s1/basic/list'); p.wait_for_selector('.fact-count')
+    p.click('[data-pick="all"]'); p.wait_for_timeout(700)
     basic = num(); assert basic == 40, basic
     assert p.query_selector('select') is None          # فیلتر کشویی سطح/مبحث حذف شده است
-    p.click('[data-act=level][data-level=challenge]'); p.wait_for_timeout(400); assert num() == 19
+    p.click('[data-act=level][data-level=challenge]'); p.wait_for_timeout(400); p.click('[data-pick="all"]'); p.wait_for_timeout(700); assert num() == 19
     p.check('[data-act=hasTerms]'); p.wait_for_timeout(300)
     withT = num(); assert 0 < withT <= 19
     p.click('[data-vdd-btn]'); p.click('.vdd-opt[data-value=due]'); p.wait_for_timeout(300)

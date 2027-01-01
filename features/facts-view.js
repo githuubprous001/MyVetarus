@@ -520,7 +520,7 @@ export function createFactsView(ctx) {
     return {
       hash: typeof location !== 'undefined' ? location.hash : '', scroll: m ? m.scrollTop : 0, studyMode: appState.studyMode,
       filters: { status: S.status, hasTerms: S.hasTerms, q: S.q },
-      under: q1('.sheet-overlay[data-sheet="full"]') ? { kind: 'fact', id: q1('.sheet-overlay[data-sheet="full"]').dataset.fid }
+      under: q1('.sheet-overlay[data-sheet="full"]') ? { kind: 'fact', id: q1('.sheet-overlay[data-sheet="full"]').dataset.fid, over: q1('.sheet-overlay[data-sheet="term-full"]')?.dataset.tid || null }
         : q1('.sheet-overlay[data-sheet="term-full"]') ? { kind: 'term', id: q1('.sheet-overlay[data-sheet="term-full"]').dataset.tid } : null,
       sheets: S.sheets.map(x => ({ ...x })),
     };
@@ -542,11 +542,11 @@ export function createFactsView(ctx) {
     else if (modeChanged || filtersChanged) { const w = nextRender(); render(); await w; }
     const mc = q1('main.content'); if (mc && snap.scroll) { mc.style.scrollBehavior = 'auto'; mc.scrollTop = snap.scroll; mc.style.scrollBehavior = ''; }
     // ۲) پنجره‌ی زیرین (چکیده‌ی کامل یا کارت اصطلاح) و بعد پنجره‌ی پیوندها با همان مسیر؛ پنجره‌ی «کامل» فعلی در آخر برداشته می‌شود (هیچ‌وقت فریمِ بی‌پنجره نداریم)
-    if (snap.under?.kind === 'fact') openFull(snap.under.id);
+    if (snap.under?.kind === 'fact') { openFull(snap.under.id); if (snap.under.over && typeof ctx.openTermCard === 'function') await ctx.openTermCard(snap.under.over); }   // تسک ۲: کارت اصطلاحِ روی چکیده هم برمی‌گردد
     else if (snap.under?.kind === 'term' && typeof ctx.openTermCard === 'function') await ctx.openTermCard(snap.under.id);
     S.sheets = snap.sheets.map(x => ({ ...x })); paintSheet();
     if (!(snap.under?.kind === 'fact' && fullEl?.dataset.fid === snap.under.id)) closeFull();
-    if (!(snap.under?.kind === 'term')) ctx.closeTermCard?.();
+    if (!(snap.under?.kind === 'term' || snap.under?.over)) ctx.closeTermCard?.();
   }
 
   // ---------- Related Sheet (۶.۵) ----------
