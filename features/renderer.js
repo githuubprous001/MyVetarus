@@ -12,7 +12,7 @@ import { parseHash } from '../core/router.js';
 import { skeletonFor } from '../ui/shared.js';
 
 export function createRenderer(ctx) {
-  const { $, LESSON_VIEWS, appState, bindDeveloperEvents, bindEvents, clearSession, closeTermFull, courseWindow, drawCharts, esc, factsView, finalizeSession, findSub, getModels, homeUi, ic, isTermFullFor, openLesson, openPendingTerm, paintAnswerUi, renderAllCourses, renderBottomNav, renderCharts, renderDeveloper, renderDrawer, renderEmptyState, renderHardOrProblem, renderHome, renderPrivacy, renderProfile, renderProgress, renderQuiz, renderSearch, renderSettings, renderStories, renderStudy, renderTopbar, runSearch, shownCourses, statsUi, toast, updateOnlineStatus } = ctx;
+  const { $, LESSON_VIEWS, appState, bindDeveloperEvents, bindEvents, cancelCurrentQuiz, clearSession, closeTermFull, courseWindow, drawCharts, esc, factsView, findSub, getModels, homeUi, ic, isTermFullFor, openLesson, openPendingTerm, paintAnswerUi, renderAllCourses, renderBottomNav, renderCharts, renderDeveloper, renderDrawer, renderEmptyState, renderHardOrProblem, renderHome, renderPrivacy, renderProfile, renderProgress, renderQuiz, renderSearch, renderSettings, renderStories, renderStudy, renderTopbar, runSearch, shownCourses, statsUi, toast, updateOnlineStatus } = ctx;
 let renderSeq = 0;
 // V6.5.4.13 (بند ۸): قانون سراسری «بدون پرش به بالا» — هر رندرِ مجدد «همان صفحه» (ذخیره، تغییر دروپ‌داون، toggle، چک، ...)
 // به‌طور پیش‌فرض جای اسکرول را نگه می‌دارد؛ فقط رفتن به «صفحه‌ی دیگر» (resetScroll از handleRouteChange) به بالا می‌رود.
@@ -127,13 +127,12 @@ async function handleRouteChange() {
     if (appState.session && !appState.session.endTime) {
       const sameMode = isQuizRoute && appState.session.mode === route.view;
       if (!sameMode) {
-        const save = confirm('آزمون در حال اجراست. ذخیره و خروج؟ (لغو = ادامه آزمون)');
-        if (!save) {
+        const leave = confirm('آزمون در حال اجراست. خروج بدون ذخیره؟ (لغو = ادامه آزمون)');
+        if (!leave) {
           history.replaceState(null, '', `#/quiz/${appState.session.mode}`);
           return;
         }
-        try { await finalizeSession(); } catch (e) {}
-        clearSession();
+        try { await cancelCurrentQuiz(); } catch (e) { console.warn(e); }
       }
     }
 

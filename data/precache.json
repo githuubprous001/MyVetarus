@@ -1,7 +1,7 @@
 {
- "buildHash": "83c4fb01",
- "staticCache": "vet-static-83c4fb01",
- "dataCache": "vet-data-83c4fb01",
+ "buildHash": "b8fab592",
+ "staticCache": "vet-static-b8fab592",
+ "dataCache": "vet-data-b8fab592",
  "core": [
   "./",
   "./index.html",

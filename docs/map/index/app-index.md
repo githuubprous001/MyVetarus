@@ -1,7 +1,7 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # app-index — بنرها و توابع سطح‌بالای app.js
-> app.js: 1158 خط. بنر = کامنت `// ==== عنوان ====` (`###`) و `// ---- عنوان ----` (`####`)؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر؛ خط‌های خالی پایانی کنار گذاشته شد).
+> app.js: 1159 خط. بنر = کامنت `// ==== عنوان ====` (`###`) و `// ---- عنوان ----` (`####`)؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر؛ خط‌های خالی پایانی کنار گذاشته شد).
 > هر ردیف `نام a-b` یک تابع سطح‌بالا (function یا const با arrow/function) است؛ `createX ⇒ { … }` = اتصال ماژول `features/`؛ «متغیر» = const/let سطح‌بالای غیرتابع. ورودی و دستورهای اجرایی ثبت نمی‌شوند.
 > 60 بنر، 86 تابع سطح‌بالا. بخش‌های استخراج‌شده (فقط بنر + یک خط createX) در همین فهرست می‌آیند؛ بدنه‌شان در features/ است.
 
@@ -171,7 +171,7 @@
 ### 947-948 SESSION HELPERS
 ### 950-951 EVENTS
 ### 953-955 QUIZ LOGIC
-- createQuizLogic ⇒ { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed } 955
+- createQuizLogic ⇒ { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed, purgeDraftRounds } 955
 ### 957-958 EXPORT / IMPORT
 - createExportImport ⇒ { exportJSON, exportXLSX, importJSON } 958
 ### 960-961 CHAT PANEL
@@ -193,5 +193,5 @@
 ### 1018-1035 MIGRATION: کلید پایدار اصطلاح (B9)
 - prefillTermMaps 1019-1024
 - runTermMigration 1025-1035
-### 1037-1158 INIT
-- init 1038-1156
+### 1037-1159 INIT
+- init 1038-1157

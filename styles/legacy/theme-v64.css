@@ -1241,7 +1241,7 @@ mark { background: rgba(255,214,74,.38); color: inherit; border-radius: 4px; pad
 .qz-field .vdd-btn:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 70%, transparent); box-shadow: 0 12px 26px color-mix(in srgb, var(--accent) 22%, transparent), inset 0 1px rgba(255,255,255,.12); }
 .qz-field .vdd-btn:hover::after { transform: translateX(-120%); }
 .qz-field .vdd-btn:active { transform: scale(.98); }
-.qz-field:hover .qz-ico { transform: translateY(-50%) scale(1.1) rotate(-6deg); }
+.qz-field:has(.vdd.open) .qz-ico { transform: translateY(-50%) scale(1.1) rotate(-6deg); }
 .qz-field .vdd.open .vdd-btn, .qz-field .vdd-btn:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 26%, transparent), 0 14px 30px color-mix(in srgb, var(--accent) 26%, transparent); }
 .qz-field.is-picked .vdd-btn { border-color: color-mix(in srgb, var(--accent) 66%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 24%, transparent), color-mix(in srgb, var(--accent) 8%, transparent)); }
 .qz-field.is-picked .qz-ico { background: var(--accent); color: #fff; }

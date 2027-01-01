@@ -88,7 +88,7 @@ async function startQuiz() {
   } else {
     sameCombo = all.filter(s => s.mode === mode && s.sessionNum === sessionValue);
   }
-  const round = sameCombo.length + 1;
+  const round = sameCombo.filter(s => !s.draft).length + 1;
 
   const id = await db.sessions.add({
     subId: appState.currentSub, mode,
@@ -98,14 +98,15 @@ async function startQuiz() {
     totalQuestions: questions.length, correctCount: 0, wrongCount: 0,
     currentIndex: 0, questions: questions.map(q => q.en),
     filterMode: selectedMode,
+    draft: true,                       // تا «پایان» زده نشود دور ثبت‌شده حساب نمی‌شود (خروج = حذف؛ purgeDraftRounds)
     sourceRoundId: appState.quizWrongRoundId || appState.quizCustomRoundId || null
   });
+  holdRound(id);
   appState.session = await db.sessions.get(id);
   appState.sessionQueue = questions.map(q => q.en);
   appState.currentQuestion = null;
   appState.currentOptions = null;
   appState.comboCount = 0;
-  await logActivity('session_start', { subId: appState.currentSub, mode, sessionNum: isAll ? 'all-viewed' : sessionValue, round, filterMode: selectedMode, totalQuestions: questions.length });
   render();
   startTimer();
 }
@@ -133,7 +134,8 @@ async function finalizeSession() {
 
   const completed = answers.length >= (s.totalQuestions || appState.sessionQueue.length || Infinity);   // ناقص/لغوشده در تسلط کلی حساب نمی‌شود
   const scorePct = s.totalQuestions ? Math.round(correct / s.totalQuestions * 1000) / 10 : 0;
-  await db.sessions.update(s.id, { endTime, durationMs, correctCount: correct, wrongCount: wrong, completed, scorePct });
+  await db.sessions.update(s.id, { endTime, durationMs, correctCount: correct, wrongCount: wrong, completed, scorePct, draft: false });
+  s.draft = false;
   s.completed = completed;
   s.endTime = endTime;
   s.durationMs = durationMs;
@@ -147,6 +149,15 @@ async function finalizeSession() {
       const field = s.mode === 'gate1' ? 'gate1' : s.mode === 'gate2' ? 'gate2' : s.mode === 'gate3' ? 'gate3' : null;
       if (field) await updateSessionProgress(appState.currentSub, sessionNum, { [field]: true });
     }
+  }
+
+  // SRS فقط هنگام ثبت دور (به ترتیب پاسخ‌ها)؛ تا پیش از «پایان» هیچ چیزی از دور در داده‌ی یادگیری نمی‌نشیند
+  for (const a of answers) {
+    try {
+      const grade = gradeFromAnswer(!!a.correct, a.timeSpentMs, { multipleChoice: !!a.multipleChoice });
+      const masteryCur = await getMastery(s.subId, a.termEn);
+      await putMastery(s.subId, a.termEn, applyReview(masteryCur, grade, a.timestamp));
+    } catch (e) { console.error('mastery update failed', e); }
   }
 
   if ((correct + wrong) > 0) {
@@ -169,6 +180,7 @@ async function finalizeSession() {
       await updateState(appState.currentSub, termEn, patch);
     }
   }
+  await logActivity('session_start', { subId: s.subId, mode: s.mode, sessionNum: s.sessionNum, round: s.round, filterMode: s.filterMode, totalQuestions: s.totalQuestions });
   await logActivity('session_end', { subId: appState.currentSub, mode: s.mode, sessionNum: s.sessionNum, round: s.round, correct, wrong });
 }
 
@@ -183,15 +195,31 @@ async function endCurrentQuiz() {
   render();
 }
 
+// ---------- دور ثبت‌نشده ----------
+let releaseRound = null;   // قفل دور جاری تا پاک‌سازیِ اجرای دیگرِ برنامه (تب دوم) آن را حذف نکند
+function holdRound(id) {
+  releaseRound?.();
+  navigator.locks?.request('vet-quiz-' + id, () => new Promise(res => { releaseRound = res; }));
+}
+async function dropRound(sid) {
+  await db.answers.where({ sessionId: sid }).delete();
+  await db.sessions.delete(sid);
+}
+// برنامه وسط آزمون بسته شده؟ دورهای «پایان»‌نخورده حذف می‌شوند (فقط ردیف‌های دارای draft؛ داده‌ی قدیمی دست نمی‌خورد)
+async function purgeDraftRounds() {
+  const drafts = (await db.sessions.toArray()).filter(s => s.draft && !s.endTime);
+  for (const d of drafts) {
+    if (!navigator.locks) { await dropRound(d.id); continue; }
+    await navigator.locks.request('vet-quiz-' + d.id, { ifAvailable: true }, async lock => { if (lock) await dropRound(d.id); });
+  }
+}
+
 async function exitCurrentQuiz() {
   if (!confirm('خروج بدون ذخیره؟')) return;
-  stopTimer();
   const s = appState.session;
   if (!s) return;
-  await db.answers.where({ sessionId: s.id }).delete();
-  await db.sessions.delete(s.id);
+  await cancelCurrentQuiz();
   await logActivity('session_exit', { subId: appState.currentSub });
-  clearSession();
   if (appState.currentSub) {
     navigate('study', { subId: appState.currentSub, sessionNum: 0 });
   } else {
@@ -199,14 +227,11 @@ async function exitCurrentQuiz() {
   }
 }
 
-function cancelCurrentQuiz() {
+async function cancelCurrentQuiz() {
   stopTimer();
-  if (appState.session) {
-    const sid = appState.session.id;
-    db.answers.where({ sessionId: sid }).delete();
-    db.sessions.delete(sid);
-  }
+  const s = appState.session;
   clearSession();
+  if (s && !s.endTime) { await dropRound(s.id); releaseRound?.(); releaseRound = null; }
 }
 
 document.addEventListener('click', async e => {
@@ -272,16 +297,11 @@ async function recordAnswer(t, ok, expected, userAnswer, ev = null) {
     normalizedAnswer: ev ? ev.normalized : undefined,         // پاسخ نرمال‌شده‌ی کاربر (برای بازبینی)
     similarity: ev ? ev.similarity : undefined,                // شباهت نوشتاری — فقط تشخیصی، معیار قبولی نیست
     expectedAnswer: expected || t.en,
+    multipleChoice: !ev,                                      // ev فقط برای پاسخ تایپی هست؛ برای SRS هنگام ثبت دور
     mode: s.mode,
     round: s.round || 1,
     sessionNum: s.sessionNum
   });
-
-  try {
-    const grade = gradeFromAnswer(ok, timeSpent, { multipleChoice: !ev });   // ev فقط برای پاسخ تایپی هست
-    const masteryCur = await getMastery(appState.currentSub, t.en);
-    await putMastery(appState.currentSub, t.en, applyReview(masteryCur, grade));
-  } catch (e) { console.error('mastery update failed', e); }
 
   if (ok) {
     appState.comboCount = (appState.comboCount || 0) + 1;
@@ -381,5 +401,5 @@ async function advanceQuiz() {
   render({ keepScroll: true });   // V6.5.4.10: رفتن به سؤال بعد صفحه را به بالا نمی‌پراند
 }
 
-  return { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed };
+  return { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed, purgeDraftRounds };
 }
