@@ -608,7 +608,7 @@ await t('V6.4.6 بند ۱۶: چکیده‌ها — قبلی/بعدی زیر مر
   const ch = fv.slice(fv.indexOf('function factPills'), fv.indexOf('function head()'));
   assert.ok(ch.indexOf('fc-report') > 0 && ch.indexOf('fc-report') < ch.indexOf('fc-hard'), 'گزارش خطا قبل از سخت = راست سخت');
   assert.match(ch, /ic\(hard \? 'flagOff' : 'flag', 30\)\}<span class="fc-pill-label">/, 'همان آیکون ۳۰px و برچسب کشو مثل اصطلاحات');
-  assert.match(ch, /ic\('reportIssue', 30\)\}<span class="fc-pill-label">گزارش خطا/, 'آیکون تازه‌ی گزارش خطا با کشو');
+  assert.match(ch, /ic\('reportIssue', 30\)\}<span class="fc-pill-label">گزارش مشکل/, 'آیکون تازه‌ی گزارش مشکل با کشو');
   assert.ok(ch.includes('class="fact-foot">${srcHtml}${factPills(f') && ch.indexOf('class="fact-src"') < ch.indexOf('factPills(f, !!state?.isHard)'), 'منبع اول (چپ در ردیف ltr)، آیکون‌ها بعدش');
   assert.ok(icons.includes('reportIssue:'), 'آیکون reportIssue');
   assert.match(blk, /\.fact-foot \{[^}]*display: flex[^}]*direction: ltr/, 'ردیف ltr: منبع چپ');

@@ -1,5 +1,6 @@
 """Smoke E2E (پیوست ف): چکیده‌ها، Sheet، فیلتر، گزارش، پشتیبان، آفلاین-منطق، hidden. اجرا: python3 tests/e2e/smoke.py"""
 import sys, os, json, re, time, traceback
+from urllib.parse import unquote
 sys.path.insert(0, os.path.dirname(__file__))
 from harness import Session
 
@@ -119,14 +120,17 @@ def _(s):
     b = num()
     assert a == b and a > 0, (a, b)
 
-@case('۸: گزارش خطا → outbox با نوع و contentRev')
+@case('۸: گزارش مشکل → پیام آماده‌ی تلگرام با درس و کد؛ outbox تازه ساخته نمی‌شود')
 def _(s):
     p = goto_facts(s)
     p.keyboard.press('Space'); p.wait_for_selector('.fact-grades')
-    p.click('.fc-report'); p.click('.fc-report'); p.wait_for_selector('#rpKind')
-    p.select_option('#rpKind', 'typo'); p.fill('#rpNote', 'غلط املایی'); p.click('[data-rp-send]'); p.wait_for_timeout(300)
-    rows = json.loads(p.evaluate("localStorage.getItem('dexieShim:VetLearningDB:outbox')"))['rows']
-    r = rows[0][1]; assert r['kind'] == 'typo' and r['type'] == 'fact_error' and r['contentRev'] == 1 and r['sent'] is False, r
+    p.click('.fc-report'); p.click('.fc-report'); p.wait_for_selector('#rpNote')
+    p.fill('#rpNote', 'غلط املایی')
+    url = unquote(p.get_attribute('.report-send', 'href'))
+    assert url.startswith('https://t.me/MyVetarus?text=') and 'فیزیولوژی ۱' in url and 'Phy-A' in url and url.endswith('غلط املایی'), url
+    assert p.evaluate("localStorage.getItem('dexieShim:VetLearningDB:outbox')") is None
+    p.keyboard.press('Escape')
+    assert p.query_selector('[data-sheet=report]') is None and p.query_selector('.fact-grades')
 
 @case('۹: پشتیبان JSON: تنظیمات هست، api_key نیست؛ بنر پشتیبان بعد از ۲۰ مرور')
 def _(s):
@@ -230,8 +234,8 @@ def _(s):
 def _(s):
     seen = mock_api(s, lambda b, n: (200, completion('x')))
     p = goto_facts(s)
-    p.keyboard.press('Space'); p.wait_for_selector('.fact-grades')
-    p.click('.fc-report'); p.click('.fc-report'); p.wait_for_selector('#rpKind'); p.select_option('#rpKind', 'scientific'); p.fill('#rpNote', 'عدد اشتباه'); p.click('[data-rp-send]'); p.wait_for_timeout(300)
+    # ردیف قدیمیِ ارسال‌نشده (پیش از تسک ۶ ساخته شده) هنوز باید برود
+    p.evaluate("""async()=>{ const { db } = await import('/core/db.js'); await db.outbox.add({ type: 'fact_error', kind: 'scientific', subId: 'physio1', factId: 'Phy-A001', contentRev: 1, appVersion: '6', note: 'عدد اشتباه', createdAt: Date.now(), sent: false }); }""")
     assert not seen['reports']
     save_token(p); p.wait_for_timeout(800)
     assert len(seen['reports']) == 1, seen['reports']

@@ -1,8 +1,8 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-index — فهرست CSS بر پایه‌ی ماژول و پیشوند کلاس
-> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1163 خط) ← styles/legacy/theme-v62.css (357 خط) ← styles/legacy/theme-v62-complete.css (538 خط) ← styles/legacy/theme-v64.css (1468 خط) ← styles/legacy/theme-v646-light.css (644 خط) ← styles/tokens.css (22 خط) ← styles/features/profile.css (19 خط) ← styles/features/quiz.css (49 خط).
-> 2209 قاعده و 656 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
+> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1163 خط) ← styles/legacy/theme-v62.css (357 خط) ← styles/legacy/theme-v62-complete.css (538 خط) ← styles/legacy/theme-v64.css (1468 خط) ← styles/legacy/theme-v646-light.css (644 خط) ← styles/tokens.css (23 خط) ← styles/features/profile.css (19 خط) ← styles/features/quiz.css (49 خط) ← styles/shared/report-sheet.css (22 خط).
+> 2222 قاعده و 661 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
 > بخش ۱ = کلاسی که فقط یک ماژول `features/` آن را لفظی در رشته‌های JS دارد؛ بخش ۲ = همین برای فایل‌های دیگر (app.js، ui/…)؛ بخش ۳ = کلاسِ مشترک بین چند فایل یا بدون کاربرد لفظی در JS (مثلاً نام‌سازی پویا) به تفکیک پیشوند (بخش پیش از اولین «-»)؛ بخش ۴ = قاعده‌ی بی‌کلاس.
 > بازه‌ی `a-b` = از خط a تا b؛ بلوک‌های پیوسته (بدون قاعده‌ی دیگری در میان) ادغام شده‌اند؛ `[…]` = داخل @media/@supports. یک قاعده با چند کلاسِ موضوع در چند گروه می‌آید.
 
@@ -52,14 +52,14 @@
 - styles/legacy/theme-v62-complete.css: 428, 433-438 ; [@media (max-width: 700px)] 517-518
 - styles/legacy/theme-v646-light.css: 538-546
 
-### features/facts-view.js — 65 کلاس، 219 قاعده
-کلاس‌ها: crumb, crumb-current, eye-ball, eye-iris, eye-lid, eye-pupil, eye-shine, eye-svg, eyes, fact-a, fact-anchor, fact-body, fact-cap, fact-card, fact-check, fact-dd, fact-filters, fact-foot, fact-grades, fact-head, fact-leech, fact-level, fact-list, fact-meta, fact-meta-tags, fact-mode, fact-pills, fact-q, fact-rel, fact-report-title, fact-results, fact-reveal, fact-row-hard, fact-row-sub, fact-row-sub-label, fact-row-sub-text, fact-search, fact-section, fact-sessions, fact-src, fact-src-warn, fact-terms, fc-report, fq-hit, fs-hit, has-sub, is-current, lesson-tab, lesson-tabs, no-pen, proposed, q-hit, q-pen, rel-body, rel-box-exception, rel-ico, rel-label, rel-txt, sheet-actions, sheet-crumbs, sheet-full-btn, sheet-full-txt, sheet-sec, term-chip, term-mn
-پیشوندها: fact-(33) eye-(6) rel-(5) sheet-(5) lesson-(2) q-(2) term-(2)
+### features/facts-view.js — 62 کلاس، 200 قاعده
+کلاس‌ها: crumb, crumb-current, eye-ball, eye-iris, eye-lid, eye-pupil, eye-shine, eye-svg, eyes, fact-a, fact-anchor, fact-body, fact-cap, fact-card, fact-check, fact-dd, fact-filters, fact-foot, fact-grades, fact-head, fact-leech, fact-level, fact-list, fact-meta, fact-meta-tags, fact-mode, fact-pills, fact-q, fact-rel, fact-results, fact-reveal, fact-row-hard, fact-row-sub, fact-row-sub-label, fact-row-sub-text, fact-search, fact-section, fact-sessions, fact-src, fact-src-warn, fact-terms, fq-hit, fs-hit, has-sub, is-current, lesson-tab, lesson-tabs, no-pen, proposed, q-hit, q-pen, rel-body, rel-box-exception, rel-ico, rel-label, rel-txt, sheet-crumbs, sheet-full-btn, sheet-full-txt, sheet-sec, term-chip, term-mn
+پیشوندها: fact-(32) eye-(6) rel-(5) sheet-(4) lesson-(2) q-(2) term-(2)
 - styles/legacy/styles.css: 1115-1118, 1120-1131, 1133, 1139, 1144, 1150-1151, 1158-1159 ; [@media (max-width: 480px)] 1145
 - styles/legacy/theme-v62.css: 141-158, 209-211, 237-244, 248
-- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 196-210, 263, 278, 280-285, 287-302, 305, 313-314, 317-319 ; [@media (max-width: 700px)] 494, 497, 501 ; [@media (min-width: 900px)] 534
-- styles/legacy/theme-v64.css: 93-95, 204, 266-271, 379-382, 440-441, 443-467, 480-483, 565, 920-923, 925-940, 955, 973-981, 983, 991, 996, 1005-1010, 1012-1013, 1048, 1052-1058, 1060-1063, 1072-1073, 1077-1086, 1117-1120, 1129-1133, 1135, 1309, 1318-1324, 1366-1367, 1378-1379, 1381, 1407-1413 ; [@media (prefers-reduced-motion: reduce)] 954, 1059, 1134
-- styles/legacy/theme-v646-light.css: 129-170, 180-181, 225-242, 245-246, 308-330, 365-368, 405-408, 410-421, 452-455, 484-486, 565-569, 612-615
+- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 196-210, 263, 278, 280-285, 287-302, 305, 313-314, 317-318 ; [@media (max-width: 700px)] 494, 497, 501 ; [@media (min-width: 900px)] 534
+- styles/legacy/theme-v64.css: 93-95, 204, 266-271, 379-382, 440-441, 443-454, 467, 565, 920-923, 925-940, 955, 973-981, 983, 991, 996, 1005-1010, 1012-1013, 1048, 1052-1058, 1060-1063, 1072-1073, 1077-1086, 1117-1120, 1129-1133, 1135, 1309, 1318-1324, 1366-1367, 1378-1379, 1381, 1407-1413 ; [@media (prefers-reduced-motion: reduce)] 954, 1059, 1134
+- styles/legacy/theme-v646-light.css: 129-170, 180-181, 225-242, 245-246, 308-330, 405-408, 410-421, 452-455, 484-486, 565-569
 
 ### features/flashcard.js — 21 کلاس، 108 قاعده
 کلاس‌ها: fc-badge, fc-labels, fc-related, fc-speak, fc-tool-wrap, flashcard-container, flashcard-face, flashcard-front, flashcard-mnemonic, flipped, grade-again, grade-btn, grade-easy, grade-good, grade-group, grade-hard, review-start, study-mode-toggle, term-list, term-row-en, term-row-fa
@@ -212,6 +212,12 @@
 کلاس‌ها: md-pre
 - styles/legacy/styles.css: 859-860
 
+### ui/report-sheet.js — 5 کلاس، 11 قاعده
+کلاس‌ها: fact-report-title, report-code, report-hint, report-msg, report-send
+- styles/legacy/theme-v64.css: 464-465
+- styles/legacy/theme-v646-light.css: 368
+- styles/shared/report-sheet.css: 7-15 ; [@media (prefers-reduced-motion: reduce)] 22
+
 ### ui/shared.js — 15 کلاس، 74 قاعده
 کلاس‌ها: crumb-arrow, crumb-back, crumb-head, crumb-title, ring-q, session-actions, session-ring, sk-bone, sk-card-box, sk-wrap, vdd-btn, vdd-chev, vdd-count, vdd-cur, vdd-list
 پیشوندها: vdd-(5) crumb-(4) sk-(3) session-(2)
@@ -305,10 +311,10 @@
 - styles/legacy/theme-v64.css: 81-87, 96, 442, 990, 992-993, 997, 1013, 1050-1052, 1378, 1380-1382
 - styles/legacy/theme-v646-light.css: 303, 405-409, 422-428
 
-### fc- — 6 کلاس، 44 قاعده
-کلاس‌ها: fc-bottom-row, fc-hard, fc-pill, fc-pill-label, fc-tool, fc-tools
-- styles/legacy/theme-v64.css: 290-291, 293-302, 305-312, 322, 401, 403-408, 454, 475-476, 545, 550-552, 576-578, 604-605, 882-885, 887-888, 962-965, 967-968 ; [@media (prefers-reduced-motion: reduce)] 320
-- styles/legacy/theme-v646-light.css: 358, 361-362
+### fc- — 7 کلاس، 59 قاعده
+کلاس‌ها: fc-bottom-row, fc-hard, fc-pill, fc-pill-label, fc-report, fc-tool, fc-tools
+- styles/legacy/theme-v64.css: 290-291, 293-302, 305-312, 322, 401, 403-408, 454-463, 475-476, 480-483, 545, 550-552, 576-578, 604-605, 882-885, 887-888, 962-965, 967-968 ; [@media (prefers-reduced-motion: reduce)] 320
+- styles/legacy/theme-v646-light.css: 358, 361-362, 365-367, 612-615
 
 ### filter- — 2 کلاس، 13 قاعده
 کلاس‌ها: filter-grid, filter-select
@@ -409,11 +415,11 @@
 - styles/legacy/theme-v62-complete.css: 117-128, 424-425, 427 ; [@media (max-width: 700px)] 515
 - styles/legacy/theme-v646-light.css: 129-170, 186-189, 534-535, 594-598
 
-### sheet- — 4 کلاس، 22 قاعده
-کلاس‌ها: sheet, sheet-body, sheet-overlay, sheet-title
+### sheet- — 5 کلاس، 23 قاعده
+کلاس‌ها: sheet, sheet-actions, sheet-body, sheet-overlay, sheet-title
 - styles/legacy/styles.css: 1152-1153, 1157 ; [@media (prefers-reduced-motion: reduce)] 1155 ; [@media (min-width: 700px)] 1156
 - styles/legacy/theme-v62.css: 289-290
-- styles/legacy/theme-v62-complete.css: 310-312, 315-316 ; [@media (max-width: 700px)] 519-520
+- styles/legacy/theme-v62-complete.css: 310-312, 315-316, 319 ; [@media (max-width: 700px)] 519-520
 - styles/legacy/theme-v64.css: 970, 998-999 ; [@media (max-width: 480px)] 1000
 - styles/legacy/theme-v646-light.css: 553-564, 594-598
 
@@ -454,7 +460,7 @@
 - styles/legacy/theme-v62-complete.css: 117-128
 - styles/legacy/theme-v646-light.css: 129-170, 194-199
 
-### کلاس‌های تکیِ بدون پیشوند مشترک — 58 کلاس
+### کلاس‌های تکیِ بدون پیشوند مشترک — 59 کلاس
 - accordion — styles/legacy/theme-v62-complete.css 92-93 | styles/legacy/theme-v646-light.css 106
 - achievements-widget — styles/legacy/styles.css 286-290 | styles/legacy/theme-v62.css 141-158 | styles/legacy/theme-v62-complete.css 117-128, 401 | styles/legacy/theme-v646-light.css 129-170
 - active — styles/legacy/styles.css 153, 234, 299, 301, 378, 392-396, 781, 811, 1017, 1117 | styles/legacy/theme-v62.css 119-124, 135, 211, 213, 215, 264, 309 | styles/legacy/theme-v62-complete.css 81, 97-98, 109-110, 207-210, 214, 388, 404 | styles/legacy/theme-v64.css 50 | styles/legacy/theme-v646-light.css 94-95, 113, 123, 324-330, 332, 494-495, 516, 570-571
@@ -499,6 +505,7 @@
 - problem — styles/legacy/styles.css 442 | styles/legacy/theme-v62-complete.css 178 | styles/legacy/theme-v646-light.css 261
 - question-card — styles/legacy/theme-v62.css 252 | styles/legacy/theme-v646-light.css 129-170
 - recent-course-card — styles/legacy/theme-v62.css 141-158 | styles/legacy/theme-v62-complete.css 117-128 | styles/legacy/theme-v646-light.css 129-176
+- report-sheet — styles/shared/report-sheet.css 18-20 ; [@media (prefers-reduced-motion: reduce)] 22
 - reveal — styles/features/quiz.css 41, 44 ; [@media (prefers-reduced-motion: reduce)] 48
 - section-title — styles/legacy/theme-v646-light.css 186-189
 - selected — styles/legacy/styles.css 667 | styles/legacy/theme-v62.css 255 | styles/legacy/theme-v62-complete.css 341, 360 | styles/legacy/theme-v64.css 1259 | styles/legacy/theme-v646-light.css 471, 476
@@ -589,4 +596,7 @@
 - 282 — :root[data-theme="light"] mark
 
 ### styles/tokens.css
-- 18-22 — :root
+- 18-23 — :root
+
+### styles/shared/report-sheet.css
+- 21 — @keyframes report-in

@@ -1,0 +1,22 @@
+/* ==========================================================================
+   styles/shared/report-sheet.css — پنجره‌ی «گزارش مشکل» (ui/report-sheet.js)
+   فهرست بخش‌ها: ۱) پیام آماده  ۲) دکمه‌ی تلگرام  ۳) انیمیشن
+   ========================================================================== */
+
+/* ───── ۱) پیام آماده ───── */
+.report-msg { display: grid; gap: var(--s-2); margin: var(--s-3) 0; padding: var(--s-3); border: 1px solid var(--border); border-inline-start: 3px solid var(--accent); border-radius: 14px; line-height: 1.8; }
+.report-code { font-weight: 800; color: var(--accent); }
+
+/* ───── ۲) دکمه‌ی تلگرام ───── */
+.report-send { display: flex; align-items: center; justify-content: center; gap: var(--s-2); min-height: 52px; margin-top: var(--s-3); border-radius: 14px; background: var(--tg-fill); color: var(--on-solid); font-weight: 800; text-decoration: none; transition: transform .15s ease; }
+.report-send:active { transform: scale(.97); }
+.report-send:hover svg { transform: translate(-3px, -3px); }
+.report-send svg { transition: transform .2s ease; }
+.report-hint { margin: var(--s-2) 0; text-align: center; font-size: var(--fs-2xs); color: var(--text-3); }
+
+/* ───── ۳) انیمیشن ───── */
+.report-sheet > * { animation: report-in .28s ease backwards; }
+.report-sheet > :nth-child(2) { animation-delay: .05s; }
+.report-sheet > :nth-child(n + 3) { animation-delay: .1s; }
+@keyframes report-in { from { opacity: 0; transform: translateY(10px); } }
+@media (prefers-reduced-motion: reduce) { .report-sheet > * { animation: none; } .report-send, .report-send svg { transition: none; } }

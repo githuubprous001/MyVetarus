@@ -17,6 +17,7 @@
    رنگ‌های پُرِ نتیجه‌ی پاسخ در آزمون (هر دو تم؛ متن رویشان سفید) */
 :root {
   --on-solid: #fff;
+  --tg-fill: linear-gradient(120deg, #1d7fb8, #2aabee);
   --quiz-good-fill: linear-gradient(120deg, #139a58, #25c476);
   --quiz-bad-fill: linear-gradient(120deg, #7d0c16, #b3121f);
 }

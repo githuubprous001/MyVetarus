@@ -15,8 +15,8 @@ const LEVEL_LABEL = { basic: 'پایه', challenge: 'چالشی' };
 // V6.4.7.34: به‌جای ایموجی، آیکون SVG مرتبطِ هر رابطه (متضاد = دو فلش مخالف، مشابه = علامت مساوی، زیرمجموعه = نمودار درختی، لنگر = لنگر کشتی) داخل کاشیِ رنگی
 const REL = [['contrast', 'متضاد', 'relContrast'], ['similar', 'مشابه', 'relSimilar'], ['children', 'زیرمجموعه', 'relChildren']];
 const relLabel = (kind, iconName, text) => `<b class="rel-label rel-${kind}"><span class="rel-ico" aria-hidden="true">${ic(iconName, 17)}</span><span class="rel-txt">${text}</span></b>`;
+import { openReport } from '../ui/report-sheet.js';
 export const SESSION_SIZE = 10;
-export const REPORT_KINDS = { scientific: 'علمی', typo: 'املایی', source: 'منبع', unclear: 'نامفهوم', other: 'دیگر' };
 // هشت وضعیت بخش ۲.۳ (دسته‌های انحصاری نیستند؛ یک مورد می‌تواند هم «سررسید» و هم «دشوار» باشد)
 export const STATUS_ORDER = ['all', 'new', 'due', 'learning', 'consolidated', 'mastered', 'hard', 'leech'];
 const STATUS_LABEL = { all: 'همه‌ی وضعیت‌ها', new: 'جدید', due: 'سررسید', learning: 'در حال یادگیری', consolidated: 'تثبیت‌شده', mastered: 'مسلط', hard: 'دشوار', leech: 'مزاحم' };
@@ -34,7 +34,7 @@ export function bidiHtml(text, esc) {
 }
 
 export function createFactsView(ctx) {
-  const { db, appState, esc, toast, render, renderEmptyState, appVersion = '', navigate = () => {}, showTermInList = null, termCardHtml = null } = ctx;
+  const { db, appState, esc, toast, render, renderEmptyState, navigate = () => {}, showTermInList = null, termCardHtml = null } = ctx;
   const backLinks = typeof document !== 'undefined' ? createBackToLinks() : null;   // V6.5.4.21 (بند ۷): دکمه‌ی «بازگشت به پیوندها»
   const study = ctx.study || {};          // { getState(), reveal(session, factId), open(session, factId), sessionOfFact(subId, factId), topic(subId, section) }
   const S = { tab: null, flipped: false, queue: [], qi: 0, level: 'basic', section: null, sessionN: null, status: 'all', hasTerms: false, q: '', pick: null, rand: [], pendingOpen: null, cache: null, busy: false, sheets: [], info: null, sState: null };
@@ -198,7 +198,7 @@ export function createFactsView(ctx) {
   // V6.4.6 (بند ۱۶): پایین پاسخ — منبع سمت چپ؛ آیکون‌های «گزارش خطا | سخت» سمت راست (همان کشوی آیکون‌های فلش‌کارت اصطلاحات)
   function factPills(f, hard) {
     return `<div class="fc-tools fact-pills" data-fc-tools dir="rtl">
-      <button type="button" class="fc-tool fc-pill fc-report" data-act="pill" data-fc-pill="report" data-id="${esc(f.id)}" aria-expanded="false" aria-label="گزارش خطا در این چکیده">${ic('reportIssue', 30)}<span class="fc-pill-label">گزارش خطا</span></button>
+      <button type="button" class="fc-tool fc-pill fc-report" data-act="pill" data-fc-pill="report" data-id="${esc(f.id)}" aria-expanded="false" aria-label="گزارش مشکل این چکیده">${ic('reportIssue', 30)}<span class="fc-pill-label">گزارش مشکل</span></button>
       <button type="button" class="fc-tool fc-pill fc-hard${hard ? ' on' : ''}" data-act="pill" data-fc-pill="hard" data-id="${esc(f.id)}" aria-expanded="false" aria-label="${hard ? 'حذف علامت سخت' : 'علامت‌گذاری به‌عنوان سخت'}">${ic(hard ? 'flagOff' : 'flag', 30)}<span class="fc-pill-label">${hard ? 'حذف سخت' : 'سخت'}</span></button>
     </div>`;
   }
@@ -615,33 +615,9 @@ export function createFactsView(ctx) {
     sheetRelease = createFocusTrap(ov.querySelector('.sheet'), { initialFocus: () => ov.querySelector('[data-sheet-full], [data-sheet-jump], .fact-row') || ov.querySelector('.sheet') });
   }
 
-  // ---------- گزارش خطا (۹.۸) ----------
+  // ---------- گزارش خطا (۹.۸) — تسک ۶: پنجره‌ی مشترک تلگرام (ui/report-sheet.js) ----------
   function report(id) {
-    const f = factById(id); if (!f) return;
-    const prev = document.activeElement;
-    const ov = document.createElement('div'); ov.className = 'sheet-overlay';
-    ov.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="گزارش خطا در ${esc(id)}">
-      <h3 class="sheet-title fact-report-title">${ic('reportIssue', 22)} گزارش خطا — ${esc(id)}</h3>
-      <label class="modal-label" for="rpKind">نوع مشکل</label>
-      <select id="rpKind" class="modal-select">${Object.entries(REPORT_KINDS).map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select>
-      <label class="modal-label" for="rpNote">توضیح (حداکثر ۵۰۰ کاراکتر)</label>
-      <textarea id="rpNote" class="modal-input" rows="4" maxlength="500"></textarea><div class="fact-count" id="rpCount">۰ / ۵۰۰</div>
-      <p class="fact-count">فقط روی دستگاه ذخیره می‌شود و هنگام اتصال به سرور وِت (اگر توکن داری) ارسال می‌شود.</p>
-      <div class="sheet-actions"><button class="btn" data-rp-cancel>انصراف</button><button class="btn primary" data-rp-send>ثبت</button></div></div>`;
-    const release = () => { rel?.(); ov.remove(); prev?.focus?.(); };
-    ov.addEventListener('click', async e => {
-      if (e.target === ov || e.target.closest('[data-rp-cancel]')) return release();
-      if (e.target.closest('[data-rp-send]')) {
-        const note = ov.querySelector('#rpNote').value.trim().slice(0, 500);
-        if (!note) { toast('توضیح کوتاهی بنویس', 'info'); return; }
-        await db.outbox.add({ type: 'fact_error', kind: ov.querySelector('#rpKind').value, subId: subId(), factId: id, contentRev: f.rev ?? 1, contentHash: f.contentHash, appVersion, note, createdAt: Date.now(), sent: false });
-        release(); toast('ثبت شد؛ هنگام اتصال ارسال می‌شود و در پشتیبان هم می‌ماند', 'success');
-      }
-    });
-    ov.addEventListener('input', e => { if (e.target.id === 'rpNote') ov.querySelector('#rpCount').textContent = `${e.target.value.length} / 500`; });
-    ov.addEventListener('keydown', e => { if (e.key === 'Escape') release(); });
-    document.body.appendChild(ov);
-    const rel = createFocusTrap(ov.querySelector('.sheet'), { initialFocus: () => ov.querySelector('#rpKind') });
+    if (factById(id)) openReport({ subId: subId(), kind: 'fact', code: id });
   }
 
   // ---------- کشوی آیکون‌های پایین کارت (V6.4.6 بند ۱۶) — همان رفتار فلش‌کارت اصطلاحات ----------

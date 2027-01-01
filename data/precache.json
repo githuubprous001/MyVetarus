@@ -1,7 +1,7 @@
 {
- "buildHash": "e31f9b32",
- "staticCache": "vet-static-e31f9b32",
- "dataCache": "vet-data-e31f9b32",
+ "buildHash": "066e89fe",
+ "staticCache": "vet-static-066e89fe",
+ "dataCache": "vet-data-066e89fe",
  "core": [
   "./",
   "./index.html",
@@ -38,6 +38,7 @@
   "./ui/home.js",
   "./ui/markdown.js",
   "./ui/overlay-back.js",
+  "./ui/report-sheet.js",
   "./ui/shared.js",
   "./ui/stats.js",
   "./ui/svg-icons.js",
@@ -74,6 +75,7 @@
   "./styles/legacy/theme-v62.css",
   "./styles/legacy/theme-v64.css",
   "./styles/legacy/theme-v646-light.css",
+  "./styles/shared/report-sheet.css",
   "./styles/tokens.css",
   "./assets/home-horse.webp",
   "./vendor/dexie.min.js",

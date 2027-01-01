@@ -1,7 +1,7 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-tokens — متغیرهای CSS (custom properties)
-> 147 متغیر، 313 تعریف در 9 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css ← styles/features/quiz.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
+> 148 متغیر، 314 تعریف در 10 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css ← styles/features/quiz.css ← styles/shared/report-sheet.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
 > «تعریف» = فایل:خطِ اولین تعریف (به ترتیب بارگذاری) و مقدار آن؛ «×n» = تعداد کل تعریف‌ها (تم تیره/روشن و @media هم شمرده می‌شود)؛ «استفاده» = تعداد `var(--x)` در CSS.
 
 ## جدول متغیرها (به تفکیک گروه)
@@ -10,7 +10,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--accent` | `#10b981` | styles/legacy/styles.css:46 ×5 | 193 |
+| `--accent` | `#10b981` | styles/legacy/styles.css:46 ×5 | 195 |
 | `--accent-2` | `#0ea5e9` | styles/legacy/styles.css:48 ×4 | 4 |
 | `--accent-border` | `rgba(16, 185, 129, 0.3)` | styles/legacy/styles.css:50 ×5 | 31 |
 | `--accent-glow` | `0 8px 24px rgba(16, 185, 129, 0.25)` | styles/legacy/styles.css:51 ×5 | 6 |
@@ -60,7 +60,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--border` | `rgba(255, 255, 255, 0.08)` | styles/legacy/styles.css:37 ×5 | 71 |
+| `--border` | `rgba(255, 255, 255, 0.08)` | styles/legacy/styles.css:37 ×5 | 72 |
 | `--border-strong` | `rgba(255, 255, 255, 0.15)` | styles/legacy/styles.css:38 ×5 | 13 |
 
 ### crumb (3)
@@ -106,7 +106,7 @@
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
 | `--fs-2xl` | `26px` | styles/legacy/styles.css:27 | 5 |
-| `--fs-2xs` | `11px` | styles/legacy/styles.css:26 | 6 |
+| `--fs-2xs` | `11px` | styles/legacy/styles.css:26 | 7 |
 | `--fs-3xl` | `32px` | styles/legacy/styles.css:27 | 1 |
 | `--fs-base` | `15px` | styles/legacy/styles.css:26 | 2 |
 | `--fs-lg` | `18px` | styles/legacy/styles.css:27 | 4 |
@@ -195,8 +195,8 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--quiz-bad-fill` | `linear-gradient(120deg, #7d0c16, #b3121f)` | styles/tokens.css:21 | 1 |
-| `--quiz-good-fill` | `linear-gradient(120deg, #139a58, #25c476)` | styles/tokens.css:20 | 1 |
+| `--quiz-bad-fill` | `linear-gradient(120deg, #7d0c16, #b3121f)` | styles/tokens.css:22 | 1 |
+| `--quiz-good-fill` | `linear-gradient(120deg, #139a58, #25c476)` | styles/tokens.css:21 | 1 |
 
 ### qz (2)
 
@@ -224,8 +224,8 @@
 | `--s-10` | `40px` | styles/legacy/styles.css:18 | 1 |
 | `--s-12` | `48px` | styles/legacy/styles.css:19 | 0 |
 | `--s-16` | `64px` | styles/legacy/styles.css:19 | 1 |
-| `--s-2` | `8px` | styles/legacy/styles.css:17 | 41 |
-| `--s-3` | `12px` | styles/legacy/styles.css:17 | 55 |
+| `--s-2` | `8px` | styles/legacy/styles.css:17 | 44 |
+| `--s-3` | `12px` | styles/legacy/styles.css:17 | 58 |
 | `--s-4` | `16px` | styles/legacy/styles.css:17 | 32 |
 | `--s-5` | `20px` | styles/legacy/styles.css:18 | 27 |
 | `--s-6` | `24px` | styles/legacy/styles.css:18 | 6 |
@@ -262,7 +262,7 @@
 |---|---|---|---|
 | `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 112 |
 | `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 102 |
-| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 98 |
+| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 99 |
 
 ### v64 (2)
 
@@ -287,7 +287,7 @@
 | `--wave-m` | `15px` | styles/legacy/theme-v64.css:8 | 2 |
 | `--wave-r` | `10px` | styles/legacy/theme-v64.css:8 | 4 |
 
-### سایر (گروه تک‌عضوی) (16)
+### سایر (گروه تک‌عضوی) (17)
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
@@ -301,11 +301,12 @@
 | `--liquid-grad` | `linear-gradient(to left, #9c1a22 0.00%, #9c1a22 2.50%, #9e1d1f 5.00%,…` | styles/legacy/theme-v64.css:7 ×2 | 1 |
 | `--mk` | `1` | styles/legacy/theme-v64.css:1019 ×2 | 11 |
 | `--nh` | `calc(48px * var(--k-grade) * var(--nav-h))` | styles/legacy/theme-v64.css:500 | 2 |
-| `--on-solid` | `#fff` | styles/tokens.css:19 | 2 |
+| `--on-solid` | `#fff` | styles/tokens.css:19 | 3 |
 | `--rel-c` | `#ff9f5a` | styles/legacy/theme-v64.css:1069 ×10 | 4 |
 | `--review-w` | `105px` | styles/legacy/theme-v64.css:539 | 1 |
 | `--ring-track` | `rgba(140,130,200,.22)` | styles/legacy/theme-v64.css:11 ×3 | 1 |
 | `--sm-yellow` | `#ffd60a` | styles/legacy/theme-v64.css:981 | 1 |
+| `--tg-fill` | `linear-gradient(120deg, #1d7fb8, #2aabee)` | styles/tokens.css:20 | 1 |
 | `--topbar-h` | `64px` | styles/legacy/styles.css:76 | 0 |
 
 ## بازتعریف‌شده در چند فایل (56 متغیر)

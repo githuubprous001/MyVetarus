@@ -15,6 +15,7 @@
 // ============================================================
 
 import { createFocusTrap } from '../ui/a11y.js';
+import { openReport } from '../ui/report-sheet.js';
 
 export function createTermFull(ctx) {
   const { appState, esc, ic, forceSpeak, getState, updateState, renderCard, factsView, closeFcPills } = ctx;
@@ -61,6 +62,7 @@ async function openTermFull(term) {
     e.stopPropagation();
     if (b.getAttribute('aria-expanded') !== 'true') { closeFcPills(b); b.setAttribute('aria-expanded', 'true'); b.classList.add('open'); return; }
     if (b.dataset.fcPill === 'related') { closeFcPills(); factsView.openSheet('term', term.id); return; }
+    if (b.dataset.fcPill === 'report') { closeFcPills(); openReport({ subId: appState.currentSub, kind: 'term', code: term.id }); return; }
     const cur = await getState(appState.currentSub, term.en);
     await updateState(appState.currentSub, term.en, { isHard: !cur.isHard });
     await paintTermFull(term, 'hard');   // کشوی «سخت» بعد از ثبت باز می‌ماند (مثل فلش‌کارت)

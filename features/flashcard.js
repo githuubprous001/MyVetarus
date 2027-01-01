@@ -17,6 +17,7 @@ import { applyReview } from '../core/srs.js';
 import { sessKey } from '../core/study-store.js';
 import { fa as faNum } from '../core/fa-digits.js';
 import { crumbHtml } from '../ui/shared.js';
+import { openReport } from '../ui/report-sheet.js';
 
 export function createFlashcard(ctx) {
   const { SESSION_SIZE, appState, buildTermMap, currentTopicInfo, esc, factsView, getAllStates, getDueTerms, getMastery, getState, getStudyState, ic, logActivity, markCardStudied, openTermFull, putMastery, recordTermStudy, refreshSessionBar, render, renderEmptyState, renderSessionBar, sessLbl, sessionOfTerm, termMeaningHtml, termsOfSession, tk, toast, updateState, wrapUsage } = ctx;
@@ -54,10 +55,11 @@ function fcToolsHtml(term, s) {
   const nRel = term.id ? factsView.relatedCount(term.id) : 0;
   const hard = !!s?.isHard;
   const hardLabel = hard ? 'حذف سخت' : 'سخت';
-  // ترتیب DOM = از راست به چپ در صفحه‌ی راست‌چین: بلندگو، چکیده‌های مرتبط، سخت
+  // ترتیب DOM = از راست به چپ در صفحه‌ی راست‌چین: بلندگو، چکیده‌های مرتبط، گزارش مشکل، سخت
   return `<div class="fc-tools" data-fc-tools dir="rtl">
     <button type="button" class="fc-tool fc-speak term-pronounce" data-pronounce-btn="${esc(term.en)}" title="تلفظ" aria-label="تلفظ">${ic('volume2', 30)}</button>
     ${nRel ? `<span class="fc-tool-wrap"><button type="button" class="fc-tool fc-pill fc-related" data-fc-pill="related" data-fc-term="${esc(term.id)}" aria-expanded="false" aria-label="چکیده‌های مرتبط (${faNum(nRel)})">${ic('layers', 30)}<span class="fc-pill-label">چکیده‌های مرتبط</span></button><span class="fc-badge" aria-hidden="true">${faNum(nRel)}</span></span>` : ''}
+    ${term.id ? `<button type="button" class="fc-tool fc-pill fc-report" data-fc-pill="report" data-fc-term="${esc(term.id)}" aria-expanded="false" aria-label="گزارش مشکل این اصطلاح">${ic('reportIssue', 30)}<span class="fc-pill-label">گزارش مشکل</span></button>` : ''}
     <button type="button" class="fc-tool fc-pill fc-hard${hard ? ' on' : ''}" data-fc-pill="hard" aria-expanded="false" aria-label="${hard ? 'حذف علامت سخت' : 'علامت‌گذاری به‌عنوان سخت'}">${ic(hard ? 'flagOff' : 'flag', 30)}<span class="fc-pill-label">${hardLabel}</span></button>
   </div>`;
 }
@@ -98,6 +100,7 @@ function onFcPillClick(b) {
     return;
   }
   if (b.dataset.fcPill === 'related') { closeFcPills(); factsView.openSheet('term', b.dataset.fcTerm); }
+  else if (b.dataset.fcPill === 'report') { closeFcPills(); openReport({ subId: appState.currentSub, kind: 'term', code: b.dataset.fcTerm }); }
   else toggleHardForCurrentCard();   // V6.4.7: کشوی «سخت» بعد از ثبت باز می‌ماند تا بشود برش داشت
 }
 if (typeof document !== 'undefined') {

@@ -1,7 +1,7 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # facts-view-index — بخش‌ها و توابع features/facts-view.js
-> features/facts-view.js: 831 خط؛ `createFactsView(ctx)` در خط 36-831. بنر داخلی = `// ---------- عنوان ----------`؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر).
+> features/facts-view.js: 807 خط؛ `createFactsView(ctx)` در خط 36-807. بنر داخلی = `// ---------- عنوان ----------`؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر).
 > هر ردیف `نام a-b` یک تابع داخلیِ هم‌سطح است (function یا const با arrow)؛ «متغیر» = const/let هم‌سطحِ غیرتابع. تابع‌های تودرتو ثبت نمی‌شوند.
 > 8 بخش، 87 تابع داخلی.
 
@@ -9,7 +9,7 @@
 
 ### 1-22 سرآیند، importها و ثابت‌ها
 - relLabel 17
-  متغیر: LEVEL_LABEL, REL, SESSION_SIZE, REPORT_KINDS, STATUS_ORDER, STATUS_LABEL
+  متغیر: LEVEL_LABEL, REL, SESSION_SIZE, STATUS_ORDER, STATUS_LABEL
 ### 24-34 Bidi: عبارت لاتین داخل متن فارسی ایزوله می‌شود (۶.۴)
 - bidiHtml 26-34
   متغیر: LATIN
@@ -30,7 +30,7 @@
 - termStrings 74
 - subSnippet 75-80
 - subLine 82-97
-  متغیر: db, appState, esc, toast, render, renderEmptyState, appVersion, navigate, showTermInList, termCardHtml, backLinks, study, S, hayCache, SUB_FIELDS, SUB_LEN, SUB_LEAD
+  متغیر: db, appState, esc, toast, render, renderEmptyState, navigate, showTermInList, termCardHtml, backLinks, study, S, hayCache, SUB_FIELDS, SUB_LEN, SUB_LEAD
 ### 99-176 داده
 - refresh 100-107
 - sectionSet 109
@@ -98,21 +98,21 @@
 - sheetBody 570-586
 - paintSheet 587-616
   متغیر: sheetEl, sheetRelease, sheetOpener
-### 618-645 گزارش خطا (۹.۸)
-- report 619-645
-### 647-681 کشوی آیکون‌های پایین کارت (V6.4.6 بند ۱۶) — همان رفتار فلش‌کارت اصطلاحات
-- closePills 650-652
-- onPill 653-657
-- toggleHardFor 658-681
-### 683-831 عمل‌ها
-- grade 684-697
-- reveal 699-705
-- setFilter 706
-- finishIfDone 708-713
-- markReadCurrent 715-719
-- nextQ 720
-- prevQ 721
-- bindRowFit 725-734
-- bind 737-802
-- applyRoute 805-813
+### 618-621 گزارش خطا (۹.۸) — تسک ۶: پنجره‌ی مشترک تلگرام (ui/report-sheet.js)
+- report 619-621
+### 623-657 کشوی آیکون‌های پایین کارت (V6.4.6 بند ۱۶) — همان رفتار فلش‌کارت اصطلاحات
+- closePills 626-628
+- onPill 629-633
+- toggleHardFor 634-657
+### 659-807 عمل‌ها
+- grade 660-673
+- reveal 675-681
+- setFilter 682
+- finishIfDone 684-689
+- markReadCurrent 691-695
+- nextQ 696
+- prevQ 697
+- bindRowFit 701-710
+- bind 713-778
+- applyRoute 781-789
   متغیر: fitRO, fitFontsBound, keyBound
