@@ -27,7 +27,7 @@ function summaryHtml({ session, rounds, pct, correct, wrong, blank, total, durat
   return `<div class="qr-hero">
       <div class="qr-side">${deltaHtml(session, rounds, pct)}</div>
       <div class="qr-donut">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="qr-track" cx="60" cy="60" r="52"/><circle class="qr-arc" cx="60" cy="60" r="52" pathLength="100" style="stroke-dasharray:${pct} 100"/></svg>
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="qr-track" cx="60" cy="60" r="52"/>${pct ? `<circle class="qr-arc" cx="60" cy="60" r="52" pathLength="100" style="stroke-dasharray:${pct} 100"/>` : ''}</svg>
         <div class="qr-score"><b>${pctFa(pct)}</b><span>نمره‌ی آزمون</span></div>
       </div>
     </div>
@@ -76,14 +76,17 @@ export function answersHtml({ answers, termMap, esc }) {
 // ---------- ۴) پیشرفت ----------
 function progressHtml({ rounds, missed, esc }) {
   if (!rounds.length) return '<p class="qr-note">بعد از اولین دور کامل، نمودار اینجا می‌آید.</p>';
-  const scores = rounds.slice(-12).map(r => Math.round(r.scorePct || 0));
-  const x = i => scores.length === 1 ? 150 : 16 + i * 268 / (scores.length - 1);
-  const y = v => 112 - v;
+  const scores = rounds.slice(-8).map(r => Math.round(r.scorePct || 0));
+  // نقطه‌ی اول و آخر دقیقاً روی سر و ته خط‌های راهنما می‌نشینند
+  const L = 36, R = 290;
+  const x = i => scores.length === 1 ? (L + R) / 2 : L + i * (R - L) / (scores.length - 1);
+  const y = v => 122 - v;
+  const anchor = i => scores.length === 1 ? 'middle' : i === 0 ? 'start' : i === scores.length - 1 ? 'end' : 'middle';
   const best = Math.max(...rounds.map(r => Math.round(r.scorePct || 0)));
-  return `<svg class="qr-chart" viewBox="0 0 300 124" role="img" aria-label="نمره‌ی دورهای کامل">
-      ${[0, 50, 100].map(v => `<line x1="8" x2="292" y1="${y(v)}" y2="${y(v)}"/>`).join('')}
+  return `<svg class="qr-chart" viewBox="0 0 300 134" role="img" aria-label="نمره‌ی دورهای کامل">
+      ${[0, 50, 100].map(v => `<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}"/><text class="qr-axis" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v ? pctFa(fa(v)) : fa(0)}</text>`).join('')}
       <polyline points="${scores.map((v, i) => `${x(i)},${y(v)}`).join(' ')}"/>
-      ${scores.map((v, i) => `<circle cx="${x(i)}" cy="${y(v)}" r="4"/>`).join('')}
+      ${scores.map((v, i) => `<circle cx="${x(i)}" cy="${y(v)}" r="4"/><text class="qr-point" x="${x(i)}" y="${y(v) - 8}" text-anchor="${anchor(i)}">${pctFa(fa(v))}</text>`).join('')}
     </svg>
     <div class="qr-rows">
       ${row('good', 'trophy', 'بهترین نمره', pctFa(best))}

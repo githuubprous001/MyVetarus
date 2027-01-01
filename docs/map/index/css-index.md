@@ -1,8 +1,8 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-index — فهرست CSS بر پایه‌ی ماژول و پیشوند کلاس
-> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1146 خط) ← styles/legacy/theme-v62.css (355 خط) ← styles/legacy/theme-v62-complete.css (524 خط) ← styles/legacy/theme-v64.css (1468 خط) ← styles/legacy/theme-v646-light.css (633 خط) ← styles/tokens.css (23 خط) ← styles/features/profile.css (19 خط) ← styles/features/quiz.css (49 خط) ← styles/shared/report-sheet.css (22 خط) ← styles/shared/quiz-result.css (64 خط).
-> 2231 قاعده و 678 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
+> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1146 خط) ← styles/legacy/theme-v62.css (355 خط) ← styles/legacy/theme-v62-complete.css (524 خط) ← styles/legacy/theme-v64.css (1468 خط) ← styles/legacy/theme-v646-light.css (633 خط) ← styles/tokens.css (23 خط) ← styles/features/profile.css (19 خط) ← styles/features/quiz.css (49 خط) ← styles/shared/report-sheet.css (22 خط) ← styles/shared/quiz-result.css (67 خط).
+> 2234 قاعده و 680 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
 > بخش ۱ = کلاسی که فقط یک ماژول `features/` آن را لفظی در رشته‌های JS دارد؛ بخش ۲ = همین برای فایل‌های دیگر (app.js، ui/…)؛ بخش ۳ = کلاسِ مشترک بین چند فایل یا بدون کاربرد لفظی در JS (مثلاً نام‌سازی پویا) به تفکیک پیشوند (بخش پیش از اولین «-»)؛ بخش ۴ = قاعده‌ی بی‌کلاس.
 > بازه‌ی `a-b` = از خط a تا b؛ بلوک‌های پیوسته (بدون قاعده‌ی دیگری در میان) ادغام شده‌اند؛ `[…]` = داخل @media/@supports. یک قاعده با چند کلاسِ موضوع در چند گروه می‌آید.
 
@@ -212,10 +212,10 @@
 کلاس‌ها: md-pre
 - styles/legacy/styles.css: 842-843
 
-### ui/quiz-result.js — 27 کلاس، 50 قاعده
-کلاس‌ها: bad, blank, down, good, qr, qr-ans, qr-arc, qr-chart, qr-delta, qr-donut, qr-en, qr-filter, qr-head, qr-hero, qr-line, qr-note, qr-num, qr-pane, qr-retry, qr-row, qr-rows, qr-score, qr-side, qr-sub, qr-tabs, qr-title, qr-track
-پیشوندها: qr-(22)
-- styles/shared/quiz-result.css: 7-64
+### ui/quiz-result.js — 29 کلاس، 53 قاعده
+کلاس‌ها: bad, blank, down, good, qr, qr-ans, qr-arc, qr-axis, qr-chart, qr-delta, qr-donut, qr-en, qr-filter, qr-head, qr-hero, qr-line, qr-note, qr-num, qr-pane, qr-point, qr-retry, qr-row, qr-rows, qr-score, qr-side, qr-sub, qr-tabs, qr-title, qr-track
+پیشوندها: qr-(24)
+- styles/shared/quiz-result.css: 7-67
 
 ### ui/report-sheet.js — 5 کلاس، 11 قاعده
 کلاس‌ها: fact-report-title, report-code, report-hint, report-msg, report-send

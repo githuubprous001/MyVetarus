@@ -106,7 +106,7 @@
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
 | `--fs-2xl` | `26px` | styles/legacy/styles.css:27 | 5 |
-| `--fs-2xs` | `11px` | styles/legacy/styles.css:26 | 6 |
+| `--fs-2xs` | `11px` | styles/legacy/styles.css:26 | 7 |
 | `--fs-3xl` | `32px` | styles/legacy/styles.css:27 | 1 |
 | `--fs-base` | `15px` | styles/legacy/styles.css:26 | 2 |
 | `--fs-lg` | `18px` | styles/legacy/styles.css:27 | 4 |
@@ -260,9 +260,9 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 110 |
+| `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 111 |
 | `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 100 |
-| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 100 |
+| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 101 |
 
 ### v64 (2)
 

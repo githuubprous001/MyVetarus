@@ -38,7 +38,10 @@
 .qr-sub { margin: var(--s-3) 0 var(--s-2); font-size: var(--fs-xs); }
 
 /* ───── ۴) نمودار ───── */
-.qr-chart { width: 100%; margin-bottom: var(--s-3); }
+.qr-chart { width: 100%; margin-bottom: var(--s-3); direction: ltr; }
+.qr-chart text { font-size: var(--fs-2xs); font-weight: 800; }
+.qr-axis { fill: var(--text-3); }
+.qr-point { fill: var(--text); }
 .qr-chart line { stroke: var(--border); }
 .qr-chart polyline { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
 .qr-chart circle { fill: var(--accent); }
@@ -55,7 +58,7 @@
 .qr-num { display: inline-grid; place-items: center; flex: none; min-width: 28px; height: 28px; border-radius: 9px; background: var(--bg-3); font-weight: 800; }
 .qr-ans.good .qr-num { color: var(--success); }
 .qr-ans.bad .qr-num { color: var(--danger); }
-.qr-en { margin-inline-start: auto; font-weight: 800; overflow-wrap: anywhere; }
+.qr-en { margin-right: auto; font-weight: 800; overflow-wrap: anywhere; }
 .qr-head { display: flex; align-items: center; justify-content: space-between; color: var(--text-3); font-weight: 800; }
 .qr-line { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); padding-top: var(--s-2); }
 .qr-line + .qr-line { margin-top: var(--s-2); border-top: 1px solid var(--border); }

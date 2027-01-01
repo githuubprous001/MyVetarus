@@ -28,6 +28,7 @@ for theme in ('dark', 'light'):
         w = p.evaluate("()=>{const d=document.querySelector('.qr-donut').getBoundingClientRect(),h=document.querySelector('.qr-hero').getBoundingClientRect();return [d.width/h.width, d.left-h.left]}")
         ok(0.52 < w[0] < 0.62 and abs(w[1]) < 2, f'{theme}: donut 60% at left {w}')
         ok(p.locator('#qrPane-summary .qr-row').count() == 5, f'{theme}: five rows')
+        ok(p.locator('.qr-arc').count() == 0, f'{theme}: no arc for zero score')
         go(p, '[data-qr-tab=answers]'); ok(p.is_visible('#qrPane-answers') and not p.is_visible('#qrPane-summary'), f'{theme}: answers tab')
         go(p, '[data-qr-tab=progress]'); ok(p.is_visible('#qrPane-progress'), f'{theme}: progress tab')
         ok(p.evaluate("()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth"), f'{theme}: no overflow')
@@ -47,7 +48,8 @@ for theme in ('dark', 'light'):
         bad = p.inner_text('.qr-ans.bad')
         ok(all(x in bad for x in ('صورت سؤال', 'پاسخ تو', 'پاسخ درست', other, qs[1])), f'{theme}: wrong card has three lines')
         num, en = p.locator('.qr-ans.good .qr-num').bounding_box(), p.locator('.qr-ans.good .qr-en').bounding_box()
-        ok(en['x'] < num['x'], f'{theme}: english left, number right')
+        card = p.locator('.qr-ans.good').bounding_box()
+        ok(en['x'] - card['x'] < 24 and en['x'] < num['x'], f'{theme}: english at the left edge, number right')
         url = p.url
         go(p, '.qr-ans.bad')
         ok(p.is_visible('.sheet-overlay[data-sheet="term-full"]') and p.url == url, f'{theme}: term window opens on the same page')
@@ -72,5 +74,18 @@ with Session(mobile=True) as s:
     ok('اولین دور' in p.inner_text('.qr-side'), 'old round without completed is not compared')
     go(p, '[data-qr-tab=progress]'); ok(p.locator('.qr-chart circle').count() == 1, 'offline: chart has only the new round')
     ok(not s.errors, f'offline: no console errors {s.errors[:2]}')
+# نمودار: نقطه‌ی اول و آخر سر و ته خط‌ها، درصد روی هر نقطه، عددهای ۰ و ۵۰ و ۱۰۰ در چپ
+TWO = "localStorage.setItem('dexieShim:VetLearningDB:sessions',JSON.stringify({rows:[[1,{id:1,subId:'physio1',mode:'gate1',sessionNum:0,round:1,startTime:1,endTime:1000,scorePct:90,completed:true}]],seq:1}))"
+with Session(mobile=True) as s:
+    s.ctx.add_init_script(SEED); s.ctx.add_init_script(TWO)
+    p = start(s, 'gate1')
+    n = rows(p, 'sessions')[-1]['totalQuestions']
+    for i in range(1, n): go(p, '#quizNext')
+    p.on('dialog', lambda d: d.accept()); go(p, '#quizNext'); p.wait_for_selector('.qr'); go(p, '[data-qr-tab=progress]')
+    g = p.evaluate("()=>{const q=s=>[...document.querySelectorAll('.qr-chart '+s)];return {x1:q('line')[0].getAttribute('x1'),x2:q('line')[0].getAttribute('x2'),cx:q('circle').map(c=>c.getAttribute('cx')),points:q('.qr-point').length,axis:q('.qr-axis').map(t=>t.textContent.replace(/[\u2066\u2069]/g,''))}}")
+    ok(g['cx'] == [g['x1'], g['x2']], f'chart: points on both line ends {g}')
+    ok(g['points'] == 2 and g['axis'] == ['۰', '٪۵۰', '٪۱۰۰'], f'chart: labels {g}')
+    inside = p.evaluate("()=>{const b=document.querySelector('.qr-chart').getBoundingClientRect();return [...document.querySelectorAll('.qr-chart text')].every(t=>{const r=t.getBoundingClientRect();return r.left>=b.left-1&&r.right<=b.right+1&&r.top>=b.top-1&&r.bottom<=b.bottom+1})}")
+    ok(inside, 'chart: labels not clipped')
 print('FAILS:', len(_fails))
 sys.exit(1 if _fails else 0)
