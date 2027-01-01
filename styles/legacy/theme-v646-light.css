@@ -471,10 +471,6 @@
 :root[data-theme="light"] .quiz-option.selected { background: var(--accent-soft); border-color: var(--accent); color: var(--text); }
 :root[data-theme="light"] .quiz-option.correct { background: var(--success-soft); border-color: var(--success); color: var(--success); }
 :root[data-theme="light"] .quiz-option.wrong { background: var(--danger-soft); border-color: var(--danger); color: var(--danger); }
-:root[data-theme="light"] .quiz-feedback.correct,
-:root[data-theme="light"] .quiz-feedback.ok { background: var(--success-soft); color: var(--success); }
-:root[data-theme="light"] .quiz-feedback.wrong,
-:root[data-theme="light"] .quiz-feedback.err { background: var(--danger-soft); color: var(--danger); }
 :root[data-theme="light"] .option-row { background: #fff; }
 :root[data-theme="light"] .option-row:hover:not(.disabled) { background: var(--lt-hover); border-color: var(--accent-border); }
 :root[data-theme="light"] .option-row.selected { background: var(--accent-soft); border-color: var(--accent); box-shadow: none; }
@@ -632,7 +628,6 @@
 
 /* V6.5.4.10 — مستطیل «بررسی پاسخ» در حالت روز */
 :root[data-theme="light"] .quiz-check:not([data-state="correct"]):not([data-state="wrong"]) { background: #fff; color: var(--text-2); border-color: var(--aurora-line-strong); }
-:root[data-theme="light"] .quiz-next:disabled { background: #e6e3f7; color: #8d86b3; border-color: transparent; }
 :root[data-theme="light"] .quiz-check[data-state="correct"],
 :root[data-theme="light"] .quiz-check[data-state="correct"]:disabled {
   opacity: 1; color: #fff; border-color: #1fae68; background: linear-gradient(120deg, #139a58, #25c476); box-shadow: 0 8px 20px rgba(30,180,110,.30);

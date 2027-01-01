@@ -324,16 +324,16 @@ kbd { border: 1px solid var(--aurora-line-strong); background: rgba(100,85,169,.
 .quiz-view > .modal-title { font-size: 21px; font-weight: 900; margin-bottom: 7px; }
 .quiz-view > .modal-sub { color: var(--text-3); margin-bottom: 18px; }
 .quiz-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 13px; border-bottom: 1px solid var(--aurora-line); }
-.quiz-top-left, .quiz-top-right { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.quiz-top-left { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .round-info { color: var(--text-3); font-size: 11px; font-weight: 800; }
-.timer-badge { min-width: 76px; padding: 8px 12px; text-align: center; border-radius: 99px; background: rgba(27,140,205,.12); border: 1px solid rgba(57,189,234,.22); color: var(--aurora-cyan); font: 800 13px/1.3 Inter,Vazirmatn,sans-serif; direction:ltr; }
+.timer-badge { min-width: 76px; padding: 8px 12px; text-align: center; border-radius: 99px; background: rgba(27,140,205,.12); border: 1px solid rgba(57,189,234,.22); color: var(--aurora-cyan); font: 800 16.9px/1.3 Inter,Vazirmatn,sans-serif; direction:ltr; }
 .quiz-progress { display: flex; align-items: center; gap: 11px; margin: 17px 0; }
 .quiz-progress-bar { flex: 1; height: 8px; border-radius: 99px; background: rgba(90,79,145,.25); overflow: hidden; }
 .quiz-progress-fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg,#a65df3,#6d5bfa,#29c9ed); box-shadow: 0 0 13px rgba(118,93,255,.35); }
 .quiz-progress-text { color: var(--text-3); font-size: 11px; font-weight: 850; direction:ltr; }
 .quiz-step { display: inline-flex; margin: 0 0 13px; padding: 6px 11px; border-radius: 99px; background: rgba(124,83,218,.13); color: #c6a9ff; font-size: 11px; font-weight: 850; }
 .combo-badge { width: fit-content; margin: 0 auto 13px; padding: 7px 12px; border-radius: 99px; color: var(--warning); background: var(--warning-soft); border: 1px solid var(--warning-border); font-size: 11px; font-weight: 900; }
-.quiz-question { margin: 14px 0; padding: clamp(18px,4vw,30px); border-radius: 20px; background: radial-gradient(ellipse at 80% 0%,rgba(115,79,223,.17),transparent 55%),linear-gradient(145deg,rgba(22,22,65,.94),rgba(9,12,37,.96)); border: 1px solid var(--aurora-line); font-size: clamp(19px,3vw,26px); font-weight: 900; line-height: 1.8; text-align: center; }
+.quiz-question { margin: 14px 0; padding: clamp(18px,4vw,30px); border-radius: 20px; background: radial-gradient(ellipse at 80% 0%,rgba(115,79,223,.17),transparent 55%),linear-gradient(145deg,rgba(22,22,65,.94),rgba(9,12,37,.96)); border: 1px solid var(--aurora-line); font-size: clamp(23.75px,3.75vw,32.5px); font-weight: 900; line-height: 1.8; text-align: center; }
 [data-theme="light"] .quiz-question { background: linear-gradient(145deg,#fff,#f0eeff); }
 .quiz-sub { text-align: center; color: var(--text-3); font-size: 12px; font-weight: 750; margin: 8px 0 15px; }
 .quiz-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -344,7 +344,6 @@ kbd { border: 1px solid var(--aurora-line-strong); background: rgba(100,85,169,.
 .quiz-option.wrong { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
 .quiz-input { width: 100%; min-height: 55px; text-align: center; font-size: 18px; font-weight: 800; }
 .hint-text { text-align: center; color: var(--aurora-cyan); font: 800 18px/1.6 Inter,monospace; letter-spacing: 3px; margin: 12px 0; }
-.quiz-feedback { margin: 12px 0; padding: 12px 15px; border-radius: 14px; font-size: 13px; font-weight: 800; }
 .quiz-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 9px; margin-top: 17px; }
 .quiz-review { margin-top: 22px; padding-top: 17px; border-top: 1px solid var(--aurora-line); }
 .quiz-review-title { margin-bottom: 12px; color: var(--aurora-violet); font-weight: 900; }
@@ -527,7 +526,6 @@ kbd { border: 1px solid var(--aurora-line-strong); background: rgba(100,85,169,.
 }
 @media (max-width: 380px) {
   .home-hero { min-height: 248px; }
-  .quiz-top-right .btn { padding-inline: 8px; }
   .summary-item-value { font-size: 20px; }
 }
 @media (min-width: 900px) {

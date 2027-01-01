@@ -636,10 +636,6 @@ input, select, textarea { color: inherit; }
 .quiz-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .hint-text { color: var(--accent); }
 
-.quiz-feedback { display: none; text-align: center; }
-.quiz-feedback.show { display: block; animation: popIn var(--dur) var(--ease-out); }
-.quiz-feedback.correct { background: var(--success-soft); color: var(--success); border: 1px solid var(--success-border); }
-.quiz-feedback.wrong { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger-border); }
 
 
 /* ---------- Quiz Review (Summary) ---------- */

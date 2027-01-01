@@ -1,6 +1,6 @@
 /* ==========================================================================
-   styles/features/quiz.css — دیالوگ شروع آزمون (features/quiz.js)
-   فهرست بخش‌ها: ۱) دراپ‌داون دور  ۲) قفل جلسه‌ها  ۳) کادر قفل
+   styles/features/quiz.css — دیالوگ شروع و صفحه‌ی آزمون (features/quiz.js)
+   فهرست بخش‌ها: ۱) دراپ‌داون دور  ۲) قفل جلسه‌ها  ۳) کادر قفل  ۴) ثانیه‌شمار متوقف  ۵) کادر بررسی و نتیجه  ۶) پایان و خروج
    ========================================================================== */
 
 /* ───── ۱) دراپ‌داون دور (فاصله‌ی دو لبه = padding خود ردیف) ───── */
@@ -14,3 +14,21 @@
 
 /* ───── ۳) کادر قفل ───── */
 .qz-lock-big { display: grid; place-items: center; width: 96px; height: 96px; margin: 0 auto var(--s-3); border-radius: 50%; color: var(--warning); background: var(--warning-soft); border: 2px solid var(--warning-border); }
+
+/* ───── ۴) ثانیه‌شمار متوقف (خط‌چین، رنگ هشدار و نشان توقف) ───── */
+.quiz-view .timer-badge { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2); }
+.quiz-view .timer-badge.paused { color: var(--warning); background: var(--warning-soft); border: 1px dashed var(--warning-border); }
+.quiz-view .timer-badge.paused::before { content: ''; width: 3px; height: 12px; border-inline: 3px solid currentColor; padding-inline: 1px; }
+
+/* ───── ۵) کادر بررسی و نتیجه (هم‌جای کادر جواب درست) ───── */
+.quiz-view .qz-answer { margin: var(--s-3) 0; }
+.quiz-view .qz-answer .quiz-check { display: flex; align-items: center; justify-content: center; gap: var(--s-2); width: 100%; min-height: 56px; padding: var(--s-2) var(--s-3); border-radius: 14px; font-size: var(--fs-md); font-weight: 850; line-height: 1.8; white-space: normal; }
+
+/* «قبلی» در سؤال اول */
+.quiz-view .quiz-prev:disabled { opacity: .38; cursor: not-allowed; }
+
+/* ───── ۶) پایان و خروج (زیر قبلی/بعدی) ───── */
+.qz-end { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); margin-top: var(--s-4); padding-top: var(--s-4); border-top: 1px solid var(--border); }
+.qz-end .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2); min-height: 44px; border-radius: 99px; font-size: var(--fs-md); font-weight: 850; }
+.qz-end .qz-finish { color: var(--success); background: var(--success-soft); border: 1px solid var(--success-border); }
+.qz-end .qz-leave { color: var(--danger); background: var(--danger-soft); border: 1px solid var(--danger-border); }

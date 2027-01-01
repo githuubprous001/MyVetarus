@@ -1643,22 +1643,24 @@ console.log('v6.5.4.7 — جهت فلش‌ها (بند ۱۱)');
 }
 
 // ============ V6.5.4.10 — بخش آزمون‌ها ============
-await t('V6.5.4.10: آزمون‌ها — «رد کردن» حذف، دو مستطیل «بررسی پاسخ»/«بعدی»، سبز/قرمز خونی با آیکون متحرک', () => {
+await t('V6.5.4.10: آزمون‌ها — «رد کردن» حذف، «قبلی»/«بعدی» + «بررسی پاسخ»، سبز/قرمز خونی با آیکون متحرک', () => {
   const a = read('../app.js'), css = read('../styles/legacy/theme-v64.css');
   assert.ok(!a.includes('quizSkip') && !a.includes('quizSubmit'), 'رد کردن و دکمه‌ی قدیمی بررسی نمانده');
   assert.ok(a.includes('id="quizCheck"') && a.includes('id="quizNext"') && a.includes('بررسی پاسخ'), 'دو مستطیل');
   const qi = a.indexOf('async function renderQuizQuestion'); const qf = a.slice(qi, qi + 6000);
   assert.equal((qf.match(/\$\{quizNav\}/g) || []).length, 4, 'هر چهار حالت (گیت ۱/۲/۳/دوطرفه) همان دو مستطیل را دارند');
+  assert.equal((qf.match(/\$\{answerSlot\}/g) || []).length, 3, 'سه حالت تایپی کادر بررسی دارند');
+  assert.ok(a.includes('id="quizPrev"'), '«قبلی»');
   assert.match(css, /\.quiz-view \.quiz-nav \{[^}]*grid-template-columns: 1fr 1fr/);
   assert.match(css, /\.quiz-check\[data-state="correct"\][^{]*\{[^}]*#139a58/); assert.match(css, /\.quiz-check\[data-state="wrong"\][^{]*\{[^}]*#7d0c16/);
   assert.ok(a.includes('QUIZ_TICK_SVG') && a.includes('QUIZ_CROSS_SVG') && /qcDraw/.test(css), 'تیک/ضربدر اختصاصی متحرک');
   assert.match(css, /\.quiz-next\.arrive \{ animation: qnArrive/);
-  assert.match(a, /if \(e\.key === 'Enter' && appState\.session\)[\s\S]*!nextBtn\.disabled/);
+  assert.match(a, /if \(e\.key === 'Enter' && appState\.session\)[\s\S]*nextBtn && appState\.answerUi/);
 });
 await t('V6.5.4.10: ثانیه‌شمار با پاسخ می‌ایستد، با «بعدی» ادامه می‌دهد و در مدت جلسه حساب نمی‌شود', () => {
   const a = read('../app.js');
   assert.match(a, /async function recordAnswer[\s\S]{0,260}pauseQuizClock\(\)/);
-  assert.match(a, /async function advanceQuiz\(\) \{[\s\S]{0,200}await resumeQuizClock\(\)/);
+  assert.match(a, /async function showQuestion\(index\) \{[\s\S]{0,200}await resumeQuizClock\(\)/);
   assert.match(a, /el\.textContent = fmtTime\(quizElapsed\(appState\.session\)\)/);
   assert.match(a, /async function finalizeSession[\s\S]{0,200}await resumeQuizClock\(\)/);
   assert.ok(a.includes('endTime - s.startTime - (s.pausedMs || 0)'));
@@ -1666,8 +1668,9 @@ await t('V6.5.4.10: ثانیه‌شمار با پاسخ می‌ایستد، با
 await t('V6.5.4.10: رفتن به سؤال بعد صفحه را بالا نمی‌پراند (keepScroll) و منوی پایین در آزمون‌ها هم می‌آید', () => {
   const a = read('../app.js');
   const ai = a.indexOf('async function advanceQuiz'); const af = a.slice(ai, ai + 900);
-  assert.ok(af.includes("render({ keepScroll: true })"), 'سؤال بعد');
-  assert.match(af, /render\(\);\s*return;/, 'خلاصه‌ی پایان از بالا شروع می‌شود');
+  const si = a.indexOf('async function showQuestion'); const sf = a.slice(si, si + 1200);
+  assert.ok(sf.includes("render({ keepScroll: true })"), 'سؤال بعد/قبل');
+  assert.match(af, /render\(\);\s*\}/, 'خلاصه‌ی پایان از بالا شروع می‌شود');
   const bi = a.indexOf('function renderBottomNav'); const bf = a.slice(bi, bi + 500);
   assert.ok(!bf.includes('isQuiz') && bf.includes('appState.focusMode'), 'فقط حالت تمرکز منو را پنهان می‌کند');
 });

@@ -1146,23 +1146,16 @@ mark { background: rgba(255,214,74,.38); color: inherit; border-radius: 4px; pad
 /* ۳) مستطیل «جلسه کامل شد»: متن و آیکون چکِ کنارش ۳۰٪ بزرگ‌تر (۲۲ ← ۲۸٫۶px؛ آیکون بر پایه‌ی em است و هم‌اندازه بزرگ می‌شود). */
 .session-complete-card h3 { font-size: 28.6px; }
 
-/* ===== V6.5.4.10 — آزمون‌ها: دو مستطیل هم‌اندازه «بررسی پاسخ» (راست) + «بعدی» (چپ) زیر هر سؤال ===== */
+/* ===== V6.5.4.10 — آزمون‌ها: دو مستطیل هم‌اندازه «قبلی» (راست) + «بعدی» (چپ) زیر هر سؤال ===== */
 .quiz-view .quiz-nav {
   display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; box-sizing: border-box; margin-top: 4px;
 }
 .quiz-view .quiz-nav .btn {
-  height: 54px; min-height: 54px; min-width: 0; padding: 0 12px; box-sizing: border-box; border-radius: 15px;
+  height: 43px; min-height: 43px; min-width: 0; padding: 0 12px; box-sizing: border-box; border-radius: 15px;
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  font-size: 14px; font-weight: 850; white-space: nowrap; position: relative; overflow: hidden;
+  font-size: 16.8px; font-weight: 850; white-space: nowrap; position: relative; overflow: hidden;
   transition: background .35s ease, border-color .35s ease, color .35s ease, box-shadow .35s ease, opacity .3s ease, transform .2s ease;
 }
-/* پاسخ همان لحظه می‌آید؛ جای فیدبک از قبل رزرو است تا با آمدنش مستطیل‌ها پایین نپرند */
-.quiz-view .quiz-feedback {
-  display: flex; align-items: center; justify-content: center; visibility: hidden; opacity: 0;
-  min-height: 48px; box-sizing: border-box; margin: 12px 0;
-}
-.quiz-view .quiz-feedback.show { visibility: visible; opacity: 1; }
-
 /* مستطیل «بررسی پاسخ» */
 .quiz-check { background: var(--aurora-surface, var(--bg-2)); border: 1px solid var(--aurora-line-strong, var(--border)); color: var(--text); }
 .quiz-check .qc-ico { display: none; width: 22px; height: 22px; line-height: 0; }
@@ -1184,10 +1177,8 @@ mark { background: rgba(255,214,74,.38); color: inherit; border-radius: 4px; pad
 .quiz-check .qc-cross .qx2 { animation-delay: .24s; }
 .quiz-check .qc-tick { animation: qcIconPop .5s cubic-bezier(.2,.9,.3,1.4); }
 .quiz-check .qc-cross { animation: qcIconPop .45s cubic-bezier(.2,.9,.3,1.4); }
-.quiz-check.nudge { animation: qcBad .45s cubic-bezier(.36,.07,.19,.97); }
 
-/* مستطیل «بعدی»: تا پاسخ داده نشده کم‌رنگ و غیرفعال؛ بعد از پاسخ با انیمیشن فعال می‌شود */
-.quiz-next:disabled { opacity: .38; cursor: not-allowed; box-shadow: none; filter: saturate(.6); }
+/* مستطیل «بعدی»: همیشه فعال؛ بعد از پاسخ با انیمیشن جلب توجه می‌کند */
 .quiz-next.arrive { animation: qnArrive .55s cubic-bezier(.2,.9,.3,1.15); }
 .quiz-next.arrive::after {
   content: ''; position: absolute; inset: 0; pointer-events: none;
@@ -1203,7 +1194,7 @@ mark { background: rgba(255,214,74,.38); color: inherit; border-radius: 4px; pad
 @media (prefers-reduced-motion: reduce) {
   .quiz-check, .quiz-check *, .quiz-next.arrive, .quiz-next.arrive::after { animation-duration: .01ms !important; animation-delay: 0s !important; }
 }
-@media (max-width: 380px) { .quiz-view .quiz-nav .btn { font-size: 13px; gap: 6px; padding: 0 8px; } }
+@media (max-width: 380px) { .quiz-view .quiz-nav .btn { font-size: 15.6px; gap: 6px; padding: 0 8px; } }
 /* منوی پایین + دکمه‌ی شناور چت: انتهای صفحه‌ی آزمون آن‌قدر جا دارد که «بعدی» زیر هیچ‌کدام نماند */
 @media (max-width: 899px) {
   .content-gate1, .content-gate2, .content-gate3, .content-bidirectional {

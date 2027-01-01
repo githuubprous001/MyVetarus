@@ -121,7 +121,7 @@ function startTimer() {
 }
 function stopTimer() { if (timerHandle) { clearInterval(timerHandle); timerHandle = null; } }
 
-async function finalizeSession() {
+async function finalizeSession(reachedEnd = false) {
   const s = appState.session;
   if (!s || s.endTime) return;
   stopTimer();
@@ -132,7 +132,7 @@ async function finalizeSession() {
   const endTime = Date.now();
   const durationMs = Math.max(0, endTime - s.startTime - (s.pausedMs || 0));   // زمان توقف بین پاسخ و «بعدی» حساب نمی‌شود
 
-  const completed = answers.length >= (s.totalQuestions || appState.sessionQueue.length || Infinity);   // ناقص/لغوشده در تسلط کلی حساب نمی‌شود
+  const completed = reachedEnd || answers.length >= (s.totalQuestions || appState.sessionQueue.length || Infinity);   // ناقص/لغوشده در تسلط کلی حساب نمی‌شود؛ رسیدن به آخر با سؤال ردشده = کامل
   const scorePct = s.totalQuestions ? Math.round(correct / s.totalQuestions * 1000) / 10 : 0;
   await db.sessions.update(s.id, { endTime, durationMs, correctCount: correct, wrongCount: wrong, completed, scorePct, draft: false });
   s.draft = false;
@@ -144,7 +144,7 @@ async function finalizeSession() {
 
   const sessionNum = s.sessionNum;
   if (typeof sessionNum === 'number' && sessionNum >= 0 && (correct + wrong) > 0) {
-    const pct = correct / (correct + wrong);
+    const pct = correct / (s.totalQuestions || correct + wrong);   // سؤال بی‌پاسخ جزو مخرج است
     if (pct >= PASS_THRESHOLD) {
       const field = s.mode === 'gate1' ? 'gate1' : s.mode === 'gate2' ? 'gate2' : s.mode === 'gate3' ? 'gate3' : null;
       if (field) await updateSessionProgress(appState.currentSub, sessionNum, { [field]: true });
@@ -239,6 +239,8 @@ async function cancelCurrentQuiz() {
 }
 
 document.addEventListener('click', async e => {
+  if (appState.session && e.target.closest('#quizNext')) { await advanceQuiz(); return; }
+  if (appState.session && e.target.closest('#quizPrev')) { await previousQuestion(); return; }
   const opt = e.target.closest('.quiz-option');
   if (opt && appState.session) {
     const answer = opt.dataset.answer;
@@ -252,12 +254,7 @@ document.addEventListener('click', async e => {
     const t = appState.currentQuestion; if (!t) return;
     const chk = e.target.closest('#quizCheck');
     if (chk.dataset.state !== 'idle') return;                       // قبلاً بررسی شده
-    const inp = $('#quizInput');
-    if (!inp) {                                                     // گیت ۱: پاسخ با زدن گزینه بلافاصله ثبت می‌شود
-      toast('اول یکی از گزینه‌ها را انتخاب کن', 'info');
-      chk.classList.remove('nudge'); void chk.offsetWidth; chk.classList.add('nudge');
-      return;
-    }
+    const inp = $('#quizInput'); if (!inp) return;
     const rawVal = inp.value.trim();
     const mode = appState.session.mode;
     // قبولی فقط با برابری دقیق پس از «نرمال‌سازی فنی مجاز» (core/answer-eval.js)؛ هیچ fuzzy matching‌ای نیست
@@ -271,8 +268,9 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Enter' && appState.session) {
     // Enter داخل چت/پالت/مودال نباید پاسخ آزمون را ثبت کند
     if (e.target.closest?.('#chatPanel, #paletteOverlay, #modalOverlay, .sheet-overlay, .drawer')) return;
+    if (e.target.closest?.('button')) return;               // دکمه‌ی فوکوس‌دار خودش کلیک می‌شود
     const nextBtn = document.getElementById('quizNext');
-    if (nextBtn && !nextBtn.disabled) { e.preventDefault(); nextBtn.click(); return; }
+    if (nextBtn && appState.answerUi) { e.preventDefault(); nextBtn.click(); return; }
     if ($('#quizInput')) { e.preventDefault(); $('#quizCheck')?.click(); }
   }
 });
@@ -287,6 +285,7 @@ async function handleAnswer(t, ok, expected, userAnswer, ev = null) {
 
 async function recordAnswer(t, ok, expected, userAnswer, ev = null) {
   const s = appState.session; if (!s) return;
+  if (appState.answerUi?.idx === s.currentIndex) return;   // سؤال پاسخ‌داده (برگشت با «قبلی») دوباره ثبت نمی‌شود
   pauseQuizClock();                       // V6.5.4.10: از لحظه‌ی زدن گزینه/«بررسی پاسخ» ثانیه‌شمار می‌ایستد
   const timeSpent = Date.now() - appState.questionStartTime;
   const isSkip = userAnswer === '__SKIP__';
@@ -317,7 +316,7 @@ async function recordAnswer(t, ok, expected, userAnswer, ev = null) {
   paintAnswerUi();
 }
 
-// V6.5.4.10: نمایش نتیجه‌ی پاسخ (رنگ گزینه‌ها، متن زیر آن، مستطیل «بررسی پاسخ» و فعال‌شدن «بعدی»).
+// V6.5.4.10: نمایش نتیجه‌ی پاسخ (رنگ گزینه‌ها در گیت ۱؛ در پاسخ تایپی مستطیل «بررسی پاسخ» خودش کادر نتیجه می‌شود).
 // بعد از هر رندر مجدد (مثلاً تغییر تم) هم از همین‌جا دوباره کشیده می‌شود تا وضعیت پاسخ‌داده‌شده گم نشود.
 function paintAnswerUi() {
   const s = appState.session, a = appState.answerUi, t = appState.currentQuestion;
@@ -336,31 +335,19 @@ function paintAnswerUi() {
     const inp = $('#quizInput'); if (inp) { inp.value = isSkip ? '' : (userAnswer || ''); inp.disabled = true; }
   }
 
-  const fb = $('#fb');
-  if (fb) {
-    fb.className = 'quiz-feedback show ' + (ok ? 'correct' : 'wrong');
-    fb.textContent = ok
-      ? `✓ درست (${fmtTime(timeSpent)})${appState.comboCount >= 3 ? ` — ${appState.comboCount} درست پیاپی!` : ''}`
-      : isSkip
-        ? `⤼ رد شد — پاسخ: ${expected}`
-        : `✗ پاسخ: ${expected}${similarity >= 80 ? ` — شباهت نوشتاری ${pctFa(Math.round(similarity))}؛ ولی فقط پاسخ دقیق درست حساب می‌شود` : ''}`;
-  }
-
-  // مستطیل «بررسی پاسخ» سبز/قرمز می‌شود و آیکون متحرک می‌آید؛ بعد مستطیل «بعدی» فعال می‌شود
   const chk = $('#quizCheck');
   if (chk) {
     chk.dataset.state = ok ? 'correct' : 'wrong';
-    chk.classList.remove('nudge');
     chk.disabled = true;
-    const ico = chk.querySelector('.qc-ico');
-    if (ico) ico.innerHTML = ok ? QUIZ_TICK_SVG : QUIZ_CROSS_SVG;
+    chk.querySelector('.qc-ico').innerHTML = ok ? QUIZ_TICK_SVG : QUIZ_CROSS_SVG;
+    chk.querySelector('.qc-txt').textContent = ok
+      ? `درست (${fmtTime(timeSpent)})${appState.comboCount >= 3 ? ` — ${appState.comboCount} درست پیاپی!` : ''}`
+      : isSkip
+        ? `رد شد — پاسخ: ${expected}`
+        : `پاسخ: ${expected}${similarity >= 80 ? ` — شباهت نوشتاری ${pctFa(Math.round(similarity))}؛ ولی فقط پاسخ دقیق درست حساب می‌شود` : ''}`;
   }
-  const nextBtn = $('#quizNext');
-  if (nextBtn) {
-    nextBtn.disabled = false;
-    nextBtn.classList.add('arrive');
-    nextBtn.onclick = advanceQuiz;
-  }
+  $('#timer')?.classList.add('paused');
+  $('#quizNext')?.classList.add('arrive');
 }
 
 // آیکون‌های اختصاصی (تیک و ضربدر) با انیمیشن رسم خط؛ استایل در theme-v64.css (.quiz-check)
@@ -382,27 +369,44 @@ async function resumeQuizClock() {
   if (s) { s.pausedMs = (s.pausedMs || 0) + add; try { await db.sessions.update(s.id, { pausedMs: s.pausedMs }); } catch (e) { console.warn(e); } }
 }
 
+let moving = false;   // دو لمس پشت‌سرهم «قبلی/بعدی» نباید دو سؤال جابه‌جا کند
 async function advanceQuiz() {
   const s = appState.session;
-  if (!s) return;
-  await resumeQuizClock();
-  appState.answerUi = null;
+  if (!s || moving) return;
   const nextIndex = s.currentIndex + 1;
+  if (nextIndex < appState.sessionQueue.length) return showQuestion(nextIndex);
 
-  if (nextIndex >= appState.sessionQueue.length) {
-    await finalizeSession();
+  moving = true;
+  try {
+    const left = s.totalQuestions - (await db.answers.where({ sessionId: s.id }).toArray()).length;
+    if (left > 0 && !confirm(`${left} سؤال بی‌پاسخ مانده. آزمون پایان یابد و ذخیره شود؟`)) return;
+    await finalizeSession(true);
+    appState.answerUi = null;
     s.currentIndex = nextIndex;
     appState.currentQuestion = null;
     appState.currentOptions = null;
     render();
-    return;
-  }
-
-  await db.sessions.update(s.id, { currentIndex: nextIndex });
-  s.currentIndex = nextIndex;
-  appState.currentQuestion = null;
-  appState.currentOptions = null;
-  render({ keepScroll: true });   // V6.5.4.10: رفتن به سؤال بعد صفحه را به بالا نمی‌پراند
+  } finally { moving = false; }
+}
+async function previousQuestion() {
+  const s = appState.session;
+  if (s && !moving && s.currentIndex > 0) await showQuestion(s.currentIndex - 1);
+}
+// رفتن به یک سؤال: اگر قبلاً پاسخ داده شده، همان نتیجه (فقط‌خواندنی) و ثانیه‌شمار متوقف
+async function showQuestion(index) {
+  const s = appState.session;
+  moving = true;
+  try {
+    await resumeQuizClock();
+    const a = (await db.answers.where({ sessionId: s.id }).toArray()).find(x => x.questionNumber === index + 1);
+    await db.sessions.update(s.id, { currentIndex: index });
+    s.currentIndex = index;
+    appState.answerUi = a ? { idx: index, en: a.termEn, ok: !!a.correct, expected: a.expectedAnswer, userAnswer: a.userAnswer, isSkip: a.userAnswer === '__SKIP__', similarity: a.similarity || 0, timeSpent: a.timeSpentMs } : null;
+    if (a) pauseQuizClock();
+    appState.currentQuestion = null;
+    appState.currentOptions = null;
+    render({ keepScroll: true });   // V6.5.4.10: جابه‌جایی بین سؤال‌ها صفحه را به بالا نمی‌پراند
+  } finally { moving = false; }
 }
 
   return { clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed, purgeDraftRounds };

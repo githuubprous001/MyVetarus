@@ -295,14 +295,16 @@ async function renderQuizQuestion(mode) {
     appState.currentQuestion = t;
     appState.questionStartTime = Date.now();
     if (mode === 'gate1') {
-      const others = shuffle(allTerms.filter(x => x.en !== t.en)).slice(0, 3);
-      appState.currentOptions = shuffle([t, ...others]);
+      // گزینه‌های هر سؤال نگه داشته می‌شوند تا با «قبلی» همان چیدمان برگردد
+      session.optionSets ||= {};
+      appState.currentOptions = session.optionSets[session.currentIndex] ||= shuffle([t, ...shuffle(allTerms.filter(x => x.en !== t.en)).slice(0, 3)]);
     } else {
       appState.currentOptions = null;
     }
   }
   const modeLabels = { gate1: 'گام ۳ — بازشناسی با سرنخ قوی', gate2: 'گام ۳ — بازشناسی با سرنخ ضعیف', gate3: 'گام ۳ — یادآوری آزاد', bidirectional: 'گام ۴ — بازیابی دوطرفه' };
-  const progress = Math.round((session.currentIndex / session.totalQuestions) * 100);
+  const number = session.currentIndex + 1;
+  const progress = Math.round((number / session.totalQuestions) * 100);
   const elapsed = quizElapsed(session);
   const roundNum = session.round || 1;
   const sessionLabel = (session.sessionNum === 'all-viewed') ? 'همه جلسات' : sessLbl(session.sessionNum ?? 0, true);
@@ -311,12 +313,18 @@ async function renderQuizQuestion(mode) {
     ? `<div class="combo-badge">🔥 ${appState.comboCount} درست پیاپی</div>`
     : '';
 
-  // V6.5.4.10: «رد کردن» حذف شد؛ زیر هر سؤال دو مستطیل هم‌اندازه: «بررسی پاسخ» (راست) و «بعدی» (چپ، تا پاسخ‌دادن غیرفعال)
+  // «قبلی» (راست) و «بعدی» (چپ، همیشه فعال)؛ زیر آن‌ها «پایان» و «خروج». در پاسخ تایپی «بررسی پاسخ» زیر کادر جواب است
   const quizNav = `
-      <div class="quiz-nav" id="quizNav" role="group" aria-label="بررسی و ادامه">
-        <button type="button" class="btn quiz-check" id="quizCheck" data-state="idle"><span class="qc-ico" aria-hidden="true"></span><span class="qc-txt">بررسی پاسخ</span></button>
-        <button type="button" class="btn primary quiz-next" id="quizNext" disabled>${esc(session.currentIndex + 1 >= appState.sessionQueue.length ? 'پایان و مرور' : 'بعدی')} ${ic('chevronLeft', 16)}</button>
+      <div class="quiz-nav" id="quizNav" role="group" aria-label="جابه‌جایی بین سؤال‌ها">
+        <button type="button" class="btn quiz-prev" id="quizPrev"${session.currentIndex ? '' : ' disabled'}>${ic('chevronRight', 19)} قبلی</button>
+        <button type="button" class="btn primary quiz-next" id="quizNext">${esc(number >= appState.sessionQueue.length ? 'پایان و مرور' : 'بعدی')} ${ic('chevronLeft', 19)}</button>
+      </div>
+      <div class="qz-end">
+        <button type="button" class="btn qz-finish" id="endQuiz">${ic('flag', 17)} پایان آزمون</button>
+        <button type="button" class="btn qz-leave" id="exitQuiz">${ic('x', 17)} خروج</button>
       </div>`;
+  const answerSlot = `
+      <div class="qz-answer"><button type="button" class="btn quiz-check" id="quizCheck" data-state="idle" aria-live="polite"><span class="qc-ico" aria-hidden="true"></span><span class="qc-txt">بررسی پاسخ</span></button></div>`;
   let body = '';
   if (mode === 'gate1') {
     const options = appState.currentOptions || [];
@@ -324,18 +332,17 @@ async function renderQuizQuestion(mode) {
       <div class="quiz-question">${esc(t.fa)}</div>
       <div class="quiz-sub">کدام گزینه معادل انگلیسی صحیح است؟</div>
       <div class="quiz-options">${options.map(o => `<button class="quiz-option en" data-answer="${esc(o.en)}">${esc(o.en)}</button>`).join('')}</div>
-      <div class="quiz-feedback" id="fb"></div>
       ${quizNav}`;
   } else if (mode === 'gate2') {
     const hint = t.en.split('').map((c, i) => i < 2 ? c : '_').join(' ');
     body = `<div class="quiz-question">${esc(t.fa)}</div><div class="hint-text">${hint}</div>
       <input class="quiz-input" id="quizInput" placeholder="معادل انگلیسی..." autocomplete="off">
-      <div class="quiz-feedback" id="fb"></div>
+      ${answerSlot}
       ${quizNav}`;
   } else if (mode === 'gate3') {
     body = `<div class="quiz-question">${esc(t.fa)}</div><div class="quiz-sub">بدون کمک، معادل انگلیسی را بنویس.</div>
       <input class="quiz-input" id="quizInput" placeholder="..." autocomplete="off">
-      <div class="quiz-feedback" id="fb"></div>
+      ${answerSlot}
       ${quizNav}`;
   } else {
     const dir = (session.currentIndex % 2 === 0) ? 'en2fa' : 'fa2en';
@@ -343,7 +350,7 @@ async function renderQuizQuestion(mode) {
     body = `<div class="quiz-question ${dir === 'en2fa' ? 'en' : ''}">${esc(q)}</div>
       <div class="quiz-sub">${dir === 'en2fa' ? 'معنی فارسی' : 'معادل انگلیسی'}</div>
       <input class="quiz-input ${dir === 'en2fa' ? '' : 'en'}" id="quizInput" placeholder="..." autocomplete="off" data-dir="${dir}">
-      <div class="quiz-feedback" id="fb"></div>
+      ${answerSlot}
       ${quizNav}`;
   }
 
@@ -351,16 +358,12 @@ async function renderQuizQuestion(mode) {
     <div class="container">
       <div class="quiz-view">
         <div class="quiz-top">
-          <div class="quiz-top-left"><span class="round-info">${sessionLabel} — دور ${roundNum} — سؤال ${session.currentIndex + 1} از ${session.totalQuestions}</span></div>
-          <div class="quiz-top-right">
-            <span class="timer-badge" id="timer">${fmtTime(elapsed)}</span>
-            <button class="btn sm" id="endQuiz">${ic('flag', 12)} پایان</button>
-            <button class="btn sm danger" id="exitQuiz">${ic('x', 12)} خروج</button>
-          </div>
+          <div class="quiz-top-left"><span class="round-info">${sessionLabel} — دور ${roundNum} — سؤال ${number} از ${session.totalQuestions}</span></div>
+          <span class="timer-badge${appState.quizPausedAt ? ' paused' : ''}" id="timer">${fmtTime(elapsed)}</span>
         </div>
         <div class="quiz-progress">
           <div class="quiz-progress-bar"><div class="quiz-progress-fill" style="width:${progress}%"></div></div>
-          <div class="quiz-progress-text">${session.currentIndex}/${session.totalQuestions}</div>
+          <div class="quiz-progress-text">${number}/${session.totalQuestions}</div>
         </div>
         <div class="quiz-step">${modeLabels[mode]}</div>
         ${comboHtml}
@@ -374,12 +377,13 @@ async function renderSummary() {
   const session = appState.session;
   if (!session) return '';
   const answers = await db.answers.where({ sessionId: session.id }).toArray();
-  const total = answers.length;
+  answers.sort((a, b) => a.questionNumber - b.questionNumber);   // با رد کردن و برگشت، ترتیب ثبت با ترتیب سؤال فرق دارد
+  const total = session.totalQuestions || answers.length;
   const correct = answers.filter(a => a.correct).length;
-  const wrong = total - correct;
-  const skipped = answers.filter(a => a.userAnswer === '__SKIP__').length;
+  const wrong = answers.length - correct;
+  const skipped = total - answers.length;
   const pct = total ? Math.round((correct / total) * 100) : 0;
-  const avg = total ? Math.round(answers.reduce((a, b) => a + b.timeSpentMs, 0) / total) : 0;
+  const avg = answers.length ? Math.round(answers.reduce((a, b) => a + b.timeSpentMs, 0) / answers.length) : 0;
   const sessionLabel = (session.sessionNum === 'all-viewed') ? 'همه جلسات' : sessLbl(session.sessionNum ?? 0, true);
 
   const terms = currentTerms();
@@ -388,7 +392,7 @@ async function renderSummary() {
   const reviewItems = answers.map((a, i) => {
     const t = termMap[a.termEn];
     return {
-      num: i + 1,
+      num: a.questionNumber || i + 1,
       en: a.termEn,
       fa: t?.fa || '',
       correct: !!a.correct,
@@ -412,7 +416,7 @@ async function renderSummary() {
           <div class="summary-item"><div class="summary-item-value">${total}</div><div class="summary-item-label">کل</div></div>
         </div>
 
-        ${skipped ? `<div style="font-size:var(--fs-xs);color:var(--text-3);margin-bottom:var(--s-3);text-align:center">${skipped} سؤال رد شد</div>` : ''}
+        ${skipped ? `<div style="font-size:var(--fs-xs);color:var(--text-3);margin-bottom:var(--s-3);text-align:center">${skipped} سؤال بی‌پاسخ</div>` : ''}
 
         <div class="quiz-review">
           <div class="quiz-review-title">${ic('fileText', 16)} بازبینی سؤالات</div>
