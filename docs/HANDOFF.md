@@ -4,7 +4,7 @@
 - **شمارنده‌ی تسک‌ها:** ۱ از ۳ (تسک ۷) بعد از V6.5.4.83
 - **شاخه:** `work`؛ `main` فقط fast-forward تا همین commit
 - **SHA آخرین commit قدم:** `1191b73`
-- **تسک و قدم جاری:** تسک ۹ (هنوز کدی نوشته نشده)
+- **تسک و قدم جاری:** تسک ۹، قدم ۱: هر پنج مورد (`features/quiz.js`، `styles/features/quiz.css`، `ui/shared.js` گزینه‌ی آیکون‌دار، `features/events.js`، `features/quiz-logic.js` → `sourceRoundId`)؛ تست تازه `v6585`
 - **فایل‌های تغییرکرده:** —
 - **تست‌های اجراشده:** `make test` و ۱۰ فایل e2e تسک ۷ روی Actions
 - **آخرین Actions:** `53139576562` سبز
