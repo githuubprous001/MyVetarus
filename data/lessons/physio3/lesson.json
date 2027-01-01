@@ -3,8 +3,8 @@
  "lesson": "physio3",
  "title": "فیزیولوژی ۳",
  "prefixes": {
-  "term": "PY3",
-  "fact": "PY3"
+  "term": "Phy",
+  "fact": "Phy"
  },
  "topics": [
   {
@@ -145,11 +145,11 @@
     "adrenal-pancreas-metabolism"
    ],
    "facts": [
-    "PY3-011",
-    "PY3-024",
-    "PY3-053",
-    "PY3-054",
-    "PY3-055"
+    "Phy-A392",
+    "Phy-A405",
+    "Phy-A434",
+    "Phy-A435",
+    "Phy-A436"
    ]
   },
   {

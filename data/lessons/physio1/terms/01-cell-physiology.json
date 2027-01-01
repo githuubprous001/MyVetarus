@@ -4,7 +4,7 @@
  "topic": "physio1.s1",
  "terms": [
   {
-   "id": "PY1-T001",
+   "id": "Phy-T001",
    "en": "Integral protein",
    "fa": "پروتئین انتگرال",
    "type": "semi",
@@ -23,11 +23,11 @@
     "membrane": "غشا"
    },
    "factIds": [
-    "PY1-028"
+    "Phy-A028"
    ]
   },
   {
-   "id": "PY1-T002",
+   "id": "Phy-T002",
    "en": "Peripheral protein",
    "fa": "پروتئین محیطی",
    "type": "semi",
@@ -45,11 +45,11 @@
     "wash": "شست‌وشو"
    },
    "factIds": [
-    "PY1-028"
+    "Phy-A028"
    ]
   },
   {
-   "id": "PY1-T003",
+   "id": "Phy-T003",
    "en": "Glycocalyx",
    "fa": "گلیکوکالیکس",
    "type": "opaque",
@@ -66,11 +66,11 @@
     "capillaries": "مویرگ‌ها"
    },
    "factIds": [
-    "PY1-013"
+    "Phy-A013"
    ]
   },
   {
-   "id": "PY1-T004",
+   "id": "Phy-T004",
    "en": "Osmotic pressure",
    "fa": "فشار اسمزی",
    "type": "semi",
@@ -90,12 +90,12 @@
     "pressure": "فشار"
    },
    "factIds": [
-    "PY1-004",
-    "PY1-058"
+    "Phy-A004",
+    "Phy-A058"
    ]
   },
   {
-   "id": "PY1-T005",
+   "id": "Phy-T005",
    "en": "Reflection coefficient",
    "fa": "ضریب بازتاب",
    "type": "semi",
@@ -119,12 +119,12 @@
     "tonicity": "تونسیته"
    },
    "factIds": [
-    "PY1-020",
-    "PY1-058"
+    "Phy-A020",
+    "Phy-A058"
    ]
   },
   {
-   "id": "PY1-T006",
+   "id": "Phy-T006",
    "en": "Tonicity",
    "fa": "تونسیته",
    "type": "opaque",
@@ -145,12 +145,12 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY1-005",
-    "PY1-020"
+    "Phy-A005",
+    "Phy-A020"
    ]
   },
   {
-   "id": "PY1-T007",
+   "id": "Phy-T007",
    "en": "Isotonic",
    "fa": "ایزوتونیک",
    "type": "semi",
@@ -185,11 +185,11 @@
     "plasma": "پلاسما"
    },
    "factIds": [
-    "PY1-005"
+    "Phy-A005"
    ]
   },
   {
-   "id": "PY1-T008",
+   "id": "Phy-T008",
    "en": "Gibbs-Donnan effect",
    "fa": "اثر گیبس-دانان",
    "type": "opaque",
@@ -211,11 +211,11 @@
     "slightly": "کمی"
    },
    "factIds": [
-    "PY1-059"
+    "Phy-A059"
    ]
   },
   {
-   "id": "PY1-T009",
+   "id": "Phy-T009",
    "en": "Facilitated diffusion",
    "fa": "انتشار تسهیل‌شده",
    "type": "semi",
@@ -234,12 +234,12 @@
     "diffusion": "انتشار"
    },
    "factIds": [
-    "PY1-003",
-    "PY1-014"
+    "Phy-A003",
+    "Phy-A014"
    ]
   },
   {
-   "id": "PY1-T010",
+   "id": "Phy-T010",
    "en": "Fick's law",
    "fa": "قانون فیک",
    "type": "opaque",
@@ -258,12 +258,12 @@
     "predicts": "پیش‌بینی می‌کند"
    },
    "factIds": [
-    "PY1-027",
-    "PY1-040"
+    "Phy-A027",
+    "Phy-A040"
    ]
   },
   {
-   "id": "PY1-T011",
+   "id": "Phy-T011",
    "en": "Primary active transport",
    "fa": "انتقال فعال اولیه",
    "type": "semi",
@@ -285,12 +285,12 @@
     "transporters": "ناقل‌ها"
    },
    "factIds": [
-    "PY1-001",
-    "PY1-041"
+    "Phy-A001",
+    "Phy-A041"
    ]
   },
   {
-   "id": "PY1-T012",
+   "id": "Phy-T012",
    "en": "Secondary active transport",
    "fa": "انتقال فعال ثانویه",
    "type": "semi",
@@ -310,13 +310,13 @@
     "stops": "متوقف می‌شود"
    },
    "factIds": [
-    "PY1-001",
-    "PY1-042",
-    "PY1-049"
+    "Phy-A001",
+    "Phy-A042",
+    "Phy-A049"
    ]
   },
   {
-   "id": "PY1-T013",
+   "id": "Phy-T013",
    "en": "Symport",
    "fa": "سیمپورت",
    "type": "opaque",
@@ -337,12 +337,12 @@
     "together": "با هم"
    },
    "factIds": [
-    "PY1-001",
-    "PY1-042"
+    "Phy-A001",
+    "Phy-A042"
    ]
   },
   {
-   "id": "PY1-T014",
+   "id": "Phy-T014",
    "en": "Antiport",
    "fa": "آنتی‌پورت",
    "type": "opaque",
@@ -364,12 +364,12 @@
     "membrane": "غشا"
    },
    "factIds": [
-    "PY1-042",
-    "PY1-049"
+    "Phy-A042",
+    "Phy-A049"
    ]
   },
   {
-   "id": "PY1-T015",
+   "id": "Phy-T015",
    "en": "Sodium-potassium pump",
    "fa": "پمپ سدیم-پتاسیم",
    "type": "semi",
@@ -391,13 +391,13 @@
     "swell": "متورم می‌شوند"
    },
    "factIds": [
-    "PY1-002",
-    "PY1-041",
-    "PY1-049"
+    "Phy-A002",
+    "Phy-A041",
+    "Phy-A049"
    ]
   },
   {
-   "id": "PY1-T016",
+   "id": "Phy-T016",
    "en": "Leak channel",
    "fa": "کانال نشتی",
    "type": "semi",
@@ -415,11 +415,11 @@
     "neurons": "نورون‌ها"
    },
    "factIds": [
-    "PY1-026"
+    "Phy-A026"
    ]
   },
   {
-   "id": "PY1-T017",
+   "id": "Phy-T017",
    "en": "Voltage-gated channel",
    "fa": "کانال دریچه‌دار ولتاژی",
    "type": "semi",
@@ -437,12 +437,12 @@
     "channels": "کانال‌ها"
    },
    "factIds": [
-    "PY1-045",
-    "PY1-166"
+    "Phy-A045",
+    "Phy-A166"
    ]
   },
   {
-   "id": "PY1-T018",
+   "id": "Phy-T018",
    "en": "CFTR channel",
    "fa": "کانال CFTR",
    "type": "opaque",
@@ -468,12 +468,12 @@
     "binding": "اتصال"
    },
    "factIds": [
-    "PY1-015",
-    "PY1-044"
+    "Phy-A015",
+    "Phy-A044"
    ]
   },
   {
-   "id": "PY1-T019",
+   "id": "Phy-T019",
    "en": "Mechanically gated channel",
    "fa": "کانال دریچه‌دار مکانیکی",
    "type": "semi",
@@ -493,11 +493,11 @@
     "channels": "کانال‌ها"
    },
    "factIds": [
-    "PY1-045"
+    "Phy-A045"
    ]
   },
   {
-   "id": "PY1-T020",
+   "id": "Phy-T020",
    "en": "Electrochemical gradient",
    "fa": "شیب الکتروشیمیایی",
    "type": "opaque",
@@ -514,12 +514,12 @@
     "gradient": "شیب"
    },
    "factIds": [
-    "PY1-002",
-    "PY1-039"
+    "Phy-A002",
+    "Phy-A039"
    ]
   },
   {
-   "id": "PY1-T021",
+   "id": "Phy-T021",
    "en": "Equilibrium potential",
    "fa": "پتانسیل تعادلی",
    "type": "opaque",
@@ -540,12 +540,12 @@
     "potential": "پتانسیل"
    },
    "factIds": [
-    "PY1-039",
-    "PY1-057"
+    "Phy-A039",
+    "Phy-A057"
    ]
   },
   {
-   "id": "PY1-T022",
+   "id": "Phy-T022",
    "en": "Resting membrane potential",
    "fa": "پتانسیل استراحت غشا",
    "type": "semi",
@@ -570,14 +570,14 @@
     "zero": "صفر"
    },
    "factIds": [
-    "PY1-026",
-    "PY1-057",
-    "PY1-120",
-    "PY1-121"
+    "Phy-A026",
+    "Phy-A057",
+    "Phy-A120",
+    "Phy-A121"
    ]
   },
   {
-   "id": "PY1-T023",
+   "id": "Phy-T023",
    "en": "Depolarization",
    "fa": "دپلاریزاسیون",
    "type": "semi",
@@ -602,18 +602,18 @@
     "membrane": "غشا"
    },
    "factIds": [
-    "PY1-084",
-    "PY1-121",
-    "PY1-123",
-    "PY1-124",
-    "PY1-134",
-    "PY1-167",
-    "PY1-173",
-    "PY1-174"
+    "Phy-A084",
+    "Phy-A121",
+    "Phy-A123",
+    "Phy-A124",
+    "Phy-A134",
+    "Phy-A167",
+    "Phy-A173",
+    "Phy-A174"
    ]
   },
   {
-   "id": "PY1-T024",
+   "id": "Phy-T024",
    "en": "Repolarization",
    "fa": "ریپلاریزاسیون",
    "type": "semi",
@@ -640,13 +640,13 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-123",
-    "PY1-166",
-    "PY1-167"
+    "Phy-A123",
+    "Phy-A166",
+    "Phy-A167"
    ]
   },
   {
-   "id": "PY1-T025",
+   "id": "Phy-T025",
    "en": "Hyperpolarization",
    "fa": "هایپرپلاریزاسیون",
    "type": "semi",
@@ -671,13 +671,13 @@
     "neuron": "نورون"
    },
    "factIds": [
-    "PY1-121",
-    "PY1-134",
-    "PY1-172"
+    "Phy-A121",
+    "Phy-A134",
+    "Phy-A172"
    ]
   },
   {
-   "id": "PY1-T026",
+   "id": "Phy-T026",
    "en": "Action potential",
    "fa": "پتانسیل عمل",
    "type": "semi",
@@ -699,13 +699,13 @@
     "length": "طول"
    },
    "factIds": [
-    "PY1-122",
-    "PY1-124",
-    "PY1-125"
+    "Phy-A122",
+    "Phy-A124",
+    "Phy-A125"
    ]
   },
   {
-   "id": "PY1-T027",
+   "id": "Phy-T027",
    "en": "Gap junction",
    "fa": "اتصال شکافی",
    "type": "semi",
@@ -725,16 +725,16 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY1-018",
-    "PY1-043",
-    "PY1-052",
-    "PY1-089",
-    "PY1-111",
-    "PY1-130"
+    "Phy-A018",
+    "Phy-A043",
+    "Phy-A052",
+    "Phy-A089",
+    "Phy-A111",
+    "Phy-A130"
    ]
   },
   {
-   "id": "PY1-T028",
+   "id": "Phy-T028",
    "en": "G protein",
    "fa": "پروتئین G",
    "type": "opaque",
@@ -752,13 +752,13 @@
     "membrane": "غشا"
    },
    "factIds": [
-    "PY1-016",
-    "PY1-086",
-    "PY1-175"
+    "Phy-A016",
+    "Phy-A086",
+    "Phy-A175"
    ]
   },
   {
-   "id": "PY1-T029",
+   "id": "Phy-T029",
    "en": "Adenylyl cyclase",
    "fa": "آدنیلیل سیکلاز",
    "type": "opaque",
@@ -782,13 +782,13 @@
     "inhibits": "مهار می‌کند"
    },
    "factIds": [
-    "PY1-015",
-    "PY1-016",
-    "PY1-177"
+    "Phy-A015",
+    "Phy-A016",
+    "Phy-A177"
    ]
   },
   {
-   "id": "PY1-T030",
+   "id": "Phy-T030",
    "en": "cAMP",
    "fa": "AMP حلقوی",
    "type": "opaque",
@@ -810,13 +810,13 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY1-015",
-    "PY1-050",
-    "PY1-177"
+    "Phy-A015",
+    "Phy-A050",
+    "Phy-A177"
    ]
   },
   {
-   "id": "PY1-T101",
+   "id": "Phy-T101",
    "en": "Fluid mosaic model",
    "fa": "مدل موزاییکی سیال",
    "type": "semi",
@@ -837,12 +837,12 @@
     "sideways": "به پهلو"
    },
    "factIds": [
-    "PY1-012",
-    "PY1-028"
+    "Phy-A012",
+    "Phy-A028"
    ]
   },
   {
-   "id": "PY1-T102",
+   "id": "Phy-T102",
    "en": "Amphipathic",
    "fa": "آمفی‌پاتیک",
    "type": "opaque",
@@ -863,7 +863,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T103",
+   "id": "Phy-T103",
    "en": "Membrane fluidity",
    "fa": "سیالیت غشا",
    "type": "semi",
@@ -880,11 +880,11 @@
     "fluidity": "سیالیت"
    },
    "factIds": [
-    "PY1-012"
+    "Phy-A012"
    ]
   },
   {
-   "id": "PY1-T104",
+   "id": "Phy-T104",
    "en": "Lipid raft",
    "fa": "رفت لیپیدی",
    "type": "opaque",
@@ -903,11 +903,11 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY1-012"
+    "Phy-A012"
    ]
   },
   {
-   "id": "PY1-T105",
+   "id": "Phy-T105",
    "en": "Semipermeable membrane",
    "fa": "غشای نیمه‌تراوا",
    "type": "semi",
@@ -924,11 +924,11 @@
     "membrane": "غشا"
    },
    "factIds": [
-    "PY1-004"
+    "Phy-A004"
    ]
   },
   {
-   "id": "PY1-T106",
+   "id": "Phy-T106",
    "en": "Colligative property",
    "fa": "خاصیت کولیگاتیو",
    "type": "opaque",
@@ -947,11 +947,11 @@
     "properties": "ویژگی‌ها"
    },
    "factIds": [
-    "PY1-058"
+    "Phy-A058"
    ]
   },
   {
-   "id": "PY1-T107",
+   "id": "Phy-T107",
    "en": "Milliosmole",
    "fa": "میلی‌اسمول",
    "type": "opaque",
@@ -974,11 +974,11 @@
     "liter": "لیتر"
    },
    "factIds": [
-    "PY1-058"
+    "Phy-A058"
    ]
   },
   {
-   "id": "PY1-T108",
+   "id": "Phy-T108",
    "en": "Crenation",
    "fa": "کرنیشن",
    "type": "opaque",
@@ -997,11 +997,11 @@
     "saline": "سالین"
    },
    "factIds": [
-    "PY1-024"
+    "Phy-A024"
    ]
   },
   {
-   "id": "PY1-T109",
+   "id": "Phy-T109",
    "en": "Regulatory volume decrease",
    "fa": "کاهش تنظیمی حجم سلول",
    "type": "opaque",
@@ -1025,11 +1025,11 @@
     "bursting": "ترکیدن"
    },
    "factIds": [
-    "PY1-047"
+    "Phy-A047"
    ]
   },
   {
-   "id": "PY1-T110",
+   "id": "Phy-T110",
    "en": "Regulatory volume increase",
    "fa": "افزایش تنظیمی حجم سلول",
    "type": "opaque",
@@ -1053,11 +1053,11 @@
     "membrane": "غشا"
    },
    "factIds": [
-    "PY1-047"
+    "Phy-A047"
    ]
   },
   {
-   "id": "PY1-T111",
+   "id": "Phy-T111",
    "en": "Uniporter",
    "fa": "یونی‌پورت",
    "type": "opaque",
@@ -1077,11 +1077,11 @@
     "glucose": "گلوکز"
    },
    "factIds": [
-    "PY1-003"
+    "Phy-A003"
    ]
   },
   {
-   "id": "PY1-T112",
+   "id": "Phy-T112",
    "en": "Selectivity filter",
    "fa": "فیلتر انتخابی کانال",
    "type": "semi",
@@ -1101,7 +1101,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T113",
+   "id": "Phy-T113",
    "en": "Channel gating",
    "fa": "دریچه‌داری کانال",
    "type": "semi",
@@ -1122,12 +1122,12 @@
     "states": "حالت‌ها"
    },
    "factIds": [
-    "PY1-045",
-    "PY1-166"
+    "Phy-A045",
+    "Phy-A166"
    ]
   },
   {
-   "id": "PY1-T114",
+   "id": "Phy-T114",
    "en": "P-type ATPase",
    "fa": "ATPase نوع P",
    "type": "opaque",
@@ -1143,12 +1143,12 @@
     "vanadate": "وانادات"
    },
    "factIds": [
-    "PY1-029",
-    "PY1-041"
+    "Phy-A029",
+    "Phy-A041"
    ]
   },
   {
-   "id": "PY1-T115",
+   "id": "Phy-T115",
    "en": "Electrogenic pump",
    "fa": "پمپ الکتروژنیک",
    "type": "opaque",
@@ -1166,11 +1166,11 @@
     "potential": "پتانسیل"
    },
    "factIds": [
-    "PY1-041"
+    "Phy-A041"
    ]
   },
   {
-   "id": "PY1-T116",
+   "id": "Phy-T116",
    "en": "SERCA",
    "fa": "پمپ کلسیمی SERCA",
    "type": "opaque",
@@ -1193,16 +1193,16 @@
     "cytosol": "سیتوزول"
    },
    "factIds": [
-    "PY1-029",
-    "PY1-066",
-    "PY1-101"
+    "Phy-A029",
+    "Phy-A066",
+    "Phy-A101"
    ],
    "proposedFactIds": [
-    "PY1-066"
+    "Phy-A066"
    ]
   },
   {
-   "id": "PY1-T117",
+   "id": "Phy-T117",
    "en": "Plasma membrane calcium ATPase",
    "fa": "پمپ کلسیمی غشای پلاسمایی",
    "type": "opaque",
@@ -1225,11 +1225,11 @@
     "rest": "استراحت"
    },
    "factIds": [
-    "PY1-029"
+    "Phy-A029"
    ]
   },
   {
-   "id": "PY1-T118",
+   "id": "Phy-T118",
    "en": "ABC transporter",
    "fa": "ناقل ABC",
    "type": "opaque",
@@ -1248,11 +1248,11 @@
     "drugs": "داروها"
    },
    "factIds": [
-    "PY1-044"
+    "Phy-A044"
    ]
   },
   {
-   "id": "PY1-T119",
+   "id": "Phy-T119",
    "en": "Ouabain",
    "fa": "اوابائین",
    "type": "opaque",
@@ -1270,11 +1270,11 @@
     "pump": "پمپ"
    },
    "factIds": [
-    "PY1-002"
+    "Phy-A002"
    ]
   },
   {
-   "id": "PY1-T120",
+   "id": "Phy-T120",
    "en": "Goldman equation",
    "fa": "معادله‌ی گلدمن",
    "type": "opaque",
@@ -1294,13 +1294,13 @@
     "equation": "معادله"
    },
    "factIds": [
-    "PY1-039",
-    "PY1-057",
-    "PY1-120"
+    "Phy-A039",
+    "Phy-A057",
+    "Phy-A120"
    ]
   },
   {
-   "id": "PY1-T121",
+   "id": "Phy-T121",
    "en": "Connexin",
    "fa": "کانکسین",
    "type": "opaque",
@@ -1318,11 +1318,11 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY1-052"
+    "Phy-A052"
    ]
   },
   {
-   "id": "PY1-T122",
+   "id": "Phy-T122",
    "en": "Claudin",
    "fa": "کلادین",
    "type": "opaque",
@@ -1340,11 +1340,11 @@
     "leaky": "نشتی‌دار"
    },
    "factIds": [
-    "PY1-053"
+    "Phy-A053"
    ]
   },
   {
-   "id": "PY1-T123",
+   "id": "Phy-T123",
    "en": "Pinocytosis",
    "fa": "پینوسیتوز",
    "type": "opaque",
@@ -1363,11 +1363,11 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY1-032"
+    "Phy-A032"
    ]
   },
   {
-   "id": "PY1-T124",
+   "id": "Phy-T124",
    "en": "Receptor-mediated endocytosis",
    "fa": "اندوسیتوز با واسطه‌ی گیرنده",
    "type": "semi",
@@ -1385,11 +1385,11 @@
     "endocytosis": "اندوسیتوز"
    },
    "factIds": [
-    "PY1-033"
+    "Phy-A033"
    ]
   },
   {
-   "id": "PY1-T125",
+   "id": "Phy-T125",
    "en": "Clathrin",
    "fa": "کلاترین",
    "type": "opaque",
@@ -1408,11 +1408,11 @@
     "off": "خاموش"
    },
    "factIds": [
-    "PY1-033"
+    "Phy-A033"
    ]
   },
   {
-   "id": "PY1-T126",
+   "id": "Phy-T126",
    "en": "Transcytosis",
    "fa": "ترانسسیتوز",
    "type": "opaque",
@@ -1431,7 +1431,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T127",
+   "id": "Phy-T127",
    "en": "Regulated exocytosis",
    "fa": "اگزوسیتوز تنظیم‌شده",
    "type": "opaque",
@@ -1448,11 +1448,11 @@
     "exocytosis": "اگزوسیتوز"
    },
    "factIds": [
-    "PY1-030"
+    "Phy-A030"
    ]
   },
   {
-   "id": "PY1-T128",
+   "id": "Phy-T128",
    "en": "Ubiquitin",
    "fa": "یوبی‌کوئیتین",
    "type": "opaque",
@@ -1479,7 +1479,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T129",
+   "id": "Phy-T129",
    "en": "Autophagy",
    "fa": "اتوفاژی",
    "type": "opaque",
@@ -1498,11 +1498,11 @@
     "autophagy": "اتوفاژی"
    },
    "factIds": [
-    "PY1-034"
+    "Phy-A034"
    ]
   },
   {
-   "id": "PY1-T130",
+   "id": "Phy-T130",
    "en": "Unfolded protein response",
    "fa": "پاسخ پروتئین تاخورده‌نشده",
    "type": "opaque",
@@ -1526,11 +1526,11 @@
     "death": "مرگ"
    },
    "factIds": [
-    "PY1-056"
+    "Phy-A056"
    ]
   },
   {
-   "id": "PY1-T131",
+   "id": "Phy-T131",
    "en": "Protein kinase A",
    "fa": "پروتئین کیناز A",
    "type": "opaque",
@@ -1556,12 +1556,12 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY1-015",
-    "PY1-016"
+    "Phy-A015",
+    "Phy-A016"
    ]
   },
   {
-   "id": "PY1-T132",
+   "id": "Phy-T132",
    "en": "Phospholipase C",
    "fa": "فسفولیپاز C",
    "type": "opaque",
@@ -1581,7 +1581,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T133",
+   "id": "Phy-T133",
    "en": "Inositol trisphosphate",
    "fa": "اینوزیتول تری‌فسفات",
    "type": "opaque",
@@ -1609,7 +1609,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T134",
+   "id": "Phy-T134",
    "en": "Diacylglycerol",
    "fa": "دی‌آسیل‌گلیسرول",
    "type": "opaque",
@@ -1630,11 +1630,11 @@
     "experiments": "آزمایش‌ها"
    },
    "factIds": [
-    "PY1-110"
+    "Phy-A110"
    ]
   },
   {
-   "id": "PY1-T135",
+   "id": "Phy-T135",
    "en": "Receptor tyrosine kinase",
    "fa": "گیرنده‌ی تیروزین کیناز",
    "type": "opaque",
@@ -1657,11 +1657,11 @@
     "kinase": "کیناز"
    },
    "factIds": [
-    "PY1-017"
+    "Phy-A017"
    ]
   },
   {
-   "id": "PY1-T136",
+   "id": "Phy-T136",
    "en": "Protein kinase C",
    "fa": "پروتئین کیناز C",
    "type": "opaque",
@@ -1686,11 +1686,11 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY1-110"
+    "Phy-A110"
    ]
   },
   {
-   "id": "PY1-T137",
+   "id": "Phy-T137",
    "en": "Cyclic GMP",
    "fa": "GMP حلقوی",
    "type": "opaque",
@@ -1713,12 +1713,12 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY1-050",
-    "PY1-051"
+    "Phy-A050",
+    "Phy-A051"
    ]
   },
   {
-   "id": "PY1-T138",
+   "id": "Phy-T138",
    "en": "Heat shock protein",
    "fa": "پروتئین شوک حرارتی",
    "type": "opaque",
@@ -1741,11 +1741,11 @@
     "exercise": "ورزش"
    },
    "factIds": [
-    "PY1-056"
+    "Phy-A056"
    ]
   },
   {
-   "id": "PY1-T139",
+   "id": "Phy-T139",
    "en": "Telomere",
    "fa": "تلومر",
    "type": "opaque",
@@ -1762,11 +1762,11 @@
     "division": "تقسیم"
    },
    "factIds": [
-    "PY1-055"
+    "Phy-A055"
    ]
   },
   {
-   "id": "PY1-T140",
+   "id": "Phy-T140",
    "en": "Cell-cycle checkpoint",
    "fa": "نقطه‌ی کنترل چرخه‌ی سلولی",
    "type": "semi",
@@ -1786,7 +1786,7 @@
     "checkpoint": "نقطه‌ی کنترل"
    },
    "factIds": [
-    "PY1-054"
+    "Phy-A054"
    ]
   }
  ]

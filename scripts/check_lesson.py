@@ -15,7 +15,7 @@ for i, t in enumerate(man['topics'], 1):
         d = json.load(open(f"{root}/{t[kind]}", encoding='utf-8'))
         if d.get('topic') != f"{L}.s{i}" or d.get('lesson') != L: errs.append(f"سرفایل {t[kind]} اشتباه است")
         for x in d[kind]:
-            store, rx, leg = (terms, rf"T-{TP}-\d{{3}}", LEG_T) if kind == 'terms' else (facts, rf"{FP}-\d{{3,4}}", LEG_F)
+            store, rx, leg = (terms, (rf"{TP}-T\d{{3,4}}" if TP == 'Phy' else rf"T-{TP}-\d{{3}}"), LEG_T) if kind == 'terms' else (facts, (rf"{FP}-A\d{{3,4}}" if FP == 'Phy' else rf"{FP}-\d{{3,4}}"), LEG_F)
             if not re.fullmatch(rx, x['id']): errs.append(f"شناسه‌ی نادرست {x['id']}")
             if x['id'] in store: errs.append(f"شناسه‌ی تکراری {x['id']}")
             store[x['id']] = (i, x)

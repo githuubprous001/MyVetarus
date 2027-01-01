@@ -4,7 +4,7 @@
  "topic": "physio2.s10",
  "terms": [
   {
-   "id": "T-PY2-071",
+   "id": "Phy-T271",
    "en": "Glomerular filtration barrier",
    "fa": "سد فیلتراسیون گلومرولی",
    "type": "opaque",
@@ -21,8 +21,8 @@
     "barrier": "سد"
    },
    "factIds": [
-    "PY2-138",
-    "PY2-186"
+    "Phy-A329",
+    "Phy-A377"
    ],
    "contextMeaning": "سد فیلتراسیون",
    "audit": {
@@ -44,7 +44,7 @@
    }
   },
   {
-   "id": "T-PY2-072",
+   "id": "Phy-T272",
    "en": "Glomerular filtration rate",
    "fa": "سرعت فیلتراسیون گلومرولی",
    "type": "semi",
@@ -61,12 +61,12 @@
     "disease": "بیماری"
    },
    "factIds": [
-    "PY2-139",
-    "PY2-153",
-    "PY2-169",
-    "PY2-171",
-    "PY2-172",
-    "PY2-173"
+    "Phy-A330",
+    "Phy-A344",
+    "Phy-A360",
+    "Phy-A362",
+    "Phy-A363",
+    "Phy-A364"
    ],
    "abbr": "GFR",
    "audit": {
@@ -78,7 +78,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-071"
+     "Phy-T271"
     ],
     "scores": {
      "syllabus": 3,
@@ -91,7 +91,7 @@
    }
   },
   {
-   "id": "T-PY2-073",
+   "id": "Phy-T273",
    "en": "Net filtration pressure",
    "fa": "فشار خالص فیلتراسیون",
    "type": "semi",
@@ -108,7 +108,7 @@
     "glomerulus": "گلومرول"
    },
    "factIds": [
-    "PY2-140"
+    "Phy-A331"
    ],
    "audit": {
     "rank": 46,
@@ -119,7 +119,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-072"
+     "Phy-T272"
     ],
     "scores": {
      "syllabus": 3,
@@ -132,7 +132,7 @@
    }
   },
   {
-   "id": "T-PY2-075",
+   "id": "Phy-T275",
    "en": "Filtered load",
    "fa": "بار فیلتره‌شده",
    "type": "semi",
@@ -150,8 +150,8 @@
     "maximum": "حداکثر"
    },
    "factIds": [
-    "PY2-139",
-    "PY2-141"
+    "Phy-A330",
+    "Phy-A332"
    ],
    "audit": {
     "rank": 68,
@@ -162,7 +162,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-072"
+     "Phy-T272"
     ],
     "scores": {
      "syllabus": 3,
@@ -175,7 +175,7 @@
    }
   },
   {
-   "id": "T-PY2-078",
+   "id": "Phy-T278",
    "en": "Creatinine clearance",
    "fa": "کلیرانس کراتینین",
    "type": "semi",
@@ -193,8 +193,8 @@
     "rate": "سرعت"
    },
    "factIds": [
-    "PY2-153",
-    "PY2-189"
+    "Phy-A344",
+    "Phy-A380"
    ],
    "audit": {
     "rank": 69,
@@ -205,7 +205,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-075"
+     "Phy-T275"
     ],
     "scores": {
      "syllabus": 3,
@@ -218,7 +218,7 @@
    }
   },
   {
-   "id": "T-PY2-074",
+   "id": "Phy-T274",
    "en": "Filtration fraction",
    "fa": "کسر فیلتراسیون",
    "type": "semi",
@@ -242,7 +242,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-072"
+     "Phy-T272"
     ],
     "scores": {
      "syllabus": 2,
@@ -256,7 +256,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-079",
+   "id": "Phy-T279",
    "en": "Juxtaglomerular apparatus",
    "fa": "دستگاه کنارگلومرولی",
    "type": "opaque",
@@ -272,8 +272,8 @@
     "falls": "افت می‌کند"
    },
    "factIds": [
-    "PY2-172",
-    "PY2-149"
+    "Phy-A363",
+    "Phy-A340"
    ],
    "abbr": "JGA",
    "aliases": [
@@ -298,7 +298,7 @@
    }
   },
   {
-   "id": "T-PY2-080",
+   "id": "Phy-T280",
    "en": "Macula densa",
    "fa": "ماکولا دنزا",
    "type": "opaque",
@@ -315,7 +315,7 @@
     "fluid": "مایع"
    },
    "factIds": [
-    "PY2-172"
+    "Phy-A363"
    ],
    "audit": {
     "rank": 97,
@@ -326,7 +326,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-079"
+     "Phy-T279"
     ],
     "scores": {
      "syllabus": 2,
@@ -339,7 +339,7 @@
    }
   },
   {
-   "id": "T-PY2-081",
+   "id": "Phy-T281",
    "en": "Tubuloglomerular feedback",
    "fa": "بازخورد توبولی-گلومرولی",
    "type": "opaque",
@@ -355,8 +355,8 @@
     "steady": "ثابت"
    },
    "factIds": [
-    "PY2-171",
-    "PY2-172"
+    "Phy-A362",
+    "Phy-A363"
    ],
    "abbr": "TGF",
    "audit": {
@@ -368,7 +368,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-080"
+     "Phy-T280"
     ],
     "scores": {
      "syllabus": 2,
@@ -381,7 +381,7 @@
    }
   },
   {
-   "id": "T-PY2-076",
+   "id": "Phy-T276",
    "en": "Inulin",
    "fa": "اینولین",
    "type": "opaque",
@@ -398,7 +398,7 @@
     "accurately": "دقیق"
    },
    "factIds": [
-    "PY2-169"
+    "Phy-A360"
    ],
    "audit": {
     "rank": 95,
@@ -409,7 +409,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-075"
+     "Phy-T275"
     ],
     "scores": {
      "syllabus": 2,
@@ -422,7 +422,7 @@
    }
   },
   {
-   "id": "T-PY2-077",
+   "id": "Phy-T277",
    "en": "Para-aminohippuric acid",
    "fa": "پاراآمینوهیپوریک اسید",
    "type": "opaque",
@@ -439,7 +439,7 @@
     "flow": "جریان"
    },
    "factIds": [
-    "PY2-169"
+    "Phy-A360"
    ],
    "abbr": "PAH",
    "audit": {
@@ -451,7 +451,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-076"
+     "Phy-T276"
     ],
     "scores": {
      "syllabus": 2,
@@ -464,7 +464,7 @@
    }
   },
   {
-   "id": "T-PY2-196",
+   "id": "Phy-T396",
    "en": "Symmetric dimethylarginine",
    "fa": "دی‌متیل‌آرژینین متقارن",
    "type": "opaque",
@@ -480,7 +480,7 @@
     "disease": "بیماری"
    },
    "factIds": [
-    "PY2-154"
+    "Phy-A345"
    ],
    "abbr": "SDMA",
    "audit": {
@@ -502,7 +502,7 @@
    }
   },
   {
-   "id": "T-PY2-197",
+   "id": "Phy-T397",
    "en": "Albuminuria",
    "fa": "آلبومینوری",
    "type": "semi",
@@ -518,7 +518,7 @@
     "filter": "صافی"
    },
    "factIds": [
-    "PY2-186"
+    "Phy-A377"
    ],
    "audit": {
     "rank": 131,
@@ -539,7 +539,7 @@
    }
   },
   {
-   "id": "T-PY2-166",
+   "id": "Phy-T366",
    "en": "Renal plasma flow",
    "fa": "جریان پلاسمای کلیه",
    "type": "semi",
@@ -555,7 +555,7 @@
     "clearance": "کلیرانس"
    },
    "factIds": [
-    "PY2-169"
+    "Phy-A360"
    ],
    "abbr": "RPF",
    "audit": {
@@ -577,7 +577,7 @@
    }
   },
   {
-   "id": "T-PY2-168",
+   "id": "Phy-T368",
    "en": "Podocyte",
    "fa": "پودوسیت",
    "type": "opaque",
@@ -594,7 +594,7 @@
     "filtrate": "فیلترا"
    },
    "factIds": [
-    "PY2-186"
+    "Phy-A377"
    ],
    "audit": {
     "rank": 155,
@@ -615,7 +615,7 @@
    }
   },
   {
-   "id": "T-PY2-172",
+   "id": "Phy-T372",
    "en": "Fractional excretion",
    "fa": "کسر دفعی",
    "type": "semi",
@@ -653,7 +653,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-198",
+   "id": "Phy-T398",
    "en": "Urine protein-to-creatinine ratio",
    "fa": "نسبت پروتئین به کراتینین ادرار",
    "type": "opaque",
@@ -670,7 +670,7 @@
     "proteinuria": "پروتئینوری"
    },
    "factIds": [
-    "PY2-187"
+    "Phy-A378"
    ],
    "abbr": "UPC",
    "audit": {
@@ -682,7 +682,7 @@
      "Guyton 13th ch.27 (تأییدشده: Glomerular Filtration, Renal Blood Flow)"
     ],
     "prereq": [
-     "T-PY2-197"
+     "Phy-T397"
     ],
     "scores": {
      "syllabus": 2,

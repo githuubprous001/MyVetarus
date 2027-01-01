@@ -4,7 +4,7 @@
  "topic": "physio3.s2",
  "terms": [
   {
-   "id": "T-PY3-011",
+   "id": "Phy-T411",
    "en": "Iodide trapping",
    "fa": "به‌دام‌اندازی یدید",
    "type": "opaque",
@@ -23,7 +23,7 @@
     "production": "تولید"
    },
    "factIds": [
-    "PY3-031"
+    "Phy-A412"
    ],
    "aliases": [
     "iodide uptake"
@@ -47,7 +47,7 @@
    }
   },
   {
-   "id": "T-PY3-012",
+   "id": "Phy-T412",
    "en": "Thyroglobulin",
    "fa": "تیروگلوبولین",
    "type": "opaque",
@@ -64,7 +64,7 @@
     "thyroglobulin": "تیروگلوبولین"
    },
    "factIds": [
-    "PY3-031"
+    "Phy-A412"
    ],
    "audit": {
     "rank": 5,
@@ -75,7 +75,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-011"
+     "Phy-T411"
     ],
     "scores": {
      "syllabus": 3,
@@ -88,7 +88,7 @@
    }
   },
   {
-   "id": "T-PY3-028",
+   "id": "Phy-T428",
    "en": "Calcitriol",
    "fa": "کلسیتریول",
    "type": "opaque",
@@ -106,9 +106,9 @@
     "absorption": "جذب"
    },
    "factIds": [
-    "PY3-006",
-    "PY3-029",
-    "PY3-085"
+    "Phy-A387",
+    "Phy-A410",
+    "Phy-A466"
    ],
    "faAliases": [
     "کلسی‌تریول"
@@ -132,7 +132,7 @@
    }
   },
   {
-   "id": "T-PY3-029",
+   "id": "Phy-T429",
    "en": "Parathyroid hormone",
    "fa": "پاراتورمون",
    "type": "opaque",
@@ -150,10 +150,10 @@
     "calcium": "کلسیم"
    },
    "factIds": [
-    "PY3-006",
-    "PY3-029",
-    "PY3-061",
-    "PY3-062"
+    "Phy-A387",
+    "Phy-A410",
+    "Phy-A442",
+    "Phy-A443"
    ],
    "abbr": "PTH",
    "faAliases": [
@@ -168,7 +168,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-028"
+     "Phy-T428"
     ],
     "scores": {
      "syllabus": 3,
@@ -181,7 +181,7 @@
    }
   },
   {
-   "id": "T-PY3-015",
+   "id": "Phy-T415",
    "en": "Deiodinase",
    "fa": "دیودیناز",
    "type": "opaque",
@@ -199,8 +199,8 @@
     "formation": "تشکیل"
    },
    "factIds": [
-    "PY3-002",
-    "PY3-047"
+    "Phy-A383",
+    "Phy-A428"
    ],
    "faAliases": [
     "دی‌یودیناز"
@@ -224,7 +224,7 @@
    }
   },
   {
-   "id": "T-PY3-016",
+   "id": "Phy-T416",
    "en": "Calorigenic effect",
    "fa": "اثر کالری‌زایی",
    "type": "semi",
@@ -245,7 +245,7 @@
     "effect": "اثر"
    },
    "factIds": [
-    "PY3-016"
+    "Phy-A397"
    ],
    "audit": {
     "rank": 62,
@@ -256,7 +256,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-015"
+     "Phy-T415"
     ],
     "scores": {
      "syllabus": 3,
@@ -269,7 +269,7 @@
    }
   },
   {
-   "id": "T-PY3-013",
+   "id": "Phy-T413",
    "en": "Thyroid peroxidase",
    "fa": "تیروپراکسیداز",
    "type": "opaque",
@@ -287,7 +287,7 @@
     "peroxidase": "پراکسیداز"
    },
    "factIds": [
-    "PY3-031"
+    "Phy-A412"
    ],
    "abbr": "TPO",
    "audit": {
@@ -299,7 +299,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-012"
+     "Phy-T412"
     ],
     "scores": {
      "syllabus": 3,
@@ -312,7 +312,7 @@
    }
   },
   {
-   "id": "T-PY3-014",
+   "id": "Phy-T414",
    "en": "Colloid",
    "fa": "کلوئید",
    "type": "semi",
@@ -330,7 +330,7 @@
     "hormone": "هورمون"
    },
    "factIds": [
-    "PY3-031"
+    "Phy-A412"
    ],
    "audit": {
     "rank": 73,
@@ -341,7 +341,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-012"
+     "Phy-T412"
     ],
     "scores": {
      "syllabus": 3,
@@ -354,7 +354,7 @@
    }
   },
   {
-   "id": "T-PY3-030",
+   "id": "Phy-T430",
    "en": "Calcitonin",
    "fa": "کلسی‌تونین",
    "type": "opaque",
@@ -371,8 +371,8 @@
     "follicles": "فولیکول‌ها"
    },
    "factIds": [
-    "PY3-003",
-    "PY3-006"
+    "Phy-A384",
+    "Phy-A387"
    ],
    "audit": {
     "rank": 77,
@@ -383,7 +383,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-029"
+     "Phy-T429"
     ],
     "scores": {
      "syllabus": 3,
@@ -396,7 +396,7 @@
    }
   },
   {
-   "id": "T-PY3-116",
+   "id": "Phy-T516",
    "en": "Goiter",
    "fa": "گواتر",
    "type": "semi",
@@ -413,7 +413,7 @@
     "foal": "کره‌اسب"
    },
    "factIds": [
-    "PY3-031"
+    "Phy-A412"
    ],
    "variants": [
     "goitre"
@@ -427,7 +427,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-014"
+     "Phy-T414"
     ],
     "scores": {
      "syllabus": 2,
@@ -440,7 +440,7 @@
    }
   },
   {
-   "id": "T-PY3-126",
+   "id": "Phy-T526",
    "en": "Parathyroid hormone-related protein",
    "fa": "پروتئین وابسته به پاراتورمون",
    "type": "opaque",
@@ -456,7 +456,7 @@
     "pthrp": "PTHrP"
    },
    "factIds": [
-    "PY3-062"
+    "Phy-A443"
    ],
    "abbr": "PTHrP",
    "audit": {
@@ -468,7 +468,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-029"
+     "Phy-T429"
     ],
     "scores": {
      "syllabus": 2,
@@ -481,7 +481,7 @@
    }
   },
   {
-   "id": "T-PY3-101",
+   "id": "Phy-T501",
    "en": "Permissive effect",
    "fa": "اثر مجازکننده",
    "type": "semi",
@@ -499,7 +499,7 @@
     "catecholamines": "کاتکول‌آمین‌ها"
    },
    "factIds": [
-    "PY3-036"
+    "Phy-A417"
    ],
    "audit": {
     "rank": 116,
@@ -521,7 +521,7 @@
    }
   },
   {
-   "id": "T-PY3-103",
+   "id": "Phy-T503",
    "en": "Prohormone",
    "fa": "پیش‌هورمون",
    "type": "semi",
@@ -539,8 +539,8 @@
     "t": "T3"
    },
    "factIds": [
-    "PY3-002",
-    "PY3-047"
+    "Phy-A383",
+    "Phy-A428"
    ],
    "audit": {
     "rank": 118,
@@ -561,7 +561,7 @@
    }
   },
   {
-   "id": "T-PY3-104",
+   "id": "Phy-T504",
    "en": "Thyroxine-binding globulin",
    "fa": "گلوبولین متصل‌شونده به تیروکسین",
    "type": "opaque",
@@ -580,7 +580,7 @@
     "normal": "طبیعی"
    },
    "factIds": [
-    "PY3-023"
+    "Phy-A404"
    ],
    "abbr": "TBG",
    "audit": {
@@ -602,7 +602,7 @@
    }
   },
   {
-   "id": "T-PY3-113",
+   "id": "Phy-T513",
    "en": "Reverse triiodothyronine",
    "fa": "تری‌یدوتیرونین معکوس",
    "type": "opaque",
@@ -619,7 +619,7 @@
     "illness": "بیماری"
    },
    "factIds": [
-    "PY3-047"
+    "Phy-A428"
    ],
    "abbr": "rT3",
    "audit": {
@@ -631,7 +631,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-015"
+     "Phy-T415"
     ],
     "scores": {
      "syllabus": 2,
@@ -644,7 +644,7 @@
    }
   },
   {
-   "id": "T-PY3-114",
+   "id": "Phy-T514",
    "en": "Wolff-Chaikoff effect",
    "fa": "اثر وولف-چایکوف",
    "type": "opaque",
@@ -661,7 +661,7 @@
     "effect": "اثر"
    },
    "factIds": [
-    "PY3-060"
+    "Phy-A441"
    ],
    "audit": {
     "rank": 138,
@@ -672,7 +672,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-011"
+     "Phy-T411"
     ],
     "scores": {
      "syllabus": 2,
@@ -685,7 +685,7 @@
    }
   },
   {
-   "id": "T-PY3-115",
+   "id": "Phy-T515",
    "en": "Parafollicular cell",
    "fa": "سلول پارافولیکولار",
    "type": "opaque",
@@ -701,7 +701,7 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY3-003"
+    "Phy-A384"
    ],
    "aliases": [
     "C cell"
@@ -718,7 +718,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-030"
+     "Phy-T430"
     ],
     "scores": {
      "syllabus": 2,
@@ -731,7 +731,7 @@
    }
   },
   {
-   "id": "T-PY3-124",
+   "id": "Phy-T524",
    "en": "1α-hydroxylase",
    "fa": "۱-آلفا-هیدروکسیلاز",
    "type": "opaque",
@@ -748,7 +748,7 @@
     "-hydroxylase": "هیدروکسیلاز"
    },
    "factIds": [
-    "PY3-029"
+    "Phy-A410"
    ],
    "audit": {
     "rank": 147,
@@ -759,7 +759,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-028"
+     "Phy-T428"
     ],
     "scores": {
      "syllabus": 2,
@@ -772,7 +772,7 @@
    }
   },
   {
-   "id": "T-PY3-125",
+   "id": "Phy-T525",
    "en": "RANK ligand",
    "fa": "لیگاند RANK",
    "type": "opaque",
@@ -800,7 +800,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-029"
+     "Phy-T429"
     ],
     "scores": {
      "syllabus": 2,
@@ -814,7 +814,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-127",
+   "id": "Phy-T527",
    "en": "Medullary bone",
    "fa": "استخوان مدولاری",
    "type": "semi",
@@ -832,8 +832,8 @@
     "formation": "تشکیل"
    },
    "factIds": [
-    "PY3-003",
-    "PY3-011"
+    "Phy-A384",
+    "Phy-A392"
    ],
    "audit": {
     "rank": 189,

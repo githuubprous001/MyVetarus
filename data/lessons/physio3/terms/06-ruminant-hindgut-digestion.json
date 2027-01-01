@@ -4,7 +4,7 @@
  "topic": "physio3.s6",
  "terms": [
   {
-   "id": "T-PY3-053",
+   "id": "Phy-T453",
    "en": "Reticulorumen",
    "fa": "نگاری-شکمبه",
    "type": "opaque",
@@ -22,8 +22,8 @@
     "cardia": "کاردیا"
    },
    "factIds": [
-    "PY3-091",
-    "PY3-097"
+    "Phy-A472",
+    "Phy-A478"
    ],
    "faAliases": [
     "شکمبه و نگاری"
@@ -46,7 +46,7 @@
    }
   },
   {
-   "id": "T-PY3-056",
+   "id": "Phy-T456",
    "en": "Volatile fatty acids",
    "fa": "اسیدهای چرب فرار",
    "type": "semi",
@@ -66,11 +66,11 @@
     "propionate": "پروپیونات"
    },
    "factIds": [
-    "PY3-086",
-    "PY3-087",
-    "PY3-105",
-    "PY3-106",
-    "PY3-118"
+    "Phy-A467",
+    "Phy-A468",
+    "Phy-A486",
+    "Phy-A487",
+    "Phy-A499"
    ],
    "abbr": "VFA",
    "aliases": [
@@ -84,7 +84,7 @@
      "Cunningham ch.32*"
     ],
     "prereq": [
-     "T-PY3-053"
+     "Phy-T453"
     ],
     "scores": {
      "syllabus": 3,
@@ -97,7 +97,7 @@
    }
   },
   {
-   "id": "T-PY3-054",
+   "id": "Phy-T454",
    "en": "Rumination",
    "fa": "نشخوار",
    "type": "semi",
@@ -114,8 +114,8 @@
     "clinicians": "بالین‌گران"
    },
    "factIds": [
-    "PY3-093",
-    "PY3-097"
+    "Phy-A474",
+    "Phy-A478"
    ],
    "forms": [
     "ruminate",
@@ -129,7 +129,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-053"
+     "Phy-T453"
     ],
     "scores": {
      "syllabus": 3,
@@ -142,7 +142,7 @@
    }
   },
   {
-   "id": "T-PY3-055",
+   "id": "Phy-T455",
    "en": "Eructation",
    "fa": "اروکتیشن",
    "type": "opaque",
@@ -158,9 +158,9 @@
     "esophagus": "مری"
    },
    "factIds": [
-    "PY3-088",
-    "PY3-093",
-    "PY3-094"
+    "Phy-A469",
+    "Phy-A474",
+    "Phy-A475"
    ],
    "aliases": [
     "belching"
@@ -176,7 +176,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-054"
+     "Phy-T454"
     ],
     "scores": {
      "syllabus": 3,
@@ -189,7 +189,7 @@
    }
   },
   {
-   "id": "T-PY3-057",
+   "id": "Phy-T457",
    "en": "Esophageal groove reflex",
    "fa": "رفلکس شیار مری",
    "type": "semi",
@@ -206,7 +206,7 @@
     "fails": "از کار بیفتد"
    },
    "factIds": [
-    "PY3-110"
+    "Phy-A491"
    ],
    "variants": [
     "oesophageal groove reflex"
@@ -219,7 +219,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-053"
+     "Phy-T453"
     ],
     "scores": {
      "syllabus": 3,
@@ -232,7 +232,7 @@
    }
   },
   {
-   "id": "T-PY3-058",
+   "id": "Phy-T458",
    "en": "Methanogenesis",
    "fa": "متان‌زایی",
    "type": "opaque",
@@ -250,8 +250,8 @@
     "emissions": "انتشار"
    },
    "factIds": [
-    "PY3-088",
-    "PY3-093"
+    "Phy-A469",
+    "Phy-A474"
    ],
    "audit": {
     "rank": 63,
@@ -261,7 +261,7 @@
      "Cunningham ch.32*"
     ],
     "prereq": [
-     "T-PY3-055"
+     "Phy-T455"
     ],
     "scores": {
      "syllabus": 3,
@@ -274,7 +274,7 @@
    }
   },
   {
-   "id": "T-PY3-059",
+   "id": "Phy-T459",
    "en": "Cellulolytic bacteria",
    "fa": "باکتری‌های سلولولیتیک",
    "type": "opaque",
@@ -293,9 +293,9 @@
     "about": "حدود"
    },
    "factIds": [
-    "PY3-086",
-    "PY3-092",
-    "PY3-096"
+    "Phy-A467",
+    "Phy-A473",
+    "Phy-A477"
    ],
    "audit": {
     "rank": 64,
@@ -305,7 +305,7 @@
      "Cunningham ch.32*"
     ],
     "prereq": [
-     "T-PY3-053"
+     "Phy-T453"
     ],
     "scores": {
      "syllabus": 3,
@@ -318,7 +318,7 @@
    }
   },
   {
-   "id": "T-PY3-060",
+   "id": "Phy-T460",
    "en": "Urea recycling",
    "fa": "بازچرخش اوره",
    "type": "semi",
@@ -337,7 +337,7 @@
     "diets": "جیره‌ها"
    },
    "factIds": [
-    "PY3-114"
+    "Phy-A495"
    ],
    "audit": {
     "rank": 65,
@@ -347,7 +347,7 @@
      "Cunningham ch.32*"
     ],
     "prereq": [
-     "T-PY3-059"
+     "Phy-T459"
     ],
     "scores": {
      "syllabus": 3,
@@ -360,7 +360,7 @@
    }
   },
   {
-   "id": "T-PY3-152",
+   "id": "Phy-T552",
    "en": "Acetate",
    "fa": "استات",
    "type": "semi",
@@ -378,10 +378,10 @@
     "percentage": "درصد"
    },
    "factIds": [
-    "PY3-087",
-    "PY3-105",
-    "PY3-106",
-    "PY3-118"
+    "Phy-A468",
+    "Phy-A486",
+    "Phy-A487",
+    "Phy-A499"
    ],
    "audit": {
     "rank": 101,
@@ -391,7 +391,7 @@
      "Cunningham ch.32*"
     ],
     "learnedEarlier": [
-     "T-PY3-056"
+     "Phy-T456"
     ],
     "scores": {
      "syllabus": 3,
@@ -404,7 +404,7 @@
    }
   },
   {
-   "id": "T-PY3-153",
+   "id": "Phy-T553",
    "en": "Propionate",
    "fa": "پروپیونات",
    "type": "semi",
@@ -421,11 +421,11 @@
     "lactation": "شیردهی"
    },
    "factIds": [
-    "PY3-087",
-    "PY3-105",
-    "PY3-106",
-    "PY3-118",
-    "PY3-119"
+    "Phy-A468",
+    "Phy-A486",
+    "Phy-A487",
+    "Phy-A499",
+    "Phy-A500"
    ],
    "audit": {
     "rank": 102,
@@ -435,7 +435,7 @@
      "Cunningham ch.32*"
     ],
     "prereq": [
-     "T-PY3-152"
+     "Phy-T552"
     ],
     "scores": {
      "syllabus": 3,
@@ -448,7 +448,7 @@
    }
   },
   {
-   "id": "T-PY3-155",
+   "id": "Phy-T555",
    "en": "Frothy bloat",
    "fa": "نفخ کفی",
    "type": "semi",
@@ -466,7 +466,7 @@
     "cattle": "گاو"
    },
    "factIds": [
-    "PY3-094"
+    "Phy-A475"
    ],
    "audit": {
     "rank": 103,
@@ -477,7 +477,7 @@
      "Guyton 13th ch.67"
     ],
     "learnedEarlier": [
-     "T-PY3-055"
+     "Phy-T455"
     ],
     "scores": {
      "syllabus": 2,
@@ -490,7 +490,7 @@
    }
   },
   {
-   "id": "T-PY3-158",
+   "id": "Phy-T558",
    "en": "Hindgut fermentation",
    "fa": "تخمیر پس‌معده",
    "type": "semi",
@@ -507,8 +507,8 @@
     "forage": "علوفه"
    },
    "factIds": [
-    "PY3-101",
-    "PY3-116"
+    "Phy-A482",
+    "Phy-A497"
    ],
    "audit": {
     "rank": 104,
@@ -518,7 +518,7 @@
      "Guyton 13th ch.67"
     ],
     "learnedEarlier": [
-     "T-PY3-056"
+     "Phy-T456"
     ],
     "scores": {
      "syllabus": 2,
@@ -531,7 +531,7 @@
    }
   },
   {
-   "id": "T-PY3-150",
+   "id": "Phy-T550",
    "en": "Abomasal emptying",
    "fa": "تخلیه‌ی شیردان",
    "type": "semi",
@@ -549,9 +549,9 @@
     "displacement": "جابه‌جایی"
    },
    "factIds": [
-    "PY3-097",
-    "PY3-098",
-    "PY3-089"
+    "Phy-A478",
+    "Phy-A479",
+    "Phy-A470"
    ],
    "audit": {
     "rank": 112,
@@ -561,7 +561,7 @@
      "Cunningham ch.28*"
     ],
     "learnedEarlier": [
-     "T-PY3-131"
+     "Phy-T531"
     ],
     "scores": {
      "syllabus": 2,
@@ -574,7 +574,7 @@
    }
   },
   {
-   "id": "T-PY3-156",
+   "id": "Phy-T556",
    "en": "D-lactic acid",
    "fa": "دی‌لاکتات",
    "type": "opaque",
@@ -591,7 +591,7 @@
     "overload": "زیادخواری"
    },
    "factIds": [
-    "PY3-115"
+    "Phy-A496"
    ],
    "aliases": [
     "D-lactate"
@@ -608,7 +608,7 @@
      "Guyton 13th ch.67"
     ],
     "learnedEarlier": [
-     "T-PY3-056"
+     "Phy-T456"
     ],
     "scores": {
      "syllabus": 2,
@@ -621,7 +621,7 @@
    }
   },
   {
-   "id": "T-PY3-157",
+   "id": "Phy-T557",
    "en": "Butyrate",
    "fa": "بوتیرات",
    "type": "opaque",
@@ -638,9 +638,9 @@
     "absorption": "جذب"
    },
    "factIds": [
-    "PY3-087",
-    "PY3-105",
-    "PY3-118"
+    "Phy-A468",
+    "Phy-A486",
+    "Phy-A499"
    ],
    "aliases": [
     "butyric acid"
@@ -653,9 +653,9 @@
      "Cunningham ch.32*"
     ],
     "learnedEarlier": [
-     "T-PY3-056",
-     "T-PY3-152",
-     "T-PY3-153"
+     "Phy-T456",
+     "Phy-T552",
+     "Phy-T553"
     ],
     "scores": {
      "syllabus": 2,
@@ -668,7 +668,7 @@
    }
   },
   {
-   "id": "T-PY3-196",
+   "id": "Phy-T596",
    "en": "Alpha-lactalbumin",
    "fa": "آلفا-لاکتالبومین",
    "type": "opaque",
@@ -685,8 +685,8 @@
     "cells": "سلول‌ها"
    },
    "factIds": [
-    "PY3-105",
-    "PY3-148"
+    "Phy-A486",
+    "Phy-A529"
    ],
    "faAliases": [
     "لاکتوآلبومین"
@@ -714,7 +714,7 @@
    }
   },
   {
-   "id": "T-PY3-147",
+   "id": "Phy-T547",
    "en": "Cobalamin",
    "fa": "کوبالامین",
    "type": "opaque",
@@ -732,9 +732,9 @@
     "normally": "به‌طور طبیعی"
    },
    "factIds": [
-    "PY3-114",
-    "PY3-117",
-    "PY3-111"
+    "Phy-A495",
+    "Phy-A498",
+    "Phy-A492"
    ],
    "aliases": [
     "vitamin B12"
@@ -752,7 +752,7 @@
      "Cunningham ch.30*"
     ],
     "learnedEarlier": [
-     "T-PY3-044"
+     "Phy-T444"
     ],
     "scores": {
      "syllabus": 2,
@@ -765,7 +765,7 @@
    }
   },
   {
-   "id": "T-PY3-149",
+   "id": "Phy-T549",
    "en": "Biphasic reticular contraction",
    "fa": "انقباض دوفازی نگاری",
    "type": "semi",
@@ -782,8 +782,8 @@
     "wave": "موج"
    },
    "factIds": [
-    "PY3-093",
-    "PY3-097"
+    "Phy-A474",
+    "Phy-A478"
    ],
    "audit": {
     "rank": 158,
@@ -793,7 +793,7 @@
      "Cunningham ch.28*"
     ],
     "learnedEarlier": [
-     "T-PY3-053"
+     "Phy-T453"
     ],
     "scores": {
      "syllabus": 2,
@@ -806,7 +806,7 @@
    }
   },
   {
-   "id": "T-PY3-151",
+   "id": "Phy-T551",
    "en": "Rumen papilla",
    "fa": "پرز شکمبه",
    "type": "opaque",
@@ -823,7 +823,7 @@
     "growth": "رشد"
    },
    "factIds": [
-    "PY3-118"
+    "Phy-A499"
    ],
    "plural": "rumen papillae",
    "audit": {
@@ -834,7 +834,7 @@
      "Cunningham ch.28*"
     ],
     "learnedEarlier": [
-     "T-PY3-056"
+     "Phy-T456"
     ],
     "scores": {
      "syllabus": 2,
@@ -847,7 +847,7 @@
    }
   },
   {
-   "id": "T-PY3-154",
+   "id": "Phy-T554",
    "en": "Ruminal protozoa",
    "fa": "آغازیان شکمبه",
    "type": "opaque",
@@ -866,7 +866,7 @@
     "swings": "نوسان‌ها"
    },
    "factIds": [
-    "PY3-092"
+    "Phy-A473"
    ],
    "forms": [
     "protozoan"
@@ -879,7 +879,7 @@
      "Cunningham ch.32*"
     ],
     "learnedEarlier": [
-     "T-PY3-059"
+     "Phy-T459"
     ],
     "scores": {
      "syllabus": 2,
@@ -892,7 +892,7 @@
    }
   },
   {
-   "id": "T-PY3-159",
+   "id": "Phy-T559",
    "en": "Cecotrophy",
    "fa": "سکوتروفی",
    "type": "opaque",
@@ -909,7 +909,7 @@
     "nutrients": "مواد مغذی"
    },
    "factIds": [
-    "PY3-117"
+    "Phy-A498"
    ],
    "variants": [
     "caecotrophy"
@@ -922,7 +922,7 @@
      "Guyton 13th ch.67"
     ],
     "prereq": [
-     "T-PY3-158"
+     "Phy-T558"
     ],
     "scores": {
      "syllabus": 2,
@@ -935,7 +935,7 @@
    }
   },
   {
-   "id": "T-PY3-160",
+   "id": "Phy-T560",
    "en": "Colonic separation mechanism",
    "fa": "سازوکار جداسازی کولونی",
    "type": "opaque",
@@ -965,7 +965,7 @@
      "Guyton 13th ch.67"
     ],
     "prereq": [
-     "T-PY3-159"
+     "Phy-T559"
     ],
     "scores": {
      "syllabus": 2,

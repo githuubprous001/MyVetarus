@@ -18,7 +18,7 @@
 | `ui/a11y.js`, `ui/markdown.js`, `ui/svg-icons.js` | تله‌ی فوکوس / Markdown چت / آیکون SVG |
 | `_headers` | هدرهای امنیتی و CSP گزارشی (Cloudflare Pages)؛ تولیدی از `scripts/build-headers.mjs` |
 | `sw.js` | Service Worker؛ بلوک `/*PRECACHE:START*/…/*PRECACHE:END*/` تولیدی است |
-| `core/` | شش فایل بالا + `db.js` (Dexie)، `study-store`، `progress`، `migrate-v7`، `term-keys`، `liquid*`، `answer-eval`، `fa-digits`، `periods`، `hash`، `course-art`، `version.js` (تولیدی از `VERSION`) |
+| `core/` | شش فایل بالا + `db.js` (Dexie)، `study-store`، `progress`، `migrate-v7`، `term-keys`، `liquid*`، `answer-eval`، `fa-digits`، `periods`، `hash`، `ids` (قالب شناسه)، `course-art`، `version.js` (تولیدی از `VERSION`) |
 | `content/` | `loader`، `lesson-json`، `catalog`، `topics`، `search` |
 | `ui/` | `home`، `stats`، `course-window`، `shared`، `back-to-links`، `overlay-back`، `a11y`، `markdown`، `svg-icons` |
 | `features/` | ۲۶ ماژول (جدول ۲) |

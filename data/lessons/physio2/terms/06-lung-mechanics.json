@@ -4,7 +4,7 @@
  "topic": "physio2.s6",
  "terms": [
   {
-   "id": "T-PY2-041",
+   "id": "Phy-T241",
    "en": "Pleural pressure",
    "fa": "فشار پلور",
    "type": "semi",
@@ -20,9 +20,9 @@
     "inspiration": "دم"
    },
    "factIds": [
-    "PY2-078",
-    "PY2-129",
-    "PY2-130"
+    "Phy-A269",
+    "Phy-A320",
+    "Phy-A321"
    ],
    "aliases": [
     "intrapleural pressure"
@@ -46,7 +46,7 @@
    }
   },
   {
-   "id": "T-PY2-043",
+   "id": "Phy-T243",
    "en": "Compliance",
    "fa": "کمپلیانس",
    "type": "opaque",
@@ -65,8 +65,8 @@
     "inflate": "باد شوند"
    },
    "factIds": [
-    "PY2-115",
-    "PY2-117"
+    "Phy-A306",
+    "Phy-A308"
    ],
    "contextMeaning": "کمپلیانس ریه",
    "senseLabel": "در ریه",
@@ -109,7 +109,7 @@
    }
   },
   {
-   "id": "T-PY2-045",
+   "id": "Phy-T245",
    "en": "Surfactant",
    "fa": "سورفاکتانت",
    "type": "opaque",
@@ -124,9 +124,9 @@
     "collapsing": "فروریختن"
    },
    "factIds": [
-    "PY2-079",
-    "PY2-112",
-    "PY2-116"
+    "Phy-A270",
+    "Phy-A303",
+    "Phy-A307"
    ],
    "aliases": [
     "pulmonary surfactant"
@@ -150,7 +150,7 @@
    }
   },
   {
-   "id": "T-PY2-046",
+   "id": "Phy-T246",
    "en": "Tidal volume",
    "fa": "حجم جاری",
    "type": "transparent",
@@ -165,9 +165,9 @@
     "dog": "سگ"
    },
    "factIds": [
-    "PY2-080",
-    "PY2-083",
-    "PY2-084"
+    "Phy-A271",
+    "Phy-A274",
+    "Phy-A275"
    ],
    "abbr": "TV",
    "audit": {
@@ -189,7 +189,7 @@
    }
   },
   {
-   "id": "T-PY2-051",
+   "id": "Phy-T251",
    "en": "Anatomic dead space",
    "fa": "فضای مرده آناتومیک",
    "type": "semi",
@@ -205,7 +205,7 @@
     "space": "فضا"
    },
    "factIds": [
-    "PY2-085"
+    "Phy-A276"
    ],
    "variants": [
     "anatomical dead space"
@@ -229,7 +229,7 @@
    }
   },
   {
-   "id": "T-PY2-050",
+   "id": "Phy-T250",
    "en": "Minute ventilation",
    "fa": "تهویه دقیقه‌ای",
    "type": "semi",
@@ -245,7 +245,7 @@
     "exercise": "ورزش"
    },
    "factIds": [
-    "PY2-083"
+    "Phy-A274"
    ],
    "audit": {
     "rank": 43,
@@ -256,7 +256,7 @@
      "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
     ],
     "prereq": [
-     "T-PY2-046"
+     "Phy-T246"
     ],
     "scores": {
      "syllabus": 3,
@@ -269,7 +269,7 @@
    }
   },
   {
-   "id": "T-PY2-052",
+   "id": "Phy-T252",
    "en": "Alveolar ventilation",
    "fa": "تهویه آلوئولی",
    "type": "semi",
@@ -288,7 +288,7 @@
     "high": "بالا"
    },
    "factIds": [
-    "PY2-084"
+    "Phy-A275"
    ],
    "audit": {
     "rank": 16,
@@ -299,8 +299,8 @@
      "Ganong 25th ch.35"
     ],
     "prereq": [
-     "T-PY2-051",
-     "T-PY2-050"
+     "Phy-T251",
+     "Phy-T250"
     ],
     "scores": {
      "syllabus": 3,
@@ -313,7 +313,7 @@
    }
   },
   {
-   "id": "T-PY2-047",
+   "id": "Phy-T247",
    "en": "Vital capacity",
    "fa": "ظرفیت حیاتی",
    "type": "transparent",
@@ -328,7 +328,7 @@
     "capacity": "ظرفیت"
    },
    "factIds": [
-    "PY2-081"
+    "Phy-A272"
    ],
    "abbr": "VC",
    "audit": {
@@ -340,7 +340,7 @@
      "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
     ],
     "prereq": [
-     "T-PY2-046"
+     "Phy-T246"
     ],
     "scores": {
      "syllabus": 3,
@@ -353,7 +353,7 @@
    }
   },
   {
-   "id": "T-PY2-048",
+   "id": "Phy-T248",
    "en": "Residual volume",
    "fa": "حجم باقی‌مانده",
    "type": "transparent",
@@ -370,7 +370,7 @@
     "disease": "بیماری"
    },
    "factIds": [
-    "PY2-082"
+    "Phy-A273"
    ],
    "abbr": "RV",
    "audit": {
@@ -382,7 +382,7 @@
      "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
     ],
     "prereq": [
-     "T-PY2-047"
+     "Phy-T247"
     ],
     "scores": {
      "syllabus": 3,
@@ -395,7 +395,7 @@
    }
   },
   {
-   "id": "T-PY2-042",
+   "id": "Phy-T242",
    "en": "Elastic recoil",
    "fa": "بازگشت الاستیک",
    "type": "semi",
@@ -411,9 +411,9 @@
     "expiration": "بازدم"
    },
    "factIds": [
-    "PY2-077",
-    "PY2-113",
-    "PY2-116"
+    "Phy-A268",
+    "Phy-A304",
+    "Phy-A307"
    ],
    "audit": {
     "rank": 60,
@@ -434,7 +434,7 @@
    }
   },
   {
-   "id": "T-PY2-049",
+   "id": "Phy-T249",
    "en": "Functional residual capacity",
    "fa": "ظرفیت باقی‌مانده عملکردی",
    "type": "opaque",
@@ -451,7 +451,7 @@
     "breaths": "نفس‌ها"
    },
    "factIds": [
-    "PY2-113"
+    "Phy-A304"
    ],
    "abbr": "FRC",
    "audit": {
@@ -463,8 +463,8 @@
      "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
     ],
     "prereq": [
-     "T-PY2-048",
-     "T-PY2-042"
+     "Phy-T248",
+     "Phy-T242"
     ],
     "scores": {
      "syllabus": 3,
@@ -477,7 +477,7 @@
    }
   },
   {
-   "id": "T-PY2-044",
+   "id": "Phy-T244",
    "en": "Elastance",
    "fa": "الاستانس",
    "type": "opaque",
@@ -493,7 +493,7 @@
     "stretching": "کشیده شدن"
    },
    "factIds": [
-    "PY2-116"
+    "Phy-A307"
    ],
    "audit": {
     "rank": 61,
@@ -504,8 +504,8 @@
      "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
     ],
     "prereq": [
-     "T-PY2-043",
-     "T-PY2-042"
+     "Phy-T243",
+     "Phy-T242"
     ],
     "scores": {
      "syllabus": 3,
@@ -518,7 +518,7 @@
    }
   },
   {
-   "id": "T-PY2-143",
+   "id": "Phy-T343",
    "en": "Surface tension",
    "fa": "کشش سطحی",
    "type": "semi",
@@ -535,8 +535,8 @@
     "collapse": "فرو بریزند"
    },
    "factIds": [
-    "PY2-079",
-    "PY2-112"
+    "Phy-A270",
+    "Phy-A303"
    ],
    "audit": {
     "rank": 115,
@@ -557,7 +557,7 @@
    }
   },
   {
-   "id": "T-PY2-144",
+   "id": "Phy-T344",
    "en": "Physiologic dead space",
    "fa": "فضای مرده فیزیولوژیک",
    "type": "semi",
@@ -573,7 +573,7 @@
     "space": "فضا"
    },
    "factIds": [
-    "PY2-123"
+    "Phy-A314"
    ],
    "variants": [
     "physiological dead space"
@@ -597,7 +597,7 @@
    }
   },
   {
-   "id": "T-PY2-136",
+   "id": "Phy-T336",
    "en": "Inspiratory reserve volume",
    "fa": "حجم ذخیره دمی",
    "type": "semi",
@@ -614,8 +614,8 @@
     "exercise": "ورزش"
    },
    "factIds": [
-    "PY2-080",
-    "PY2-081"
+    "Phy-A271",
+    "Phy-A272"
    ],
    "abbr": "IRV",
    "audit": {
@@ -637,7 +637,7 @@
    }
   },
   {
-   "id": "T-PY2-137",
+   "id": "Phy-T337",
    "en": "Expiratory reserve volume",
    "fa": "حجم ذخیره بازدمی",
    "type": "semi",
@@ -653,7 +653,7 @@
     "breathing": "تنفس"
    },
    "factIds": [
-    "PY2-081"
+    "Phy-A272"
    ],
    "abbr": "ERV",
    "audit": {
@@ -665,7 +665,7 @@
      "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
     ],
     "prereq": [
-     "T-PY2-136"
+     "Phy-T336"
     ],
     "scores": {
      "syllabus": 2,
@@ -678,7 +678,7 @@
    }
   },
   {
-   "id": "T-PY2-139",
+   "id": "Phy-T339",
    "en": "Airway resistance",
    "fa": "مقاومت راه‌های هوایی",
    "type": "transparent",
@@ -712,7 +712,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-140",
+   "id": "Phy-T340",
    "en": "Work of breathing",
    "fa": "کار تنفس",
    "type": "semi",
@@ -747,7 +747,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-142",
+   "id": "Phy-T342",
    "en": "Chest wall compliance",
    "fa": "کمپلیانس قفسه سینه",
    "type": "semi",
@@ -762,7 +762,7 @@
     "compliance": "کمپلیانس"
    },
    "factIds": [
-    "PY2-117"
+    "Phy-A308"
    ],
    "audit": {
     "rank": 148,
@@ -783,7 +783,7 @@
    }
   },
   {
-   "id": "T-PY2-162",
+   "id": "Phy-T362",
    "en": "Mucociliary clearance",
    "fa": "پاکسازی مخاطی-مژکی",
    "type": "semi",
@@ -819,7 +819,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-138",
+   "id": "Phy-T338",
    "en": "Total lung capacity",
    "fa": "ظرفیت کل ریه",
    "type": "transparent",
@@ -837,7 +837,7 @@
     "expiration": "بازدم"
    },
    "factIds": [
-    "PY2-081"
+    "Phy-A272"
    ],
    "abbr": "TLC",
    "audit": {
@@ -849,7 +849,7 @@
      "Guyton 13th ch.38 (تأییدشده: Pulmonary Ventilation)"
     ],
     "prereq": [
-     "T-PY2-137"
+     "Phy-T337"
     ],
     "scores": {
      "syllabus": 2,
@@ -862,7 +862,7 @@
    }
   },
   {
-   "id": "T-PY2-141",
+   "id": "Phy-T341",
    "en": "Hysteresis",
    "fa": "هیستروزیس",
    "type": "opaque",
@@ -881,7 +881,7 @@
     "deflating": "تخلیه شدن"
    },
    "factIds": [
-    "PY2-115"
+    "Phy-A306"
    ],
    "audit": {
     "rank": 181,

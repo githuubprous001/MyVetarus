@@ -11,7 +11,7 @@ const ROLES = new Set(['system', 'user', 'assistant', 'tool']);                 
 const MESSAGE_FIELDS = ['role', 'content', 'tool_calls', 'tool_call_id', 'name'];
 export const REPORT_KINDS = new Set(['scientific', 'typo', 'source', 'unclear', 'other']);
 export const REPORT_TYPES = new Set(['fact', 'term', 'story']);
-const ID_RE = /^(?:T-)?[A-Z0-9]{2,6}-(?:T|S)?\d{1,4}$/;      // PY1-012 | PY1-T012 | PY1-S01 | T-PY1-012 (اصطلاح درس JSON) …
+const ID_RE = /^(?:(?:T-)?[A-Z0-9]{2,6}-(?:T|S)?\d{1,4}|Phy-[TA]\d{3,4})$/;      // PY1-012 | PY1-T012 | PY1-S01 | T-PY1-012 (اصطلاح درس JSON) …
 const LIMITS = { ...CHAT_LIMITS, maxTokensOut: 1000, perMinute: 30, reportsPerDay: 20, anonReportsPerDay: 5, maxReportChars: 500 };
 
 // مورد ۲۷: سقف حجم بدنه (بایت) برای هر endpoint ورودی‌دار، و مدت نگهداری داده (روز) — متن صفحه‌ی حریم با این یکی است

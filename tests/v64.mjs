@@ -117,7 +117,7 @@ await t('موج نوار مایع V6.4.7: بوم فیزیکی (نه SVG ثابت
 });
 await t('ارقام فارسی: عدد خالص فارسی؛ شناسه/نام علمی/مخلوط لاتین دست‌نخورده', () => {
   assert.equal(digitizeText('۳ از 10 جلسه'), '۳ از ۱۰ جلسه');
-  assert.equal(digitizeText('PY1-001'), 'PY1-001'); assert.equal(digitizeText('Vitamin B12'), 'Vitamin B12'); assert.equal(digitizeText('Guyton 13th'), 'Guyton 13th');
+  assert.equal(digitizeText('Phy-A001'), 'Phy-A001'); assert.equal(digitizeText('Vitamin B12'), 'Vitamin B12'); assert.equal(digitizeText('Guyton 13th'), 'Guyton 13th');
   assert.equal(digitizeText('پیشرفت 45%'), 'پیشرفت ۴۵%'); assert.equal(digitizeText('(12)'), '(۱۲)');
   assert.equal(fa(1405), '۱۴۰۵'); assert.equal(toEnDigits('۱۲٣'), '123'); assert.equal(parseIntFa('۴۲'), 42);
 });
@@ -156,9 +156,9 @@ await t('برنامه‌ی آموزشی: ترتیب مبحث‌ها با شنا�
   // فیزیولوژی ۱ دیگر یک مبحث است؛ برای آزمودن ترتیب، موقتاً همان سه بخش قدیمی را سه مبحث جدا تعریف می‌کنیم
   const saved = TOPICS.physiology.slice();
   TOPICS.physiology.splice(0, TOPICS.physiology.length,
-    { id: 'physio1.s1', name: 'مقدمات و فیزیولوژی سلول', subId: 'physio1', factSection: 1, terms: [['PY1-T001', 'PY1-T030'], ['PY1-T101', 'PY1-T140']] },
-    { id: 'physio1.s2', name: 'فیزیولوژی عضله', subId: 'physio1', factSection: 2, terms: [['PY1-T031', 'PY1-T060'], ['PY1-T141', 'PY1-T160']] },
-    { id: 'physio1.s3', name: 'فیزیولوژی اعصاب', subId: 'physio1', factSection: 3, terms: [['PY1-T061', 'PY1-T100'], ['PY1-T161', 'PY1-T200']] });
+    { id: 'physio1.s1', name: 'مقدمات و فیزیولوژی سلول', subId: 'physio1', factSection: 1, terms: [['Phy-T001', 'Phy-T030'], ['Phy-T101', 'Phy-T140']] },
+    { id: 'physio1.s2', name: 'فیزیولوژی عضله', subId: 'physio1', factSection: 2, terms: [['Phy-T031', 'Phy-T060'], ['Phy-T141', 'Phy-T160']] },
+    { id: 'physio1.s3', name: 'فیزیولوژی اعصاب', subId: 'physio1', factSection: 3, terms: [['Phy-T061', 'Phy-T100'], ['Phy-T161', 'Phy-T200']] });
   try {
     CURRICULA.testU = { id: 'testU', title: 'x', topicOrder: { physiology: ['physio1.s3', 'physio1.s1'] }, topicNames: { 'physio1.s3': 'اعصاب (دانشگاه X)' } };
     const m2 = buildCourseTopics(course, new Map([['physio1', lesson]]), { curriculum: 'testU' });
@@ -230,11 +230,11 @@ await t('مهاجرت v7: سوابق قدیمی (viewed) به studied/sessionStu
   const db = mkdb(); const s0 = model.topics[0].termSessions[0];
   for (const id of s0.ids) { const tm = PHYSIO1.terms.find(x => x.id === id); await db.states.put({ key: `physio1::${id}`, subId: 'physio1', termId: id, termEn: tm.en, viewed: true, lastReview: Date.now() - 86400000 }); }
   await db.sessionProgress.put({ key: 'physio1::0', subId: 'physio1', sessionNum: 0, viewed: true, gate1: true, updatedAt: 5 });
-  await db.factStates.put({ key: 'physio1::PY1-001', subId: 'physio1', factId: 'PY1-001', viewed: true, lastReview: 9 });
+  await db.factStates.put({ key: 'physio1::Phy-A001', subId: 'physio1', factId: 'Phy-A001', viewed: true, lastReview: 9 });
   const before = JSON.stringify(await db.states.toArray());
   const r = await migrateStudyModelOnce(db, [model]); assert.ok(r.migrated);
   const st = await loadStudyState(db); assert.ok(st.sessions.has(sessKey('term', 'physio1', 'physio1::0')), 'جلسه‌ی قبلی');
-  assert.ok(st.studied.has(itemKey('term', 'physio1', s0.ids[0]))); assert.ok(st.studied.has(itemKey('fact', 'physio1', 'PY1-001')));
+  assert.ok(st.studied.has(itemKey('term', 'physio1', s0.ids[0]))); assert.ok(st.studied.has(itemKey('fact', 'physio1', 'Phy-A001')));
   assert.equal(JSON.stringify(await db.states.toArray()), before, 'جدول‌های قدیمی دست‌نخورده');
   assert.equal((await db.sessionProgress.get('physio1::0')).gate1, true);
   const again = await migrateStudyModelOnce(db, [model]); assert.ok(again.skipped);
@@ -244,7 +244,7 @@ await t('مهاجرت v7: سوابق قدیمی (viewed) به studied/sessionStu
 await t('جستجو: همه‌ی فیلدهای محتوایی، بدون سقف نتیجه، فارسی/انگلیسی، فقط ایندکس محلی', () => {
   const idx = buildSearchIndex({ lessons: [{ subId: 'physio1', courseId: 'physiology', courseName: 'فیزیولوژی', terms: PHYSIO1.terms, facts: PHYSIO1_FACTS.facts }], notes: DAILY_KNOWLEDGE.map(n => ({ id: n.id, title: n.title, text: n.text })) });
   assert.equal(idx.size, 200 + 191 + 5);
-  assert.ok(searchIndex(idx, 'پمپ سدیم').some(r => r.d.id === 'PY1-002'));
+  assert.ok(searchIndex(idx, 'پمپ سدیم').some(r => r.d.id === 'Phy-A002'));
   assert.ok(searchIndex(idx, 'ATP').length > 5, 'نتیجه‌ی بیش از ۵');
   assert.ok(searchIndex(idx, 'ا').length > 100, 'هیچ سقفی روی نتایج نیست');
   assert.ok(searchIndex(idx, 'membrane').length >= 1, 'جستجوی انگلیسی');
@@ -1249,7 +1249,7 @@ await t('V6.4.7.27: ۲۰۰ اصطلاح فیزیولوژی ۱ — ۱۰۰ پای�
   const T = PHYSIO1.terms, ids = new Set(T.map(x => x.id));
   assert.equal(T.length, 200); assert.equal(ids.size, 200, 'شناسه‌ی تکراری');
   assert.equal(T.filter(x => x.tier === 1).length, 100); assert.equal(T.filter(x => x.tier === 2).length, 100);
-  assert.ok(T.every(x => /^PY1-T\d{3}$/.test(x.id) && x.en && x.fa && x.usage && x.definition && x.contextMeaning && x.dict && x.section), 'فیلد ضروری اصطلاح خالی است');
+  assert.ok(T.every(x => /^Phy-T\d{3}$/.test(x.id) && x.en && x.fa && x.usage && x.definition && x.contextMeaning && x.dict && x.section), 'فیلد ضروری اصطلاح خالی است');
   for (const f of PHYSIO1_FACTS.facts) for (const id of f.terms) assert.ok(ids.has(id), `${f.id}: پیوند به اصطلاح ناموجود ${id}`);
   const approved = new Set(PHYSIO1_FACTS.facts.flatMap(f => f.termsApproved));
   assert.equal(PHYSIO1_FACTS.facts.filter(f => f.termsApproved.length).length, 161, 'چکیده‌های دارای پیوند دستی');
@@ -1260,12 +1260,12 @@ await t('V6.4.7.27: ۲۰۰ اصطلاح فیزیولوژی ۱ — ۱۰۰ پای�
 await t('V6.4.7.27: ۱۵ چکیده‌ی جایگزین‌شده‌ی فیزیولوژی ۱ — متن جدید با rev=۲، بقیه دست‌نخورده (rev=۱)، پیوند اصطلاحِ کهنه پاک و منبع‌ها درست', () => {
   const F = PHYSIO1_FACTS.facts, by = new Map(F.map(f => [f.id, f]));
   assert.equal(F.length, 191); assert.equal(PHYSIO1_FACTS.counts.basic, 124); assert.equal(PHYSIO1_FACTS.counts.challenge, 67);
-  assert.deepEqual(F.map(f => f.id), Array.from({ length: 191 }, (_, i) => 'PY1-' + String(i + 1).padStart(3, '0')), 'شناسه‌ها پیوسته و به ترتیب');
-  const NEW = { 'PY1-035': 'شبکهٔ آندوپلاسمی خشن و دستگاه گلژی', 'PY1-037': 'شبکهٔ آندوپلاسمی صاف', 'PY1-038': 'پراکسی‌زوم', 'PY1-049': 'NCX', 'PY1-050': 'فسفودی‌استراز (PDE)',
-    'PY1-057': 'معادلهٔ گلدمن', 'PY1-060': 'ساختار فیبر عضلانی اسکلتی', 'PY1-071': 'تون عضلانی', 'PY1-076': 'نورون حرکتی گاما', 'PY1-100': 'کالسکوئسترین', 'PY1-105': 'ClC-1',
-    'PY1-121': 'غلظت K⁺ خارج‌سلولی', 'PY1-143': 'مدولای آدرنال', 'PY1-179': 'رنشاو', 'PY1-181': 'تطابق گیرنده‌های حسی' };
+  assert.deepEqual(F.map(f => f.id), Array.from({ length: 191 }, (_, i) => 'Phy-A' + String(i + 1).padStart(3, '0')), 'شناسه‌ها پیوسته و به ترتیب');
+  const NEW = { 'Phy-A035': 'شبکهٔ آندوپلاسمی خشن و دستگاه گلژی', 'Phy-A037': 'شبکهٔ آندوپلاسمی صاف', 'Phy-A038': 'پراکسی‌زوم', 'Phy-A049': 'NCX', 'Phy-A050': 'فسفودی‌استراز (PDE)',
+    'Phy-A057': 'معادلهٔ گلدمن', 'Phy-A060': 'ساختار فیبر عضلانی اسکلتی', 'Phy-A071': 'تون عضلانی', 'Phy-A076': 'نورون حرکتی گاما', 'Phy-A100': 'کالسکوئسترین', 'Phy-A105': 'ClC-1',
+    'Phy-A121': 'غلظت K⁺ خارج‌سلولی', 'Phy-A143': 'مدولای آدرنال', 'Phy-A179': 'رنشاو', 'Phy-A181': 'تطابق گیرنده‌های حسی' };
   for (const [id, key] of Object.entries(NEW)) { assert.ok(by.get(id).q.includes(key), `${id}: سؤال جدید «${key}»`); assert.equal(by.get(id).rev, 2, `${id}: rev`); }
-  const CH = ['PY1-039', 'PY1-040', 'PY1-058', 'PY1-059', 'PY1-097', 'PY1-118', 'PY1-119', 'PY1-164', 'PY1-165', 'PY1-191']; // فقط شماره‌ی فصل منبعشان اضافه شد
+  const CH = ['Phy-A039', 'Phy-A040', 'Phy-A058', 'Phy-A059', 'Phy-A097', 'Phy-A118', 'Phy-A119', 'Phy-A164', 'Phy-A165', 'Phy-A191']; // فقط شماره‌ی فصل منبعشان اضافه شد
   for (const id of CH) assert.equal(by.get(id).rev, 2, `${id}: فصل منبع اضافه شد ← rev`);
   for (const f of F) if (!NEW[f.id] && !CH.includes(f.id)) assert.equal(f.rev, 1, `${f.id}: چکیده دست‌نخورده نباید rev بگیرد`);
   const OLD = ['نقش پروتئازوم در تخریب پروتئین', 'استرس اکسیداتیو و آنتی‌اکسیدان‌ها', 'تفاوت آپوپتوز و نکروز', 'نقش IP3 و DAG در پیام‌رسانی', 'تفاوت گیرنده‌های کانال یونی، GPCR، RTK و هسته‌ای', 'نقش پروتئین‌های شوک حرارتی (HSP)', 'تفاوت عضله اسکلتی، صاف و قلبی', 'تفاوت انقباض ایزومتریک و ایزوتونیک', 'نقش میوگلوبین در عضله', 'هایپرترمی بدخیم (Malignant hyperthermia)', 'رابطه طول-تنش در سارکومر', 'نقش پمپ Na-K در پتانسیل استراحت', 'نقش گیرنده بتا-۲', 'رفلکس بارورسپتور', 'رفلکس ادرار (Micturition)'];  // سؤال‌های قدیمیِ همین ۱۵ شناسه
@@ -1273,15 +1273,15 @@ await t('V6.4.7.27: ۱۵ چکیده‌ی جایگزین‌شده‌ی فیزیو
   // پیوند اصطلاح: همه‌ی شناسه‌ها معتبرند؛ چکیده‌های جایگزین‌شده فقط اصطلاحِ نام‌بردهشده در متن جدیدشان را دارند (نه پیوند قدیمی)
   const T = new Set(PHYSIO1.terms.map(x => x.id));
   for (const f of F) for (const id of f.terms || []) assert.ok(T.has(id), `${f.id}: اصطلاح ناموجود ${id}`);
-  assert.deepEqual(by.get('PY1-049').terms.slice().sort(), ['PY1-T012', 'PY1-T014', 'PY1-T015']); assert.deepEqual(by.get('PY1-071').terms.slice().sort(), ['PY1-T054', 'PY1-T181']);
-  assert.deepEqual(by.get('PY1-057').terms.slice().sort(), ['PY1-T021', 'PY1-T022', 'PY1-T120']); assert.deepEqual(by.get('PY1-100').terms.slice().sort(), ['PY1-T038', 'PY1-T040', 'PY1-T143']);
-  for (const id of ['PY1-035', 'PY1-038', 'PY1-105']) assert.equal((by.get(id).terms || []).length, 0, `${id}: اصطلاحِ نام‌بردهشده ندارد`);
-  assert.ok(!by.get('PY1-049').terms.includes('PY1-T025') && !by.get('PY1-071').terms.includes('PY1-T091'));
+  assert.deepEqual(by.get('Phy-A049').terms.slice().sort(), ['Phy-T012', 'Phy-T014', 'Phy-T015']); assert.deepEqual(by.get('Phy-A071').terms.slice().sort(), ['Phy-T054', 'Phy-T181']);
+  assert.deepEqual(by.get('Phy-A057').terms.slice().sort(), ['Phy-T021', 'Phy-T022', 'Phy-T120']); assert.deepEqual(by.get('Phy-A100').terms.slice().sort(), ['Phy-T038', 'Phy-T040', 'Phy-T143']);
+  for (const id of ['Phy-A035', 'Phy-A038', 'Phy-A105']) assert.equal((by.get(id).terms || []).length, 0, `${id}: اصطلاحِ نام‌بردهشده ندارد`);
+  assert.ok(!by.get('Phy-A049').terms.includes('Phy-T025') && !by.get('Phy-A071').terms.includes('Phy-T091'));
   // منبع‌ها: هر منبع جدا (بدون «+»)؛ «Guyton 13th, ch.7 (توضیح)» کامل است
   for (const f of F) for (const s of f.sources) assert.ok(!s.raw.includes(' + '), `${f.id}: منبع‌های چندگانه باید با «;» جدا شوند`);
-  const g = by.get('PY1-100').sources[0]; assert.equal(g.book, 'Guyton 13th'); assert.equal(g.chapter, 7); assert.ok(!g.incomplete);
+  const g = by.get('Phy-A100').sources[0]; assert.equal(g.book, 'Guyton 13th'); assert.equal(g.chapter, 7); assert.ok(!g.incomplete);
   assert.equal(PHYSIO1_FACTS.counts.incompleteSources, 0); for (const f of F) for (const s of f.sources) assert.ok(!s.incomplete && s.chapter, `${f.id}: منبع بدون شماره‌ی فصل`);
-  const CHAP = { 'PY1-039': [['Guyton 13th', 5]], 'PY1-050': [['Guyton 13th', 75], ['Cunningham 5th', 1]], 'PY1-058': [['Guyton 13th', 4], ['Guyton 13th', 25]], 'PY1-118': [['Ganong 25th', 5], ['Cunningham 5th', 6]], 'PY1-164': [['Ganong 25th', 12]], 'PY1-181': [['Guyton 13th', 47], ['Ganong 25th', 8]] };
+  const CHAP = { 'Phy-A039': [['Guyton 13th', 5]], 'Phy-A050': [['Guyton 13th', 75], ['Cunningham 5th', 1]], 'Phy-A058': [['Guyton 13th', 4], ['Guyton 13th', 25]], 'Phy-A118': [['Ganong 25th', 5], ['Cunningham 5th', 6]], 'Phy-A164': [['Ganong 25th', 12]], 'Phy-A181': [['Guyton 13th', 47], ['Ganong 25th', 8]] };
   for (const [id, want] of Object.entries(CHAP)) assert.deepEqual(by.get(id).sources.map(x => [x.book, x.chapter]), want, `${id}: فصل منبع`);
   // نتیجه‌ی ساخت با فایل‌های md یکی است (یک چکیده بدون مثال قدیمی در md نمانده)
   const md = fs.readdirSync(new URL('../docs/history/physio1-md/', import.meta.url)).filter(x => x.endsWith('.md')).map(x => fs.readFileSync(new URL('../docs/history/physio1-md/' + x, import.meta.url), 'utf8')).join('\n');

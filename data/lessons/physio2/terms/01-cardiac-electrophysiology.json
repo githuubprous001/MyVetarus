@@ -4,7 +4,7 @@
  "topic": "physio2.s1",
  "terms": [
   {
-   "id": "T-PY2-001",
+   "id": "Phy-T201",
    "en": "Automaticity",
    "fa": "خودکاری",
    "type": "semi",
@@ -22,10 +22,10 @@
     "signal": "پیام"
    },
    "factIds": [
-    "PY2-001",
-    "PY2-050",
-    "PY2-051",
-    "PY2-052"
+    "Phy-A192",
+    "Phy-A241",
+    "Phy-A242",
+    "Phy-A243"
    ],
    "audit": {
     "rank": 4,
@@ -46,7 +46,7 @@
    }
   },
   {
-   "id": "T-PY2-009",
+   "id": "Phy-T209",
    "en": "QRS complex",
    "fa": "کمپلکس QRS",
    "type": "opaque",
@@ -64,8 +64,8 @@
     "ventricles": "بطن‌ها"
    },
    "factIds": [
-    "PY2-010",
-    "PY2-012"
+    "Phy-A201",
+    "Phy-A203"
    ],
    "audit": {
     "rank": 5,
@@ -86,7 +86,7 @@
    }
   },
   {
-   "id": "T-PY2-002",
+   "id": "Phy-T202",
    "en": "Internodal pathway",
    "fa": "مسیر بین‌گره‌ای",
    "type": "semi",
@@ -104,8 +104,8 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY2-001",
-    "PY2-002"
+    "Phy-A192",
+    "Phy-A193"
    ],
    "aliases": [
     "internodal tract",
@@ -120,7 +120,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-001"
+     "Phy-T201"
     ],
     "scores": {
      "syllabus": 3,
@@ -133,7 +133,7 @@
    }
   },
   {
-   "id": "T-PY2-003",
+   "id": "Phy-T203",
    "en": "Atrioventricular node",
    "fa": "گره دهلیزی-بطنی",
    "type": "semi",
@@ -149,8 +149,8 @@
     "contraction": "انقباض"
    },
    "factIds": [
-    "PY2-001",
-    "PY2-002"
+    "Phy-A192",
+    "Phy-A193"
    ],
    "aliases": [
     "AV node"
@@ -164,7 +164,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-002"
+     "Phy-T202"
     ],
     "scores": {
      "syllabus": 3,
@@ -177,7 +177,7 @@
    }
   },
   {
-   "id": "T-PY2-004",
+   "id": "Phy-T204",
    "en": "Purkinje fibers",
    "fa": "الیاف پورکنژ",
    "type": "opaque",
@@ -194,7 +194,7 @@
     "ventricles": "بطن‌ها"
    },
    "factIds": [
-    "PY2-003"
+    "Phy-A194"
    ],
    "variants": [
     "Purkinje fibres"
@@ -208,7 +208,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-003"
+     "Phy-T203"
     ],
     "scores": {
      "syllabus": 3,
@@ -221,7 +221,7 @@
    }
   },
   {
-   "id": "T-PY2-006",
+   "id": "Phy-T206",
    "en": "Plateau phase",
    "fa": "فاز پلاتو",
    "type": "semi",
@@ -239,9 +239,9 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY2-004",
-    "PY2-005",
-    "PY2-053"
+    "Phy-A195",
+    "Phy-A196",
+    "Phy-A244"
    ],
    "mnemonic": "پلاتو = فاز ۲ = ورود کلسیم",
    "audit": {
@@ -263,7 +263,7 @@
    }
   },
   {
-   "id": "T-PY2-007",
+   "id": "Phy-T207",
    "en": "Vagal tone",
    "fa": "تون واگ",
    "type": "opaque",
@@ -282,10 +282,10 @@
     "horses": "اسب‌ها"
    },
    "factIds": [
-    "PY2-048",
-    "PY2-049",
-    "PY2-052",
-    "PY2-074"
+    "Phy-A239",
+    "Phy-A240",
+    "Phy-A243",
+    "Phy-A265"
    ],
    "audit": {
     "rank": 31,
@@ -306,7 +306,7 @@
    }
   },
   {
-   "id": "T-PY2-012",
+   "id": "Phy-T212",
    "en": "Premature ventricular complex",
    "fa": "کمپلکس زودرس بطنی",
    "type": "semi",
@@ -323,8 +323,8 @@
     "dog": "سگ"
    },
    "factIds": [
-    "PY2-012",
-    "PY2-067"
+    "Phy-A203",
+    "Phy-A258"
    ],
    "abbr": "PVC",
    "aliases": [
@@ -344,7 +344,7 @@
      "Ganong 25th ch.29–30"
     ],
     "prereq": [
-     "T-PY2-009"
+     "Phy-T209"
     ],
     "scores": {
      "syllabus": 3,
@@ -357,7 +357,7 @@
    }
   },
   {
-   "id": "T-PY2-008",
+   "id": "Phy-T208",
    "en": "Sinus arrhythmia",
    "fa": "آریتمی سینوسی",
    "type": "opaque",
@@ -373,7 +373,7 @@
     "dogs": "سگ‌ها"
    },
    "factIds": [
-    "PY2-048"
+    "Phy-A239"
    ],
    "audit": {
     "rank": 52,
@@ -384,7 +384,7 @@
      "Ganong 25th ch.29–30"
     ],
     "prereq": [
-     "T-PY2-007"
+     "Phy-T207"
     ],
     "scores": {
      "syllabus": 2,
@@ -397,7 +397,7 @@
    }
   },
   {
-   "id": "T-PY2-010",
+   "id": "Phy-T210",
    "en": "PR interval",
    "fa": "فاصله PR",
    "type": "semi",
@@ -414,8 +414,8 @@
     "conduction": "هدایت"
    },
    "factIds": [
-    "PY2-010",
-    "PY2-011"
+    "Phy-A201",
+    "Phy-A202"
    ],
    "audit": {
     "rank": 53,
@@ -436,7 +436,7 @@
    }
   },
   {
-   "id": "T-PY2-005",
+   "id": "Phy-T205",
    "en": "Pacemaker potential",
    "fa": "پتانسیل پیس‌میکری",
    "type": "opaque",
@@ -453,8 +453,8 @@
     "heartbeats": "ضربان‌ها"
    },
    "factIds": [
-    "PY2-050",
-    "PY2-051"
+    "Phy-A241",
+    "Phy-A242"
    ],
    "aliases": [
     "diastolic depolarization"
@@ -468,7 +468,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-001"
+     "Phy-T201"
     ],
     "review": "⚠️ بازبینی لازم: معادل فارسی «پتانسیل پیس‌میکری» برگرفته از رایج‌ترین ترجمه است؛ در فکت‌ها معادل مستقیمی نیست",
     "scores": {
@@ -482,7 +482,7 @@
    }
   },
   {
-   "id": "T-PY2-011",
+   "id": "Phy-T211",
    "en": "Mean electrical axis",
    "fa": "محور الکتریکی قلب",
    "type": "opaque",
@@ -499,7 +499,7 @@
     "enlargement": "بزرگ‌شدگی"
    },
    "factIds": [
-    "PY2-035"
+    "Phy-A226"
    ],
    "audit": {
     "rank": 85,
@@ -510,7 +510,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-009"
+     "Phy-T209"
     ],
     "scores": {
      "syllabus": 2,
@@ -523,7 +523,7 @@
    }
   },
   {
-   "id": "T-PY2-109",
+   "id": "Phy-T309",
    "en": "Ventricular tachycardia",
    "fa": "تاکی‌کاردی بطنی",
    "type": "semi",
@@ -539,8 +539,8 @@
     "arrest": "ایست"
    },
    "factIds": [
-    "PY2-060",
-    "PY2-061"
+    "Phy-A251",
+    "Phy-A252"
    ],
    "abbr": "VT",
    "aliases": [
@@ -565,7 +565,7 @@
    }
   },
   {
-   "id": "T-PY2-110",
+   "id": "Phy-T310",
    "en": "Ventricular fibrillation",
    "fa": "فیبریلاسیون بطنی",
    "type": "semi",
@@ -581,7 +581,7 @@
     "arrest": "ایست"
    },
    "factIds": [
-    "PY2-060"
+    "Phy-A251"
    ],
    "abbr": "VF",
    "audit": {
@@ -593,7 +593,7 @@
      "Ganong 25th ch.29–30"
     ],
     "prereq": [
-     "T-PY2-109"
+     "Phy-T309"
     ],
     "scores": {
      "syllabus": 3,
@@ -606,7 +606,7 @@
    }
   },
   {
-   "id": "T-PY2-108",
+   "id": "Phy-T308",
    "en": "Bundle branch block",
    "fa": "بلوک شاخه‌ای",
    "type": "semi",
@@ -622,7 +622,7 @@
     "complex": "کمپلکس"
    },
    "factIds": [
-    "PY2-012"
+    "Phy-A203"
    ],
    "audit": {
     "rank": 106,
@@ -643,7 +643,7 @@
    }
   },
   {
-   "id": "T-PY2-111",
+   "id": "Phy-T311",
    "en": "Defibrillation",
    "fa": "دفیبریلاسیون",
    "type": "semi",
@@ -659,8 +659,8 @@
     "fibrillation": "فیبریلاسیون"
    },
    "factIds": [
-    "PY2-060",
-    "PY2-061"
+    "Phy-A251",
+    "Phy-A252"
    ],
    "forms": [
     "defibrillator"
@@ -674,7 +674,7 @@
      "Ganong 25th ch.29–30"
     ],
     "prereq": [
-     "T-PY2-110"
+     "Phy-T310"
     ],
     "scores": {
      "syllabus": 3,
@@ -687,7 +687,7 @@
    }
   },
   {
-   "id": "T-PY2-105",
+   "id": "Phy-T305",
    "en": "ST segment",
    "fa": "قطعه ST",
    "type": "semi",
@@ -705,7 +705,7 @@
     "supply": "تأمین"
    },
    "factIds": [
-    "PY2-010"
+    "Phy-A201"
    ],
    "audit": {
     "rank": 134,
@@ -726,7 +726,7 @@
    }
   },
   {
-   "id": "T-PY2-106",
+   "id": "Phy-T306",
    "en": "QT interval",
    "fa": "فاصله QT",
    "type": "semi",
@@ -743,7 +743,7 @@
     "arrhythmias": "آریتمی‌ها"
    },
    "factIds": [
-    "PY2-010"
+    "Phy-A201"
    ],
    "audit": {
     "rank": 135,
@@ -764,7 +764,7 @@
    }
   },
   {
-   "id": "T-PY2-101",
+   "id": "Phy-T301",
    "en": "Funny current",
    "fa": "جریان If",
    "type": "opaque",
@@ -781,7 +781,7 @@
     "threshold": "آستانه"
    },
    "factIds": [
-    "PY2-050"
+    "Phy-A241"
    ],
    "abbr": "If",
    "aliases": [
@@ -806,7 +806,7 @@
    }
   },
   {
-   "id": "T-PY2-102",
+   "id": "Phy-T302",
    "en": "T-type calcium channel",
    "fa": "کانال کلسیمی نوع T",
    "type": "opaque",
@@ -823,7 +823,7 @@
     "depolarization": "دپلاریزاسیون"
    },
    "factIds": [
-    "PY2-051"
+    "Phy-A242"
    ],
    "audit": {
     "rank": 165,
@@ -844,7 +844,7 @@
    }
   },
   {
-   "id": "T-PY2-103",
+   "id": "Phy-T303",
    "en": "L-type calcium channel",
    "fa": "کانال کلسیمی نوع L",
    "type": "semi",
@@ -861,8 +861,8 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY2-004",
-    "PY2-005"
+    "Phy-A195",
+    "Phy-A196"
    ],
    "audit": {
     "rank": 166,
@@ -883,7 +883,7 @@
    }
   },
   {
-   "id": "T-PY2-104",
+   "id": "Phy-T304",
    "en": "Overdrive suppression",
    "fa": "سرکوب اوردرایو",
    "type": "opaque",
@@ -922,7 +922,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-107",
+   "id": "Phy-T307",
    "en": "Einthoven's triangle",
    "fa": "مثلث آینتهوون",
    "type": "opaque",
@@ -941,7 +941,7 @@
     "axis": "محور"
    },
    "factIds": [
-    "PY2-035"
+    "Phy-A226"
    ],
    "audit": {
     "rank": 168,
@@ -962,7 +962,7 @@
    }
   },
   {
-   "id": "T-PY2-112",
+   "id": "Phy-T312",
    "en": "Cardioversion",
    "fa": "کاردیوورژن",
    "type": "semi",
@@ -977,7 +977,7 @@
     "electrocardiogram": "الکتروکاردیوگرام"
    },
    "factIds": [
-    "PY2-061"
+    "Phy-A252"
    ],
    "audit": {
     "rank": 169,
@@ -988,7 +988,7 @@
      "Ganong 25th ch.29–30"
     ],
     "prereq": [
-     "T-PY2-111"
+     "Phy-T311"
     ],
     "scores": {
      "syllabus": 2,

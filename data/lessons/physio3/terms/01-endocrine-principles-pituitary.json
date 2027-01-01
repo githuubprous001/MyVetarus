@@ -4,7 +4,7 @@
  "topic": "physio3.s1",
  "terms": [
   {
-   "id": "T-PY3-001",
+   "id": "Phy-T401",
    "en": "Hypophyseal portal system",
    "fa": "دستگاه باب هیپوفیزی",
    "type": "opaque",
@@ -47,7 +47,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-005",
+   "id": "Phy-T405",
    "en": "Tropic hormone",
    "fa": "هورمون تروپیک",
    "type": "semi",
@@ -65,8 +65,8 @@
     "falls": "افت می‌کند"
    },
    "factIds": [
-    "PY3-013",
-    "PY3-015"
+    "Phy-A394",
+    "Phy-A396"
    ],
    "variants": [
     "trophic hormone"
@@ -91,7 +91,7 @@
    }
   },
   {
-   "id": "T-PY3-062",
+   "id": "Phy-T462",
    "en": "Gonadotropin",
    "fa": "گنادوتروپین",
    "type": "opaque",
@@ -110,7 +110,7 @@
     "subunits": "زیرواحدها"
    },
    "factIds": [
-    "PY3-013"
+    "Phy-A394"
    ],
    "audit": {
     "rank": 17,
@@ -122,7 +122,7 @@
      "Cunningham ch.35*"
     ],
     "prereq": [
-     "T-PY3-061"
+     "Phy-T461"
     ],
     "scores": {
      "syllabus": 3,
@@ -135,7 +135,7 @@
    }
   },
   {
-   "id": "T-PY3-008",
+   "id": "Phy-T408",
    "en": "Proopiomelanocortin",
    "fa": "پرواوپیومالانوکورتین",
    "type": "opaque",
@@ -153,7 +153,7 @@
     "peptides": "پپتیدها"
    },
    "factIds": [
-    "PY3-013"
+    "Phy-A394"
    ],
    "abbr": "POMC",
    "audit": {
@@ -176,7 +176,7 @@
    }
   },
   {
-   "id": "T-PY3-003",
+   "id": "Phy-T403",
    "en": "Neurosecretory cell",
    "fa": "سلول نوروسکرتوری",
    "type": "opaque",
@@ -195,8 +195,8 @@
     "pituitary": "هیپوفیز"
    },
    "factIds": [
-    "PY3-008",
-    "PY3-024"
+    "Phy-A389",
+    "Phy-A405"
    ],
    "aliases": [
     "neuroendocrine cell"
@@ -222,7 +222,7 @@
    }
   },
   {
-   "id": "T-PY3-006",
+   "id": "Phy-T406",
    "en": "Somatotroph",
    "fa": "سوماتوتروف",
    "type": "opaque",
@@ -240,8 +240,8 @@
     "hormone": "هورمون"
    },
    "factIds": [
-    "PY3-009",
-    "PY3-039"
+    "Phy-A390",
+    "Phy-A420"
    ],
    "variants": [
     "somatotrope"
@@ -266,7 +266,7 @@
    }
   },
   {
-   "id": "T-PY3-010",
+   "id": "Phy-T410",
    "en": "Insulin-like growth factor-1",
    "fa": "عامل رشد شبه‌انسولین ۱",
    "type": "semi",
@@ -285,9 +285,9 @@
     "signaling": "پیام‌رسانی"
    },
    "factIds": [
-    "PY3-009",
-    "PY3-039",
-    "PY3-174"
+    "Phy-A390",
+    "Phy-A420",
+    "Phy-A555"
    ],
    "abbr": "IGF-1",
    "audit": {
@@ -300,7 +300,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-006"
+     "Phy-T406"
     ],
     "scores": {
      "syllabus": 3,
@@ -313,7 +313,7 @@
    }
   },
   {
-   "id": "T-PY3-007",
+   "id": "Phy-T407",
    "en": "Lactotroph",
    "fa": "لاکتوتروف",
    "type": "opaque",
@@ -330,7 +330,7 @@
     "withdrawn": "برداشته شود"
    },
    "factIds": [
-    "PY3-007"
+    "Phy-A388"
    ],
    "variants": [
     "lactotrope"
@@ -345,7 +345,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-006"
+     "Phy-T406"
     ],
     "scores": {
      "syllabus": 3,
@@ -358,7 +358,7 @@
    }
   },
   {
-   "id": "T-PY3-009",
+   "id": "Phy-T409",
    "en": "Corticotroph",
    "fa": "کورتیکوتروف",
    "type": "opaque",
@@ -376,8 +376,8 @@
     "release": "آزادسازی"
    },
    "factIds": [
-    "PY3-013",
-    "PY3-037"
+    "Phy-A394",
+    "Phy-A418"
    ],
    "variants": [
     "corticotrope"
@@ -392,7 +392,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-008"
+     "Phy-T408"
     ],
     "scores": {
      "syllabus": 3,
@@ -405,7 +405,7 @@
    }
   },
   {
-   "id": "T-PY3-002",
+   "id": "Phy-T402",
    "en": "Median eminence",
    "fa": "برجستگی میانی",
    "type": "opaque",
@@ -433,7 +433,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-001"
+     "Phy-T401"
     ],
     "scores": {
      "syllabus": 3,
@@ -447,7 +447,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-004",
+   "id": "Phy-T404",
    "en": "Neurophysin",
    "fa": "نوروفیزین",
    "type": "opaque",
@@ -475,7 +475,7 @@
      "Cunningham ch.43*"
     ],
     "prereq": [
-     "T-PY3-003"
+     "Phy-T403"
     ],
     "scores": {
      "syllabus": 2,
@@ -489,7 +489,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-108",
+   "id": "Phy-T508",
    "en": "Growth hormone-releasing hormone",
    "fa": "هورمون آزادکننده‌ی هورمون رشد",
    "type": "semi",
@@ -507,7 +507,7 @@
     "release": "رهایش"
    },
    "factIds": [
-    "PY3-018"
+    "Phy-A399"
    ],
    "abbr": "GHRH",
    "audit": {
@@ -520,7 +520,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-006"
+     "Phy-T406"
     ],
     "scores": {
      "syllabus": 2,
@@ -533,7 +533,7 @@
    }
   },
   {
-   "id": "T-PY3-109",
+   "id": "Phy-T509",
    "en": "Somatostatin",
    "fa": "سوماتواستاتین",
    "type": "opaque",
@@ -551,8 +551,8 @@
     "islets": "جزایر"
    },
    "factIds": [
-    "PY3-018",
-    "PY3-059"
+    "Phy-A399",
+    "Phy-A440"
    ],
    "audit": {
     "rank": 70,
@@ -563,7 +563,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-108"
+     "Phy-T508"
     ],
     "scores": {
      "syllabus": 3,
@@ -576,7 +576,7 @@
    }
   },
   {
-   "id": "T-PY3-105",
+   "id": "Phy-T505",
    "en": "Pulsatile secretion",
    "fa": "ترشح پالسی",
    "type": "semi",
@@ -594,8 +594,8 @@
     "fsh": "FSH"
    },
    "factIds": [
-    "PY3-027",
-    "PY3-172"
+    "Phy-A408",
+    "Phy-A553"
    ],
    "audit": {
     "rank": 96,
@@ -606,7 +606,7 @@
      "Cunningham ch.33*"
     ],
     "learnedEarlier": [
-     "T-PY3-061"
+     "Phy-T461"
     ],
     "scores": {
      "syllabus": 3,
@@ -619,7 +619,7 @@
    }
   },
   {
-   "id": "T-PY3-128",
+   "id": "Phy-T528",
    "en": "Melatonin",
    "fa": "ملاتونین",
    "type": "opaque",
@@ -635,8 +635,8 @@
     "secretion": "ترشح"
    },
    "factIds": [
-    "PY3-012",
-    "PY3-153"
+    "Phy-A393",
+    "Phy-A534"
    ],
    "audit": {
     "rank": 98,
@@ -657,7 +657,7 @@
    }
   },
   {
-   "id": "T-PY3-110",
+   "id": "Phy-T510",
    "en": "Acromegaly",
    "fa": "آکرومگالی",
    "type": "opaque",
@@ -673,8 +673,8 @@
     "diabetics": "دیابتی‌ها"
    },
    "factIds": [
-    "PY3-009",
-    "PY3-018"
+    "Phy-A390",
+    "Phy-A399"
    ],
    "audit": {
     "rank": 109,
@@ -686,7 +686,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-006"
+     "Phy-T406"
     ],
     "scores": {
      "syllabus": 2,
@@ -699,7 +699,7 @@
    }
   },
   {
-   "id": "T-PY3-102",
+   "id": "Phy-T502",
    "en": "Receptor downregulation",
    "fa": "کاهش‌تنظیمی گیرنده",
    "type": "semi",
@@ -741,7 +741,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-106",
+   "id": "Phy-T506",
    "en": "Pars intermedia",
    "fa": "بخش میانی هیپوفیز",
    "type": "opaque",
@@ -770,7 +770,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-008"
+     "Phy-T408"
     ],
     "scores": {
      "syllabus": 2,
@@ -784,7 +784,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-107",
+   "id": "Phy-T507",
    "en": "Melanocyte-stimulating hormone",
    "fa": "هورمون محرک ملانوسیت",
    "type": "semi",
@@ -810,7 +810,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-106"
+     "Phy-T506"
     ],
     "scores": {
      "syllabus": 2,
@@ -824,7 +824,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-111",
+   "id": "Phy-T511",
    "en": "Arginine vasotocin",
    "fa": "آرژنین وازوتوسین",
    "type": "opaque",
@@ -839,7 +839,7 @@
     "dehydrated": "کم‌آب"
    },
    "factIds": [
-    "PY3-008"
+    "Phy-A389"
    ],
    "abbr": "AVT",
    "audit": {
@@ -861,7 +861,7 @@
    }
   },
   {
-   "id": "T-PY3-112",
+   "id": "Phy-T512",
    "en": "Mesotocin",
    "fa": "مزوتوسین",
    "type": "opaque",
@@ -877,7 +877,7 @@
     "acid": "اسید"
    },
    "factIds": [
-    "PY3-030"
+    "Phy-A411"
    ],
    "audit": {
     "rank": 199,
@@ -888,7 +888,7 @@
      "Guyton 13th ch.76"
     ],
     "prereq": [
-     "T-PY3-111"
+     "Phy-T511"
     ],
     "scores": {
      "syllabus": 2,

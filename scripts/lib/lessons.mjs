@@ -3,6 +3,7 @@
 // مرجع قوانین: docs/PROMPT-LESSON-JSON.md (همان کدهای M/T/F/B زیر در آن توضیح داده شده‌اند).
 // اعتبارسنجی دو لایه است: (۱) بررسی خام فایل‌ها با پیام‌های دقیق  (۲) بارگذاری با همان loader برنامه (content/lesson-json.js)
 // ============================================================
+import { termIdPattern, factIdPattern, termIdShape } from '../../core/ids.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadLessonDir, LESSON_SCHEMA, baseOf } from '../../content/lesson-json.js';
@@ -21,7 +22,7 @@ export const FACT_FORBIDDEN = {
   terms: 'پیوند فقط سمت اصطلاح (factIds) ذخیره می‌شود', termIds: 'پیوند فقط سمت اصطلاح (factIds) ذخیره می‌شود', termsApproved: 'پیوند فقط سمت اصطلاح ذخیره می‌شود',
   termsProposed: 'پیوند فقط سمت اصطلاح ذخیره می‌شود', section: 'مبحث از فایل مشخص می‌شود', sectionIndex: 'مبحث از فایل مشخص می‌شود', contentHash: 'خودکار محاسبه می‌شود', metaHash: 'خودکار محاسبه می‌شود',
 };
-const ID_PREFIX = /^[A-Z][A-Z0-9]{0,3}$/;
+const ID_PREFIX = /^[A-Z][A-Za-z0-9]{0,3}$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const pad2 = n => String(n).padStart(2, '0');
 
@@ -127,7 +128,7 @@ export async function checkLesson(sub, { root = ROOT, loadApp = true } = {}) {
   }
 
   // ---------- T: اصطلاحات ----------
-  const termIdRe = new RegExp(sub.termIds === 'legacy' ? `^${TP}-T\\d{3}$` : `^T-${TP}-\\d{3}$`), factIdRe = new RegExp(`^${FP}-\\d{3,4}$`);
+  const termIdRe = termIdPattern(sub), factIdRe = factIdPattern(sub);
   const terms = [], facts = [];
   const termTopic = new Map(), factTopic = new Map();
   for (const { n, topic, rel } of termFiles) {
@@ -143,7 +144,7 @@ export async function checkLesson(sub, { root = ROOT, loadApp = true } = {}) {
         if (TERM_REQUIRED.includes(k) || TERM_OPTIONAL.includes(k)) continue;
         if (TERM_LEGACY[k]) add('E', 'T06', w, `فیلد قدیمی «${k}» → ${TERM_LEGACY[k]}`); else add('W', 'T07', w, `فیلد ناشناخته «${k}»`);
       }
-      if (t.id !== undefined && !termIdRe.test(t.id)) add('E', 'T02', w, `شناسه باید ${sub.termIds === 'legacy' ? `${TP}-TNNN` : `T-${TP}-NNN`} باشد (فعلاً «${t.id}»)`);
+      if (t.id !== undefined && !termIdRe.test(t.id)) add('E', 'T02', w, `شناسه باید ${termIdShape(sub)} باشد (فعلاً «${t.id}»)`);
       if (termTopic.has(t.id)) add('E', 'T03', w, `شناسه‌ی تکراری (قبلاً در «${termTopic.get(t.id)}»)`); else termTopic.set(t.id, rel);
       for (const k of ['en', 'fa', 'definition', 'usage']) if (t[k] !== undefined && !isStr(t[k])) add('E', 'T04', w, `«${k}» باید متن غیرخالی باشد`);
       if (t.type !== undefined && !TERM_TYPES.includes(t.type)) add('E', 'T05', w, `type باید یکی از ${TERM_TYPES.join('|')} باشد`);
@@ -156,7 +157,7 @@ export async function checkLesson(sub, { root = ROOT, loadApp = true } = {}) {
         if (Array.isArray(t[k]) && !t[k].length) add('W', 'T15', w, `«${k}» خالی است؛ حذفش کن`);
         else if (t[k] !== undefined && !isStrArr(t[k])) add('E', 'T04', w, `«${k}» باید آرایه‌ی متن باشد`);
       }
-      const abbrObj = k => k === 'abbr' && sub.termIds === 'legacy' && isStr(t.abbr?.short) && isStr(t.abbr?.full);
+      const abbrObj = k => k === 'abbr' && sub.abbrObject && isStr(t.abbr?.short) && isStr(t.abbr?.full);
       for (const k of ['contextMeaning', 'mnemonic', 'abbr', 'plural', 'senseLabel']) {
         if (abbrObj(k)) continue;
         if (t[k] === '') add('W', 'T15', w, `«${k}» خالی است؛ فیلد را حذف کن`);

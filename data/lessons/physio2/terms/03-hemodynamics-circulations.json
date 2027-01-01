@@ -4,7 +4,7 @@
  "topic": "physio2.s3",
  "terms": [
   {
-   "id": "T-PY2-033",
+   "id": "Phy-T233",
    "en": "Starling forces",
    "fa": "نیروهای استارلینگ",
    "type": "opaque",
@@ -21,8 +21,8 @@
     "capillary": "مویرگ"
    },
    "factIds": [
-    "PY2-030",
-    "PY2-062"
+    "Phy-A221",
+    "Phy-A253"
    ],
    "audit": {
     "rank": 10,
@@ -43,7 +43,7 @@
    }
   },
   {
-   "id": "T-PY2-035",
+   "id": "Phy-T235",
    "en": "Autoregulation",
    "fa": "خودتنظیمی",
    "type": "opaque",
@@ -61,9 +61,9 @@
     "changes": "تغییر می‌کند"
    },
    "factIds": [
-    "PY2-021",
-    "PY2-027",
-    "PY2-171"
+    "Phy-A212",
+    "Phy-A218",
+    "Phy-A362"
    ],
    "faAliases": [
     "اتورگولاسیون"
@@ -88,7 +88,7 @@
    }
   },
   {
-   "id": "T-PY2-027",
+   "id": "Phy-T227",
    "en": "Peripheral resistance",
    "fa": "مقاومت محیطی",
    "type": "transparent",
@@ -104,7 +104,7 @@
     "pressure": "فشار"
    },
    "factIds": [
-    "PY2-031"
+    "Phy-A222"
    ],
    "abbr": "TPR",
    "aliases": [
@@ -129,7 +129,7 @@
    }
   },
   {
-   "id": "T-PY2-028",
+   "id": "Phy-T228",
    "en": "Poiseuille's law",
    "fa": "قانون پوازیه",
    "type": "opaque",
@@ -146,7 +146,7 @@
     "flow": "جریان"
    },
    "factIds": [
-    "PY2-031"
+    "Phy-A222"
    ],
    "aliases": [
     "Hagen-Poiseuille law"
@@ -160,7 +160,7 @@
      "Guyton 13th Unit IV (ch.14–24)"
     ],
     "prereq": [
-     "T-PY2-027"
+     "Phy-T227"
     ],
     "scores": {
      "syllabus": 3,
@@ -173,7 +173,7 @@
    }
   },
   {
-   "id": "T-PY2-034",
+   "id": "Phy-T234",
    "en": "Oncotic pressure",
    "fa": "فشار انکوتیک",
    "type": "semi",
@@ -192,8 +192,8 @@
     "loss": "خروج"
    },
    "factIds": [
-    "PY2-062",
-    "PY2-140"
+    "Phy-A253",
+    "Phy-A331"
    ],
    "aliases": [
     "colloid osmotic pressure"
@@ -207,7 +207,7 @@
      "Guyton 13th Unit IV (ch.14–24)"
     ],
     "prereq": [
-     "T-PY2-033"
+     "Phy-T233"
     ],
     "scores": {
      "syllabus": 3,
@@ -220,7 +220,7 @@
    }
   },
   {
-   "id": "T-PY2-039",
+   "id": "Phy-T239",
    "en": "Coronary reserve",
    "fa": "ذخیره کرونری",
    "type": "semi",
@@ -239,8 +239,8 @@
     "exercise": "ورزش"
    },
    "factIds": [
-    "PY2-025",
-    "PY2-043"
+    "Phy-A216",
+    "Phy-A234"
    ],
    "audit": {
     "rank": 39,
@@ -261,7 +261,7 @@
    }
   },
   {
-   "id": "T-PY2-026",
+   "id": "Phy-T226",
    "en": "Mean arterial pressure",
    "fa": "فشار متوسط شریانی",
    "type": "semi",
@@ -280,7 +280,7 @@
     "brain": "مغز"
    },
    "factIds": [
-    "PY2-013"
+    "Phy-A204"
    ],
    "abbr": "MAP",
    "audit": {
@@ -302,7 +302,7 @@
    }
   },
   {
-   "id": "T-PY2-029",
+   "id": "Phy-T229",
    "en": "Reynolds number",
    "fa": "عدد رینولدز",
    "type": "opaque",
@@ -319,8 +319,8 @@
     "turbulent": "آشفته"
    },
    "factIds": [
-    "PY2-033",
-    "PY2-034"
+    "Phy-A224",
+    "Phy-A225"
    ],
    "audit": {
     "rank": 58,
@@ -341,7 +341,7 @@
    }
   },
   {
-   "id": "T-PY2-037",
+   "id": "Phy-T237",
    "en": "Active hyperemia",
    "fa": "پرخونی فعال",
    "type": "transparent",
@@ -358,8 +358,8 @@
     "seconds": "چند ثانیه"
    },
    "factIds": [
-    "PY2-022",
-    "PY2-029"
+    "Phy-A213",
+    "Phy-A220"
    ],
    "variants": [
     "active hyperaemia"
@@ -373,7 +373,7 @@
      "Guyton 13th Unit IV (ch.14–24)"
     ],
     "prereq": [
-     "T-PY2-035"
+     "Phy-T235"
     ],
     "scores": {
      "syllabus": 3,
@@ -386,7 +386,7 @@
    }
   },
   {
-   "id": "T-PY2-040",
+   "id": "Phy-T240",
    "en": "Shunt",
    "fa": "شنت",
    "type": "opaque",
@@ -402,9 +402,9 @@
     "shunt": "شنت"
    },
    "factIds": [
-    "PY2-041",
-    "PY2-042",
-    "PY2-122"
+    "Phy-A232",
+    "Phy-A233",
+    "Phy-A313"
    ],
    "senseLabel": "در گردش خون جنینی",
    "moreSenses": [
@@ -445,7 +445,7 @@
    }
   },
   {
-   "id": "T-PY2-036",
+   "id": "Phy-T236",
    "en": "Myogenic response",
    "fa": "پاسخ میوژنیک",
    "type": "opaque",
@@ -460,8 +460,8 @@
     "arteriole": "شریانچه"
    },
    "factIds": [
-    "PY2-021",
-    "PY2-171"
+    "Phy-A212",
+    "Phy-A362"
    ],
    "faAliases": [
     "تنظیم میوژنیک"
@@ -475,7 +475,7 @@
      "Guyton 13th Unit IV (ch.14–24)"
     ],
     "prereq": [
-     "T-PY2-035"
+     "Phy-T235"
     ],
     "scores": {
      "syllabus": 2,
@@ -488,7 +488,7 @@
    }
   },
   {
-   "id": "T-PY2-038",
+   "id": "Phy-T238",
    "en": "Endothelin",
    "fa": "اندوتلین",
    "type": "opaque",
@@ -505,7 +505,7 @@
     "vasoconstriction": "تنگی رگ"
    },
    "factIds": [
-    "PY2-024"
+    "Phy-A215"
    ],
    "audit": {
     "rank": 87,
@@ -526,7 +526,7 @@
    }
   },
   {
-   "id": "T-PY2-118",
+   "id": "Phy-T318",
    "en": "Murmur",
    "fa": "سوفل",
    "type": "opaque",
@@ -543,11 +543,11 @@
     "valve": "دریچه"
    },
    "factIds": [
-    "PY2-033",
-    "PY2-034",
-    "PY2-042",
-    "PY2-009",
-    "PY2-040"
+    "Phy-A224",
+    "Phy-A225",
+    "Phy-A233",
+    "Phy-A200",
+    "Phy-A231"
    ],
    "faAliases": [
     "سوفل قلبی"
@@ -571,7 +571,7 @@
    }
   },
   {
-   "id": "T-PY2-125",
+   "id": "Phy-T325",
    "en": "Pulse pressure",
    "fa": "فشار نبض",
    "type": "transparent",
@@ -587,7 +587,7 @@
     "stenosis": "تنگی"
    },
    "factIds": [
-    "PY2-014"
+    "Phy-A205"
    ],
    "audit": {
     "rank": 108,
@@ -608,7 +608,7 @@
    }
   },
   {
-   "id": "T-PY2-120",
+   "id": "Phy-T320",
    "en": "Fetal circulation",
    "fa": "گردش خون جنینی",
    "type": "semi",
@@ -626,8 +626,8 @@
     "shunts": "شنت‌ها"
    },
    "factIds": [
-    "PY2-041",
-    "PY2-042"
+    "Phy-A232",
+    "Phy-A233"
    ],
    "variants": [
     "foetal circulation"
@@ -651,7 +651,7 @@
    }
   },
   {
-   "id": "T-PY2-124",
+   "id": "Phy-T324",
    "en": "Skeletal muscle pump",
    "fa": "پمپ عضله اسکلتی",
    "type": "semi",
@@ -669,8 +669,8 @@
     "walking": "راه رفتن"
    },
    "factIds": [
-    "PY2-029",
-    "PY2-046"
+    "Phy-A220",
+    "Phy-A237"
    ],
    "aliases": [
     "muscle pump"
@@ -694,7 +694,7 @@
    }
   },
   {
-   "id": "T-PY2-133",
+   "id": "Phy-T333",
    "en": "Lymphatic pump",
    "fa": "پمپ لنفاوی",
    "type": "semi",
@@ -712,7 +712,7 @@
     "valves": "دریچه‌ها"
    },
    "factIds": [
-    "PY2-045"
+    "Phy-A236"
    ],
    "audit": {
     "rank": 114,
@@ -733,7 +733,7 @@
    }
   },
   {
-   "id": "T-PY2-123",
+   "id": "Phy-T323",
    "en": "Capacitance vessel",
    "fa": "رگ ظرفیتی",
    "type": "semi",
@@ -770,7 +770,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-126",
+   "id": "Phy-T326",
    "en": "Coronary perfusion pressure",
    "fa": "فشار پرفیوژن کرونری",
    "type": "semi",
@@ -786,7 +786,7 @@
     "perfusion": "پرفیوژن"
    },
    "factIds": [
-    "PY2-025"
+    "Phy-A216"
    ],
    "audit": {
     "rank": 141,
@@ -807,7 +807,7 @@
    }
   },
   {
-   "id": "T-PY2-149",
+   "id": "Phy-T349",
    "en": "Pulmonary vascular resistance",
    "fa": "مقاومت عروق ریوی",
    "type": "semi",
@@ -827,7 +827,7 @@
     "rises": "بالا می‌رود"
    },
    "factIds": [
-    "PY2-026"
+    "Phy-A217"
    ],
    "audit": {
     "rank": 150,
@@ -847,7 +847,7 @@
    }
   },
   {
-   "id": "T-PY2-114",
+   "id": "Phy-T314",
    "en": "Dicrotic notch",
    "fa": "بریدگی دایکروتیک",
    "type": "opaque",
@@ -886,7 +886,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-117",
+   "id": "Phy-T317",
    "en": "Windkessel effect",
    "fa": "اثر ویندکسل",
    "type": "opaque",
@@ -923,7 +923,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-129",
+   "id": "Phy-T329",
    "en": "Shear stress",
    "fa": "تنش برشی",
    "type": "semi",
@@ -942,7 +942,7 @@
     "oxide": "اکسید"
    },
    "factIds": [
-    "PY2-023"
+    "Phy-A214"
    ],
    "audit": {
     "rank": 175,
@@ -963,7 +963,7 @@
    }
   },
   {
-   "id": "T-PY2-130",
+   "id": "Phy-T330",
    "en": "Reactive hyperemia",
    "fa": "پرخونی واکنشی",
    "type": "semi",
@@ -980,7 +980,7 @@
     "occlusion": "انسداد"
    },
    "factIds": [
-    "PY2-022"
+    "Phy-A213"
    ],
    "variants": [
     "reactive hyperaemia"
@@ -1004,7 +1004,7 @@
    }
   },
   {
-   "id": "T-PY2-131",
+   "id": "Phy-T331",
    "en": "Precapillary sphincter",
    "fa": "اسفنکتر پیش‌مویرگی",
    "type": "opaque",
@@ -1040,7 +1040,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-132",
+   "id": "Phy-T332",
    "en": "Vasomotion",
    "fa": "وازوموشن",
    "type": "opaque",
@@ -1078,7 +1078,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-134",
+   "id": "Phy-T334",
    "en": "Safety factor against edema",
    "fa": "ضریب اطمینان در برابر ادم",
    "type": "opaque",
@@ -1098,7 +1098,7 @@
     "rises": "افزایش‌ها"
    },
    "factIds": [
-    "PY2-062"
+    "Phy-A253"
    ],
    "contextMeaning": "ضریب اطمینان",
    "audit": {

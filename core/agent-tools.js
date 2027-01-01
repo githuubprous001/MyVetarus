@@ -208,7 +208,7 @@ export const TOOLS = [
       parameters: {
         type: 'object',
         properties: {
-          query: { type: 'string', description: 'عبارت جستجو (فارسی یا انگلیسی یا شناسه مثل PY1-012)' },
+          query: { type: 'string', description: 'عبارت جستجو (فارسی یا انگلیسی یا شناسه مثل Phy-A012)' },
           types: { type: 'array', items: { type: 'string', enum: ['term', 'fact'] }, description: 'نوع نتیجه؛ پیش‌فرض هر دو' },
           courseId: { type: 'string', description: 'شناسه درس (اختیاری؛ پیش‌فرض درس فعلی)' },
           level: { type: 'string', enum: ['basic', 'challenge'], description: 'فقط برای چکیده' },
@@ -227,7 +227,7 @@ export const TOOLS = [
         type: 'object',
         properties: {
           type: { type: 'string', enum: ['fact', 'term'] },
-          id: { type: 'string', description: 'شناسه، مثلاً PY1-012 یا PY1-T027' }
+          id: { type: 'string', description: 'شناسه، مثلاً Phy-A012 یا Phy-T027' }
         },
         required: ['type', 'id']
       }

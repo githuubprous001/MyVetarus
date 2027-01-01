@@ -4,7 +4,7 @@
  "topic": "physio3.s7",
  "terms": [
   {
-   "id": "T-PY3-063",
+   "id": "Phy-T463",
    "en": "Spermatogenesis",
    "fa": "اسپرماتوژنز",
    "type": "semi",
@@ -22,11 +22,11 @@
     "quality": "کیفیت"
    },
    "factIds": [
-    "PY3-122",
-    "PY3-124",
-    "PY3-178",
-    "PY3-194",
-    "PY3-196"
+    "Phy-A503",
+    "Phy-A505",
+    "Phy-A559",
+    "Phy-A575",
+    "Phy-A577"
    ],
    "faAliases": [
     "اسپرم‌زایی"
@@ -40,7 +40,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-062"
+     "Phy-T462"
     ],
     "scores": {
      "syllabus": 3,
@@ -53,7 +53,7 @@
    }
   },
   {
-   "id": "T-PY3-064",
+   "id": "Phy-T464",
    "en": "Spermiogenesis",
    "fa": "اسپرمیوژنز",
    "type": "opaque",
@@ -78,7 +78,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-063"
+     "Phy-T463"
     ],
     "scores": {
      "syllabus": 3,
@@ -92,7 +92,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-065",
+   "id": "Phy-T465",
    "en": "Spermiation",
    "fa": "اسپرمیاسیون",
    "type": "opaque",
@@ -120,7 +120,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-064"
+     "Phy-T464"
     ],
     "scores": {
      "syllabus": 3,
@@ -134,7 +134,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-066",
+   "id": "Phy-T466",
    "en": "Sertoli cell",
    "fa": "سلول سرتولی",
    "type": "opaque",
@@ -151,8 +151,8 @@
     "spermiation": "اسپرمیاسیون"
    },
    "factIds": [
-    "PY3-121",
-    "PY3-123"
+    "Phy-A502",
+    "Phy-A504"
    ],
    "audit": {
     "rank": 19,
@@ -163,7 +163,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-065"
+     "Phy-T465"
     ],
     "scores": {
      "syllabus": 3,
@@ -176,7 +176,7 @@
    }
   },
   {
-   "id": "T-PY3-067",
+   "id": "Phy-T467",
    "en": "Blood-testis barrier",
    "fa": "سد خونی-بیضه‌ای",
    "type": "opaque",
@@ -203,7 +203,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-066"
+     "Phy-T466"
     ],
     "scores": {
      "syllabus": 3,
@@ -217,7 +217,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-068",
+   "id": "Phy-T468",
    "en": "Leydig cell",
    "fa": "سلول لیدیگ",
    "type": "opaque",
@@ -234,10 +234,10 @@
     "boar": "گراز"
    },
    "factIds": [
-    "PY3-120",
-    "PY3-121",
-    "PY3-167",
-    "PY3-194"
+    "Phy-A501",
+    "Phy-A502",
+    "Phy-A548",
+    "Phy-A575"
    ],
    "audit": {
     "rank": 20,
@@ -248,7 +248,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-067"
+     "Phy-T467"
     ],
     "scores": {
      "syllabus": 3,
@@ -261,7 +261,7 @@
    }
   },
   {
-   "id": "T-PY3-069",
+   "id": "Phy-T469",
    "en": "Androgen-binding protein",
    "fa": "پروتئین متصل‌شونده به آندروژن",
    "type": "opaque",
@@ -288,7 +288,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-068"
+     "Phy-T468"
     ],
     "scores": {
      "syllabus": 3,
@@ -302,7 +302,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-070",
+   "id": "Phy-T470",
    "en": "Inhibin",
    "fa": "اینهیبین",
    "type": "opaque",
@@ -320,10 +320,10 @@
     "fsh": "FSH"
    },
    "factIds": [
-    "PY3-121",
-    "PY3-123",
-    "PY3-167",
-    "PY3-187"
+    "Phy-A502",
+    "Phy-A504",
+    "Phy-A548",
+    "Phy-A568"
    ],
    "audit": {
     "rank": 21,
@@ -335,7 +335,7 @@
      "Cunningham ch.35*"
     ],
     "prereq": [
-     "T-PY3-069"
+     "Phy-T469"
     ],
     "scores": {
      "syllabus": 3,
@@ -348,7 +348,7 @@
    }
   },
   {
-   "id": "T-PY3-071",
+   "id": "Phy-T471",
    "en": "Epididymal sperm maturation",
    "fa": "بلوغ اسپرم در اپیدیدیم",
    "type": "semi",
@@ -367,7 +367,7 @@
     "epididymis": "اپیدیدیم"
    },
    "factIds": [
-    "PY3-125"
+    "Phy-A506"
    ],
    "audit": {
     "rank": 85,
@@ -378,7 +378,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-065"
+     "Phy-T465"
     ],
     "scores": {
      "syllabus": 3,
@@ -391,7 +391,7 @@
    }
   },
   {
-   "id": "T-PY3-161",
+   "id": "Phy-T561",
    "en": "Testicular thermoregulation",
    "fa": "تنظیم دمای بیضه",
    "type": "semi",
@@ -408,9 +408,9 @@
     "declines": "کاهش می‌یابد"
    },
    "factIds": [
-    "PY3-124",
-    "PY3-158",
-    "PY3-159"
+    "Phy-A505",
+    "Phy-A539",
+    "Phy-A540"
    ],
    "audit": {
     "rank": 114,
@@ -421,7 +421,7 @@
      "Cunningham ch.40*"
     ],
     "learnedEarlier": [
-     "T-PY3-063"
+     "Phy-T463"
     ],
     "scores": {
      "syllabus": 2,
@@ -434,7 +434,7 @@
    }
   },
   {
-   "id": "T-PY3-162",
+   "id": "Phy-T562",
    "en": "Cryptorchidism",
    "fa": "کریپتورکیدیسم",
    "type": "opaque",
@@ -452,7 +452,7 @@
     "behavior": "رفتار"
    },
    "factIds": [
-    "PY3-159"
+    "Phy-A540"
    ],
    "forms": [
     "cryptorchid"
@@ -466,7 +466,7 @@
      "Cunningham ch.40*"
     ],
     "prereq": [
-     "T-PY3-161"
+     "Phy-T561"
     ],
     "scores": {
      "syllabus": 2,
@@ -479,7 +479,7 @@
    }
   },
   {
-   "id": "T-PY3-163",
+   "id": "Phy-T563",
    "en": "Seminal plasma",
    "fa": "پلاسمای منی",
    "type": "semi",
@@ -496,8 +496,8 @@
     "bull": "گاو نر"
    },
    "factIds": [
-    "PY3-126",
-    "PY3-127"
+    "Phy-A507",
+    "Phy-A508"
    ],
    "audit": {
     "rank": 163,
@@ -518,7 +518,7 @@
    }
   },
   {
-   "id": "T-PY3-165",
+   "id": "Phy-T565",
    "en": "SRY",
    "fa": "ژن SRY",
    "type": "opaque",
@@ -536,7 +536,7 @@
     "xy": "XY"
    },
    "factIds": [
-    "PY3-168"
+    "Phy-A549"
    ],
    "abbr": "SRY",
    "audit": {
@@ -559,7 +559,7 @@
    }
   },
   {
-   "id": "T-PY3-166",
+   "id": "Phy-T566",
    "en": "Anti-Müllerian hormone",
    "fa": "هورمون ضدمولری",
    "type": "opaque",
@@ -579,8 +579,8 @@
     "has": "دارد"
    },
    "factIds": [
-    "PY3-168",
-    "PY3-175"
+    "Phy-A549",
+    "Phy-A556"
    ],
    "abbr": "AMH",
    "audit": {
@@ -593,7 +593,7 @@
      "Cunningham ch.35*"
     ],
     "prereq": [
-     "T-PY3-165"
+     "Phy-T565"
     ],
     "scores": {
      "syllabus": 2,
@@ -606,7 +606,7 @@
    }
   },
   {
-   "id": "T-PY3-167",
+   "id": "Phy-T567",
    "en": "Dihydrotestosterone",
    "fa": "دی‌هیدروتستوسترون",
    "type": "opaque",
@@ -624,7 +624,7 @@
     "genitalia": "دستگاه تناسلی"
    },
    "factIds": [
-    "PY3-168"
+    "Phy-A549"
    ],
    "abbr": "DHT",
    "audit": {
@@ -637,7 +637,7 @@
      "Cunningham ch.35*"
     ],
     "prereq": [
-     "T-PY3-166"
+     "Phy-T566"
     ],
     "scores": {
      "syllabus": 2,
@@ -650,7 +650,7 @@
    }
   },
   {
-   "id": "T-PY3-168",
+   "id": "Phy-T568",
    "en": "Wolffian duct",
    "fa": "مجرای ولف",
    "type": "opaque",
@@ -667,8 +667,8 @@
     "mullerian": "مولر"
    },
    "factIds": [
-    "PY3-122",
-    "PY3-168"
+    "Phy-A503",
+    "Phy-A549"
    ],
    "aliases": [
     "mesonephric duct"
@@ -686,8 +686,8 @@
      "Cunningham ch.35*"
     ],
     "learnedEarlier": [
-     "T-PY3-165",
-     "T-PY3-166"
+     "Phy-T565",
+     "Phy-T566"
     ],
     "scores": {
      "syllabus": 2,
@@ -700,7 +700,7 @@
    }
   },
   {
-   "id": "T-PY3-172",
+   "id": "Phy-T572",
    "en": "Activin",
    "fa": "اکتیوین",
    "type": "opaque",
@@ -719,7 +719,7 @@
     "ways": "راه‌ها"
    },
    "factIds": [
-    "PY3-123"
+    "Phy-A504"
    ],
    "audit": {
     "rank": 170,
@@ -731,7 +731,7 @@
      "Cunningham ch.35*"
     ],
     "learnedEarlier": [
-     "T-PY3-070"
+     "Phy-T470"
     ],
     "scores": {
      "syllabus": 2,

@@ -905,13 +905,13 @@ for mobile, tag in ((True, 'mobile'), (False, 'desktop')):
         # (۱۶) جستجوی جامع: معنی فارسی اصطلاح مرتبطی که در متن چکیده نیامده
         p.fill('.fact-search', 'آدنیلیل سیکلاز'); p.wait_for_timeout(500)
         ids = p.evaluate("()=>[...document.querySelectorAll('.fact-results .fact-id')].map(e=>e.textContent.trim())")
-        ok('PY1-015' in ids, f'{T}: related term Persian meaning finds the fact {ids[:6]}')
+        ok('Phy-A015' in ids, f'{T}: related term Persian meaning finds the fact {ids[:6]}')
         p.fill('.fact-search', 'گیرنده‌ی تیروزین کیناز'); p.wait_for_timeout(500)
         ids = p.evaluate("()=>[...document.querySelectorAll('.fact-results .fact-id')].map(e=>e.textContent.trim())")
-        ok('PY1-017' in ids, f'{T}: second related-term meaning finds the fact {ids[:6]}')
+        ok('Phy-A017' in ids, f'{T}: second related-term meaning finds the fact {ids[:6]}')
         p.fill('.fact-search', 'Receptor tyrosine kinase'); p.wait_for_timeout(500)
         ids = p.evaluate("()=>[...document.querySelectorAll('.fact-results .fact-id')].map(e=>e.textContent.trim())")
-        ok('PY1-017' in ids, f'{T}: related term English word finds the fact')
+        ok('Phy-A017' in ids, f'{T}: related term English word finds the fact')
         p.fill('.fact-search', 'پمپ سديم'); p.wait_for_timeout(500)   # ي عربی
         ok(len(p.query_selector_all('.fact-results .fact-row')) > 0, f'{T}: Arabic yeh still matches')
         p.fill('.fact-search', 'zzzqqq'); p.wait_for_timeout(500)
@@ -1135,12 +1135,12 @@ for mobile, tag in ((True, 'mobile'), (False, 'desktop')):
         p.keyboard.press('Escape'); p.wait_for_timeout(300)
         p.keyboard.press('Escape'); p.keyboard.press('Escape'); p.keyboard.press('Escape'); p.wait_for_timeout(300)
         # «مشاهده کامل چکیده» برای یک چکیده‌ی چالشی
-        p.goto(s.base + '/index.html#/facts/physio1/list'); p.wait_for_selector('#factsRoot'); p.fill('.fact-search', 'PY1-041'); p.wait_for_timeout(400)
-        p.click('.fact-row[data-id="PY1-041"]'); p.wait_for_selector('.sheet-overlay[data-sheet=full] .term-chip'); chip_to_sheet(p, '.sheet-overlay[data-sheet=full] .term-chip'); p.wait_for_selector('.sheet[role=dialog]'); p.wait_for_timeout(300)
-        p.query_selector('.sheet .fact-row[data-id="PY1-041"]').click(); p.wait_for_timeout(300)
+        p.goto(s.base + '/index.html#/facts/physio1/list'); p.wait_for_selector('#factsRoot'); p.fill('.fact-search', 'Phy-A041'); p.wait_for_timeout(400)
+        p.click('.fact-row[data-id="Phy-A041"]'); p.wait_for_selector('.sheet-overlay[data-sheet=full] .term-chip'); chip_to_sheet(p, '.sheet-overlay[data-sheet=full] .term-chip'); p.wait_for_selector('.sheet[role=dialog]'); p.wait_for_timeout(300)
+        p.query_selector('.sheet .fact-row[data-id="Phy-A041"]').click(); p.wait_for_timeout(300)
         p.click('[data-sheet-full]'); p.wait_for_timeout(1200)
         st = p.evaluate("""()=>({h:location.hash,full:document.querySelector('.sheet-overlay[data-sheet=full] .fact-id')?.textContent,lv:document.querySelector('.fact-level .primary')?.innerText,tab:document.querySelector('.fact-mode .primary')?.innerText,old:!!document.querySelector('[data-act=back]')})""")
-        ok(st['h'].endswith('/s1/challenge/list') and st['full'] == 'PY1-041' and st['lv'] == 'چالشی' and st['tab'] == 'لیست' and not st['old'], f'{T}: full-abstract → challenge tab, list, abstract popup opens {st}')
+        ok(st['h'].endswith('/s1/challenge/list') and st['full'] == 'Phy-A041' and st['lv'] == 'چالشی' and st['tab'] == 'لیست' and not st['old'], f'{T}: full-abstract → challenge tab, list, abstract popup opens {st}')
         ok(not s.errors, f'{T}: no page errors {s.errors}')
 
 # ---------- V6.4.7.34: بندهای ۱۱ تا ۱۳ ----------

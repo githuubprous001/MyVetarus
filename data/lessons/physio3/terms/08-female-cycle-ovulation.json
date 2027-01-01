@@ -4,7 +4,7 @@
  "topic": "physio3.s8",
  "terms": [
   {
-   "id": "T-PY3-072",
+   "id": "Phy-T472",
    "en": "Granulosa cell",
    "fa": "سلول گرانولوزا",
    "type": "opaque",
@@ -22,9 +22,9 @@
     "ovulation": "تخمک‌گذاری"
    },
    "factIds": [
-    "PY3-129",
-    "PY3-187",
-    "PY3-123"
+    "Phy-A510",
+    "Phy-A568",
+    "Phy-A504"
    ],
    "audit": {
     "rank": 22,
@@ -46,7 +46,7 @@
    }
   },
   {
-   "id": "T-PY3-075",
+   "id": "Phy-T475",
    "en": "Follicular wave",
    "fa": "موج فولیکولی",
    "type": "semi",
@@ -65,8 +65,8 @@
     "cycle": "چرخه"
    },
    "factIds": [
-    "PY3-129",
-    "PY3-187"
+    "Phy-A510",
+    "Phy-A568"
    ],
    "audit": {
     "rank": 56,
@@ -78,7 +78,7 @@
      "Cunningham ch.36*"
     ],
     "prereq": [
-     "T-PY3-072"
+     "Phy-T472"
     ],
     "scores": {
      "syllabus": 3,
@@ -91,7 +91,7 @@
    }
   },
   {
-   "id": "T-PY3-076",
+   "id": "Phy-T476",
    "en": "Dominant follicle",
    "fa": "فولیکول غالب",
    "type": "semi",
@@ -107,8 +107,8 @@
     "cow": "گاو"
    },
    "factIds": [
-    "PY3-129",
-    "PY3-187"
+    "Phy-A510",
+    "Phy-A568"
    ],
    "audit": {
     "rank": 23,
@@ -120,7 +120,7 @@
      "Cunningham ch.36*"
     ],
     "prereq": [
-     "T-PY3-075"
+     "Phy-T475"
     ],
     "scores": {
      "syllabus": 3,
@@ -133,7 +133,7 @@
    }
   },
   {
-   "id": "T-PY3-077",
+   "id": "Phy-T477",
    "en": "LH surge",
    "fa": "موج LH",
    "type": "semi",
@@ -149,10 +149,10 @@
     "occur": "رخ دهد"
    },
    "factIds": [
-    "PY3-188",
-    "PY3-191",
-    "PY3-192",
-    "PY3-014"
+    "Phy-A569",
+    "Phy-A572",
+    "Phy-A573",
+    "Phy-A395"
    ],
    "faAliases": [
     "اوج LH"
@@ -167,7 +167,7 @@
      "Cunningham ch.35*"
     ],
     "prereq": [
-     "T-PY3-076"
+     "Phy-T476"
     ],
     "scores": {
      "syllabus": 3,
@@ -180,7 +180,7 @@
    }
   },
   {
-   "id": "T-PY3-078",
+   "id": "Phy-T478",
    "en": "Luteinization",
    "fa": "لوتئینی‌زاسیون",
    "type": "opaque",
@@ -195,7 +195,7 @@
     "ruptures": "پاره می‌شود"
    },
    "factIds": [
-    "PY3-188"
+    "Phy-A569"
    ],
    "variants": [
     "luteinisation"
@@ -210,7 +210,7 @@
      "Cunningham ch.36*"
     ],
     "prereq": [
-     "T-PY3-077"
+     "Phy-T477"
     ],
     "scores": {
      "syllabus": 3,
@@ -223,7 +223,7 @@
    }
   },
   {
-   "id": "T-PY3-079",
+   "id": "Phy-T479",
    "en": "Luteolysis",
    "fa": "لوتئولیز",
    "type": "opaque",
@@ -242,9 +242,9 @@
     "cow": "گاو"
    },
    "factIds": [
-    "PY3-189",
-    "PY3-190",
-    "PY3-139"
+    "Phy-A570",
+    "Phy-A571",
+    "Phy-A520"
    ],
    "audit": {
     "rank": 25,
@@ -256,7 +256,7 @@
      "Cunningham ch.36*"
     ],
     "prereq": [
-     "T-PY3-078"
+     "Phy-T478"
     ],
     "scores": {
      "syllabus": 3,
@@ -269,7 +269,7 @@
    }
   },
   {
-   "id": "T-PY3-081",
+   "id": "Phy-T481",
    "en": "Estrous cycle",
    "fa": "چرخه‌ی فحلی",
    "type": "semi",
@@ -287,11 +287,11 @@
     "days": "روز"
    },
    "factIds": [
-    "PY3-133",
-    "PY3-134",
-    "PY3-135",
-    "PY3-136",
-    "PY3-153"
+    "Phy-A514",
+    "Phy-A515",
+    "Phy-A516",
+    "Phy-A517",
+    "Phy-A534"
    ],
    "aliases": [
     "oestrous cycle"
@@ -305,7 +305,7 @@
      "Cunningham ch.37*"
     ],
     "prereq": [
-     "T-PY3-079"
+     "Phy-T479"
     ],
     "scores": {
      "syllabus": 3,
@@ -318,7 +318,7 @@
    }
   },
   {
-   "id": "T-PY3-082",
+   "id": "Phy-T482",
    "en": "Proestrus",
    "fa": "پرواستروس",
    "type": "opaque",
@@ -335,8 +335,8 @@
     "proestrus": "پرواستروس"
    },
    "factIds": [
-    "PY3-133",
-    "PY3-136"
+    "Phy-A514",
+    "Phy-A517"
    ],
    "mnemonic": "pro = پیش",
    "variants": [
@@ -351,7 +351,7 @@
      "Cunningham ch.37*"
     ],
     "prereq": [
-     "T-PY3-081"
+     "Phy-T481"
     ],
     "scores": {
      "syllabus": 3,
@@ -364,7 +364,7 @@
    }
   },
   {
-   "id": "T-PY3-083",
+   "id": "Phy-T483",
    "en": "Estrus",
    "fa": "فحلی",
    "type": "opaque",
@@ -381,11 +381,11 @@
     "cow": "گاو"
    },
    "factIds": [
-    "PY3-133",
-    "PY3-134",
-    "PY3-163",
-    "PY3-192",
-    "PY3-193"
+    "Phy-A514",
+    "Phy-A515",
+    "Phy-A544",
+    "Phy-A573",
+    "Phy-A574"
    ],
    "mnemonic": "oistros = خرمگس؛ ماده‌ی بی‌قرار",
    "aliases": [
@@ -406,7 +406,7 @@
      "Cunningham ch.37*"
     ],
     "prereq": [
-     "T-PY3-082"
+     "Phy-T482"
     ],
     "scores": {
      "syllabus": 3,
@@ -419,7 +419,7 @@
    }
   },
   {
-   "id": "T-PY3-061",
+   "id": "Phy-T461",
    "en": "Gonadotropin-releasing hormone",
    "fa": "هورمون آزادکننده‌ی گنادوتروپین",
    "type": "semi",
@@ -438,11 +438,11 @@
     "release": "آزادسازی"
    },
    "factIds": [
-    "PY3-054",
-    "PY3-055",
-    "PY3-172",
-    "PY3-191",
-    "PY3-027"
+    "Phy-A435",
+    "Phy-A436",
+    "Phy-A553",
+    "Phy-A572",
+    "Phy-A408"
    ],
    "abbr": "GnRH",
    "audit": {
@@ -465,7 +465,7 @@
    }
   },
   {
-   "id": "T-PY3-091",
+   "id": "Phy-T491",
    "en": "Maternal recognition of pregnancy",
    "fa": "شناسایی مادری آبستنی",
    "type": "semi",
@@ -484,8 +484,8 @@
     "luteum": "زرد"
    },
    "factIds": [
-    "PY3-190",
-    "PY3-170"
+    "Phy-A571",
+    "Phy-A551"
    ],
    "audit": {
     "rank": 27,
@@ -496,10 +496,10 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-090"
+     "Phy-T490"
     ],
     "learnedEarlier": [
-     "T-PY3-079"
+     "Phy-T479"
     ],
     "scores": {
      "syllabus": 3,
@@ -512,7 +512,7 @@
    }
   },
   {
-   "id": "T-PY3-080",
+   "id": "Phy-T480",
    "en": "Endometrial oxytocin receptor",
    "fa": "گیرنده‌ی اکسی‌توسین آندومتر",
    "type": "semi",
@@ -530,9 +530,9 @@
     "luteum": "زرد"
    },
    "factIds": [
-    "PY3-189",
-    "PY3-190",
-    "PY3-170"
+    "Phy-A570",
+    "Phy-A571",
+    "Phy-A551"
    ],
    "audit": {
     "rank": 44,
@@ -544,7 +544,7 @@
      "Cunningham ch.36*"
     ],
     "prereq": [
-     "T-PY3-079"
+     "Phy-T479"
     ],
     "scores": {
      "syllabus": 3,
@@ -557,7 +557,7 @@
    }
   },
   {
-   "id": "T-PY3-084",
+   "id": "Phy-T484",
    "en": "Diestrus",
    "fa": "دی‌استروس",
    "type": "opaque",
@@ -576,8 +576,8 @@
     "pregnant": "آبستن"
    },
    "factIds": [
-    "PY3-133",
-    "PY3-198"
+    "Phy-A514",
+    "Phy-A579"
    ],
    "mnemonic": "di = میان",
    "variants": [
@@ -592,7 +592,7 @@
      "Cunningham ch.37*"
     ],
     "prereq": [
-     "T-PY3-083"
+     "Phy-T483"
     ],
     "scores": {
      "syllabus": 3,
@@ -605,7 +605,7 @@
    }
   },
   {
-   "id": "T-PY3-073",
+   "id": "Phy-T473",
    "en": "Theca cell",
    "fa": "سلول تکا",
    "type": "opaque",
@@ -634,7 +634,7 @@
      "Cunningham ch.36*"
     ],
     "prereq": [
-     "T-PY3-072"
+     "Phy-T472"
     ],
     "scores": {
      "syllabus": 3,
@@ -648,7 +648,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-085",
+   "id": "Phy-T485",
    "en": "Induced ovulator",
    "fa": "تخمک‌گذار القایی",
    "type": "semi",
@@ -667,8 +667,8 @@
     "season": "فصل"
    },
    "factIds": [
-    "PY3-136",
-    "PY3-137"
+    "Phy-A517",
+    "Phy-A518"
    ],
    "aliases": [
     "reflex ovulator"
@@ -682,7 +682,7 @@
      "Cunningham ch.37*"
     ],
     "prereq": [
-     "T-PY3-083"
+     "Phy-T483"
     ],
     "scores": {
      "syllabus": 3,
@@ -695,7 +695,7 @@
    }
   },
   {
-   "id": "T-PY3-074",
+   "id": "Phy-T474",
    "en": "Two-cell, two-gonadotropin model",
    "fa": "مدل دوسلولی-دوگنادوتروپینی",
    "type": "opaque",
@@ -725,7 +725,7 @@
      "Cunningham ch.36*"
     ],
     "prereq": [
-     "T-PY3-073"
+     "Phy-T473"
     ],
     "scores": {
      "syllabus": 3,
@@ -739,7 +739,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-096",
+   "id": "Phy-T496",
    "en": "Mammogenesis",
    "fa": "ماموژنز",
    "type": "opaque",
@@ -755,8 +755,8 @@
     "mammogenesis": "ماموژنز"
    },
    "factIds": [
-    "PY3-131",
-    "PY3-145"
+    "Phy-A512",
+    "Phy-A526"
    ],
    "audit": {
     "rank": 93,
@@ -777,7 +777,7 @@
    }
   },
   {
-   "id": "T-PY3-176",
+   "id": "Phy-T576",
    "en": "Corpus luteum",
    "fa": "جسم زرد",
    "type": "semi",
@@ -794,8 +794,8 @@
     "months": "ماه"
    },
    "factIds": [
-    "PY3-132",
-    "PY3-184"
+    "Phy-A513",
+    "Phy-A565"
    ],
    "mnemonic": "corpus = جسم، luteum = زرد",
    "plural": "corpora lutea",
@@ -809,7 +809,7 @@
      "Cunningham ch.36*"
     ],
     "learnedEarlier": [
-     "T-PY3-078"
+     "Phy-T478"
     ],
     "scores": {
      "syllabus": 3,
@@ -822,7 +822,7 @@
    }
   },
   {
-   "id": "T-PY3-178",
+   "id": "Phy-T578",
    "en": "Anestrus",
    "fa": "آنستروس",
    "type": "opaque",
@@ -838,9 +838,9 @@
     "cows": "گاوها"
    },
    "factIds": [
-    "PY3-136",
-    "PY3-153",
-    "PY3-173"
+    "Phy-A517",
+    "Phy-A534",
+    "Phy-A554"
    ],
    "mnemonic": "an = بدون",
    "variants": [
@@ -858,7 +858,7 @@
      "Cunningham ch.37*"
     ],
     "learnedEarlier": [
-     "T-PY3-084"
+     "Phy-T484"
     ],
     "scores": {
      "syllabus": 2,
@@ -871,7 +871,7 @@
    }
   },
   {
-   "id": "T-PY3-180",
+   "id": "Phy-T580",
    "en": "Seasonal breeder",
    "fa": "دام فصلی‌زا",
    "type": "semi",
@@ -886,7 +886,7 @@
     "short-day": "روز‌کوتاه"
    },
    "factIds": [
-    "PY3-153"
+    "Phy-A534"
    ],
    "faAliases": [
     "تولیدمثل فصلی"
@@ -900,7 +900,7 @@
      "Ganong 25th ch.22"
     ],
     "prereq": [
-     "T-PY3-178"
+     "Phy-T578"
     ],
     "scores": {
      "syllabus": 2,
@@ -914,7 +914,7 @@
    }
   },
   {
-   "id": "T-PY3-182",
+   "id": "Phy-T582",
    "en": "Standing estrus",
    "fa": "فحلی ایستا",
    "type": "semi",
@@ -933,8 +933,8 @@
     "repeatedly": "مکرر"
    },
    "factIds": [
-    "PY3-163",
-    "PY3-193"
+    "Phy-A544",
+    "Phy-A574"
    ],
    "aliases": [
     "standing heat"
@@ -948,7 +948,7 @@
      "Cunningham ch.37*"
     ],
     "learnedEarlier": [
-     "T-PY3-083"
+     "Phy-T483"
     ],
     "scores": {
      "syllabus": 2,
@@ -962,7 +962,7 @@
    }
   },
   {
-   "id": "T-PY3-175",
+   "id": "Phy-T575",
    "en": "Estradiol",
    "fa": "استرادیول",
    "type": "opaque",
@@ -980,8 +980,8 @@
     "hours": "ساعت"
    },
    "factIds": [
-    "PY3-130",
-    "PY3-192"
+    "Phy-A511",
+    "Phy-A573"
    ],
    "variants": [
     "oestradiol"
@@ -996,7 +996,7 @@
      "Cunningham ch.36*"
     ],
     "learnedEarlier": [
-     "T-PY3-072"
+     "Phy-T472"
     ],
     "scores": {
      "syllabus": 2,
@@ -1009,7 +1009,7 @@
    }
   },
   {
-   "id": "T-PY3-170",
+   "id": "Phy-T570",
    "en": "Follicular atresia",
    "fa": "آترزی فولیکولی",
    "type": "opaque",
@@ -1037,7 +1037,7 @@
      "Cunningham ch.36*"
     ],
     "learnedEarlier": [
-     "T-PY3-076"
+     "Phy-T476"
     ],
     "scores": {
      "syllabus": 2,
@@ -1051,7 +1051,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-171",
+   "id": "Phy-T571",
    "en": "Cumulus-oocyte complex",
    "fa": "کمپلکس کومولوس-اووسیت",
    "type": "opaque",
@@ -1078,7 +1078,7 @@
      "Cunningham ch.36*"
     ],
     "learnedEarlier": [
-     "T-PY3-088"
+     "Phy-T488"
     ],
     "scores": {
      "syllabus": 2,
@@ -1092,7 +1092,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-173",
+   "id": "Phy-T573",
    "en": "Kisspeptin",
    "fa": "کیس‌پپتین",
    "type": "opaque",
@@ -1110,7 +1110,7 @@
     "generator": "مولد"
    },
    "factIds": [
-    "PY3-054"
+    "Phy-A435"
    ],
    "audit": {
     "rank": 171,
@@ -1122,7 +1122,7 @@
      "Cunningham ch.35*"
     ],
     "learnedEarlier": [
-     "T-PY3-061"
+     "Phy-T461"
     ],
     "scores": {
      "syllabus": 2,
@@ -1135,7 +1135,7 @@
    }
   },
   {
-   "id": "T-PY3-174",
+   "id": "Phy-T574",
    "en": "Leptin",
    "fa": "لپتین",
    "type": "opaque",
@@ -1154,8 +1154,8 @@
     "cows": "گاوها"
    },
    "factIds": [
-    "PY3-055",
-    "PY3-173"
+    "Phy-A436",
+    "Phy-A554"
    ],
    "audit": {
     "rank": 172,
@@ -1167,7 +1167,7 @@
      "Cunningham ch.35*"
     ],
     "prereq": [
-     "T-PY3-173"
+     "Phy-T573"
     ],
     "scores": {
      "syllabus": 2,
@@ -1180,7 +1180,7 @@
    }
   },
   {
-   "id": "T-PY3-177",
+   "id": "Phy-T577",
    "en": "Metestrus",
    "fa": "متاستروس",
    "type": "opaque",
@@ -1196,7 +1196,7 @@
     "metestrus": "متاستروس"
    },
    "factIds": [
-    "PY3-133"
+    "Phy-A514"
    ],
    "mnemonic": "meta = پس",
    "variants": [
@@ -1211,10 +1211,10 @@
      "Cunningham ch.37*"
     ],
     "prereq": [
-     "T-PY3-176"
+     "Phy-T576"
     ],
     "learnedEarlier": [
-     "T-PY3-083"
+     "Phy-T483"
     ],
     "scores": {
      "syllabus": 2,
@@ -1227,7 +1227,7 @@
    }
   },
   {
-   "id": "T-PY3-179",
+   "id": "Phy-T579",
    "en": "Spontaneous ovulator",
    "fa": "تخمک‌گذار خودبه‌خودی",
    "type": "semi",
@@ -1242,7 +1242,7 @@
     "ovulators": "تخمک‌گذارها"
    },
    "factIds": [
-    "PY3-137"
+    "Phy-A518"
    ],
    "audit": {
     "rank": 175,
@@ -1253,7 +1253,7 @@
      "Cunningham ch.37*"
     ],
     "learnedEarlier": [
-     "T-PY3-085"
+     "Phy-T485"
     ],
     "scores": {
      "syllabus": 2,
@@ -1266,7 +1266,7 @@
    }
   },
   {
-   "id": "T-PY3-188",
+   "id": "Phy-T588",
    "en": "Uteroferrin",
    "fa": "اوتروفرین",
    "type": "opaque",
@@ -1284,8 +1284,8 @@
     "fetus": "جنین"
    },
    "factIds": [
-    "PY3-131",
-    "PY3-179"
+    "Phy-A512",
+    "Phy-A560"
    ],
    "aliases": [
     "purple acid phosphatase"
@@ -1299,7 +1299,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-186"
+     "Phy-T586"
     ],
     "scores": {
      "syllabus": 2,
@@ -1312,7 +1312,7 @@
    }
   },
   {
-   "id": "T-PY3-183",
+   "id": "Phy-T583",
    "en": "Pseudopregnancy",
    "fa": "آبستنی کاذب",
    "type": "semi",
@@ -1326,7 +1326,7 @@
     "diestrus": "دی‌استروس"
    },
    "factIds": [
-    "PY3-198"
+    "Phy-A579"
    ],
    "aliases": [
     "false pregnancy"
@@ -1340,7 +1340,7 @@
      "Cunningham ch.37*"
     ],
     "learnedEarlier": [
-     "T-PY3-084"
+     "Phy-T484"
     ],
     "scores": {
      "syllabus": 2,

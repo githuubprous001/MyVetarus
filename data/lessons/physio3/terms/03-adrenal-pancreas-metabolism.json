@@ -4,7 +4,7 @@
  "topic": "physio3.s3",
  "terms": [
   {
-   "id": "T-PY3-022",
+   "id": "Phy-T422",
    "en": "Corticotropin-releasing hormone",
    "fa": "هورمون آزادکننده‌ی کورتیکوتروپین",
    "type": "semi",
@@ -21,7 +21,7 @@
     "hypothalamus": "هیپوتالاموس"
    },
    "factIds": [
-    "PY3-037"
+    "Phy-A418"
    ],
    "abbr": "CRH",
    "audit": {
@@ -33,7 +33,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-009"
+     "Phy-T409"
     ],
     "scores": {
      "syllabus": 3,
@@ -46,7 +46,7 @@
    }
   },
   {
-   "id": "T-PY3-017",
+   "id": "Phy-T417",
    "en": "Zona glomerulosa",
    "fa": "گلومرولوزا",
    "type": "opaque",
@@ -64,8 +64,8 @@
     "maintains": "حفظ می‌کند"
    },
    "factIds": [
-    "PY3-004",
-    "PY3-051"
+    "Phy-A385",
+    "Phy-A432"
    ],
    "faAliases": [
     "منطقه‌ی گلومرولوزا"
@@ -89,7 +89,7 @@
    }
   },
   {
-   "id": "T-PY3-018",
+   "id": "Phy-T418",
    "en": "Zona fasciculata",
    "fa": "فاسیکولاتا",
    "type": "opaque",
@@ -106,8 +106,8 @@
     "atrophy": "تحلیل برود"
    },
    "factIds": [
-    "PY3-004",
-    "PY3-028"
+    "Phy-A385",
+    "Phy-A409"
    ],
    "faAliases": [
     "منطقه‌ی فاسیکولاتا"
@@ -121,7 +121,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-017"
+     "Phy-T417"
     ],
     "scores": {
      "syllabus": 3,
@@ -134,7 +134,7 @@
    }
   },
   {
-   "id": "T-PY3-019",
+   "id": "Phy-T419",
    "en": "Chromaffin cell",
    "fa": "سلول کرومافین",
    "type": "opaque",
@@ -152,9 +152,9 @@
     "heartbeat": "ضربان قلب"
    },
    "factIds": [
-    "PY3-004",
-    "PY3-049",
-    "PY3-050"
+    "Phy-A385",
+    "Phy-A430",
+    "Phy-A431"
    ],
    "audit": {
     "rank": 35,
@@ -166,7 +166,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-018"
+     "Phy-T418"
     ],
     "scores": {
      "syllabus": 3,
@@ -179,7 +179,7 @@
    }
   },
   {
-   "id": "T-PY3-025",
+   "id": "Phy-T425",
    "en": "Incretin",
    "fa": "اینکرتین",
    "type": "opaque",
@@ -199,9 +199,9 @@
     "incretins": "اینکرتین‌ها"
    },
    "factIds": [
-    "PY3-042",
-    "PY3-043",
-    "PY3-044"
+    "Phy-A423",
+    "Phy-A424",
+    "Phy-A425"
    ],
    "audit": {
     "rank": 36,
@@ -222,7 +222,7 @@
    }
   },
   {
-   "id": "T-PY3-027",
+   "id": "Phy-T427",
    "en": "Insulin resistance",
    "fa": "مقاومت به انسولین",
    "type": "semi",
@@ -241,8 +241,8 @@
     "gain": "افزایش"
    },
    "factIds": [
-    "PY3-040",
-    "PY3-045"
+    "Phy-A421",
+    "Phy-A426"
    ],
    "audit": {
     "rank": 37,
@@ -253,7 +253,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-025"
+     "Phy-T425"
     ],
     "scores": {
      "syllabus": 3,
@@ -266,7 +266,7 @@
    }
   },
   {
-   "id": "T-PY3-020",
+   "id": "Phy-T420",
    "en": "Steroidogenic acute regulatory protein",
    "fa": "پروتئین تنظیمی حاد استروئیدسازی",
    "type": "opaque",
@@ -294,7 +294,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-018"
+     "Phy-T418"
     ],
     "scores": {
      "syllabus": 3,
@@ -308,7 +308,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-021",
+   "id": "Phy-T421",
    "en": "Pregnenolone",
    "fa": "پرگننولون",
    "type": "opaque",
@@ -336,7 +336,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-020"
+     "Phy-T420"
     ],
     "scores": {
      "syllabus": 3,
@@ -350,7 +350,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-023",
+   "id": "Phy-T423",
    "en": "Proinsulin",
    "fa": "پروانسولین",
    "type": "opaque",
@@ -389,7 +389,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-024",
+   "id": "Phy-T424",
    "en": "C-peptide",
    "fa": "پپتید C",
    "type": "opaque",
@@ -417,7 +417,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-023"
+     "Phy-T423"
     ],
     "scores": {
      "syllabus": 2,
@@ -431,7 +431,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-026",
+   "id": "Phy-T426",
    "en": "Amylin",
    "fa": "آمیلین",
    "type": "opaque",
@@ -449,7 +449,7 @@
     "cats": "گربه‌ها"
    },
    "factIds": [
-    "PY3-041"
+    "Phy-A422"
    ],
    "aliases": [
     "islet amyloid polypeptide"
@@ -463,7 +463,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-023"
+     "Phy-T423"
     ],
     "scores": {
      "syllabus": 2,
@@ -476,7 +476,7 @@
    }
   },
   {
-   "id": "T-PY3-143",
+   "id": "Phy-T543",
    "en": "Sodium-glucose cotransporter 1",
    "fa": "ناقل هم‌سوی سدیم-گلوکز ۱",
    "type": "opaque",
@@ -493,8 +493,8 @@
     "pump": "پمپ"
    },
    "factIds": [
-    "PY3-038",
-    "PY3-081"
+    "Phy-A419",
+    "Phy-A462"
    ],
    "abbr": "SGLT1",
    "audit": {
@@ -516,7 +516,7 @@
    }
   },
   {
-   "id": "T-PY3-117",
+   "id": "Phy-T517",
    "en": "11β-hydroxysteroid dehydrogenase type 2",
    "fa": "۱۱-بتا-هیدروکسی‌استروئید دهیدروژناز نوع ۲",
    "type": "opaque",
@@ -533,7 +533,7 @@
     "excess": "مازاد"
    },
    "factIds": [
-    "PY3-048"
+    "Phy-A429"
    ],
    "abbr": "11β-HSD2",
    "audit": {
@@ -545,7 +545,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-018"
+     "Phy-T418"
     ],
     "scores": {
      "syllabus": 2,
@@ -558,7 +558,7 @@
    }
   },
   {
-   "id": "T-PY3-118",
+   "id": "Phy-T518",
    "en": "Phenylethanolamine N-methyltransferase",
    "fa": "فنیل‌اتانول‌آمین N-متیل‌ترانسفراز",
    "type": "opaque",
@@ -574,7 +574,7 @@
     "medulla": "مدولا"
    },
    "factIds": [
-    "PY3-049"
+    "Phy-A430"
    ],
    "abbr": "PNMT",
    "audit": {
@@ -587,7 +587,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-019"
+     "Phy-T419"
     ],
     "scores": {
      "syllabus": 2,
@@ -600,7 +600,7 @@
    }
   },
   {
-   "id": "T-PY3-119",
+   "id": "Phy-T519",
    "en": "Zona reticularis",
    "fa": "رتیکولاریس",
    "type": "opaque",
@@ -616,8 +616,8 @@
     "reticularis": "رتیکولاریس"
    },
    "factIds": [
-    "PY3-004",
-    "PY3-020"
+    "Phy-A385",
+    "Phy-A401"
    ],
    "faAliases": [
     "منطقه‌ی رتیکولاریس"
@@ -631,7 +631,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-018"
+     "Phy-T418"
     ],
     "scores": {
      "syllabus": 2,
@@ -644,7 +644,7 @@
    }
   },
   {
-   "id": "T-PY3-120",
+   "id": "Phy-T520",
    "en": "Glucagon-like peptide-1",
    "fa": "پپتید شبه‌گلوکاگون ۱",
    "type": "opaque",
@@ -660,8 +660,8 @@
     "dpp-": "DPP-4"
    },
    "factIds": [
-    "PY3-042",
-    "PY3-043"
+    "Phy-A423",
+    "Phy-A424"
    ],
    "abbr": "GLP-1",
    "audit": {
@@ -673,7 +673,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-025"
+     "Phy-T425"
     ],
     "scores": {
      "syllabus": 2,
@@ -686,7 +686,7 @@
    }
   },
   {
-   "id": "T-PY3-121",
+   "id": "Phy-T521",
    "en": "Glucose-dependent insulinotropic polypeptide",
    "fa": "پلی‌پپتید انسولینوتروپیک وابسته به گلوکز",
    "type": "opaque",
@@ -704,7 +704,7 @@
     "glucose": "گلوکز"
    },
    "factIds": [
-    "PY3-044"
+    "Phy-A425"
    ],
    "abbr": "GIP",
    "aliases": [
@@ -719,7 +719,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-120"
+     "Phy-T520"
     ],
     "scores": {
      "syllabus": 2,
@@ -732,7 +732,7 @@
    }
   },
   {
-   "id": "T-PY3-122",
+   "id": "Phy-T522",
    "en": "Dipeptidyl peptidase-4",
    "fa": "دی‌پپتیدیل پپتیداز ۴",
    "type": "opaque",
@@ -748,7 +748,7 @@
     "hormones": "هورمون‌ها"
    },
    "factIds": [
-    "PY3-043"
+    "Phy-A424"
    ],
    "abbr": "DPP-4",
    "audit": {
@@ -760,7 +760,7 @@
      "Cunningham ch.34*"
     ],
     "prereq": [
-     "T-PY3-121"
+     "Phy-T521"
     ],
     "scores": {
      "syllabus": 2,
@@ -773,7 +773,7 @@
    }
   },
   {
-   "id": "T-PY3-123",
+   "id": "Phy-T523",
    "en": "Insulin receptor substrate",
    "fa": "سوبسترای گیرنده‌ی انسولین",
    "type": "opaque",
@@ -790,7 +790,7 @@
     "signaling": "پیام‌رسانی"
    },
    "factIds": [
-    "PY3-045"
+    "Phy-A426"
    ],
    "abbr": "IRS",
    "audit": {
@@ -802,7 +802,7 @@
      "Cunningham ch.34*"
     ],
     "learnedEarlier": [
-     "T-PY3-027"
+     "Phy-T427"
     ],
     "scores": {
      "syllabus": 2,
@@ -815,7 +815,7 @@
    }
   },
   {
-   "id": "T-PY3-129",
+   "id": "Phy-T529",
    "en": "Ghrelin",
    "fa": "گرلین",
    "type": "opaque",
@@ -831,7 +831,7 @@
     "eaten": "خورده شود"
    },
    "factIds": [
-    "PY3-056"
+    "Phy-A437"
    ],
    "audit": {
     "rank": 149,
@@ -852,7 +852,7 @@
    }
   },
   {
-   "id": "T-PY3-130",
+   "id": "Phy-T530",
    "en": "Peptide YY",
    "fa": "پپتید YY",
    "type": "opaque",
@@ -869,7 +869,7 @@
     "brain": "مغز"
    },
    "factIds": [
-    "PY3-057"
+    "Phy-A438"
    ],
    "abbr": "PYY",
    "audit": {

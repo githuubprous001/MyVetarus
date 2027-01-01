@@ -4,7 +4,7 @@
  "topic": "physio2.s7",
  "terms": [
   {
-   "id": "T-PY2-057",
+   "id": "Phy-T257",
    "en": "Oxygen–hemoglobin dissociation curve",
    "fa": "منحنی تفکیک اکسیژن-هموگلوبین",
    "type": "opaque",
@@ -22,8 +22,8 @@
     "tissues": "بافت‌ها"
    },
    "factIds": [
-    "PY2-091",
-    "PY2-121"
+    "Phy-A282",
+    "Phy-A312"
    ],
    "contextMeaning": "منحنی تفکیک اکسیژن",
    "aliases": [
@@ -49,7 +49,7 @@
    }
   },
   {
-   "id": "T-PY2-062",
+   "id": "Phy-T262",
    "en": "Carbonic anhydrase",
    "fa": "آنهیدراز کربنیک",
    "type": "opaque",
@@ -67,9 +67,9 @@
     "transport": "انتقال"
    },
    "factIds": [
-    "PY2-109",
-    "PY2-119",
-    "PY2-147"
+    "Phy-A300",
+    "Phy-A310",
+    "Phy-A338"
    ],
    "abbr": "CA",
    "audit": {
@@ -91,7 +91,7 @@
    }
   },
   {
-   "id": "T-PY2-056",
+   "id": "Phy-T256",
    "en": "Ventilation–perfusion ratio",
    "fa": "نسبت تهویه به جریان خون",
    "type": "opaque",
@@ -108,8 +108,8 @@
     "blood": "خون"
    },
    "factIds": [
-    "PY2-124",
-    "PY2-122"
+    "Phy-A315",
+    "Phy-A313"
    ],
    "abbr": "V/Q",
    "aliases": [
@@ -124,7 +124,7 @@
      "Ganong 25th ch.35"
     ],
     "prereq": [
-     "T-PY2-052"
+     "Phy-T252"
     ],
     "scores": {
      "syllabus": 3,
@@ -137,7 +137,7 @@
    }
   },
   {
-   "id": "T-PY2-059",
+   "id": "Phy-T259",
    "en": "Bohr effect",
    "fa": "اثر بور",
    "type": "opaque",
@@ -155,7 +155,7 @@
     "oxygen": "اکسیژن"
    },
    "factIds": [
-    "PY2-093"
+    "Phy-A284"
    ],
    "audit": {
     "rank": 45,
@@ -166,7 +166,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-057"
+     "Phy-T257"
     ],
     "scores": {
      "syllabus": 3,
@@ -179,7 +179,7 @@
    }
   },
   {
-   "id": "T-PY2-053",
+   "id": "Phy-T253",
    "en": "Dalton's law",
    "fa": "قانون دالتون",
    "type": "semi",
@@ -196,7 +196,7 @@
     "pressure": "فشار"
    },
    "factIds": [
-    "PY2-114"
+    "Phy-A305"
    ],
    "audit": {
     "rank": 63,
@@ -217,7 +217,7 @@
    }
   },
   {
-   "id": "T-PY2-055",
+   "id": "Phy-T255",
    "en": "Diffusing capacity",
    "fa": "ظرفیت انتشار",
    "type": "semi",
@@ -235,7 +235,7 @@
     "uptake": "جذب"
    },
    "factIds": [
-    "PY2-086"
+    "Phy-A277"
    ],
    "aliases": [
     "diffusion capacity"
@@ -259,7 +259,7 @@
    }
   },
   {
-   "id": "T-PY2-058",
+   "id": "Phy-T258",
    "en": "P50",
    "fa": "P50",
    "type": "opaque",
@@ -277,7 +277,7 @@
     "easily": "به‌آسانی"
    },
    "factIds": [
-    "PY2-092"
+    "Phy-A283"
    ],
    "audit": {
     "rank": 65,
@@ -288,7 +288,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-057"
+     "Phy-T257"
     ],
     "review": "⚠️ بازبینی لازم: معادل فارسی خاصی همان «P50» نوشته شد",
     "scores": {
@@ -302,7 +302,7 @@
    }
   },
   {
-   "id": "T-PY2-063",
+   "id": "Phy-T263",
    "en": "Chloride shift",
    "fa": "جابه‌جایی کلرید",
    "type": "opaque",
@@ -319,7 +319,7 @@
     "balanced": "متعادل"
    },
    "factIds": [
-    "PY2-118"
+    "Phy-A309"
    ],
    "aliases": [
     "Hamburger shift"
@@ -333,7 +333,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-062"
+     "Phy-T262"
     ],
     "scores": {
      "syllabus": 3,
@@ -346,7 +346,7 @@
    }
   },
   {
-   "id": "T-PY2-054",
+   "id": "Phy-T254",
    "en": "Henry's law",
    "fa": "قانون هنری",
    "type": "semi",
@@ -364,7 +364,7 @@
     "pressure": "فشار"
    },
    "factIds": [
-    "PY2-114"
+    "Phy-A305"
    ],
    "audit": {
     "rank": 88,
@@ -385,7 +385,7 @@
    }
   },
   {
-   "id": "T-PY2-060",
+   "id": "Phy-T260",
    "en": "2,3-Bisphosphoglycerate",
    "fa": "۲،۳-بیس‌فسفوگلیسرات",
    "type": "opaque",
@@ -403,8 +403,8 @@
     "oxygen": "اکسیژن"
    },
    "factIds": [
-    "PY2-094",
-    "PY2-128"
+    "Phy-A285",
+    "Phy-A319"
    ],
    "abbr": "2,3-BPG",
    "aliases": [
@@ -419,7 +419,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-057"
+     "Phy-T257"
     ],
     "scores": {
      "syllabus": 2,
@@ -432,7 +432,7 @@
    }
   },
   {
-   "id": "T-PY2-061",
+   "id": "Phy-T261",
    "en": "Haldane effect",
    "fa": "اثر هالدین",
    "type": "opaque",
@@ -449,7 +449,7 @@
     "dioxide": "دی‌اکسید"
    },
    "factIds": [
-    "PY2-135"
+    "Phy-A326"
    ],
    "audit": {
     "rank": 90,
@@ -460,7 +460,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-059"
+     "Phy-T259"
     ],
     "scores": {
      "syllabus": 2,
@@ -473,7 +473,7 @@
    }
   },
   {
-   "id": "T-PY2-064",
+   "id": "Phy-T264",
    "en": "Carbaminohemoglobin",
    "fa": "کاربامینوهموگلوبین",
    "type": "opaque",
@@ -490,7 +490,7 @@
     "carbaminohemoglobin": "کاربامینوهموگلوبین"
    },
    "factIds": [
-    "PY2-090"
+    "Phy-A281"
    ],
    "audit": {
     "rank": 91,
@@ -512,7 +512,7 @@
    }
   },
   {
-   "id": "T-PY2-145",
+   "id": "Phy-T345",
    "en": "Respiratory membrane",
    "fa": "غشای تنفسی",
    "type": "semi",
@@ -527,7 +527,7 @@
     "membrane": "غشا"
    },
    "factIds": [
-    "PY2-086"
+    "Phy-A277"
    ],
    "audit": {
     "rank": 109,
@@ -548,7 +548,7 @@
    }
   },
   {
-   "id": "T-PY2-147",
+   "id": "Phy-T347",
    "en": "Alveolar–arterial oxygen gradient",
    "fa": "شیب اکسیژن آلوئولی-شریانی",
    "type": "opaque",
@@ -566,8 +566,8 @@
     "exchange": "تبادل"
    },
    "factIds": [
-    "PY2-087",
-    "PY2-124"
+    "Phy-A278",
+    "Phy-A315"
    ],
    "contextMeaning": "شیب آلوئولی-شریانی",
    "aliases": [
@@ -592,7 +592,7 @@
    }
   },
   {
-   "id": "T-PY2-146",
+   "id": "Phy-T346",
    "en": "Respiratory exchange ratio",
    "fa": "نسبت تبادل تنفسی",
    "type": "opaque",
@@ -632,7 +632,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-148",
+   "id": "Phy-T348",
    "en": "Hypoxic pulmonary vasoconstriction",
    "fa": "انقباض عروق ریوی ناشی از هیپوکسی",
    "type": "opaque",
@@ -651,8 +651,8 @@
     "alveoli": "آلوئول‌ها"
    },
    "factIds": [
-    "PY2-124",
-    "PY2-122"
+    "Phy-A315",
+    "Phy-A313"
    ],
    "contextMeaning": "انقباض عروق ریوی",
    "abbr": "HPV",

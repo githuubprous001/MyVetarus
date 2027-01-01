@@ -3,6 +3,7 @@
 //   --release : بازبینی انسانی کارت‌های علمی (DK03) از ⚠️ به ❌ تبدیل می‌شود
 // خروجی: reports/validate.json + خلاصه؛ کد خروج ۱ اگر خطا باشد.
 // پارسر (build-facts) کدهای L01–L05،L16،L17 را روی md اعمال می‌کند؛ اینجا قواعد روی خروجی‌های تولیدشده و مانیفست اعمال می‌شود.
+import { termIdPattern, termIdShape } from '../core/ids.js';
 import fs from 'node:fs'; import path from 'node:path';
 
 const args = process.argv.slice(2);
@@ -61,10 +62,10 @@ for (const s of subs) {
   const P = s.prefix;
 
   // ----- اصطلاحات: L07، L06 -----
-  const seenT = new Set(); const idRe = dirMode && s.termIds !== 'legacy' ? new RegExp(`^T-${P}-\\d{3}$`) : new RegExp(`^${P}-T\\d{3}$`);
+  const seenT = new Set(); const idRe = dirMode ? termIdPattern(s) : new RegExp(`^${P}-T\\d{3}$`);
   for (const t of terms) {
     if (!t.id) { add('E', 'L07', s.id, `اصطلاح «${t.en}» بدون id`); continue; }
-    if (!idRe.test(t.id)) add('E', 'L07', s.id, `${t.id}: پیشوند/قالب نادرست (انتظار ${dirMode && s.termIds !== 'legacy' ? `T-${P}-nnn` : `${P}-Tnnn`})`);
+    if (!idRe.test(t.id)) add('E', 'L07', s.id, `${t.id}: پیشوند/قالب نادرست (انتظار ${dirMode ? termIdShape(s) : `${P}-Tnnn`})`);
     if (seenT.has(t.id)) add('E', 'L07', s.id, `${t.id}: تکراری`);
     seenT.add(t.id);
     if (PERSIAN_DIGITS.test(t.id)) add('W', 'L12', s.id, `${t.id}: رقم فارسی در ID`);

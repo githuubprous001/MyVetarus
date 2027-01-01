@@ -24,7 +24,7 @@ def case(name):
     return deco
 
 SEED = """async()=>{const {db,aidb}=await import('/core/db.js');
- await db.states.put({key:'physio1::PY1-T001',subId:'physio1',termId:'PY1-T001',viewed:true,isHard:true});
+ await db.states.put({key:'physio1::Phy-T001',subId:'physio1',termId:'Phy-T001',viewed:true,isHard:true});
  for (const [k,v] of [['onboarded','true'],['vet_token','T'],['api_key','K'],['daily_goal','20']]) await aidb.settings.put({key:k,value:v});
  await aidb.chat.add({role:'user',content:'x',timestamp:1}); localStorage.setItem('vet-study-mode','list');}"""
 STATE = """async()=>{const {db,aidb}=await import('/core/db.js');

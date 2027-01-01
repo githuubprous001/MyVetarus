@@ -43,10 +43,10 @@ for tag, mobile in (('mobile', True), ('desktop', False)):
         # واژه‌ی انگلیسی و ترجمه‌ی فارسیِ اصطلاح هنوز پیدا می‌شوند
         p.fill('.fact-search', 'Adenylyl cyclase'); p.wait_for_timeout(500)
         ids = p.evaluate("()=>[...document.querySelectorAll('.fact-results .fact-id')].map(e=>e.textContent.trim())")
-        ok('PY1-015' in ids, f'{T}: (11) English term word still finds its fact {ids[:5]}')
+        ok('Phy-A015' in ids, f'{T}: (11) English term word still finds its fact {ids[:5]}')
         p.fill('.fact-search', 'آدنیلیل سیکلاز'); p.wait_for_timeout(500)
         ids = p.evaluate("()=>[...document.querySelectorAll('.fact-results .fact-id')].map(e=>e.textContent.trim())")
-        ok('PY1-015' in ids, f'{T}: (11) Persian meaning of the term still finds its fact {ids[:5]}')
+        ok('Phy-A015' in ids, f'{T}: (11) Persian meaning of the term still finds its fact {ids[:5]}')
         p.fill('.fact-search', 'انتقال فعال اولیه'); p.wait_for_timeout(500)
         ok(len(p.query_selector_all('.fact-results .fact-row')) > 0, f'{T}: (11) «انتقال فعال اولیه» (Persian of primary active transport) finds rows')
         p.screenshot(path=f'{SHOTS}/search-{tag}-{theme}.png')
@@ -95,7 +95,7 @@ for tag, mobile in (('mobile', True), ('desktop', False)):
         p.evaluate("()=>{location.hash='#/facts/physio1/list'}"); p.wait_for_selector('#factsRoot .fact-search', timeout=8000); p.wait_for_timeout(500)
         list_hash = hash_of(p)
         p.fill('.fact-search', 'آدنیلیل سیکلاز'); p.wait_for_timeout(600)
-        p.click('.fact-results .fact-row[data-id="PY1-015"]'); p.wait_for_selector('.sheet-overlay[data-sheet=full] .term-chip'); p.wait_for_timeout(300)
+        p.click('.fact-results .fact-row[data-id="Phy-A015"]'); p.wait_for_selector('.sheet-overlay[data-sheet=full] .term-chip'); p.wait_for_timeout(300)
         p.click('.sheet-overlay[data-sheet=full] .term-chip >> nth=0'); p.wait_for_selector('[data-sheet=term-full]', timeout=6000); p.wait_for_timeout(700)
         ok(hash_of(p) == list_hash and p.query_selector('.sheet-overlay[data-sheet=full]') is not None, f'{T}: (12) chip → only the term window opens, the abstracts page stays ({hash_of(p)})')
         back(p)
@@ -106,7 +106,7 @@ for tag, mobile in (('mobile', True), ('desktop', False)):
     with Session(mobile=mobile) as s:
         s.ctx.add_init_script(f"localStorage.setItem('vet-theme','{theme}')")
         p = open_list(s, 'آدنیلیل سیکلاز')
-        row = '.fact-results .fact-row[data-id="PY1-015"]'
+        row = '.fact-results .fact-row[data-id="Phy-A015"]'
         # اسکرین‌شات‌ها در یک بازکردنِ جدا گرفته می‌شوند تا روی زمان‌بندی اثر نگذارند
         p.click(row); p.wait_for_selector('.sheet-overlay[data-sheet=full] .q-pen', state='attached'); p.wait_for_timeout(250)
         if p.query_selector('.sheet-overlay[data-sheet=full] .q-hit.on') is None: p.screenshot(path=f'{SHOTS}/pen-drawing-{tag}-{theme}.png')

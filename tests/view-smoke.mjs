@@ -31,7 +31,7 @@ const v = mk(study);
 v.applyRoute({ section: 1, level: 'basic', mode: 'sessions' });
 let html = await v.renderFacts();
 assert.match(html, /id="factsRoot"/); assert.match(html, /نمایش جواب/); assert.match(html, /<span>1 از 10<\/span>/, 'جلسه‌ی ۱۰تایی'); assert.match(html, /flashcard-progress-fill" style="width:10%/, 'نوار پیشرفت مثل اصطلاحات');
-assert.match(html, /class="fact-head"><h2 class="fact-q"[\s\S]*?<span class="fact-id">PY1-/, 'سؤال و شناسه هم‌ردیف'); assert.ok(!/<kbd>Space<\/kbd>/.test(html.split('fact-body')[1]), 'تب جلسه‌ها: بدون Space'); assert.ok(!/class="fact-meta">\s*<span class="badge (transparent|opaque)"/.test(html.split('fact-body')[1]), 'تب جلسه‌ها: بدون برچسب پایه/چالش');
+assert.match(html, /class="fact-head"><h2 class="fact-q"[\s\S]*?<span class="fact-id">Phy-A/, 'سؤال و شناسه هم‌ردیف'); assert.ok(!/<kbd>Space<\/kbd>/.test(html.split('fact-body')[1]), 'تب جلسه‌ها: بدون Space'); assert.ok(!/class="fact-meta">\s*<span class="badge (transparent|opaque)"/.test(html.split('fact-body')[1]), 'تب جلسه‌ها: بدون برچسب پایه/چالش');
 assert.match(html, /مقدمات و فیزیولوژی سلول/); assert.ok(!/undefined|\[object/.test(html), 'نباید undefined در HTML باشد');
 assert.match(html, /data-level="basic"/); assert.match(html, /data-level="challenge"/, 'تب‌های سطح'); assert.ok(!/data-level="any"/.test(html), 'تب «همه» ندارد');
 assert.ok(!/<select/.test(html), 'هیچ <select> کشویی نباید باشد');
@@ -64,9 +64,9 @@ v2.applyRoute({ section: null }); v2.setMode('list');
 const h2 = await v2.renderFacts(); assert.ok(!h2.includes('<img onerror'), 'XSS escape');
 // جزئیات
 // V6.4.7.33: صفحه‌ی جدا برای چکیده حذف شد؛ نشانی قدیمیِ چکیده = لیستِ مبحث و سطحِ همان چکیده + بازشدن همان چکیده از داخل لیست (pendingOpen)
-v.reset(); v.openDetail('PY1-002'); html = await v.renderFacts();
-assert.match(html, /data-id="PY1-002"/); assert.match(html, /پمپ سدیم-پتاسیم/); assert.ok(!html.includes('data-act="back"'), 'صفحه‌ی جزئیات (دکمه‌ی بازگشت) حذف شده');
-assert.equal(v._S.pendingOpen, 'PY1-002'); assert.equal(v._S.tab, 'list'); assert.equal(v._S.level, 'basic');
+v.reset(); v.openDetail('Phy-A002'); html = await v.renderFacts();
+assert.match(html, /data-id="Phy-A002"/); assert.match(html, /پمپ سدیم-پتاسیم/); assert.ok(!html.includes('data-act="back"'), 'صفحه‌ی جزئیات (دکمه‌ی بازگشت) حذف شده');
+assert.equal(v._S.pendingOpen, 'Phy-A002'); assert.equal(v._S.tab, 'list'); assert.equal(v._S.level, 'basic');
 // چکیده‌ای از بخش ۳ به لیست مبحث خودش می‌رود
 const f3 = PHYSIO1_FACTS.facts.find(f => f.sectionIndex === 3 && f.level === 'basic');
 v.reset(); v.openDetail(f3.id); html = await v.renderFacts();
@@ -78,7 +78,7 @@ assert.equal(orphan.length, 0, 'چیپ یتیم: ' + orphan);
 {
   const { TOPICS } = await import('../data/topics.js'); const saved = TOPICS.physiology.slice();
   TOPICS.physiology.splice(0, TOPICS.physiology.length, { id: 'physio1.all', name: 'گروه آزمایشی', subId: 'physio1', factSection: 1, factSections: [1, 2, 3],
-    terms: [['PY1-T001', 'PY1-T200']] });
+    terms: [['Phy-T001', 'Phy-T200']] });
   try {
     model = buildCourseTopics(COURSES.find(c => c.id === 'physiology'), new Map([['physio1', { ...PHYSIO1, facts: PHYSIO1_FACTS.facts }]]));
     assert.equal(model.topics.length, 1); assert.equal(model.topics[0].factSessionsAll.length, model.topics[0].factSessions.basic.length + model.topics[0].factSessions.challenge.length);

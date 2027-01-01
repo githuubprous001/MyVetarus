@@ -4,7 +4,7 @@
  "topic": "physio2.s4",
  "terms": [
   {
-   "id": "T-PY2-030",
+   "id": "Phy-T230",
    "en": "Baroreceptor",
    "fa": "بارورسپتور",
    "type": "opaque",
@@ -19,8 +19,8 @@
     "pressure": "فشار"
    },
    "factIds": [
-    "PY2-015",
-    "PY2-016"
+    "Phy-A206",
+    "Phy-A207"
    ],
    "aliases": [
     "pressoreceptor"
@@ -34,7 +34,7 @@
      "Guyton 13th Unit IV (ch.14–24)"
     ],
     "prereq": [
-     "T-PY2-026"
+     "Phy-T226"
     ],
     "scores": {
      "syllabus": 3,
@@ -47,7 +47,7 @@
    }
   },
   {
-   "id": "T-PY2-091",
+   "id": "Phy-T291",
    "en": "Renin",
    "fa": "رنین",
    "type": "semi",
@@ -64,9 +64,9 @@
     "kidney": "کلیه"
    },
    "factIds": [
-    "PY2-018",
-    "PY2-149",
-    "PY2-173"
+    "Phy-A209",
+    "Phy-A340",
+    "Phy-A364"
    ],
    "audit": {
     "rank": 23,
@@ -87,7 +87,7 @@
    }
   },
   {
-   "id": "T-PY2-031",
+   "id": "Phy-T231",
    "en": "Vasomotor center",
    "fa": "مرکز وازوموتور",
    "type": "opaque",
@@ -105,7 +105,7 @@
     "nerves": "اعصاب"
    },
    "factIds": [
-    "PY2-015"
+    "Phy-A206"
    ],
    "variants": [
     "vasomotor centre"
@@ -119,7 +119,7 @@
      "Guyton 13th Unit IV (ch.14–24)"
     ],
     "prereq": [
-     "T-PY2-030"
+     "Phy-T230"
     ],
     "scores": {
      "syllabus": 2,
@@ -132,7 +132,7 @@
    }
   },
   {
-   "id": "T-PY2-115",
+   "id": "Phy-T315",
    "en": "Chronotropic effect",
    "fa": "اثر کرونوتروپیک",
    "type": "semi",
@@ -173,7 +173,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-127",
+   "id": "Phy-T327",
    "en": "Bainbridge reflex",
    "fa": "رفلکس بین‌بریج",
    "type": "opaque",
@@ -211,7 +211,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-128",
+   "id": "Phy-T328",
    "en": "Cushing reflex",
    "fa": "رفلکس کوشینگ",
    "type": "opaque",
@@ -229,7 +229,7 @@
     "heart": "قلب"
    },
    "factIds": [
-    "PY2-019"
+    "Phy-A210"
    ],
    "audit": {
     "rank": 174,

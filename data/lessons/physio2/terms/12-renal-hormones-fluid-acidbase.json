@@ -4,7 +4,7 @@
  "topic": "physio2.s12",
  "terms": [
   {
-   "id": "T-PY2-085",
+   "id": "Phy-T285",
    "en": "Osmolarity",
    "fa": "اسمولاریته",
    "type": "semi",
@@ -20,9 +20,9 @@
     "water": "آب"
    },
    "factIds": [
-    "PY2-151",
-    "PY2-159",
-    "PY2-190"
+    "Phy-A342",
+    "Phy-A350",
+    "Phy-A381"
    ],
    "audit": {
     "rank": 47,
@@ -44,7 +44,7 @@
    }
   },
   {
-   "id": "T-PY2-089",
+   "id": "Phy-T289",
    "en": "Antidiuretic hormone",
    "fa": "هورمون ضدادراری",
    "type": "semi",
@@ -60,14 +60,14 @@
     "concentrated": "غلیظ"
    },
    "factIds": [
-    "PY2-144",
-    "PY2-151",
-    "PY2-159",
-    "PY2-181",
-    "PY2-182",
-    "PY2-183",
-    "PY2-020",
-    "PY2-190"
+    "Phy-A335",
+    "Phy-A342",
+    "Phy-A350",
+    "Phy-A372",
+    "Phy-A373",
+    "Phy-A374",
+    "Phy-A211",
+    "Phy-A381"
    ],
    "abbr": "ADH",
    "aliases": [
@@ -83,7 +83,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-085"
+     "Phy-T285"
     ],
     "scores": {
      "syllabus": 3,
@@ -96,7 +96,7 @@
    }
   },
   {
-   "id": "T-PY2-092",
+   "id": "Phy-T292",
    "en": "Angiotensin II",
    "fa": "آنژیوتانسین II",
    "type": "opaque",
@@ -113,11 +113,11 @@
     "arteries": "سرخرگ‌ها"
    },
    "factIds": [
-    "PY2-145",
-    "PY2-150",
-    "PY2-018",
-    "PY2-068",
-    "PY2-173"
+    "Phy-A336",
+    "Phy-A341",
+    "Phy-A209",
+    "Phy-A259",
+    "Phy-A364"
    ],
    "abbr": "Ang II",
    "audit": {
@@ -129,7 +129,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-091"
+     "Phy-T291"
     ],
     "scores": {
      "syllabus": 3,
@@ -142,7 +142,7 @@
    }
   },
   {
-   "id": "T-PY2-093",
+   "id": "Phy-T293",
    "en": "Aldosterone",
    "fa": "آلدوسترون",
    "type": "opaque",
@@ -159,13 +159,13 @@
     "urine": "ادرار"
    },
    "factIds": [
-    "PY2-145",
-    "PY2-150",
-    "PY2-151",
-    "PY2-160",
-    "PY2-018",
-    "PY2-143",
-    "PY2-179"
+    "Phy-A336",
+    "Phy-A341",
+    "Phy-A342",
+    "Phy-A351",
+    "Phy-A209",
+    "Phy-A334",
+    "Phy-A370"
    ],
    "audit": {
     "rank": 25,
@@ -176,7 +176,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-092"
+     "Phy-T292"
     ],
     "scores": {
      "syllabus": 3,
@@ -189,7 +189,7 @@
    }
   },
   {
-   "id": "T-PY2-094",
+   "id": "Phy-T294",
    "en": "Renin–angiotensin–aldosterone system",
    "fa": "سیستم رنین-آنژیوتانسین-آلدوسترون",
    "type": "semi",
@@ -205,13 +205,13 @@
     "bleeding": "خونریزی"
    },
    "factIds": [
-    "PY2-145",
-    "PY2-148",
-    "PY2-149",
-    "PY2-150",
-    "PY2-018",
-    "PY2-068",
-    "PY2-072"
+    "Phy-A336",
+    "Phy-A339",
+    "Phy-A340",
+    "Phy-A341",
+    "Phy-A209",
+    "Phy-A259",
+    "Phy-A263"
    ],
    "abbr": "RAAS",
    "audit": {
@@ -223,9 +223,9 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-091",
-     "T-PY2-092",
-     "T-PY2-093"
+     "Phy-T291",
+     "Phy-T292",
+     "Phy-T293"
     ],
     "scores": {
      "syllabus": 3,
@@ -238,7 +238,7 @@
    }
   },
   {
-   "id": "T-PY2-100",
+   "id": "Phy-T300",
    "en": "Hyperkalemia",
    "fa": "هایپرکالمی",
    "type": "semi",
@@ -253,7 +253,7 @@
     "arrhythmia": "آریتمی"
    },
    "factIds": [
-    "PY2-161"
+    "Phy-A352"
    ],
    "variants": [
     "hyperkalaemia"
@@ -277,7 +277,7 @@
    }
   },
   {
-   "id": "T-PY2-095",
+   "id": "Phy-T295",
    "en": "Pressure natriuresis",
    "fa": "ناتریورز فشاری",
    "type": "opaque",
@@ -294,7 +294,7 @@
     "excretion": "دفع"
    },
    "factIds": [
-    "PY2-148"
+    "Phy-A339"
    ],
    "audit": {
     "rank": 49,
@@ -315,7 +315,7 @@
    }
   },
   {
-   "id": "T-PY2-097",
+   "id": "Phy-T297",
    "en": "Henderson–Hasselbalch equation",
    "fa": "معادله هندرسون-هاسلبالخ",
    "type": "opaque",
@@ -332,8 +332,8 @@
     "dioxide": "دی‌اکسید"
    },
    "factIds": [
-    "PY2-146",
-    "PY2-163"
+    "Phy-A337",
+    "Phy-A354"
    ],
    "audit": {
     "rank": 72,
@@ -354,7 +354,7 @@
    }
   },
   {
-   "id": "T-PY2-098",
+   "id": "Phy-T298",
    "en": "Respiratory compensation",
    "fa": "جبران تنفسی",
    "type": "semi",
@@ -371,8 +371,8 @@
     "acidosis": "اسیدوز"
    },
    "factIds": [
-    "PY2-163",
-    "PY2-164"
+    "Phy-A354",
+    "Phy-A355"
    ],
    "audit": {
     "rank": 50,
@@ -383,7 +383,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-097"
+     "Phy-T297"
     ],
     "scores": {
      "syllabus": 3,
@@ -396,7 +396,7 @@
    }
   },
   {
-   "id": "T-PY2-099",
+   "id": "Phy-T299",
    "en": "Renal compensation",
    "fa": "جبران کلیوی",
    "type": "semi",
@@ -414,8 +414,8 @@
     "days": "روز"
    },
    "factIds": [
-    "PY2-165",
-    "PY2-166"
+    "Phy-A356",
+    "Phy-A357"
    ],
    "audit": {
     "rank": 51,
@@ -426,7 +426,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-097"
+     "Phy-T297"
     ],
     "scores": {
      "syllabus": 3,
@@ -439,7 +439,7 @@
    }
   },
   {
-   "id": "T-PY2-090",
+   "id": "Phy-T290",
    "en": "Aquaporin",
    "fa": "آکواپورین",
    "type": "opaque",
@@ -457,8 +457,8 @@
     "quickly": "سریع"
    },
    "factIds": [
-    "PY2-144",
-    "PY2-182"
+    "Phy-A335",
+    "Phy-A373"
    ],
    "aliases": [
     "water channel"
@@ -472,7 +472,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-089"
+     "Phy-T289"
     ],
     "scores": {
      "syllabus": 3,
@@ -485,7 +485,7 @@
    }
   },
   {
-   "id": "T-PY2-189",
+   "id": "Phy-T389",
    "en": "Respiratory acidosis",
    "fa": "اسیدوز تنفسی",
    "type": "semi",
@@ -502,7 +502,7 @@
     "acidosis": "اسیدوز"
    },
    "factIds": [
-    "PY2-165"
+    "Phy-A356"
    ],
    "audit": {
     "rank": 105,
@@ -523,7 +523,7 @@
    }
   },
   {
-   "id": "T-PY2-188",
+   "id": "Phy-T388",
    "en": "Metabolic alkalosis",
    "fa": "آلکالوز متابولیک",
    "type": "opaque",
@@ -538,7 +538,7 @@
     "alkalosis": "آلکالوز"
    },
    "factIds": [
-    "PY2-164"
+    "Phy-A355"
    ],
    "forms": [
     "alkalotic"
@@ -552,7 +552,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-187"
+     "Phy-T387"
     ],
     "scores": {
      "syllabus": 3,
@@ -565,7 +565,7 @@
    }
   },
   {
-   "id": "T-PY2-190",
+   "id": "Phy-T390",
    "en": "Respiratory alkalosis",
    "fa": "آلکالوز تنفسی",
    "type": "opaque",
@@ -581,7 +581,7 @@
     "dogs": "سگ‌ها"
    },
    "factIds": [
-    "PY2-166"
+    "Phy-A357"
    ],
    "audit": {
     "rank": 111,
@@ -592,7 +592,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-189"
+     "Phy-T389"
     ],
     "scores": {
      "syllabus": 3,
@@ -605,7 +605,7 @@
    }
   },
   {
-   "id": "T-PY2-191",
+   "id": "Phy-T391",
    "en": "Bicarbonate reabsorption",
    "fa": "بازجذب بی‌کربنات",
    "type": "semi",
@@ -621,9 +621,9 @@
     "tubule": "توبول"
    },
    "factIds": [
-    "PY2-146",
-    "PY2-147",
-    "PY2-176"
+    "Phy-A337",
+    "Phy-A338",
+    "Phy-A367"
    ],
    "audit": {
     "rank": 125,
@@ -644,7 +644,7 @@
    }
   },
   {
-   "id": "T-PY2-192",
+   "id": "Phy-T392",
    "en": "Hypokalemia",
    "fa": "هایپوکالمی",
    "type": "semi",
@@ -659,8 +659,8 @@
     "tiredness": "خستگی"
    },
    "factIds": [
-    "PY2-160",
-    "PY2-162"
+    "Phy-A351",
+    "Phy-A353"
    ],
    "variants": [
     "hypokalaemia"
@@ -684,7 +684,7 @@
    }
   },
   {
-   "id": "T-PY2-193",
+   "id": "Phy-T393",
    "en": "Hyponatremia",
    "fa": "هیپوناترمی",
    "type": "semi",
@@ -699,8 +699,8 @@
     "seizures": "تشنج"
    },
    "factIds": [
-    "PY2-183",
-    "PY2-184"
+    "Phy-A374",
+    "Phy-A375"
    ],
    "variants": [
     "hyponatraemia"
@@ -725,7 +725,7 @@
    }
   },
   {
-   "id": "T-PY2-170",
+   "id": "Phy-T370",
    "en": "Intercalated cell",
    "fa": "سلول اینترکاله",
    "type": "semi",
@@ -742,8 +742,8 @@
     "tubule": "توبول"
    },
    "factIds": [
-    "PY2-146",
-    "PY2-147"
+    "Phy-A337",
+    "Phy-A338"
    ],
    "audit": {
     "rank": 157,
@@ -765,7 +765,7 @@
    }
   },
   {
-   "id": "T-PY2-175",
+   "id": "Phy-T375",
    "en": "Water diuresis",
    "fa": "دیورز آبی",
    "type": "semi",
@@ -782,7 +782,7 @@
     "adh": "ADH"
    },
    "factIds": [
-    "PY2-159"
+    "Phy-A350"
    ],
    "audit": {
     "rank": 159,
@@ -793,7 +793,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-174"
+     "Phy-T374"
     ],
     "scores": {
      "syllabus": 2,
@@ -806,7 +806,7 @@
    }
   },
   {
-   "id": "T-PY2-177",
+   "id": "Phy-T377",
    "en": "Osmoreceptor",
    "fa": "اسمورسپتور",
    "type": "semi",
@@ -824,8 +824,8 @@
     "rises": "بالا می‌رود"
    },
    "factIds": [
-    "PY2-151",
-    "PY2-159"
+    "Phy-A342",
+    "Phy-A350"
    ],
    "audit": {
     "rank": 160,
@@ -846,7 +846,7 @@
    }
   },
   {
-   "id": "T-PY2-181",
+   "id": "Phy-T381",
    "en": "Bicarbonate buffer system",
    "fa": "سیستم بافر بی‌کربنات",
    "type": "semi",
@@ -863,7 +863,7 @@
     "quickly": "سریع"
    },
    "factIds": [
-    "PY2-146"
+    "Phy-A337"
    ],
    "audit": {
     "rank": 161,
@@ -884,7 +884,7 @@
    }
   },
   {
-   "id": "T-PY2-186",
+   "id": "Phy-T386",
    "en": "Anion gap",
    "fa": "شکاف آنیونی",
    "type": "semi",
@@ -921,7 +921,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-178",
+   "id": "Phy-T378",
    "en": "Volume receptor",
    "fa": "گیرنده حجم",
    "type": "semi",
@@ -957,7 +957,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-179",
+   "id": "Phy-T379",
    "en": "Transcellular fluid",
    "fa": "مایع ترانس‌سلولی",
    "type": "semi",
@@ -992,7 +992,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-180",
+   "id": "Phy-T380",
    "en": "Indicator-dilution method",
    "fa": "روش رقیق‌سازی شاخص",
    "type": "semi",
@@ -1029,7 +1029,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-182",
+   "id": "Phy-T382",
    "en": "Phosphate buffer system",
    "fa": "سیستم بافر فسفات",
    "type": "semi",
@@ -1047,7 +1047,7 @@
     "urine": "ادرار"
    },
    "factIds": [
-    "PY2-146"
+    "Phy-A337"
    ],
    "audit": {
     "rank": 196,
@@ -1058,7 +1058,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-181"
+     "Phy-T381"
     ],
     "scores": {
      "syllabus": 2,
@@ -1071,7 +1071,7 @@
    }
   },
   {
-   "id": "T-PY2-183",
+   "id": "Phy-T383",
    "en": "Titratable acid",
    "fa": "اسید قابل‌تیتر",
    "type": "opaque",
@@ -1089,7 +1089,7 @@
     "urine": "ادرار"
    },
    "factIds": [
-    "PY2-146"
+    "Phy-A337"
    ],
    "audit": {
     "rank": 197,
@@ -1100,7 +1100,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-182"
+     "Phy-T382"
     ],
     "scores": {
      "syllabus": 2,
@@ -1113,7 +1113,7 @@
    }
   },
   {
-   "id": "T-PY2-184",
+   "id": "Phy-T384",
    "en": "Ammonia buffer system",
    "fa": "سیستم بافر آمونیاک",
    "type": "opaque",
@@ -1130,7 +1130,7 @@
     "acidosis": "اسیدوز"
    },
    "factIds": [
-    "PY2-146"
+    "Phy-A337"
    ],
    "audit": {
     "rank": 198,
@@ -1141,7 +1141,7 @@
      "Guyton 13th Unit V (ch.25–31)"
     ],
     "prereq": [
-     "T-PY2-183"
+     "Phy-T383"
     ],
     "scores": {
      "syllabus": 2,
@@ -1154,7 +1154,7 @@
    }
   },
   {
-   "id": "T-PY2-185",
+   "id": "Phy-T385",
    "en": "Base excess",
    "fa": "مازاد باز",
    "type": "opaque",

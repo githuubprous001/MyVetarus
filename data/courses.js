@@ -3,13 +3,14 @@
 // content: { dir?: './data/lessons/<sub>/', terms?: './data/<sub>.js', facts?: './data/<sub>.facts.js' }  (قابلیت‌ها از محتوای بارگذاری‌شده محاسبه می‌شوند)
 //   dir  = «درس JSON» (V6.5.0): lesson.json + terms/ + facts/ (اولویت‌دار). terms/facts = قالب قدیمی md→js که فقط تا جایگزینی درس می‌ماند.
 //   prefix = پیشوند اصطلاح‌ها (T-<prefix>-001) | factPrefix = پیشوند چکیده‌ها (<factPrefix>-001) — هر دو مطابق فایل‌های ۲۰ درس.
-//   termIds:'legacy' (فقط physio1) = شناسه‌ی اصطلاح PY1-T001 و abbr به شکل {short, full} پذیرفته می‌شود (شناسه‌ها برای حفظ سوابق عوض نشدند)
+//   idStyle:'field' (فیزیولوژی) = شناسه‌ی Phy-T001 و Phy-A001 با شماره‌ی پیوسته بین درس‌ها (core/ids.js)
+//   abbrObject (فقط physio1) = abbr به شکل {short, full} هم پذیرفته می‌شود
 //   افزودن درس: پوشه‌ی data/lessons/<sub>/ را بگذار ← node scripts/lessons.mjs check <sub> ← node scripts/lessons.mjs activate <sub>
 export const COURSES = [
   { id:'physiology', name:'فیزیولوژی', icon:'🧬', subs:[
-    { id:'physio1', name:'فیزیولوژی ۱', prefix:'PY1', factPrefix:'PY1', termIds:'legacy', content:{ dir:'./data/lessons/physio1/' }, status:'beta' },
-    { id:'physio2', name:'فیزیولوژی ۲', prefix:'PY2', factPrefix:'PY2', content:{ dir:'./data/lessons/physio2/' }, status:'beta' },
-    { id:'physio3', name:'فیزیولوژی ۳', prefix:'PY3', factPrefix:'PY3', content:{ dir:'./data/lessons/physio3/' }, status:'beta' },
+    { id:'physio1', name:'فیزیولوژی ۱', prefix:'Phy', factPrefix:'Phy', idStyle:'field', abbrObject:true, content:{ dir:'./data/lessons/physio1/' }, status:'beta' },
+    { id:'physio2', name:'فیزیولوژی ۲', prefix:'Phy', factPrefix:'Phy', idStyle:'field', content:{ dir:'./data/lessons/physio2/' }, status:'beta' },
+    { id:'physio3', name:'فیزیولوژی ۳', prefix:'Phy', factPrefix:'Phy', idStyle:'field', content:{ dir:'./data/lessons/physio3/' }, status:'beta' },
   ]},
   { id:'anatomy', name:'آناتومی سیستماتیک', icon:'🦴', subs:[
     { id:'anat1', name:'آناتومی ۱', prefix:'AN1', factPrefix:'A1', content:{ dir:'./data/lessons/anat1/' }, status:'hidden' },

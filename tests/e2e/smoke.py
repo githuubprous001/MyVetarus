@@ -199,17 +199,17 @@ def _(s):
     def handler(b, n):
         if n == 1:
             return 200, completion(None, [{'id': 'c1', 'type': 'function', 'function': {'name': 'search_content', 'arguments': json.dumps({'query': 'پمپ سدیم'})}}])
-        return 200, completion('طبق PY1-002 پمپ سدیم-پتاسیم…')
+        return 200, completion('طبق Phy-A002 پمپ سدیم-پتاسیم…')
     seen = mock_api(s, handler)
     p = goto_facts(s); save_token(p)
     p.goto(s.base + '/index.html#/facts/physio1/s1/basic/sessions'); p.wait_for_selector('#factsRoot')
     p.click('#chatFab'); p.wait_for_selector('#chatInput')
     p.fill('#chatInput', 'پمپ سدیم چیست؟'); p.click('#chatSend')
     p.wait_for_selector('.chat-msg.bot:not(.loading)', timeout=8000)
-    assert 'PY1-002' in p.inner_text('#chatMessages')
+    assert 'Phy-A002' in p.inner_text('#chatMessages')
     assert len(seen['chat']) == 2
     tool_msgs = [m for m in seen['chat'][1]['messages'] if m['role'] == 'tool']
-    assert tool_msgs and 'PY1-' in tool_msgs[0]['content']
+    assert tool_msgs and 'Phy-' in tool_msgs[0]['content']
     assert 'Bearer TOKEN-123' in seen['auth']
     assert all('api_key' not in json.dumps(b) for b in seen['chat'])
     assert all('tools' not in b and all(m['role'] != 'system' for m in b['messages']) for b in seen['chat'])   # مورد ۲۶: پرامپت و ابزار سمت Worker
@@ -247,8 +247,8 @@ def _(s):
 @case('۱۸: Palette: جستجوی چکیده پیدا می‌شود و Sheet باز می‌کند')
 def _(s):
     p = goto_facts(s); p.keyboard.press('Control+k'); p.wait_for_selector('#paletteOverlay input')
-    p.fill('#paletteOverlay input', 'PY1-015'); p.wait_for_timeout(300)
-    assert 'PY1-015' in p.inner_text('#paletteResults'); p.keyboard.press('Enter'); p.wait_for_selector('.sheet[role=dialog]', timeout=4000)
+    p.fill('#paletteOverlay input', 'Phy-A015'); p.wait_for_timeout(300)
+    assert 'Phy-A015' in p.inner_text('#paletteResults'); p.keyboard.press('Enter'); p.wait_for_selector('.sheet[role=dialog]', timeout=4000)
     assert 'cAMP' in p.inner_text('.sheet')
 
 @case('۱۹: صفحه‌ی حریم خصوصی: سلب مسئولیت + ذکر Mistral + حذف داده')
@@ -271,7 +271,7 @@ def _(s):
 @case('۲۱: کارت «مرور امروز» اصطلاح+چکیده و میان‌بر مرور چکیده')
 def _(s):
     p = goto_facts(s)
-    p.evaluate("""async()=>{const {db}=await import('/core/db.js'); await db.factMastery.put({key:'physio1::PY1-001',subId:'physio1',factId:'PY1-001',reps:1,nextReview:1,state:'learning',lapses:0,ease:2.5,interval:1});}""")
+    p.evaluate("""async()=>{const {db}=await import('/core/db.js'); await db.factMastery.put({key:'physio1::Phy-A001',subId:'physio1',factId:'Phy-A001',reps:1,nextReview:1,state:'learning',lapses:0,ease:2.5,interval:1});}""")
     p.evaluate("location.hash='#/'"); p.wait_for_selector('.home-review-card', timeout=5000)
     assert fa('1') + ' چکیده' in p.inner_text('.home-review-card'), p.inner_text('.home-review-card')
     p.click('[data-start-fact-review]'); p.wait_for_selector('#factsRoot', timeout=5000)

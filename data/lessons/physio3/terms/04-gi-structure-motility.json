@@ -4,7 +4,7 @@
  "topic": "physio3.s4",
  "terms": [
   {
-   "id": "T-PY3-031",
+   "id": "Phy-T431",
    "en": "Enteric nervous system",
    "fa": "دستگاه عصبی روده‌ای",
    "type": "semi",
@@ -25,7 +25,7 @@
     "persists": "باقی می‌ماند"
    },
    "factIds": [
-    "PY3-064"
+    "Phy-A445"
    ],
    "abbr": "ENS",
    "audit": {
@@ -47,7 +47,7 @@
    }
   },
   {
-   "id": "T-PY3-032",
+   "id": "Phy-T432",
    "en": "Myenteric plexus",
    "fa": "شبکه‌ی عصبی میرنتریک",
    "type": "opaque",
@@ -66,7 +66,7 @@
     "food": "غذا"
    },
    "factIds": [
-    "PY3-064"
+    "Phy-A445"
    ],
    "aliases": [
     "Auerbach's plexus"
@@ -83,7 +83,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-031"
+     "Phy-T431"
     ],
     "scores": {
      "syllabus": 3,
@@ -96,7 +96,7 @@
    }
   },
   {
-   "id": "T-PY3-033",
+   "id": "Phy-T433",
    "en": "Submucosal plexus",
    "fa": "شبکه‌ی عصبی ساب‌میکوزال",
    "type": "opaque",
@@ -114,7 +114,7 @@
     "stimuli": "محرک‌ها"
    },
    "factIds": [
-    "PY3-064"
+    "Phy-A445"
    ],
    "aliases": [
     "Meissner's plexus"
@@ -128,7 +128,7 @@
      "Cunningham ch.27*"
     ],
     "prereq": [
-     "T-PY3-032"
+     "Phy-T432"
     ],
     "scores": {
      "syllabus": 3,
@@ -141,7 +141,7 @@
    }
   },
   {
-   "id": "T-PY3-034",
+   "id": "Phy-T434",
    "en": "Interstitial cell of Cajal",
    "fa": "سلول بینابینی کجال",
    "type": "opaque",
@@ -159,7 +159,7 @@
     "emptying": "تخلیه"
    },
    "factIds": [
-    "PY3-065"
+    "Phy-A446"
    ],
    "abbr": "ICC",
    "faAliases": [
@@ -174,7 +174,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-033"
+     "Phy-T433"
     ],
     "scores": {
      "syllabus": 3,
@@ -187,7 +187,7 @@
    }
   },
   {
-   "id": "T-PY3-035",
+   "id": "Phy-T435",
    "en": "Slow wave",
    "fa": "موج آهسته",
    "type": "semi",
@@ -205,7 +205,7 @@
     "wave": "موج"
    },
    "factIds": [
-    "PY3-065"
+    "Phy-A446"
    ],
    "aliases": [
     "basic electrical rhythm"
@@ -219,7 +219,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-034"
+     "Phy-T434"
     ],
     "scores": {
      "syllabus": 3,
@@ -232,7 +232,7 @@
    }
   },
   {
-   "id": "T-PY3-038",
+   "id": "Phy-T438",
    "en": "Migrating motor complex",
    "fa": "کمپلکس حرکتی مهاجر",
    "type": "opaque",
@@ -250,7 +250,7 @@
     "pattern": "الگو"
    },
    "factIds": [
-    "PY3-108"
+    "Phy-A489"
    ],
    "abbr": "MMC",
    "audit": {
@@ -262,7 +262,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-035"
+     "Phy-T435"
     ],
     "scores": {
      "syllabus": 3,
@@ -275,7 +275,7 @@
    }
   },
   {
-   "id": "T-PY3-037",
+   "id": "Phy-T437",
    "en": "Vagovagal reflex",
    "fa": "رفلکس واگوواگال",
    "type": "opaque",
@@ -293,8 +293,8 @@
     "secretion": "ترشح"
    },
    "factIds": [
-    "PY3-089",
-    "PY3-090"
+    "Phy-A470",
+    "Phy-A471"
    ],
    "audit": {
     "rank": 51,
@@ -305,7 +305,7 @@
      "Cunningham ch.27*"
     ],
     "prereq": [
-     "T-PY3-031"
+     "Phy-T431"
     ],
     "scores": {
      "syllabus": 3,
@@ -318,7 +318,7 @@
    }
   },
   {
-   "id": "T-PY3-036",
+   "id": "Phy-T436",
    "en": "Receptive relaxation",
    "fa": "شل‌شدن پذیرا",
    "type": "semi",
@@ -350,7 +350,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-035"
+     "Phy-T435"
     ],
     "scores": {
      "syllabus": 3,
@@ -365,7 +365,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-039",
+   "id": "Phy-T439",
    "en": "Gastrocolic reflex",
    "fa": "رفلکس معده‌ای-کولونی",
    "type": "opaque",
@@ -406,7 +406,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-040",
+   "id": "Phy-T440",
    "en": "Haustration",
    "fa": "هاوسترا",
    "type": "opaque",
@@ -435,7 +435,7 @@
      "Cunningham ch.28*"
     ],
     "prereq": [
-     "T-PY3-038"
+     "Phy-T438"
     ],
     "scores": {
      "syllabus": 2,
@@ -449,7 +449,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-135",
+   "id": "Phy-T535",
    "en": "Segmentation",
    "fa": "حرکت سگمنتال",
    "type": "semi",
@@ -465,7 +465,7 @@
     "surface": "سطح"
    },
    "factIds": [
-    "PY3-066"
+    "Phy-A447"
    ],
    "aliases": [
     "segmental contraction"
@@ -493,7 +493,7 @@
    }
   },
   {
-   "id": "T-PY3-134",
+   "id": "Phy-T534",
    "en": "Mass movement",
    "fa": "حرکت توده‌ای",
    "type": "semi",
@@ -520,7 +520,7 @@
      "Cunningham ch.28*"
     ],
     "learnedEarlier": [
-     "T-PY3-040"
+     "Phy-T440"
     ],
     "scores": {
      "syllabus": 2,
@@ -534,7 +534,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-131",
+   "id": "Phy-T531",
    "en": "Enterogastric reflex",
    "fa": "رفلکس رودهای-معده‌ای",
    "type": "opaque",
@@ -551,7 +551,7 @@
     "reflex": "رفلکس"
    },
    "factIds": [
-    "PY3-089"
+    "Phy-A470"
    ],
    "faAliases": [
     "رفلکس انتروگاستریک"
@@ -575,7 +575,7 @@
    }
   },
   {
-   "id": "T-PY3-133",
+   "id": "Phy-T533",
    "en": "Retropulsion",
    "fa": "عقب‌رانی",
    "type": "opaque",
@@ -614,7 +614,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-136",
+   "id": "Phy-T536",
    "en": "Motilin",
    "fa": "موتیلین",
    "type": "opaque",
@@ -631,7 +631,7 @@
     "motility": "حرکت"
    },
    "factIds": [
-    "PY3-108"
+    "Phy-A489"
    ],
    "audit": {
     "rank": 153,
@@ -642,7 +642,7 @@
      "Cunningham ch.28*"
     ],
     "learnedEarlier": [
-     "T-PY3-038"
+     "Phy-T438"
     ],
     "scores": {
      "syllabus": 2,
@@ -655,7 +655,7 @@
    }
   },
   {
-   "id": "T-PY3-132",
+   "id": "Phy-T532",
    "en": "Gastroileal reflex",
    "fa": "رفلکس معده‌ای-ایلئومی",
    "type": "opaque",

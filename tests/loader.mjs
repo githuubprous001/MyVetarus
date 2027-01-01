@@ -34,7 +34,8 @@ await t('status hidden در فهرست نیست؛ dev همه را نشان می�
   assert.equal(visibleCourses(COURSES, { dev: true }).flatMap(c => c.subs).length, 20);
 });
 await t('۲۰ درس: پیشوند یکتا و مطابق بخش ۳.۱', () => {
-  const p = COURSES.flatMap(c => c.subs).map(s => s.prefix);
-  assert.equal(new Set(p).size, 20); assert.ok(p.every(x => /^[A-Z]{2}\d$/.test(x)));
+  const subs = COURSES.flatMap(c => c.subs), p = subs.filter(s => s.idStyle !== 'field').map(s => s.prefix);
+  assert.equal(new Set(p).size, 17); assert.ok(p.every(x => /^[A-Z]{2}\d$/.test(x)));
+  assert.ok(subs.filter(s => s.idStyle === 'field').every(s => s.prefix === 'Phy' && s.factPrefix === 'Phy'));
 });
 console.log(`\n${pass} passed`);

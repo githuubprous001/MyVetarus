@@ -4,7 +4,7 @@
  "topic": "physio1.s3",
  "terms": [
   {
-   "id": "PY1-T061",
+   "id": "Phy-T061",
    "en": "Threshold potential",
    "fa": "پتانسیل آستانه",
    "type": "semi",
@@ -25,11 +25,11 @@
     "potential": "پتانسیل"
    },
    "factIds": [
-    "PY1-124"
+    "Phy-A124"
    ]
   },
   {
-   "id": "PY1-T062",
+   "id": "Phy-T062",
    "en": "All-or-none law",
    "fa": "قانون همه یا هیچ",
    "type": "transparent",
@@ -49,12 +49,12 @@
     "ones": "آن‌ها"
    },
    "factIds": [
-    "PY1-125",
-    "PY1-126"
+    "Phy-A125",
+    "Phy-A126"
    ]
   },
   {
-   "id": "PY1-T063",
+   "id": "Phy-T063",
    "en": "Graded potential",
    "fa": "پتانسیل تدریجی",
    "type": "semi",
@@ -71,11 +71,11 @@
     "action": "عمل"
    },
    "factIds": [
-    "PY1-134"
+    "Phy-A134"
    ]
   },
   {
-   "id": "PY1-T064",
+   "id": "Phy-T064",
    "en": "Voltage-gated sodium channel",
    "fa": "کانال سدیم دریچه‌دار ولتاژی",
    "type": "semi",
@@ -93,11 +93,11 @@
     "channel": "کانال"
    },
    "factIds": [
-    "PY1-166"
+    "Phy-A166"
    ]
   },
   {
-   "id": "PY1-T065",
+   "id": "Phy-T065",
    "en": "Inactivation gate",
    "fa": "دریچه‌ی غیرفعال‌کننده",
    "type": "opaque",
@@ -115,11 +115,11 @@
     "repolarized": "ریپلاریزه شده"
    },
    "factIds": [
-    "PY1-166"
+    "Phy-A166"
    ]
   },
   {
-   "id": "PY1-T066",
+   "id": "Phy-T066",
    "en": "Delayed rectifier potassium channel",
    "fa": "کانال پتاسیم تأخیری",
    "type": "opaque",
@@ -138,11 +138,11 @@
     "experiments": "آزمایش‌ها"
    },
    "factIds": [
-    "PY1-167"
+    "Phy-A167"
    ]
   },
   {
-   "id": "PY1-T067",
+   "id": "Phy-T067",
    "en": "Absolute refractory period",
    "fa": "دوره‌ی تحریک‌ناپذیری مطلق",
    "type": "semi",
@@ -161,11 +161,11 @@
     "period": "دوره"
    },
    "factIds": [
-    "PY1-126"
+    "Phy-A126"
    ]
   },
   {
-   "id": "PY1-T068",
+   "id": "Phy-T068",
    "en": "Relative refractory period",
    "fa": "دوره‌ی تحریک‌ناپذیری نسبی",
    "type": "semi",
@@ -184,11 +184,11 @@
     "period": "دوره"
    },
    "factIds": [
-    "PY1-126"
+    "Phy-A126"
    ]
   },
   {
-   "id": "PY1-T069",
+   "id": "Phy-T069",
    "en": "Saltatory conduction",
    "fa": "هدایت جهشی",
    "type": "opaque",
@@ -210,12 +210,12 @@
     "nodes": "گره‌ها"
    },
    "factIds": [
-    "PY1-127",
-    "PY1-128"
+    "Phy-A127",
+    "Phy-A128"
    ]
   },
   {
-   "id": "PY1-T070",
+   "id": "Phy-T070",
    "en": "Node of Ranvier",
    "fa": "گره‌ی رانویه",
    "type": "opaque",
@@ -232,12 +232,12 @@
     "ranvier": "رانویه"
    },
    "factIds": [
-    "PY1-128",
-    "PY1-129"
+    "Phy-A128",
+    "Phy-A129"
    ]
   },
   {
-   "id": "PY1-T071",
+   "id": "Phy-T071",
    "en": "Chemical synapse",
    "fa": "سیناپس شیمیایی",
    "type": "semi",
@@ -253,13 +253,13 @@
     "chemical": "شیمیایی"
    },
    "factIds": [
-    "PY1-130",
-    "PY1-131",
-    "PY1-132"
+    "Phy-A130",
+    "Phy-A131",
+    "Phy-A132"
    ]
   },
   {
-   "id": "PY1-T072",
+   "id": "Phy-T072",
    "en": "Electrical synapse",
    "fa": "سیناپس الکتریکی",
    "type": "semi",
@@ -278,11 +278,11 @@
     "directions": "جهت‌ها"
    },
    "factIds": [
-    "PY1-130"
+    "Phy-A130"
    ]
   },
   {
-   "id": "PY1-T073",
+   "id": "Phy-T073",
    "en": "Voltage-gated calcium channel",
    "fa": "کانال کلسیم دریچه‌دار ولتاژی",
    "type": "opaque",
@@ -301,11 +301,11 @@
     "release": "آزادسازی"
    },
    "factIds": [
-    "PY1-169"
+    "Phy-A169"
    ]
   },
   {
-   "id": "PY1-T074",
+   "id": "Phy-T074",
    "en": "Synaptic vesicle",
    "fa": "وزیکول سیناپسی",
    "type": "semi",
@@ -323,11 +323,11 @@
     "molecules": "مولکول‌ها"
    },
    "factIds": [
-    "PY1-170"
+    "Phy-A170"
    ]
   },
   {
-   "id": "PY1-T075",
+   "id": "Phy-T075",
    "en": "SNARE complex",
    "fa": "کمپلکس SNARE",
    "type": "opaque",
@@ -346,11 +346,11 @@
     "release": "آزادسازی"
    },
    "factIds": [
-    "PY1-171"
+    "Phy-A171"
    ]
   },
   {
-   "id": "PY1-T076",
+   "id": "Phy-T076",
    "en": "Quantal release",
    "fa": "آزادسازی کوانتومی",
    "type": "opaque",
@@ -369,11 +369,11 @@
     "impulse": "تکانه (پیام)"
    },
    "factIds": [
-    "PY1-170"
+    "Phy-A170"
    ]
   },
   {
-   "id": "PY1-T077",
+   "id": "Phy-T077",
    "en": "Excitatory postsynaptic potential",
    "fa": "پتانسیل پس‌سیناپسی تحریکی",
    "type": "opaque",
@@ -395,12 +395,12 @@
     "potential": "پتانسیل"
    },
    "factIds": [
-    "PY1-134",
-    "PY1-135"
+    "Phy-A134",
+    "Phy-A135"
    ]
   },
   {
-   "id": "PY1-T078",
+   "id": "Phy-T078",
    "en": "Inhibitory postsynaptic potential",
    "fa": "پتانسیل پس‌سیناپسی مهاری",
    "type": "opaque",
@@ -422,12 +422,12 @@
     "potential": "پتانسیل"
    },
    "factIds": [
-    "PY1-134",
-    "PY1-150"
+    "Phy-A134",
+    "Phy-A150"
    ]
   },
   {
-   "id": "PY1-T079",
+   "id": "Phy-T079",
    "en": "Spatial summation",
    "fa": "جمع‌بندی مکانی",
    "type": "semi",
@@ -448,11 +448,11 @@
     "neuron": "نورون"
    },
    "factIds": [
-    "PY1-135"
+    "Phy-A135"
    ]
   },
   {
-   "id": "PY1-T080",
+   "id": "Phy-T080",
    "en": "Temporal summation",
    "fa": "جمع‌بندی زمانی",
    "type": "semi",
@@ -471,12 +471,12 @@
     "summation": "جمع‌بندی"
    },
    "factIds": [
-    "PY1-135",
-    "PY1-168"
+    "Phy-A135",
+    "Phy-A168"
    ]
   },
   {
-   "id": "PY1-T081",
+   "id": "Phy-T081",
    "en": "Presynaptic inhibition",
    "fa": "مهار پیش‌سیناپسی",
    "type": "semi",
@@ -494,11 +494,11 @@
     "synapses": "سیناپس‌ها"
    },
    "factIds": [
-    "PY1-172"
+    "Phy-A172"
    ]
   },
   {
-   "id": "PY1-T082",
+   "id": "Phy-T082",
    "en": "Postsynaptic inhibition",
    "fa": "مهار پس‌سیناپسی",
    "type": "semi",
@@ -516,12 +516,12 @@
     "inhibition": "مهار"
    },
    "factIds": [
-    "PY1-134",
-    "PY1-172"
+    "Phy-A134",
+    "Phy-A172"
    ]
   },
   {
-   "id": "PY1-T083",
+   "id": "Phy-T083",
    "en": "Ionotropic receptor",
    "fa": "گیرنده‌ی یونوتروپیک",
    "type": "opaque",
@@ -537,11 +537,11 @@
     "ionotropic": "یونوتروپیک"
    },
    "factIds": [
-    "PY1-176"
+    "Phy-A176"
    ]
   },
   {
-   "id": "PY1-T084",
+   "id": "Phy-T084",
    "en": "Metabotropic receptor",
    "fa": "گیرنده‌ی متابوتروپیک",
    "type": "opaque",
@@ -556,11 +556,11 @@
     "metabotropic": "متابوتروپیک"
    },
    "factIds": [
-    "PY1-176"
+    "Phy-A176"
    ]
   },
   {
-   "id": "PY1-T085",
+   "id": "Phy-T085",
    "en": "Neuromodulator",
    "fa": "تعدیل‌کننده‌ی عصبی",
    "type": "semi",
@@ -576,12 +576,12 @@
     "neuromodulators": "تعدیل‌کننده‌های عصبی"
    },
    "factIds": [
-    "PY1-146",
-    "PY1-152"
+    "Phy-A146",
+    "Phy-A152"
    ]
   },
   {
-   "id": "PY1-T086",
+   "id": "Phy-T086",
    "en": "Glycine receptor",
    "fa": "گیرنده‌ی گلایسین",
    "type": "opaque",
@@ -600,13 +600,13 @@
     "inhibition": "مهار"
    },
    "factIds": [
-    "PY1-150",
-    "PY1-151",
-    "PY1-159"
+    "Phy-A150",
+    "Phy-A151",
+    "Phy-A159"
    ]
   },
   {
-   "id": "PY1-T087",
+   "id": "Phy-T087",
    "en": "NMDA receptor",
    "fa": "گیرنده‌ی NMDA",
    "type": "opaque",
@@ -628,14 +628,14 @@
     "learning": "یادگیری"
    },
    "factIds": [
-    "PY1-160",
-    "PY1-173",
-    "PY1-174",
-    "PY1-176"
+    "Phy-A160",
+    "Phy-A173",
+    "Phy-A174",
+    "Phy-A176"
    ]
   },
   {
-   "id": "PY1-T088",
+   "id": "Phy-T088",
    "en": "AMPA receptor",
    "fa": "گیرنده‌ی AMPA",
    "type": "opaque",
@@ -657,12 +657,12 @@
     "response": "پاسخ"
    },
    "factIds": [
-    "PY1-174",
-    "PY1-176"
+    "Phy-A174",
+    "Phy-A176"
    ]
   },
   {
-   "id": "PY1-T089",
+   "id": "Phy-T089",
    "en": "Reciprocal inhibition",
    "fa": "مهار متقابل",
    "type": "semi",
@@ -683,7 +683,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T090",
+   "id": "Phy-T090",
    "en": "Renshaw cell",
    "fa": "سلول رنشاو",
    "type": "opaque",
@@ -702,11 +702,11 @@
     "neurons": "نورون‌ها"
    },
    "factIds": [
-    "PY1-179"
+    "Phy-A179"
    ]
   },
   {
-   "id": "PY1-T091",
+   "id": "Phy-T091",
    "en": "Monosynaptic reflex",
    "fa": "رفلکس تک‌سیناپسی",
    "type": "semi",
@@ -723,12 +723,12 @@
     "reflex": "رفلکس"
    },
    "factIds": [
-    "PY1-137",
-    "PY1-164"
+    "Phy-A137",
+    "Phy-A164"
    ]
   },
   {
-   "id": "PY1-T092",
+   "id": "Phy-T092",
    "en": "Polysynaptic reflex",
    "fa": "رفلکس چندسیناپسی",
    "type": "semi",
@@ -748,11 +748,11 @@
     "flexible": "انعطاف‌پذیر"
    },
    "factIds": [
-    "PY1-164"
+    "Phy-A164"
    ]
   },
   {
-   "id": "PY1-T093",
+   "id": "Phy-T093",
    "en": "Upper motor neuron",
    "fa": "نورون حرکتی فوقانی",
    "type": "semi",
@@ -775,11 +775,11 @@
     "tone": "تون"
    },
    "factIds": [
-    "PY1-165"
+    "Phy-A165"
    ]
   },
   {
-   "id": "PY1-T094",
+   "id": "Phy-T094",
    "en": "Lower motor neuron",
    "fa": "نورون حرکتی تحتانی",
    "type": "semi",
@@ -803,11 +803,11 @@
     "wasting": "تحلیل"
    },
    "factIds": [
-    "PY1-165"
+    "Phy-A165"
    ]
   },
   {
-   "id": "PY1-T095",
+   "id": "Phy-T095",
    "en": "Preganglionic neuron",
    "fa": "نورون پیش‌گانگلیونی",
    "type": "semi",
@@ -824,13 +824,13 @@
     "short": "کوتاه"
    },
    "factIds": [
-    "PY1-138",
-    "PY1-139",
-    "PY1-143"
+    "Phy-A138",
+    "Phy-A139",
+    "Phy-A143"
    ]
   },
   {
-   "id": "PY1-T096",
+   "id": "Phy-T096",
    "en": "Postganglionic neuron",
    "fa": "نورون پس‌گانگلیونی",
    "type": "semi",
@@ -846,12 +846,12 @@
     "unmyelinated": "بدون میلین"
    },
    "factIds": [
-    "PY1-139",
-    "PY1-140"
+    "Phy-A139",
+    "Phy-A140"
    ]
   },
   {
-   "id": "PY1-T097",
+   "id": "Phy-T097",
    "en": "Cholinergic fiber",
    "fa": "رشته‌ی کولینرژیک",
    "type": "opaque",
@@ -869,12 +869,12 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-140",
-    "PY1-143"
+    "Phy-A140",
+    "Phy-A143"
    ]
   },
   {
-   "id": "PY1-T098",
+   "id": "Phy-T098",
    "en": "Adrenergic fiber",
    "fa": "رشته‌ی آدرنرژیک",
    "type": "opaque",
@@ -891,11 +891,11 @@
     "varicosities": "واریکوزیته‌ها"
    },
    "factIds": [
-    "PY1-140"
+    "Phy-A140"
    ]
   },
   {
-   "id": "PY1-T099",
+   "id": "Phy-T099",
    "en": "Proprioception",
    "fa": "حس عمقی",
    "type": "semi",
@@ -912,12 +912,12 @@
     "gait": "راه رفتن"
    },
    "factIds": [
-    "PY1-074",
-    "PY1-144"
+    "Phy-A074",
+    "Phy-A144"
    ]
   },
   {
-   "id": "PY1-T100",
+   "id": "Phy-T100",
    "en": "Spinothalamic tract",
    "fa": "مسیر اسپاینوتالامیک",
    "type": "opaque",
@@ -936,11 +936,11 @@
     "cord": "طناب (نخاع)"
    },
    "factIds": [
-    "PY1-182"
+    "Phy-A182"
    ]
   },
   {
-   "id": "PY1-T161",
+   "id": "Phy-T161",
    "en": "Conduction velocity",
    "fa": "سرعت هدایت",
    "type": "transparent",
@@ -958,12 +958,12 @@
     "stimulation": "تحریک"
    },
    "factIds": [
-    "PY1-127",
-    "PY1-158"
+    "Phy-A127",
+    "Phy-A158"
    ]
   },
   {
-   "id": "PY1-T162",
+   "id": "Phy-T162",
    "en": "Axon hillock",
    "fa": "تپه‌ی آکسونی",
    "type": "opaque",
@@ -982,11 +982,11 @@
     "channels": "کانال‌ها"
    },
    "factIds": [
-    "PY1-124"
+    "Phy-A124"
    ]
   },
   {
-   "id": "PY1-T163",
+   "id": "Phy-T163",
    "en": "Axonal transport",
    "fa": "انتقال آکسونی",
    "type": "transparent",
@@ -1011,7 +1011,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T164",
+   "id": "Phy-T164",
    "en": "Kinesin",
    "fa": "کینزین",
    "type": "opaque",
@@ -1031,7 +1031,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T165",
+   "id": "Phy-T165",
    "en": "Dynein",
    "fa": "داینئین",
    "type": "opaque",
@@ -1051,7 +1051,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T166",
+   "id": "Phy-T166",
    "en": "Length constant",
    "fa": "ثابت طول",
    "type": "opaque",
@@ -1069,11 +1069,11 @@
     "constant": "ثابت"
    },
    "factIds": [
-    "PY1-168"
+    "Phy-A168"
    ]
   },
   {
-   "id": "PY1-T167",
+   "id": "Phy-T167",
    "en": "Time constant",
    "fa": "ثابت زمان",
    "type": "semi",
@@ -1093,11 +1093,11 @@
     "changes": "تغییرات"
    },
    "factIds": [
-    "PY1-168"
+    "Phy-A168"
    ]
   },
   {
-   "id": "PY1-T168",
+   "id": "Phy-T168",
    "en": "Tetrodotoxin",
    "fa": "تترودوتوکسین",
    "type": "opaque",
@@ -1119,11 +1119,11 @@
     "resting": "استراحت"
    },
    "factIds": [
-    "PY1-166"
+    "Phy-A166"
    ]
   },
   {
-   "id": "PY1-T169",
+   "id": "Phy-T169",
    "en": "Compound action potential",
    "fa": "پتانسیل عمل مرکب",
    "type": "opaque",
@@ -1145,7 +1145,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T170",
+   "id": "Phy-T170",
    "en": "Erlanger-Gasser classification",
    "fa": "طبقه‌بندی ارلانگر-گاسر",
    "type": "opaque",
@@ -1163,11 +1163,11 @@
     "classification": "طبقه‌بندی"
    },
    "factIds": [
-    "PY1-158"
+    "Phy-A158"
    ]
   },
   {
-   "id": "PY1-T171",
+   "id": "Phy-T171",
    "en": "Long-term potentiation",
    "fa": "تقویت طولانی‌مدت",
    "type": "semi",
@@ -1190,12 +1190,12 @@
     "memory": "حافظه"
    },
    "factIds": [
-    "PY1-160",
-    "PY1-174"
+    "Phy-A160",
+    "Phy-A174"
    ]
   },
   {
-   "id": "PY1-T172",
+   "id": "Phy-T172",
    "en": "Long-term depression",
    "fa": "ضعیف‌سازی طولانی‌مدت",
    "type": "semi",
@@ -1217,11 +1217,11 @@
     "stimulation": "تحریک"
    },
    "factIds": [
-    "PY1-161"
+    "Phy-A161"
    ]
   },
   {
-   "id": "PY1-T173",
+   "id": "Phy-T173",
    "en": "Post-tetanic potentiation",
    "fa": "تقویت پس از تتانی",
    "type": "opaque",
@@ -1238,11 +1238,11 @@
     "minutes": "دقیقه‌ها"
    },
    "factIds": [
-    "PY1-169"
+    "Phy-A169"
    ]
   },
   {
-   "id": "PY1-T174",
+   "id": "Phy-T174",
    "en": "Synaptic delay",
    "fa": "تأخیر سیناپسی",
    "type": "semi",
@@ -1259,12 +1259,12 @@
     "synapses": "سیناپس‌ها"
    },
    "factIds": [
-    "PY1-130",
-    "PY1-169"
+    "Phy-A130",
+    "Phy-A169"
    ]
   },
   {
-   "id": "PY1-T175",
+   "id": "Phy-T175",
    "en": "Kainate receptor",
    "fa": "گیرنده‌ی کاینات",
    "type": "opaque",
@@ -1281,11 +1281,11 @@
     "synapse": "سیناپس"
    },
    "factIds": [
-    "PY1-176"
+    "Phy-A176"
    ]
   },
   {
-   "id": "PY1-T176",
+   "id": "Phy-T176",
    "en": "GABA-B receptor",
    "fa": "گیرنده‌ی GABA-B",
    "type": "opaque",
@@ -1303,11 +1303,11 @@
     "protein": "پروتئین"
    },
    "factIds": [
-    "PY1-175"
+    "Phy-A175"
    ]
   },
   {
-   "id": "PY1-T177",
+   "id": "Phy-T177",
    "en": "Dopamine D2 receptor",
    "fa": "گیرنده‌ی دوپامین D2",
    "type": "opaque",
@@ -1326,12 +1326,12 @@
     "cell": "سلول"
    },
    "factIds": [
-    "PY1-149",
-    "PY1-177"
+    "Phy-A149",
+    "Phy-A177"
    ]
   },
   {
-   "id": "PY1-T178",
+   "id": "Phy-T178",
    "en": "Neuropeptide Y",
    "fa": "نوروپپتید Y",
    "type": "opaque",
@@ -1352,11 +1352,11 @@
     "norepinephrine": "نوراپی‌نفرین"
    },
    "factIds": [
-    "PY1-152"
+    "Phy-A152"
    ]
   },
   {
-   "id": "PY1-T179",
+   "id": "Phy-T179",
    "en": "Autoreceptor",
    "fa": "اتوریسپتور",
    "type": "opaque",
@@ -1374,11 +1374,11 @@
     "norepinephrine": "نوراپی‌نفرین"
    },
    "factIds": [
-    "PY1-162"
+    "Phy-A162"
    ]
   },
   {
-   "id": "PY1-T180",
+   "id": "Phy-T180",
    "en": "Neurotransmitter reuptake",
    "fa": "بازجذب ناقل عصبی",
    "type": "semi",
@@ -1397,7 +1397,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T181",
+   "id": "Phy-T181",
    "en": "Alpha motor neuron",
    "fa": "نورون حرکتی آلفا",
    "type": "semi",
@@ -1416,14 +1416,14 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-069",
-    "PY1-071",
-    "PY1-165",
-    "PY1-179"
+    "Phy-A069",
+    "Phy-A071",
+    "Phy-A165",
+    "Phy-A179"
    ]
   },
   {
-   "id": "PY1-T182",
+   "id": "Phy-T182",
    "en": "Gamma motor neuron",
    "fa": "نورون حرکتی گاما",
    "type": "semi",
@@ -1442,13 +1442,13 @@
     "shortening": "کوتاه‌شدن"
    },
    "factIds": [
-    "PY1-074",
-    "PY1-076",
-    "PY1-115"
+    "Phy-A074",
+    "Phy-A076",
+    "Phy-A115"
    ]
   },
   {
-   "id": "PY1-T183",
+   "id": "Phy-T183",
    "en": "Withdrawal reflex",
    "fa": "رفلکس برداشتن",
    "type": "semi",
@@ -1470,11 +1470,11 @@
     "circuits": "مدارها"
    },
    "factIds": [
-    "PY1-164"
+    "Phy-A164"
    ]
   },
   {
-   "id": "PY1-T184",
+   "id": "Phy-T184",
    "en": "Crossed extensor reflex",
    "fa": "رفلکس اکستانسور متقاطع",
    "type": "opaque",
@@ -1492,11 +1492,11 @@
     "withdrawal": "برداشتن"
    },
    "factIds": [
-    "PY1-164"
+    "Phy-A164"
    ]
   },
   {
-   "id": "PY1-T185",
+   "id": "Phy-T185",
    "en": "Shiff-Sherrington posture",
    "fa": "وضعیت شیف-شرینگتون",
    "type": "opaque",
@@ -1516,11 +1516,11 @@
     "intact": "سالم"
    },
    "factIds": [
-    "PY1-191"
+    "Phy-A191"
    ]
   },
   {
-   "id": "PY1-T186",
+   "id": "Phy-T186",
    "en": "Spinal shock",
    "fa": "شوک نخاعی",
    "type": "semi",
@@ -1538,11 +1538,11 @@
     "shock": "شوک"
    },
    "factIds": [
-    "PY1-191"
+    "Phy-A191"
    ]
   },
   {
-   "id": "PY1-T187",
+   "id": "Phy-T187",
    "en": "Denervation supersensitivity",
    "fa": "حساسیت افزایش‌یافته پس از دنرواسیون",
    "type": "opaque",
@@ -1562,11 +1562,11 @@
     "section": "قطع"
    },
    "factIds": [
-    "PY1-178"
+    "Phy-A178"
    ]
   },
   {
-   "id": "PY1-T188",
+   "id": "Phy-T188",
    "en": "Substantia nigra",
    "fa": "جسم سیاه",
    "type": "opaque",
@@ -1585,11 +1585,11 @@
     "striatum": "جسم مخطط"
    },
    "factIds": [
-    "PY1-149"
+    "Phy-A149"
    ]
   },
   {
-   "id": "PY1-T189",
+   "id": "Phy-T189",
    "en": "Direct and indirect pathways",
    "fa": "مسیرهای مستقیم و غیرمستقیم",
    "type": "opaque",
@@ -1608,12 +1608,12 @@
     "one": "یک"
    },
    "factIds": [
-    "PY1-148",
-    "PY1-177"
+    "Phy-A148",
+    "Phy-A177"
    ]
   },
   {
-   "id": "PY1-T190",
+   "id": "Phy-T190",
    "en": "Purkinje cell",
    "fa": "سلول پورکنژ",
    "type": "opaque",
@@ -1632,11 +1632,11 @@
     "rest": "استراحت"
    },
    "factIds": [
-    "PY1-147"
+    "Phy-A147"
    ]
   },
   {
-   "id": "PY1-T191",
+   "id": "Phy-T191",
    "en": "Dorsal column-medial lemniscus pathway",
    "fa": "مسیر ستون خلفی-لمنیسکوس داخلی",
    "type": "opaque",
@@ -1654,12 +1654,12 @@
     "pathway": "مسیر"
    },
    "factIds": [
-    "PY1-144",
-    "PY1-145"
+    "Phy-A144",
+    "Phy-A145"
    ]
   },
   {
-   "id": "PY1-T192",
+   "id": "Phy-T192",
    "en": "Spinoreticular tract",
    "fa": "مسیر اسپاینورتیکولار",
    "type": "opaque",
@@ -1678,11 +1678,11 @@
     "tract": "مسیر"
    },
    "factIds": [
-    "PY1-182"
+    "Phy-A182"
    ]
   },
   {
-   "id": "PY1-T193",
+   "id": "Phy-T193",
    "en": "Referred pain",
    "fa": "درد ارجاعی",
    "type": "semi",
@@ -1699,11 +1699,11 @@
     "arm": "بازو"
    },
    "factIds": [
-    "PY1-183"
+    "Phy-A183"
    ]
   },
   {
-   "id": "PY1-T194",
+   "id": "Phy-T194",
    "en": "Gate control theory",
    "fa": "نظریه‌ی کنترل دروازه‌ای",
    "type": "opaque",
@@ -1723,11 +1723,11 @@
     "pain": "درد"
    },
    "factIds": [
-    "PY1-184"
+    "Phy-A184"
    ]
   },
   {
-   "id": "PY1-T195",
+   "id": "Phy-T195",
    "en": "Descending analgesic pathway",
    "fa": "مسیر نزولی ضد درد",
    "type": "opaque",
@@ -1744,13 +1744,13 @@
     "pathway": "مسیر"
    },
    "factIds": [
-    "PY1-157",
-    "PY1-185",
-    "PY1-186"
+    "Phy-A157",
+    "Phy-A185",
+    "Phy-A186"
    ]
   },
   {
-   "id": "PY1-T196",
+   "id": "Phy-T196",
    "en": "Reticular activating system",
    "fa": "سیستم فعال‌کننده‌ی مشبک",
    "type": "opaque",
@@ -1772,13 +1772,13 @@
     "coma": "کما"
    },
    "factIds": [
-    "PY1-154",
-    "PY1-155",
-    "PY1-188"
+    "Phy-A154",
+    "Phy-A155",
+    "Phy-A188"
    ]
   },
   {
-   "id": "PY1-T197",
+   "id": "Phy-T197",
    "en": "Electroencephalogram",
    "fa": "الکتروانسفالوگرام",
    "type": "opaque",
@@ -1800,11 +1800,11 @@
     "sleep": "خواب"
    },
    "factIds": [
-    "PY1-187"
+    "Phy-A187"
    ]
   },
   {
-   "id": "PY1-T198",
+   "id": "Phy-T198",
    "en": "Slow-wave sleep",
    "fa": "خواب موج‌آهسته",
    "type": "semi",
@@ -1823,12 +1823,12 @@
     "sleep": "خواب"
    },
    "factIds": [
-    "PY1-153",
-    "PY1-187"
+    "Phy-A153",
+    "Phy-A187"
    ]
   },
   {
-   "id": "PY1-T199",
+   "id": "Phy-T199",
    "en": "Choroid plexus",
    "fa": "شبکه‌ی کوروئید",
    "type": "opaque",
@@ -1849,11 +1849,11 @@
     "production": "تولید"
    },
    "factIds": [
-    "PY1-190"
+    "Phy-A190"
    ]
   },
   {
-   "id": "PY1-T200",
+   "id": "Phy-T200",
    "en": "Circumventricular organ",
    "fa": "اندام دور بطنی",
    "type": "opaque",
@@ -1873,7 +1873,7 @@
     "postrema": "پستریما"
    },
    "factIds": [
-    "PY1-189"
+    "Phy-A189"
    ]
   }
  ]

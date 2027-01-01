@@ -53,26 +53,26 @@ const fetchJson = diskFetchJson(root);
 const L = await loadLessonDir('./data/lessons/physio2/', { fetchJson, subId: 'physio2' });
 await t('ترتیب اصطلاح‌ها و چکیده‌ها = ترتیب مبحث‌های lesson.json؛ شمارش‌ها', () => {
   assert.equal(L.terms.length, 10); assert.equal(L.facts.length, 10);
-  assert.deepEqual(L.terms.map(x => x.id), ['001', '002', '003', '004', '005', '006', '007', '008', '009', '010'].map(n => `T-PY2-${n}`));
+  assert.deepEqual(L.terms.map(x => x.id), ['001', '002', '003', '004', '005', '006', '007', '008', '009', '010'].map(n => `Phy-T${n}`));
   assert.deepEqual([...new Set(L.facts.map(f => f.sectionIndex))], [1, 2, 3]);
   assert.equal(L.facts[0].section, 'غشای سلول و انتقال'); assert.equal(L.terms[4].topicId, 'physio2.s2');
   assert.deepEqual(L.factsMeta.counts, { facts: 10, basic: 7, challenge: 3, incompleteSources: 0, sections: 3, proposedLinkFacts: 0, approvedLinkFacts: 9 });
 });
 await t('پیوند فقط سمت اصطلاح ذخیره می‌شود و سمت چکیده ساخته می‌شود (هر دو جهت دیده می‌شود)', () => {
-  const f5 = L.facts.find(f => f.id === 'PY2-005');
-  assert.deepEqual(f5.terms, ['T-PY2-005', 'T-PY2-006']);          // به ترتیب اصطلاح‌ها
+  const f5 = L.facts.find(f => f.id === 'Phy-A005');
+  assert.deepEqual(f5.terms, ['Phy-T005', 'Phy-T006']);          // به ترتیب اصطلاح‌ها
   assert.deepEqual(f5.termsApproved, f5.terms); assert.deepEqual(f5.termsProposed, []);
-  assert.deepEqual(L.terms.find(x => x.id === 'T-PY2-006').factIds, ['PY2-006', 'PY2-005']);
-  assert.deepEqual(L.facts.find(f => f.id === 'PY2-004').terms, []);   // چکیده بدون اصطلاح
-  assert.equal(L.terms.find(x => x.id === 'T-PY2-004').factIds.length, 0);
+  assert.deepEqual(L.terms.find(x => x.id === 'Phy-T006').factIds, ['Phy-A006', 'Phy-A005']);
+  assert.deepEqual(L.facts.find(f => f.id === 'Phy-A004').terms, []);   // چکیده بدون اصطلاح
+  assert.equal(L.terms.find(x => x.id === 'Phy-T004').factIds.length, 0);
   assert.deepEqual(L.warnings, []);
 });
 await t('فیلدهای اختیاری اصطلاح دست‌نخورده می‌مانند (definition، abbr، aliases، moreSenses، audit)', () => {
   const x = L.terms[0]; assert.match(x.definition, /^پروتئینی/); assert.equal(x.abbr, 'IP'); assert.deepEqual(x.aliases, ['Transmembrane protein']); assert.equal(x.audit.rank, 43);
-  assert.equal(L.terms.find(y => y.id === 'T-PY2-007').moreSenses[0].label, 'قلب');
+  assert.equal(L.terms.find(y => y.id === 'Phy-T007').moreSenses[0].label, 'قلب');
 });
 await t('پیوند به چکیده ناموجود: هشدار runtime (نه کرش)؛ اعتبارسنج آن را خطا می‌گیرد', async () => {
-  const r2 = makeRoot(f => { firstTerm(f).factIds.push('PY2-999'); });
+  const r2 = makeRoot(f => { firstTerm(f).factIds.push('Phy-A999'); });
   const d = await loadLessonDir('./data/lessons/physio2/', { fetchJson: diskFetchJson(r2), subId: 'physio2' });
   assert.equal(d.warnings.length, 1);
 });
@@ -98,8 +98,8 @@ const deps = { fileExists: async u => urlOk(u), importer: async () => { throw ne
 await t('dir → درس JSON با features و lookups', async () => {
   const l = await loadLessonContent(sub, deps);
   assert.equal(l.features.terms, true); assert.equal(l.features.facts, true); assert.equal(l.topicDefs.length, 3);
-  assert.deepEqual([...l.lookups.termToFacts.get('T-PY2-006')].sort(), ['PY2-005', 'PY2-006']);
-  assert.deepEqual(l.lookups.termToFactsApproved.get('T-PY2-006').sort(), ['PY2-005', 'PY2-006']);
+  assert.deepEqual([...l.lookups.termToFacts.get('Phy-T006')].sort(), ['Phy-A005', 'Phy-A006']);
+  assert.deepEqual(l.lookups.termToFactsApproved.get('Phy-T006').sort(), ['Phy-A005', 'Phy-A006']);
 });
 await t('ردیف با terms/facts قدیمی همان‌ها را می‌خواند (حتی اگر lesson.json هست — تا activate)؛ فقط-dir بدون lesson.json → empty', async () => {
   const legacy = { terms: [{ id: 'X-T001', en: 'A', fa: 'آ' }], stories: [] };
@@ -143,10 +143,10 @@ await t('درس نمونه: صفر خطا', async () => { const r = await check(
 await t('درس بدون lesson.json = missing (خطا نیست)', async () => { const r = await checkLesson(subOf('physio3'), { root: makeRoot() }); assert.equal(r.state, 'missing'); });
 const mut = {
   'شناسه‌ی اصطلاح تکراری → T03': [f => { const a = Object.values(f).filter(x => x?.terms); a[1].terms[0].id = a[0].terms[0].id; }, 'T03'],
-  'پیوند به چکیده ناموجود → T09': [f => { firstTerm(f).factIds.push('PY2-999'); }, 'T09'],
+  'پیوند به چکیده ناموجود → T09': [f => { firstTerm(f).factIds.push('Phy-A999'); }, 'T09'],
   'فیلد قدیمیِ facts در اصطلاح → T06': [f => { const x = firstTerm(f); x.facts = x.factIds; delete x.factIds; }, 'T06'],
   'پیشوند اشتباه در شناسه‌ی اصطلاح → T02': [f => { firstTerm(f).id = 'T-PY1-001'; }, 'T02'],
-  'پیوند ذخیره‌شده سمت چکیده ممنوع → F06': [f => { Object.values(f).find(x => x?.facts).facts[0].terms = ['T-PY2-001']; }, 'F06'],
+  'پیوند ذخیره‌شده سمت چکیده ممنوع → F06': [f => { Object.values(f).find(x => x?.facts).facts[0].terms = ['Phy-T001']; }, 'F06'],
   'level نامعتبر → F05': [f => { Object.values(f).find(x => x?.facts).facts[0].level = 'hard'; }, 'F05'],
   'شناسه‌ی چکیده تکراری بین مبحث‌ها → F03': [f => { const a = Object.values(f).filter(x => x?.facts); a[1].facts[0].id = a[0].facts[0].id; }, 'F03'],
   'definition حذف‌شده → T04': [f => { delete firstTerm(f).definition; }, 'T04'],
@@ -167,7 +167,7 @@ const warn = {
   'فایل بی‌صاحب → M08 (هشدار)': [f => { f['terms/99-orphan.json'] = { x: 1 }; }, 'M08'],
   'contextMeaning = fa → T12 (هشدار)': [f => { const x = firstTerm(f); x.contextMeaning = x.fa; }, 'T12'],
   'tier ۲ قبل از tier ۱ → T11 (هشدار)': [f => { const a = Object.values(f).find(x => x?.terms).terms; a[0].tier = 2; a[1].tier = 1; }, 'T11'],
-  'audit.factIds زائد → T13 (هشدار)': [f => { firstTerm(f).audit.factIds = ['PY2-001']; }, 'T13'],
+  'audit.factIds زائد → T13 (هشدار)': [f => { firstTerm(f).audit.factIds = ['Phy-A001']; }, 'T13'],
 };
 for (const [name, [fn, code]] of Object.entries(warn)) await t(name, async () => { const r = await check(fn); assert.equal(r.state, 'ok', JSON.stringify(codes(r, 'E'))); assert.ok(codes(r, 'W').includes(code), `${code} نیامد`); });
 
@@ -175,10 +175,12 @@ console.log('سیم‌کشی courses.js / SW / Worker / جستجو / UI');
 await t('courses.js: ۲۰ درس، هر کدام dir + factPrefix + پوشه‌ی terms/ و facts/', () => {
   const subs = allSubs(); assert.equal(subs.length, 20);
   for (const s of subs) {
-    assert.equal(s.content.dir, `./data/lessons/${s.id}/`, s.id); assert.match(s.factPrefix, /^[A-Z][A-Z0-9]{0,3}$/, s.id); assert.match(s.prefix, /^[A-Z][A-Z0-9]{1,3}$/, s.id);
+    assert.equal(s.content.dir, `./data/lessons/${s.id}/`, s.id); assert.match(s.factPrefix, /^[A-Z][A-Za-z0-9]{0,3}$/, s.id); assert.match(s.prefix, /^[A-Z][A-Za-z0-9]{1,3}$/, s.id);
     for (const k of ['terms', 'facts']) assert.ok(fs.existsSync(`data/lessons/${s.id}/${k}`), `${s.id}/${k}`);
   }
-  assert.equal(new Set(subs.map(s => s.prefix)).size, 20); assert.equal(new Set(subs.map(s => s.factPrefix)).size, 20);
+  const own = subs.filter(s => s.idStyle !== 'field');   // فیزیولوژی پیشوند مشترک رشته‌ای دارد (Phy)
+  assert.equal(new Set(own.map(s => s.prefix)).size, 17); assert.equal(new Set(own.map(s => s.factPrefix)).size, 17);
+  assert.deepEqual(subs.filter(s => s.idStyle === 'field').map(s => s.prefix + s.factPrefix), ['PhyPhy', 'PhyPhy', 'PhyPhy']);
   assert.equal(COURSES.flatMap(c => c.subs).filter(s => s.status !== 'hidden').map(s => s.id).join(), 'physio1,physio2,physio3');
 });
 await t('contentUrls: فقط فایل‌های موجودِ فهرست‌شده؛ برای physio1 قالب قدیمی', () => {
@@ -195,13 +197,13 @@ await t('sw.js: JSON درس‌ها در کش داده (SWR)', () => {
 });
 await t('Worker: شناسه‌ی اصطلاح درس JSON (T-PY1-001) و قدیمی‌ها پذیرفته می‌شوند', () => {
   const src = fs.readFileSync('worker/src/index.js', 'utf8'); const m = src.match(/const ID_RE = (\/.*?\/);/); assert.ok(m);
-  const re = eval(m[1]); for (const id of ['T-PY1-001', 'PY1-028', 'PY1-T012', 'A1-092', 'T-PH2-200']) assert.ok(re.test(id), id); for (const id of ['', 'x', 'T-PY1', '<script>']) assert.ok(!re.test(id), id);
+  const re = eval(m[1]); for (const id of ['Phy-T001', 'Phy-A579', 'T-PY1-001', 'PY1-028', 'PY1-T012', 'A1-092', 'T-PH2-200']) assert.ok(re.test(id), id); for (const id of ['', 'x', 'T-PY1', '<script>']) assert.ok(!re.test(id), id);
 });
 await t('جستجو: definition و فیلدهای جدید ایندکس می‌شوند؛ فیلدهای تألیفی نه', () => {
   const l = { subId: 'physio2', courseId: 'physiology', courseName: 'فیزیولوژی', terms: L.terms, facts: L.facts };
   const idx = buildSearchIndex({ lessons: [l] });
-  const hit = searchIndex(idx, 'فرو رفته').find(r => r.d.type === 'term'); assert.ok(hit, 'تعریف پیدا نشد'); assert.equal(hit.d.id, 'T-PY2-001'); assert.ok(hit.d.fields.some(f => f.k === 'definition' && f.label === 'تعریف'));
-  assert.ok(searchIndex(idx, 'Transmembrane').some(r => r.d.id === 'T-PY2-001'));
+  const hit = searchIndex(idx, 'فرو رفته').find(r => r.d.type === 'term'); assert.ok(hit, 'تعریف پیدا نشد'); assert.equal(hit.d.id, 'Phy-T001'); assert.ok(hit.d.fields.some(f => f.k === 'definition' && f.label === 'تعریف'));
+  assert.ok(searchIndex(idx, 'Transmembrane').some(r => r.d.id === 'Phy-T001'));
   assert.equal(searchIndex(idx, 'syllabus').length, 0); assert.equal(searchIndex(idx, 'physio2.s1').length, 0);
 });
 await t('UI: کارت اصطلاح تعریف و فیلدهای اختیاری را نشان می‌دهد (app.js + CSS)', () => {

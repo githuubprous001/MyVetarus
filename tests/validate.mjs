@@ -14,10 +14,11 @@ function sandbox(mutate) {
   fs.copyFileSync(path.join(SRC, 'data/courses.js'), path.join(d, 'data/courses.js'));
   for (const f of ['physio1.js', 'physio1.facts.js']) fs.copyFileSync(path.join(SRC, 'tests/fixtures/legacy-physio1', f), path.join(d, 'data', f));
   // قالب قدیمی md→js فقط در این sandbox
-  edit(d, 'data/courses.js', s => s.replace("termIds:'legacy', content:{ dir:'./data/lessons/physio1/' }", "content:{ dir:'./data/lessons/physio1/', terms:'./data/physio1.js', facts:'./data/physio1.facts.js' }"));
+  edit(d, 'data/courses.js', s => s.replace("prefix:'Phy', factPrefix:'Phy', idStyle:'field', abbrObject:true, content:{ dir:'./data/lessons/physio1/' }", "prefix:'PY1', factPrefix:'PY1', content:{ dir:'./data/lessons/physio1/', terms:'./data/physio1.js', facts:'./data/physio1.facts.js' }"));
   // قفل آزمایشی از همان نسخه‌ی ثابت ساخته می‌شود (نه از چکیده‌های زنده)؛ تا اصلاح تأییدشده‌ی محتوای فعلی این تست را قرمز نکند
   const lock = JSON.parse(fs.readFileSync(path.join(SRC, 'content-lock.json'), 'utf8'));
   lock.courses.physio1.facts = FIXTURE_LOCK;
+  delete lock.courses.physio1.terms; delete lock.courses.physio1.retired;   // نسخه‌ی ثابت شناسه‌های قالب قدیم دارد
   fs.writeFileSync(path.join(d, 'content-lock.json'), JSON.stringify(lock, null, 1));
   fs.cpSync(path.join(SRC, 'data/lessons'), path.join(d, 'data/lessons'), { recursive: true });   // درس‌های JSON (فیزیولوژی ۲ و ۳ و …)
   fs.writeFileSync(path.join(d, 'package.json'), '{"type":"module"}');

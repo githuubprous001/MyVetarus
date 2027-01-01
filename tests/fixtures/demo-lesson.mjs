@@ -1,8 +1,8 @@
-// tests/fixtures/demo-lesson.mjs — یک «درس JSON» کوچک و کاملاً معتبر (۳ مبحث) روی physio2 (PY2)
+// tests/fixtures/demo-lesson.mjs — یک «درس JSON» کوچک و کاملاً معتبر (۳ مبحث) روی physio2 (Phy)
 // هم برای تست و هم به‌عنوان نمونه‌ی مرجع در docs/PROMPT-LESSON-JSON.md. demoFiles() → { 'relative/path.json': object }
 export function demoFiles() {
-  const T = (id, en, fa, type, tier, definition, usage, dict, factIds, extra = {}) => ({ id: `T-PY2-${id}`, en, fa, type, tier, definition, usage, dict, factIds: factIds.map(n => `PY2-${n}`), ...extra });
-  const F = (id, level, q, a, anchor, sources, extra = {}) => ({ id: `PY2-${id}`, level, q, a, anchor, sources, ...extra });
+  const T = (id, en, fa, type, tier, definition, usage, dict, factIds, extra = {}) => ({ id: `Phy-T${id}`, en, fa, type, tier, definition, usage, dict, factIds: factIds.map(n => `Phy-A${n}`), ...extra });
+  const F = (id, level, q, a, anchor, sources, extra = {}) => ({ id: `Phy-A${id}`, level, q, a, anchor, sources, ...extra });
 
   const terms1 = [
     T('001', 'Integral protein', 'پروتئین انتگرال', 'semi', 1, 'پروتئینی که در درون غشا فرو رفته یا از عرض آن می‌گذرد؛ بسیاری از کانال‌ها و پمپ‌ها از این نوع‌اند.',
@@ -53,7 +53,7 @@ export function demoFiles() {
     return { slug: t.slug, name: t.name, nameEn: t.nameEn, terms: `terms/${nn}-${t.slug}.json`, facts: `facts/${nn}-${t.slug}.json`, counts: { terms: t.terms.length, facts: t.facts.length } };
   });
   files['lesson.json'] = {
-    schema: 1, lesson: 'physio2', title: 'فیزیولوژی ۲', prefixes: { term: 'PY2', fact: 'PY2' }, topics: manTopics,
+    schema: 1, lesson: 'physio2', title: 'فیزیولوژی ۲', prefixes: { term: 'Phy', fact: 'Phy' }, topics: manTopics,
     counts: { topics: 3, terms: topics.reduce((a, t) => a + t.terms.length, 0), facts: topics.reduce((a, t) => a + t.facts.length, 0) },
   };
   return files;

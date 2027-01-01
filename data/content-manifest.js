@@ -75,7 +75,7 @@ export const CONTENT_MANIFEST = {
   },
   "lint": {
    "errors": 0,
-   "warnings": 14
+   "warnings": 16
   }
  },
  "physio3": {
@@ -114,7 +114,7 @@ export const CONTENT_MANIFEST = {
   },
   "lint": {
    "errors": 0,
-   "warnings": 84
+   "warnings": 86
   }
  }
 };

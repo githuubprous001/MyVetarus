@@ -10,9 +10,9 @@
 export const TOPICS = {
   physiology: [
     // هر مبحث دو بازه دارد: پایه (tier 1) سپس چالشی (tier 2)؛ بازه‌ها هم‌ترتیب آرایه‌ی terms در data/physio1.js هستند
-    { id: 'physio1.s1', name: 'مقدمات و فیزیولوژی سلول', subId: 'physio1', factSection: 1, terms: [['PY1-T001', 'PY1-T030'], ['PY1-T101', 'PY1-T140']] },
-    { id: 'physio1.s2', name: 'عضله',                  subId: 'physio1', factSection: 2, terms: [['PY1-T031', 'PY1-T060'], ['PY1-T141', 'PY1-T160']] },
-    { id: 'physio1.s3', name: 'اعصاب',                 subId: 'physio1', factSection: 3, terms: [['PY1-T061', 'PY1-T100'], ['PY1-T161', 'PY1-T200']] },
+    { id: 'physio1.s1', name: 'مقدمات و فیزیولوژی سلول', subId: 'physio1', factSection: 1, terms: [['Phy-T001', 'Phy-T030'], ['Phy-T101', 'Phy-T140']] },
+    { id: 'physio1.s2', name: 'عضله',                  subId: 'physio1', factSection: 2, terms: [['Phy-T031', 'Phy-T060'], ['Phy-T141', 'Phy-T160']] },
+    { id: 'physio1.s3', name: 'اعصاب',                 subId: 'physio1', factSection: 3, terms: [['Phy-T061', 'Phy-T100'], ['Phy-T161', 'Phy-T200']] },
   ],
 };
 

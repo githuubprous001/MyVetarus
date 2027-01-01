@@ -4,7 +4,7 @@
  "topic": "physio2.s8",
  "terms": [
   {
-   "id": "T-PY2-068",
+   "id": "Phy-T268",
    "en": "Central chemoreceptor",
    "fa": "کمو‌رسپتور مرکزی",
    "type": "semi",
@@ -22,10 +22,10 @@
     "fluid": "مایع"
    },
    "factIds": [
-    "PY2-097",
-    "PY2-102",
-    "PY2-103",
-    "PY2-017"
+    "Phy-A288",
+    "Phy-A293",
+    "Phy-A294",
+    "Phy-A208"
    ],
    "audit": {
     "rank": 19,
@@ -46,7 +46,7 @@
    }
   },
   {
-   "id": "T-PY2-069",
+   "id": "Phy-T269",
    "en": "Peripheral chemoreceptor",
    "fa": "کمو‌رسپتور محیطی",
    "type": "semi",
@@ -63,9 +63,9 @@
     "seconds": "چند ثانیه"
    },
    "factIds": [
-    "PY2-101",
-    "PY2-102",
-    "PY2-017"
+    "Phy-A292",
+    "Phy-A293",
+    "Phy-A208"
    ],
    "audit": {
     "rank": 20,
@@ -86,7 +86,7 @@
    }
   },
   {
-   "id": "T-PY2-065",
+   "id": "Phy-T265",
    "en": "Dorsal respiratory group",
    "fa": "گروه تنفسی پشتی",
    "type": "opaque",
@@ -102,7 +102,7 @@
     "inspiration": "دم"
    },
    "factIds": [
-    "PY2-096"
+    "Phy-A287"
    ],
    "audit": {
     "rank": 92,
@@ -124,7 +124,7 @@
    }
   },
   {
-   "id": "T-PY2-070",
+   "id": "Phy-T270",
    "en": "Hering–Breuer reflex",
    "fa": "رفلکس هرینگ-بروئر",
    "type": "opaque",
@@ -140,7 +140,7 @@
     "stretch": "کشیده می‌شوند"
    },
    "factIds": [
-    "PY2-099"
+    "Phy-A290"
    ],
    "audit": {
     "rank": 67,
@@ -151,7 +151,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-065"
+     "Phy-T265"
     ],
     "scores": {
      "syllabus": 3,
@@ -164,7 +164,7 @@
    }
   },
   {
-   "id": "T-PY2-066",
+   "id": "Phy-T266",
    "en": "Ventral respiratory group",
    "fa": "گروه تنفسی شکمی",
    "type": "semi",
@@ -181,7 +181,7 @@
     "breathing": "تنفس"
    },
    "factIds": [
-    "PY2-096"
+    "Phy-A287"
    ],
    "audit": {
     "rank": 93,
@@ -192,7 +192,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-065"
+     "Phy-T265"
     ],
     "review": "⚠️ بازبینی لازم: از سرفصل کتاب‌ها و بدون شماره‌ی فصل تأییدشده‌ی Guyton",
     "scores": {
@@ -206,7 +206,7 @@
    }
   },
   {
-   "id": "T-PY2-067",
+   "id": "Phy-T267",
    "en": "Pneumotaxic center",
    "fa": "مرکز پنوموتاکسیک",
    "type": "opaque",
@@ -223,8 +223,8 @@
     "rate": "تعداد"
    },
    "factIds": [
-    "PY2-096",
-    "PY2-098"
+    "Phy-A287",
+    "Phy-A289"
    ],
    "variants": [
     "pneumotaxic centre"
@@ -238,7 +238,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-066"
+     "Phy-T266"
     ],
     "review": "⚠️ بازبینی لازم: از سرفصل کتاب‌ها و بدون شماره‌ی فصل تأییدشده‌ی Guyton",
     "scores": {
@@ -252,7 +252,7 @@
    }
   },
   {
-   "id": "T-PY2-187",
+   "id": "Phy-T387",
    "en": "Metabolic acidosis",
    "fa": "اسیدوز متابولیک",
    "type": "semi",
@@ -268,8 +268,8 @@
     "calves": "گوساله‌ها"
    },
    "factIds": [
-    "PY2-104",
-    "PY2-163"
+    "Phy-A295",
+    "Phy-A354"
    ],
    "forms": [
     "acidotic"
@@ -293,7 +293,7 @@
    }
   },
   {
-   "id": "T-PY2-156",
+   "id": "Phy-T356",
    "en": "Hypoxic ventilatory drive",
    "fa": "محرک هیپوکسیک تنفس",
    "type": "semi",
@@ -312,8 +312,8 @@
     "fails": "از کار می‌افتد"
    },
    "factIds": [
-    "PY2-101",
-    "PY2-102"
+    "Phy-A292",
+    "Phy-A293"
    ],
    "aliases": [
     "hypoxic drive"
@@ -337,7 +337,7 @@
    }
   },
   {
-   "id": "T-PY2-163",
+   "id": "Phy-T363",
    "en": "Unidirectional airflow",
    "fa": "جریان یک‌طرفه هوا",
    "type": "semi",
@@ -354,8 +354,8 @@
     "lungs": "ریه‌ها"
    },
    "factIds": [
-    "PY2-106",
-    "PY2-107"
+    "Phy-A297",
+    "Phy-A298"
    ],
    "audit": {
     "rank": 123,
@@ -376,7 +376,7 @@
    }
   },
   {
-   "id": "T-PY2-150",
+   "id": "Phy-T350",
    "en": "Hypercapnia",
    "fa": "هایپرکاپنی",
    "type": "semi",
@@ -391,8 +391,8 @@
     "acidosis": "اسیدوز"
    },
    "factIds": [
-    "PY2-102",
-    "PY2-134"
+    "Phy-A293",
+    "Phy-A325"
    ],
    "aliases": [
     "hypercarbia"
@@ -419,7 +419,7 @@
    }
   },
   {
-   "id": "T-PY2-158",
+   "id": "Phy-T358",
    "en": "Apneustic center",
    "fa": "مرکز آپنوستیک",
    "type": "opaque",
@@ -460,7 +460,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-159",
+   "id": "Phy-T359",
    "en": "Pre-Botzinger complex",
    "fa": "کمپلکس پره‌بوتزینگر",
    "type": "opaque",
@@ -500,7 +500,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-160",
+   "id": "Phy-T360",
    "en": "Cheyne–Stokes respiration",
    "fa": "تنفس چین-استوکس",
    "type": "opaque",
@@ -517,7 +517,7 @@
     "failure": "نارسایی"
    },
    "factIds": [
-    "PY2-105"
+    "Phy-A296"
    ],
    "audit": {
     "rank": 187,
@@ -538,7 +538,7 @@
    }
   },
   {
-   "id": "T-PY2-161",
+   "id": "Phy-T361",
    "en": "Kussmaul breathing",
    "fa": "تنفس کوسمول",
    "type": "opaque",
@@ -555,7 +555,7 @@
     "acidosis": "اسیدوز"
    },
    "factIds": [
-    "PY2-104"
+    "Phy-A295"
    ],
    "aliases": [
     "Kussmaul respiration"
@@ -579,7 +579,7 @@
    }
   },
   {
-   "id": "T-PY2-164",
+   "id": "Phy-T364",
    "en": "J receptor",
    "fa": "گیرنده J",
    "type": "semi",
@@ -619,7 +619,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-165",
+   "id": "Phy-T365",
    "en": "Air capillary",
    "fa": "مویرگ هوایی",
    "type": "transparent",
@@ -635,8 +635,8 @@
     "blood": "خون"
    },
    "factIds": [
-    "PY2-106",
-    "PY2-107"
+    "Phy-A297",
+    "Phy-A298"
    ],
    "audit": {
     "rank": 190,
@@ -647,7 +647,7 @@
      "Guyton 13th Unit VII (ch.38–43)"
     ],
     "prereq": [
-     "T-PY2-163"
+     "Phy-T363"
     ],
     "scores": {
      "syllabus": 2,

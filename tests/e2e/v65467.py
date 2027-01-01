@@ -39,13 +39,13 @@ def start(s, view='#/settings'):
 @case('۴: چکیده‌ی فراموش‌شده در فیلتر «جدید» نیست و نقطه‌ی «نیاز به مرور» دارد')
 def _(s):
     p = s.open('#/'); p.wait_for_timeout(700)
-    idb(p, """await db.factMastery.put({key:'physio1::PY1-001',subId:'physio1',factId:'PY1-001',reps:0,lapses:1,interval:0,
+    idb(p, """await db.factMastery.put({key:'physio1::Phy-A001',subId:'physio1',factId:'Phy-A001',reps:0,lapses:1,interval:0,
       nextReview:Date.now()+600000,lastReview:Date.now(),ef:2.3,stability:.1,state:'relearning'});""")
     p.evaluate("location.hash='#/facts/physio1/list'"); p.wait_for_selector('.fact-row'); p.wait_for_timeout(600)
-    cls = p.get_attribute('.fact-row[data-id="PY1-001"] .dot', 'class')
+    cls = p.get_attribute('.fact-row[data-id="Phy-A001"] .dot', 'class')
     assert 'dot-relearning' in cls, cls
     p.tap('.vdd[data-vdd="factStatus"] [data-vdd-btn]'); p.tap('.vdd[data-vdd="factStatus"] [data-value="new"]'); p.wait_for_timeout(500)
-    assert has(p, '.fact-row') and not has(p, '.fact-row[data-id="PY1-001"]')
+    assert has(p, '.fact-row') and not has(p, '.fact-row[data-id="Phy-A001"]')
 
 # ───────────── ۳) پنجره‌ی تأیید دستیار ─────────────
 TOOL_REPLY = {'choices': [{'message': {'role': 'assistant', 'content': '', 'tool_calls': [{'id': 'c1', 'type': 'function',

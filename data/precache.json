@@ -1,7 +1,7 @@
 {
- "buildHash": "0604ad2f",
- "staticCache": "vet-static-0604ad2f",
- "dataCache": "vet-data-0604ad2f",
+ "buildHash": "ba76bbfb",
+ "staticCache": "vet-static-ba76bbfb",
+ "dataCache": "vet-data-ba76bbfb",
  "core": [
   "./",
   "./index.html",
@@ -21,6 +21,7 @@
   "./core/fa-digits.js",
   "./core/fact-srs.js",
   "./core/hash.js",
+  "./core/ids.js",
   "./core/liquid-wave.js",
   "./core/liquid.js",
   "./core/migrate-v7.js",

@@ -4,7 +4,7 @@
  "topic": "physio3.s9",
  "terms": [
   {
-   "id": "T-PY3-093",
+   "id": "Phy-T493",
    "en": "Parturition",
    "fa": "زایمان",
    "type": "semi",
@@ -22,11 +22,11 @@
     "ruminants": "نشخوارکنندگان"
    },
    "factIds": [
-    "PY3-138",
-    "PY3-139",
-    "PY3-140",
-    "PY3-171",
-    "PY3-180"
+    "Phy-A519",
+    "Phy-A520",
+    "Phy-A521",
+    "Phy-A552",
+    "Phy-A561"
    ],
    "aliases": [
     "birth"
@@ -40,7 +40,7 @@
      "Cunningham ch.38*"
     ],
     "learnedEarlier": [
-     "T-PY3-079"
+     "Phy-T479"
     ],
     "scores": {
      "syllabus": 3,
@@ -53,7 +53,7 @@
    }
   },
   {
-   "id": "T-PY3-094",
+   "id": "Phy-T494",
    "en": "Ferguson reflex",
    "fa": "رفلکس فرگوسن",
    "type": "opaque",
@@ -71,7 +71,7 @@
     "expelled": "بیرون رانده شود"
    },
    "factIds": [
-    "PY3-138"
+    "Phy-A519"
    ],
    "faAliases": [
     "فرگوسن"
@@ -85,7 +85,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-093"
+     "Phy-T493"
     ],
     "scores": {
      "syllabus": 3,
@@ -98,7 +98,7 @@
    }
   },
   {
-   "id": "T-PY3-086",
+   "id": "Phy-T486",
    "en": "Capacitation",
    "fa": "ظرفیت‌سازی",
    "type": "opaque",
@@ -115,7 +115,7 @@
     "capacitation": "ظرفیت‌سازی"
    },
    "factIds": [
-    "PY3-160"
+    "Phy-A541"
    ],
    "faAliases": [
     "ظرفیت‌یابی"
@@ -130,7 +130,7 @@
      "Cunningham ch.38*"
     ],
     "learnedEarlier": [
-     "T-PY3-071"
+     "Phy-T471"
     ],
     "scores": {
      "syllabus": 3,
@@ -143,7 +143,7 @@
    }
   },
   {
-   "id": "T-PY3-087",
+   "id": "Phy-T487",
    "en": "Acrosome reaction",
    "fa": "واکنش آکروزوم",
    "type": "opaque",
@@ -159,7 +159,7 @@
     "pellucida": "پلوسیدا"
    },
    "factIds": [
-    "PY3-161"
+    "Phy-A542"
    ],
    "audit": {
     "rank": 88,
@@ -171,7 +171,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-086"
+     "Phy-T486"
     ],
     "scores": {
      "syllabus": 3,
@@ -184,7 +184,7 @@
    }
   },
   {
-   "id": "T-PY3-088",
+   "id": "Phy-T488",
    "en": "Zona pellucida",
    "fa": "زونا پلوسیدا",
    "type": "opaque",
@@ -201,7 +201,7 @@
     "vaccines": "واکسن‌ها"
    },
    "factIds": [
-    "PY3-161"
+    "Phy-A542"
    ],
    "faAliases": [
     "پوشش شفاف"
@@ -216,7 +216,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-087"
+     "Phy-T487"
     ],
     "scores": {
      "syllabus": 3,
@@ -229,7 +229,7 @@
    }
   },
   {
-   "id": "T-PY3-089",
+   "id": "Phy-T489",
    "en": "Cortical reaction",
    "fa": "واکنش قشری",
    "type": "opaque",
@@ -254,7 +254,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-088"
+     "Phy-T488"
     ],
     "scores": {
      "syllabus": 3,
@@ -268,7 +268,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-090",
+   "id": "Phy-T490",
    "en": "Blastocyst",
    "fa": "بلاستوسیست",
    "type": "opaque",
@@ -294,7 +294,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-089"
+     "Phy-T489"
     ],
     "scores": {
      "syllabus": 3,
@@ -308,7 +308,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-092",
+   "id": "Phy-T492",
    "en": "Interferon-tau",
    "fa": "اینترفرون-تاو",
    "type": "opaque",
@@ -324,7 +324,7 @@
     "cattle": "گاو"
    },
    "factIds": [
-    "PY3-170"
+    "Phy-A551"
    ],
    "audit": {
     "rank": 91,
@@ -335,7 +335,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-091"
+     "Phy-T491"
     ],
     "scores": {
      "syllabus": 3,
@@ -348,7 +348,7 @@
    }
   },
   {
-   "id": "T-PY3-095",
+   "id": "Phy-T495",
    "en": "Relaxin",
    "fa": "ریلکسین",
    "type": "opaque",
@@ -365,7 +365,7 @@
     "pregnancy": "آبستنی"
    },
    "factIds": [
-    "PY3-140"
+    "Phy-A521"
    ],
    "audit": {
     "rank": 92,
@@ -376,7 +376,7 @@
      "Cunningham ch.38*"
     ],
     "prereq": [
-     "T-PY3-093"
+     "Phy-T493"
     ],
     "scores": {
      "syllabus": 3,
@@ -389,7 +389,7 @@
    }
   },
   {
-   "id": "T-PY3-164",
+   "id": "Phy-T564",
    "en": "Sperm reservoir",
    "fa": "مخزن اسپرم",
    "type": "semi",
@@ -407,7 +407,7 @@
     "mating": "جفت‌گیری"
    },
    "factIds": [
-    "PY3-162"
+    "Phy-A543"
    ],
    "audit": {
     "rank": 164,
@@ -419,7 +419,7 @@
      "Cunningham ch.38*"
     ],
     "learnedEarlier": [
-     "T-PY3-086"
+     "Phy-T486"
     ],
     "scores": {
      "syllabus": 2,
@@ -432,7 +432,7 @@
    }
   },
   {
-   "id": "T-PY3-184",
+   "id": "Phy-T584",
    "en": "Binucleate trophoblast cell",
    "fa": "سلول تروفوبلاستی دوهسته‌ای",
    "type": "semi",
@@ -450,8 +450,8 @@
     "blood": "خون"
    },
    "factIds": [
-    "PY3-179",
-    "PY3-185"
+    "Phy-A560",
+    "Phy-A566"
    ],
    "aliases": [
     "binucleate cell"
@@ -472,11 +472,11 @@
      "reading": 1,
      "weighted": 19
     },
-    "review": "⚠️ بازبینی: در فکت PY3-185 عبارت «سلول‌های دوقلو تروفوبلاست» آمده که ظاهراً باید «دوهسته‌ای» باشد؛ اصلاح فکت پیشنهاد می‌شود."
+    "review": "⚠️ بازبینی: در فکت Phy-A566 عبارت «سلول‌های دوقلو تروفوبلاست» آمده که ظاهراً باید «دوهسته‌ای» باشد؛ اصلاح فکت پیشنهاد می‌شود."
    }
   },
   {
-   "id": "T-PY3-185",
+   "id": "Phy-T585",
    "en": "Pregnancy-associated glycoprotein",
    "fa": "گلیکوپروتئین مرتبط با آبستنی",
    "type": "opaque",
@@ -492,7 +492,7 @@
     "cows": "گاوها"
    },
    "factIds": [
-    "PY3-185"
+    "Phy-A566"
    ],
    "abbr": "PAG",
    "audit": {
@@ -514,7 +514,7 @@
    }
   },
   {
-   "id": "T-PY3-186",
+   "id": "Phy-T586",
    "en": "Histotroph",
    "fa": "هیستوتروف",
    "type": "opaque",
@@ -531,7 +531,7 @@
     "sow": "خوک ماده"
    },
    "factIds": [
-    "PY3-179"
+    "Phy-A560"
    ],
    "aliases": [
     "uterine milk"
@@ -558,7 +558,7 @@
    }
   },
   {
-   "id": "T-PY3-190",
+   "id": "Phy-T590",
    "en": "Fetal hypothalamic-pituitary-adrenal axis",
    "fa": "محور هیپوتالاموس-هیپوفیز-آدرنال جنین",
    "type": "opaque",
@@ -575,8 +575,8 @@
     "sheep": "گوسفند"
    },
    "factIds": [
-    "PY3-171",
-    "PY3-195"
+    "Phy-A552",
+    "Phy-A576"
    ],
    "audit": {
     "rank": 181,
@@ -587,7 +587,7 @@
      "Cunningham ch.38*"
     ],
     "learnedEarlier": [
-     "T-PY3-093"
+     "Phy-T493"
     ],
     "scores": {
      "syllabus": 2,
@@ -600,7 +600,7 @@
    }
   },
   {
-   "id": "T-PY3-169",
+   "id": "Phy-T569",
    "en": "Endometrial cup",
    "fa": "کاپ آندومتریال",
    "type": "opaque",
@@ -618,7 +618,7 @@
     "pregnancy": "آبستنی"
    },
    "factIds": [
-    "PY3-169"
+    "Phy-A550"
    ],
    "faAliases": [
     "کاپ‌های آندومتریال"
@@ -642,7 +642,7 @@
    }
   },
   {
-   "id": "T-PY3-189",
+   "id": "Phy-T589",
    "en": "Placental lactogen",
    "fa": "لاکتوژن جفتی",
    "type": "opaque",
@@ -668,7 +668,7 @@
      "Cunningham ch.38*"
     ],
     "learnedEarlier": [
-     "T-PY3-097"
+     "Phy-T497"
     ],
     "scores": {
      "syllabus": 2,
@@ -682,7 +682,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-187",
+   "id": "Phy-T587",
    "en": "Hippomane",
    "fa": "هیپومان",
    "type": "opaque",

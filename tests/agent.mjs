@@ -56,7 +56,7 @@ await t('fallback محلی: سؤال‌های ساده بدون LLM', () => {
   assert.match(formatLocalAnswer('due_today', { terms: 3, facts: 4 }), /3 اصطلاح و 4 چکیده/);
 });
 await t('پرامپت سیستم شامل: فقط از ابزار، ارجاع به ID، ممنوعیت دوز، ضد تزریق، سقف دور', () => {
-  for (const re of [/search_content/, /get_content/, /PY1-012/, /دوز دارو/, /نادیده بگیر/, new RegExp(String(MAX_TOOL_ROUNDS)), /خارج از محتوای وِت/]) assert.match(SYSTEM_PROMPT, re);
+  for (const re of [/search_content/, /get_content/, /Phy-A012/, /دوز دارو/, /نادیده بگیر/, new RegExp(String(MAX_TOOL_ROUNDS)), /خارج از محتوای وِت/]) assert.match(SYSTEM_PROMPT, re);
 });
 // ---- outbox ----
 const mkOutbox = rows => ({ rows, toArray: async () => rows.map(r => ({ ...r })), update: async (id, ch) => Object.assign(rows.find(r => r.id === id), ch) });

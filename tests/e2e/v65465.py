@@ -85,7 +85,7 @@ def seed(s, next_review, interval):
     idb(p,
       """const [nextReview,interval,t]=a; const row={subId:'physio1',reps:interval?1:0,lapses:interval?0:1,interval,nextReview,lastReview:1,ef:2.5,stability:1,state:interval?'review':'relearning'};
       await db.mastery.put({...row,key:'physio1::'+t.id,termId:t.id,termEn:t.en});
-      await db.factMastery.put({...row,key:'physio1::PY1-001',factId:'PY1-001'});""", [next_review, interval, {'id': TERM['id'], 'en': TERM['en']}])
+      await db.factMastery.put({...row,key:'physio1::Phy-A001',factId:'Phy-A001'});""", [next_review, interval, {'id': TERM['id'], 'en': TERM['en']}])
     p.evaluate("location.hash='#/'"); p.wait_for_selector('main.content .home-v64'); p.wait_for_timeout(800)
     return p
 
@@ -104,7 +104,7 @@ def _(s):
     p = seed(s, LATER, 1)
     p.tap('[data-start-fact-review]'); p.wait_for_selector('#factsRoot'); p.wait_for_timeout(800)
     t = p.inner_text('#factsRoot')
-    assert 'هیچ کارتی سررسید نیست' not in t and 'PY1-001' in t, t[:300]
+    assert 'هیچ کارتی سررسید نیست' not in t and 'Phy-A001' in t, t[:300]
 
 @case('۳: کارت «فراموشی» تا ۱۰ دقیقه نه شمرده می‌شود و نه در صف است؛ بعدش هر دو')
 def _(s):
@@ -132,13 +132,13 @@ for label, apply in (('وضعیت «جدید»', set_status_new), ('«دارای
     def _(s, apply=apply):
         p = seed(s, LATER, 1)
         if apply is tick_terms:   # چکیده‌ی سررسید را بدون اصطلاح مرتبط کن: یک چکیده‌ی بی‌اصطلاح
-            idb(p, "const r=await db.factMastery.get('physio1::PY1-001'); await db.factMastery.delete(r.key); await db.factMastery.put({...r,key:'physio1::'+a,factId:a});", NOTERM_ID)
+            idb(p, "const r=await db.factMastery.get('physio1::Phy-A001'); await db.factMastery.delete(r.key); await db.factMastery.put({...r,key:'physio1::'+a,factId:a});", NOTERM_ID)
         p.evaluate("location.hash='#/facts/physio1/list'"); p.wait_for_selector('#factsRoot'); p.wait_for_timeout(600)
         apply(p)
         p.evaluate("location.hash='#/'"); p.wait_for_selector('[data-start-fact-review]')
         p.tap('[data-start-fact-review]'); p.wait_for_selector('#factsRoot'); p.wait_for_timeout(800)
         t = p.inner_text('#factsRoot')
-        assert 'هیچ کارتی سررسید نیست' not in t and 'نمایش جواب' in t and (NOTERM_ID if apply is tick_terms else 'PY1-001') in t, t[:300]
+        assert 'هیچ کارتی سررسید نیست' not in t and 'نمایش جواب' in t and (NOTERM_ID if apply is tick_terms else 'Phy-A001') in t, t[:300]
     case(f'۳: فیلتر {label} روشن مانده ← «مرور چکیده‌ها» از خانه باز هم کارت سررسید را نشان می‌دهد')(_)
 
 # ───────────── نتیجه ─────────────

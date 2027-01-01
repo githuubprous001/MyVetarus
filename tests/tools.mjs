@@ -15,14 +15,14 @@ await t('search_content: حداکثر ۵ نتیجه و شکل خلاصه', () =>
   for (const x of r) { assert.deepEqual(Object.keys(x).sort(), ['courseId', 'id', 'snippet', 'title', 'type']); assert.ok(x.snippet.length <= 140); }
 });
 await t('جستجوی دقیق شناسه، نام انگلیسی و alias (Nernst potential)', () => {
-  assert.equal(searchContent(L, { query: 'PY1-001' })[0].id, 'PY1-001');
+  assert.equal(searchContent(L, { query: 'Phy-A001' })[0].id, 'Phy-A001');
   assert.ok(searchContent(L, { query: 'Osmotic pressure', types: ['term'] }).some(x => x.title.startsWith('Osmotic pressure')));
-  assert.ok(searchContent(L, { query: 'nernst', types: ['term'] }).some(x => x.id === 'PY1-T021'));
+  assert.ok(searchContent(L, { query: 'nernst', types: ['term'] }).some(x => x.id === 'Phy-T021'));
 });
 await t('نرمال‌سازی فارسی: ی/ک عربی، ارقام فارسی، نیم‌فاصله', () => {
   assert.equal(searchContent(L, { query: 'پمپ سديم' }).length > 0, true);
   assert.equal(normFa('۱۲۳ك'), '123ک');
-  assert.equal(searchContent(L, { query: 'PY1-۰۰۱' })[0]?.id, 'PY1-001');
+  assert.equal(searchContent(L, { query: 'Phy-A۰۰۱' })[0]?.id, 'Phy-A001');
 });
 await t('فیلتر types/level/courseId', () => {
   assert.ok(searchContent(L, { query: 'پمپ', types: ['fact'] }).every(x => x.type === 'fact'));
@@ -34,11 +34,11 @@ await t('query خالی و یافت‌نشدن', () => {
   assert.deepEqual(searchContent(L, { query: 'zzzzqqq' }), []);
 });
 await t('get_content چکیده: متن کامل + اصطلاحات مرتبط با id و عنوان', () => {
-  const f = getContent(L, { type: 'fact', id: 'PY1-015' });
-  assert.equal(f.id, 'PY1-015'); assert.ok(f.a && f.anchor && f.sources.length); assert.ok(f.terms.some(x => x.id === 'PY1-T030' && x.title.includes('cAMP')));
+  const f = getContent(L, { type: 'fact', id: 'Phy-A015' });
+  assert.equal(f.id, 'Phy-A015'); assert.ok(f.a && f.anchor && f.sources.length); assert.ok(f.terms.some(x => x.id === 'Phy-T030' && x.title.includes('cAMP')));
 });
 await t('get_content اصطلاح: چکیده‌های مرتبط', () => {
-  const x = getContent(L, { type: 'term', id: 'PY1-T030' }); assert.equal(x.en, 'cAMP'); assert.ok(x.facts.some(f => f.id === 'PY1-015'));
+  const x = getContent(L, { type: 'term', id: 'Phy-T030' }); assert.equal(x.en, 'cAMP'); assert.ok(x.facts.some(f => f.id === 'Phy-A015'));
 });
 await t('get_content: ناموجود/ورودی بد = خطا، نه استثنا', () => {
   assert.match(getContent(L, { type: 'fact', id: 'PY1-999' }).error, /پیدا نشد/);

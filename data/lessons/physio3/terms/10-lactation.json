@@ -4,7 +4,7 @@
  "topic": "physio3.s10",
  "terms": [
   {
-   "id": "T-PY3-097",
+   "id": "Phy-T497",
    "en": "Lactogenesis",
    "fa": "لاکتوژنز",
    "type": "opaque",
@@ -20,8 +20,8 @@
     "lactogenesis": "لاکتوژنز"
    },
    "factIds": [
-    "PY3-144",
-    "PY3-166"
+    "Phy-A525",
+    "Phy-A547"
    ],
    "audit": {
     "rank": 58,
@@ -32,7 +32,7 @@
      "Cunningham ch.39*"
     ],
     "prereq": [
-     "T-PY3-096"
+     "Phy-T496"
     ],
     "scores": {
      "syllabus": 3,
@@ -45,7 +45,7 @@
    }
   },
   {
-   "id": "T-PY3-098",
+   "id": "Phy-T498",
    "en": "Galactopoiesis",
    "fa": "گالاکتوپوئزیس",
    "type": "opaque",
@@ -63,8 +63,8 @@
     "up": "بالا"
    },
    "factIds": [
-    "PY3-143",
-    "PY3-146"
+    "Phy-A524",
+    "Phy-A527"
    ],
    "audit": {
     "rank": 94,
@@ -75,7 +75,7 @@
      "Cunningham ch.39*"
     ],
     "prereq": [
-     "T-PY3-097"
+     "Phy-T497"
     ],
     "scores": {
      "syllabus": 3,
@@ -88,7 +88,7 @@
    }
   },
   {
-   "id": "T-PY3-099",
+   "id": "Phy-T499",
    "en": "Myoepithelial cell",
    "fa": "سلول میواپی‌تلیال",
    "type": "opaque",
@@ -106,8 +106,8 @@
     "alveoli": "آلوئول‌ها"
    },
    "factIds": [
-    "PY3-143",
-    "PY3-150"
+    "Phy-A524",
+    "Phy-A531"
    ],
    "audit": {
     "rank": 95,
@@ -118,7 +118,7 @@
      "Cunningham ch.39*"
     ],
     "prereq": [
-     "T-PY3-098"
+     "Phy-T498"
     ],
     "scores": {
      "syllabus": 3,
@@ -131,7 +131,7 @@
    }
   },
   {
-   "id": "T-PY3-100",
+   "id": "Phy-T500",
    "en": "Milk ejection reflex",
    "fa": "رفلکس خروج شیر",
    "type": "semi",
@@ -149,8 +149,8 @@
     "release": "آزادسازی"
    },
    "factIds": [
-    "PY3-143",
-    "PY3-150"
+    "Phy-A524",
+    "Phy-A531"
    ],
    "aliases": [
     "milk let-down reflex"
@@ -164,7 +164,7 @@
      "Cunningham ch.39*"
     ],
     "prereq": [
-     "T-PY3-099"
+     "Phy-T499"
     ],
     "scores": {
      "syllabus": 3,
@@ -177,7 +177,7 @@
    }
   },
   {
-   "id": "T-PY3-191",
+   "id": "Phy-T591",
    "en": "Colostrum",
    "fa": "آغوز",
    "type": "opaque",
@@ -195,10 +195,10 @@
     "life": "زندگی"
    },
    "factIds": [
-    "PY3-141",
-    "PY3-142",
-    "PY3-166",
-    "PY3-183"
+    "Phy-A522",
+    "Phy-A523",
+    "Phy-A547",
+    "Phy-A564"
    ],
    "audit": {
     "rank": 108,
@@ -209,7 +209,7 @@
      "Cunningham ch.39*"
     ],
     "learnedEarlier": [
-     "T-PY3-097"
+     "Phy-T497"
     ],
     "scores": {
      "syllabus": 2,
@@ -222,7 +222,7 @@
    }
   },
   {
-   "id": "T-PY3-192",
+   "id": "Phy-T592",
    "en": "Casein",
    "fa": "کازئین",
    "type": "opaque",
@@ -238,7 +238,7 @@
     "calf": "گوساله"
    },
    "factIds": [
-    "PY3-148"
+    "Phy-A529"
    ],
    "audit": {
     "rank": 182,
@@ -259,7 +259,7 @@
    }
   },
   {
-   "id": "T-PY3-193",
+   "id": "Phy-T593",
    "en": "Lactoferrin",
    "fa": "لاکتوفرین",
    "type": "opaque",
@@ -283,7 +283,7 @@
      "Cunningham ch.39*"
     ],
     "prereq": [
-     "T-PY3-191"
+     "Phy-T591"
     ],
     "scores": {
      "syllabus": 2,
@@ -297,7 +297,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY3-194",
+   "id": "Phy-T594",
    "en": "Mammary involution",
    "fa": "پسرفت پستان",
    "type": "semi",
@@ -314,7 +314,7 @@
     "calving": "زایمان گاو"
    },
    "factIds": [
-    "PY3-151"
+    "Phy-A532"
    ],
    "audit": {
     "rank": 184,
@@ -325,7 +325,7 @@
      "Cunningham ch.39*"
     ],
     "learnedEarlier": [
-     "T-PY3-098"
+     "Phy-T498"
     ],
     "scores": {
      "syllabus": 2,
@@ -338,7 +338,7 @@
    }
   },
   {
-   "id": "T-PY3-195",
+   "id": "Phy-T595",
    "en": "Teat cistern",
    "fa": "مخزن نوک پستان",
    "type": "semi",
@@ -363,7 +363,7 @@
      "Cunningham ch.39*"
     ],
     "learnedEarlier": [
-     "T-PY3-100"
+     "Phy-T500"
     ],
     "scores": {
      "syllabus": 2,

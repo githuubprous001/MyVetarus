@@ -4,7 +4,7 @@
  "topic": "physio3.s11",
  "terms": [
   {
-   "id": "T-PY3-181",
+   "id": "Phy-T581",
    "en": "Photorefractoriness",
    "fa": "فتورفراکتوری (مقاومت نوری)",
    "type": "opaque",
@@ -23,9 +23,9 @@
     "long": "بلند"
    },
    "factIds": [
-    "PY3-154",
-    "PY3-012",
-    "PY3-153"
+    "Phy-A535",
+    "Phy-A393",
+    "Phy-A534"
    ],
    "faAliases": [
     "فتورفراکتوری",
@@ -43,10 +43,10 @@
      "Ganong 25th ch.22"
     ],
     "prereq": [
-     "T-PY3-180"
+     "Phy-T580"
     ],
     "learnedEarlier": [
-     "T-PY3-128"
+     "Phy-T528"
     ],
     "scores": {
      "syllabus": 2,
@@ -59,7 +59,7 @@
    }
   },
   {
-   "id": "T-PY3-197",
+   "id": "Phy-T597",
    "en": "Vitellogenesis",
    "fa": "زرده‌سازی",
    "type": "opaque",
@@ -77,7 +77,7 @@
     "vitellogenesis": "زرده‌سازی"
    },
    "factIds": [
-    "PY3-182"
+    "Phy-A563"
    ],
    "audit": {
     "rank": 196,
@@ -97,7 +97,7 @@
    }
   },
   {
-   "id": "T-PY3-198",
+   "id": "Phy-T598",
    "en": "Follicular hierarchy",
    "fa": "سلسله‌مراتب فولیکولی",
    "type": "semi",
@@ -116,8 +116,8 @@
     "daily": "روزانه"
    },
    "factIds": [
-    "PY3-182",
-    "PY3-128"
+    "Phy-A563",
+    "Phy-A509"
    ],
    "audit": {
     "rank": 186,
@@ -127,7 +127,7 @@
      "Guyton 13th ch.82"
     ],
     "prereq": [
-     "T-PY3-197"
+     "Phy-T597"
     ],
     "scores": {
      "syllabus": 2,
@@ -140,7 +140,7 @@
    }
   },
   {
-   "id": "T-PY3-200",
+   "id": "Phy-T600",
    "en": "Postovulatory follicle",
    "fa": "فولیکول پس از تخمک‌ریزی",
    "type": "semi",
@@ -158,8 +158,8 @@
     "regresses": "پسرفت می‌کند"
    },
    "factIds": [
-    "PY3-128",
-    "PY3-132"
+    "Phy-A509",
+    "Phy-A513"
    ],
    "abbr": "POF",
    "audit": {
@@ -170,10 +170,10 @@
      "Guyton 13th ch.82"
     ],
     "prereq": [
-     "T-PY3-198"
+     "Phy-T598"
     ],
     "learnedEarlier": [
-     "T-PY3-176"
+     "Phy-T576"
     ],
     "scores": {
      "syllabus": 2,
@@ -186,7 +186,7 @@
    }
   },
   {
-   "id": "T-PY3-199",
+   "id": "Phy-T599",
    "en": "Immunoglobulin Y",
    "fa": "ایمونوگلوبولین Y",
    "type": "opaque",
@@ -202,8 +202,8 @@
     "yolk": "زرده"
    },
    "factIds": [
-    "PY3-155",
-    "PY3-183"
+    "Phy-A536",
+    "Phy-A564"
    ],
    "abbr": "IgY",
    "audit": {
@@ -214,7 +214,7 @@
      "Guyton 13th ch.82"
     ],
     "prereq": [
-     "T-PY3-191"
+     "Phy-T591"
     ],
     "scores": {
      "syllabus": 2,

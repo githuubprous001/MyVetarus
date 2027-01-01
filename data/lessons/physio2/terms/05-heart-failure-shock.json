@@ -4,7 +4,7 @@
  "topic": "physio2.s5",
  "terms": [
   {
-   "id": "T-PY2-016",
+   "id": "Phy-T216",
    "en": "Preload",
    "fa": "پیش‌بار",
    "type": "semi",
@@ -20,10 +20,10 @@
     "ventricle": "بطن"
    },
    "factIds": [
-    "PY2-068",
-    "PY2-072",
-    "PY2-037",
-    "PY2-046"
+    "Phy-A259",
+    "Phy-A263",
+    "Phy-A228",
+    "Phy-A237"
    ],
    "mnemonic": "پیش‌بار: کشش پیش از شروع انقباض",
    "audit": {
@@ -35,7 +35,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-013"
+     "Phy-T213"
     ],
     "scores": {
      "syllabus": 3,
@@ -48,7 +48,7 @@
    }
   },
   {
-   "id": "T-PY2-032",
+   "id": "Phy-T232",
    "en": "Atrial natriuretic peptide",
    "fa": "پپتید ناتریورتیک دهلیزی",
    "type": "opaque",
@@ -67,7 +67,7 @@
     "excretion": "دفع"
    },
    "factIds": [
-    "PY2-065"
+    "Phy-A256"
    ],
    "abbr": "ANP",
    "audit": {

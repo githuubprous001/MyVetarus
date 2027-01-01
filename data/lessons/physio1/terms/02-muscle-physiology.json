@@ -4,7 +4,7 @@
  "topic": "physio1.s2",
  "terms": [
   {
-   "id": "PY1-T031",
+   "id": "Phy-T031",
    "en": "Sarcomere",
    "fa": "سارکومر",
    "type": "opaque",
@@ -23,15 +23,15 @@
     "sarcomeres": "سارکومرها"
    },
    "factIds": [
-    "PY1-060",
-    "PY1-061",
-    "PY1-065",
-    "PY1-113",
-    "PY1-119"
+    "Phy-A060",
+    "Phy-A061",
+    "Phy-A065",
+    "Phy-A113",
+    "Phy-A119"
    ]
   },
   {
-   "id": "PY1-T032",
+   "id": "Phy-T032",
    "en": "Tropomyosin",
    "fa": "تروپومیوزین",
    "type": "opaque",
@@ -49,13 +49,13 @@
     "helix": "مارپیچ"
    },
    "factIds": [
-    "PY1-061",
-    "PY1-062",
-    "PY1-063"
+    "Phy-A061",
+    "Phy-A062",
+    "Phy-A063"
    ]
   },
   {
-   "id": "PY1-T033",
+   "id": "Phy-T033",
    "en": "Troponin",
    "fa": "تروپونین",
    "type": "opaque",
@@ -75,14 +75,14 @@
     "calcium": "کلسیم"
    },
    "factIds": [
-    "PY1-061",
-    "PY1-062",
-    "PY1-063",
-    "PY1-102"
+    "Phy-A061",
+    "Phy-A062",
+    "Phy-A063",
+    "Phy-A102"
    ]
   },
   {
-   "id": "PY1-T034",
+   "id": "Phy-T034",
    "en": "Neuromuscular junction",
    "fa": "پیوستگاه عصبی-عضلانی",
    "type": "semi",
@@ -105,12 +105,12 @@
     "junction": "اتصال"
    },
    "factIds": [
-    "PY1-084",
-    "PY1-136"
+    "Phy-A084",
+    "Phy-A136"
    ]
   },
   {
-   "id": "PY1-T035",
+   "id": "Phy-T035",
    "en": "Motor end plate",
    "fa": "صفحه‌ی انتهایی حرکتی",
    "type": "semi",
@@ -129,13 +129,13 @@
     "receptors": "گیرنده‌ها"
    },
    "factIds": [
-    "PY1-084",
-    "PY1-133",
-    "PY1-136"
+    "Phy-A084",
+    "Phy-A133",
+    "Phy-A136"
    ]
   },
   {
-   "id": "PY1-T036",
+   "id": "Phy-T036",
    "en": "Miniature end-plate potential",
    "fa": "پتانسیل مینیاتوری صفحه‌ی انتهایی",
    "type": "semi",
@@ -159,13 +159,13 @@
     "vesicle": "وزیکول"
    },
    "factIds": [
-    "PY1-084",
-    "PY1-136",
-    "PY1-170"
+    "Phy-A084",
+    "Phy-A136",
+    "Phy-A170"
    ]
   },
   {
-   "id": "PY1-T037",
+   "id": "Phy-T037",
    "en": "T-tubule",
    "fa": "لوله‌ی T",
    "type": "semi",
@@ -186,17 +186,17 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-067",
-    "PY1-068",
-    "PY1-095",
-    "PY1-098"
+    "Phy-A067",
+    "Phy-A068",
+    "Phy-A095",
+    "Phy-A098"
    ],
    "proposedFactIds": [
-    "PY1-095"
+    "Phy-A095"
    ]
   },
   {
-   "id": "PY1-T038",
+   "id": "Phy-T038",
    "en": "Sarcoplasmic reticulum",
    "fa": "شبکه‌ی سارکوپلاسمی",
    "type": "opaque",
@@ -218,17 +218,17 @@
     "contractions": "انقباض‌ها"
    },
    "factIds": [
-    "PY1-037",
-    "PY1-066",
-    "PY1-068",
-    "PY1-078",
-    "PY1-080",
-    "PY1-087",
-    "PY1-100"
+    "Phy-A037",
+    "Phy-A066",
+    "Phy-A068",
+    "Phy-A078",
+    "Phy-A080",
+    "Phy-A087",
+    "Phy-A100"
    ]
   },
   {
-   "id": "PY1-T039",
+   "id": "Phy-T039",
    "en": "Dihydropyridine receptor",
    "fa": "گیرنده‌ی دی‌هیدروپیریدین",
    "type": "opaque",
@@ -251,11 +251,11 @@
     "directly": "مستقیم"
    },
    "factIds": [
-    "PY1-098"
+    "Phy-A098"
    ]
   },
   {
-   "id": "PY1-T040",
+   "id": "Phy-T040",
    "en": "Ryanodine receptor",
    "fa": "گیرنده‌ی رایانودین",
    "type": "opaque",
@@ -279,12 +279,12 @@
     "disorders": "اختلالات"
    },
    "factIds": [
-    "PY1-099",
-    "PY1-100"
+    "Phy-A099",
+    "Phy-A100"
    ]
   },
   {
-   "id": "PY1-T041",
+   "id": "Phy-T041",
    "en": "Excitation-contraction coupling",
    "fa": "جفت‌شدگی تحریک-انقباض",
    "type": "opaque",
@@ -308,11 +308,11 @@
     "blocked": "مسدود شده"
    },
    "factIds": [
-    "PY1-068"
+    "Phy-A068"
    ]
   },
   {
-   "id": "PY1-T042",
+   "id": "Phy-T042",
    "en": "Sliding filament theory",
    "fa": "نظریه‌ی لغزش رشته‌ها",
    "type": "semi",
@@ -331,12 +331,12 @@
     "length": "طول"
    },
    "factIds": [
-    "PY1-062",
-    "PY1-065"
+    "Phy-A062",
+    "Phy-A065"
    ]
   },
   {
-   "id": "PY1-T043",
+   "id": "Phy-T043",
    "en": "Cross-bridge cycle",
    "fa": "چرخه‌ی پل متقاطع",
    "type": "semi",
@@ -357,11 +357,11 @@
     "cycle": "چرخه"
    },
    "factIds": [
-    "PY1-064"
+    "Phy-A064"
    ]
   },
   {
-   "id": "PY1-T044",
+   "id": "Phy-T044",
    "en": "Titin",
    "fa": "تیتین",
    "type": "opaque",
@@ -380,11 +380,11 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY1-113"
+    "Phy-A113"
    ]
   },
   {
-   "id": "PY1-T045",
+   "id": "Phy-T045",
    "en": "Length-tension relationship",
    "fa": "رابطه‌ی طول-تنش",
    "type": "opaque",
@@ -403,11 +403,11 @@
     "force": "نیرو"
    },
    "factIds": [
-    "PY1-119"
+    "Phy-A119"
    ]
   },
   {
-   "id": "PY1-T046",
+   "id": "Phy-T046",
    "en": "Force-velocity relationship",
    "fa": "رابطه‌ی نیرو-سرعت",
    "type": "opaque",
@@ -427,11 +427,11 @@
     "one": "یک"
    },
    "factIds": [
-    "PY1-091"
+    "Phy-A091"
    ]
   },
   {
-   "id": "PY1-T047",
+   "id": "Phy-T047",
    "en": "Isometric contraction",
    "fa": "انقباض ایزومتریک",
    "type": "semi",
@@ -449,11 +449,11 @@
     "contraction": "انقباض"
    },
    "factIds": [
-    "PY1-073"
+    "Phy-A073"
    ]
   },
   {
-   "id": "PY1-T048",
+   "id": "Phy-T048",
    "en": "Muscle twitch",
    "fa": "تکان عضلانی",
    "type": "semi",
@@ -472,11 +472,11 @@
     "twitch": "تکان"
    },
    "factIds": [
-    "PY1-072"
+    "Phy-A072"
    ]
   },
   {
-   "id": "PY1-T049",
+   "id": "Phy-T049",
    "en": "Wave summation",
    "fa": "جمع‌بندی موجی",
    "type": "opaque",
@@ -496,11 +496,11 @@
     "summation": "جمع‌بندی"
    },
    "factIds": [
-    "PY1-072"
+    "Phy-A072"
    ]
   },
   {
-   "id": "PY1-T050",
+   "id": "Phy-T050",
    "en": "Tetanus",
    "fa": "تتانی",
    "type": "semi",
@@ -534,13 +534,13 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY1-072",
-    "PY1-097",
-    "PY1-159"
+    "Phy-A072",
+    "Phy-A097",
+    "Phy-A159"
    ]
   },
   {
-   "id": "PY1-T051",
+   "id": "Phy-T051",
    "en": "Motor unit",
    "fa": "واحد حرکتی",
    "type": "semi",
@@ -560,11 +560,11 @@
     "units": "واحدها"
    },
    "factIds": [
-    "PY1-069"
+    "Phy-A069"
    ]
   },
   {
-   "id": "PY1-T052",
+   "id": "Phy-T052",
    "en": "Slow-twitch fiber",
    "fa": "فیبر کندانقباض",
    "type": "semi",
@@ -589,13 +589,13 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-070",
-    "PY1-104",
-    "PY1-118"
+    "Phy-A070",
+    "Phy-A104",
+    "Phy-A118"
    ]
   },
   {
-   "id": "PY1-T053",
+   "id": "Phy-T053",
    "en": "Fast-twitch fiber",
    "fa": "فیبر تندانقباض",
    "type": "semi",
@@ -618,13 +618,13 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-070",
-    "PY1-104",
-    "PY1-118"
+    "Phy-A070",
+    "Phy-A104",
+    "Phy-A118"
    ]
   },
   {
-   "id": "PY1-T054",
+   "id": "Phy-T054",
    "en": "Muscle spindle",
    "fa": "دوک عضلانی",
    "type": "semi",
@@ -646,15 +646,15 @@
     "spindle": "دوک"
    },
    "factIds": [
-    "PY1-071",
-    "PY1-074",
-    "PY1-076",
-    "PY1-115",
-    "PY1-181"
+    "Phy-A071",
+    "Phy-A074",
+    "Phy-A076",
+    "Phy-A115",
+    "Phy-A181"
    ]
   },
   {
-   "id": "PY1-T055",
+   "id": "Phy-T055",
    "en": "Golgi tendon organ",
    "fa": "گیرنده‌ی تاندونی گلژی",
    "type": "opaque",
@@ -673,11 +673,11 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-075"
+    "Phy-A075"
    ]
   },
   {
-   "id": "PY1-T056",
+   "id": "Phy-T056",
    "en": "Calmodulin",
    "fa": "کالمودولین",
    "type": "opaque",
@@ -695,12 +695,12 @@
     "sites": "جایگاه‌ها"
    },
    "factIds": [
-    "PY1-077",
-    "PY1-078"
+    "Phy-A077",
+    "Phy-A078"
    ]
   },
   {
-   "id": "PY1-T057",
+   "id": "Phy-T057",
    "en": "Myosin light-chain kinase",
    "fa": "کیناز زنجیره‌ی سبک میوزین",
    "type": "opaque",
@@ -724,13 +724,13 @@
     "switching": "سوییچ شدن"
    },
    "factIds": [
-    "PY1-077",
-    "PY1-078",
-    "PY1-108"
+    "Phy-A077",
+    "Phy-A078",
+    "Phy-A108"
    ]
   },
   {
-   "id": "PY1-T058",
+   "id": "Phy-T058",
    "en": "Latch mechanism",
    "fa": "مکانیسم لچ",
    "type": "opaque",
@@ -748,17 +748,17 @@
     "closure": "بسته‌شدن"
    },
    "factIds": [
-    "PY1-064",
-    "PY1-077",
-    "PY1-088"
+    "Phy-A064",
+    "Phy-A077",
+    "Phy-A088"
    ],
    "proposedFactIds": [
-    "PY1-064",
-    "PY1-077"
+    "Phy-A064",
+    "Phy-A077"
    ]
   },
   {
-   "id": "PY1-T059",
+   "id": "Phy-T059",
    "en": "Single-unit smooth muscle",
    "fa": "عضله‌ی صاف تک‌واحدی",
    "type": "semi",
@@ -779,12 +779,12 @@
     "intestine": "روده"
    },
    "factIds": [
-    "PY1-089",
-    "PY1-111"
+    "Phy-A089",
+    "Phy-A111"
    ]
   },
   {
-   "id": "PY1-T060",
+   "id": "Phy-T060",
    "en": "Multi-unit smooth muscle",
    "fa": "عضله‌ی صاف چندواحدی",
    "type": "semi",
@@ -801,11 +801,11 @@
     "muscle": "عضله"
    },
    "factIds": [
-    "PY1-089"
+    "Phy-A089"
    ]
   },
   {
-   "id": "PY1-T141",
+   "id": "Phy-T141",
    "en": "Z line",
    "fa": "خط Z",
    "type": "semi",
@@ -828,12 +828,12 @@
     "micrographs": "میکروگراف‌ها"
    },
    "factIds": [
-    "PY1-061",
-    "PY1-094"
+    "Phy-A061",
+    "Phy-A094"
    ]
   },
   {
-   "id": "PY1-T142",
+   "id": "Phy-T142",
    "en": "Triad",
    "fa": "تریاد",
    "type": "opaque",
@@ -852,12 +852,12 @@
     "sarcomere": "سارکومر"
    },
    "factIds": [
-    "PY1-067",
-    "PY1-098"
+    "Phy-A067",
+    "Phy-A098"
    ]
   },
   {
-   "id": "PY1-T143",
+   "id": "Phy-T143",
    "en": "Terminal cisterna",
    "fa": "سیسترن انتهایی",
    "type": "opaque",
@@ -875,12 +875,12 @@
     "cisterna": "سیسترن"
    },
    "factIds": [
-    "PY1-066",
-    "PY1-100"
+    "Phy-A066",
+    "Phy-A100"
    ]
   },
   {
-   "id": "PY1-T144",
+   "id": "Phy-T144",
    "en": "Nebulin",
    "fa": "نبولین",
    "type": "opaque",
@@ -898,11 +898,11 @@
     "filament": "رشته"
    },
    "factIds": [
-    "PY1-093"
+    "Phy-A093"
    ]
   },
   {
-   "id": "PY1-T145",
+   "id": "Phy-T145",
    "en": "Alpha-actinin",
    "fa": "آلفا-اکتینین",
    "type": "opaque",
@@ -922,11 +922,11 @@
     "bodies": "جسم‌ها"
    },
    "factIds": [
-    "PY1-094"
+    "Phy-A094"
    ]
   },
   {
-   "id": "PY1-T146",
+   "id": "Phy-T146",
    "en": "Dystrophin",
    "fa": "دیستروفین",
    "type": "opaque",
@@ -944,11 +944,11 @@
     "contraction": "انقباض"
    },
    "factIds": [
-    "PY1-114"
+    "Phy-A114"
    ]
   },
   {
-   "id": "PY1-T147",
+   "id": "Phy-T147",
    "en": "Myosin heavy chain",
    "fa": "زنجیره‌ی سنگین میوزین",
    "type": "opaque",
@@ -972,12 +972,12 @@
     "isoform": "ایزوفرم"
    },
    "factIds": [
-    "PY1-103",
-    "PY1-104"
+    "Phy-A103",
+    "Phy-A104"
    ]
   },
   {
-   "id": "PY1-T148",
+   "id": "Phy-T148",
    "en": "Caveola",
    "fa": "کاوئول",
    "type": "opaque",
@@ -995,11 +995,11 @@
     "caveolae": "کاوئول‌ها"
    },
    "factIds": [
-    "PY1-095"
+    "Phy-A095"
    ]
   },
   {
-   "id": "PY1-T149",
+   "id": "Phy-T149",
    "en": "Satellite cell",
    "fa": "سلول اقماری",
    "type": "opaque",
@@ -1017,11 +1017,11 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-083"
+    "Phy-A083"
    ]
   },
   {
-   "id": "PY1-T150",
+   "id": "Phy-T150",
    "en": "Muscle plasticity",
    "fa": "شکل‌پذیری عضله",
    "type": "semi",
@@ -1040,12 +1040,12 @@
     "fibers": "فیبرها"
    },
    "factIds": [
-    "PY1-104",
-    "PY1-118"
+    "Phy-A104",
+    "Phy-A118"
    ]
   },
   {
-   "id": "PY1-T151",
+   "id": "Phy-T151",
    "en": "Concentric contraction",
    "fa": "انقباض کانسنتریک",
    "type": "semi",
@@ -1063,11 +1063,11 @@
     "biceps": "دوسر بازویی"
    },
    "factIds": [
-    "PY1-073"
+    "Phy-A073"
    ]
   },
   {
-   "id": "PY1-T152",
+   "id": "Phy-T152",
    "en": "Eccentric contraction",
    "fa": "انقباض اکسنتریک",
    "type": "semi",
@@ -1086,12 +1086,12 @@
     "muscles": "عضلات"
    },
    "factIds": [
-    "PY1-073",
-    "PY1-106"
+    "Phy-A073",
+    "Phy-A106"
    ]
   },
   {
-   "id": "PY1-T153",
+   "id": "Phy-T153",
    "en": "Series elastic element",
    "fa": "عنصر کشسان متوالی",
    "type": "opaque",
@@ -1112,7 +1112,7 @@
    "factIds": []
   },
   {
-   "id": "PY1-T154",
+   "id": "Phy-T154",
    "en": "Motor unit recruitment",
    "fa": "فراخوانی واحد حرکتی",
    "type": "semi",
@@ -1131,12 +1131,12 @@
     "force": "نیرو"
    },
    "factIds": [
-    "PY1-069",
-    "PY1-092"
+    "Phy-A069",
+    "Phy-A092"
    ]
   },
   {
-   "id": "PY1-T155",
+   "id": "Phy-T155",
    "en": "Henneman size principle",
    "fa": "اصل اندازه‌ی هنمان",
    "type": "opaque",
@@ -1157,11 +1157,11 @@
     "levels": "سطوح"
    },
    "factIds": [
-    "PY1-092"
+    "Phy-A092"
    ]
   },
   {
-   "id": "PY1-T156",
+   "id": "Phy-T156",
    "en": "Phosphagen system",
    "fa": "سیستم فسفاژن",
    "type": "opaque",
@@ -1178,12 +1178,12 @@
     "start": "آغاز کردن"
    },
    "factIds": [
-    "PY1-081",
-    "PY1-117"
+    "Phy-A081",
+    "Phy-A117"
    ]
   },
   {
-   "id": "PY1-T157",
+   "id": "Phy-T157",
    "en": "Intrafusal fiber",
    "fa": "فیبر درون‌دوکی",
    "type": "opaque",
@@ -1201,12 +1201,12 @@
     "spindle": "دوک"
    },
    "factIds": [
-    "PY1-076",
-    "PY1-115"
+    "Phy-A076",
+    "Phy-A115"
    ]
   },
   {
-   "id": "PY1-T158",
+   "id": "Phy-T158",
    "en": "Nuclear bag fiber",
    "fa": "فیبر کیسه‌ی هسته‌ای",
    "type": "opaque",
@@ -1225,11 +1225,11 @@
     "fiber": "فیبر"
    },
    "factIds": [
-    "PY1-115"
+    "Phy-A115"
    ]
   },
   {
-   "id": "PY1-T159",
+   "id": "Phy-T159",
    "en": "Rho kinase",
    "fa": "رو-کیناز",
    "type": "opaque",
@@ -1251,11 +1251,11 @@
     "experiments": "آزمایش‌ها"
    },
    "factIds": [
-    "PY1-109"
+    "Phy-A109"
    ]
   },
   {
-   "id": "PY1-T160",
+   "id": "Phy-T160",
    "en": "Myosin light-chain phosphatase",
    "fa": "فسفاتاز زنجیره‌ی سبک میوزین",
    "type": "opaque",
@@ -1279,8 +1279,8 @@
     "contracted": "منقبض"
    },
    "factIds": [
-    "PY1-108",
-    "PY1-112"
+    "Phy-A108",
+    "Phy-A112"
    ]
   }
  ]

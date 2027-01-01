@@ -4,7 +4,7 @@
  "topic": "physio2.s2",
  "terms": [
   {
-   "id": "T-PY2-013",
+   "id": "Phy-T213",
    "en": "Venous return",
    "fa": "بازگشت وریدی",
    "type": "transparent",
@@ -20,8 +20,8 @@
     "heart": "قلب"
    },
    "factIds": [
-    "PY2-007",
-    "PY2-046"
+    "Phy-A198",
+    "Phy-A237"
    ],
    "audit": {
     "rank": 6,
@@ -42,7 +42,7 @@
    }
   },
   {
-   "id": "T-PY2-014",
+   "id": "Phy-T214",
    "en": "End-diastolic volume",
    "fa": "حجم پایان دیاستول",
    "type": "semi",
@@ -58,8 +58,8 @@
     "contraction": "انقباض"
    },
    "factIds": [
-    "PY2-008",
-    "PY2-037"
+    "Phy-A199",
+    "Phy-A228"
    ],
    "abbr": "EDV",
    "variants": [
@@ -84,7 +84,7 @@
    }
   },
   {
-   "id": "T-PY2-018",
+   "id": "Phy-T218",
    "en": "Frank–Starling law",
    "fa": "قانون فرانک-استارلینگ",
    "type": "opaque",
@@ -100,7 +100,7 @@
     "return": "بازگشت"
    },
    "factIds": [
-    "PY2-007"
+    "Phy-A198"
    ],
    "aliases": [
     "Frank-Starling mechanism",
@@ -115,9 +115,9 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-013",
-     "T-PY2-014",
-     "T-PY2-016"
+     "Phy-T213",
+     "Phy-T214",
+     "Phy-T216"
     ],
     "scores": {
      "syllabus": 3,
@@ -130,7 +130,7 @@
    }
   },
   {
-   "id": "T-PY2-017",
+   "id": "Phy-T217",
    "en": "Afterload",
    "fa": "پس‌بار",
    "type": "semi",
@@ -147,8 +147,8 @@
     "ventricle": "بطن"
    },
    "factIds": [
-    "PY2-037",
-    "PY2-068"
+    "Phy-A228",
+    "Phy-A259"
    ],
    "mnemonic": "پس‌بار: باری که بعد از شروع انقباض روی بطن می‌افتد",
    "audit": {
@@ -160,7 +160,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-016"
+     "Phy-T216"
     ],
     "scores": {
      "syllabus": 3,
@@ -173,7 +173,7 @@
    }
   },
   {
-   "id": "T-PY2-019",
+   "id": "Phy-T219",
    "en": "Inotropy",
    "fa": "اینوتروپی",
    "type": "opaque",
@@ -190,7 +190,7 @@
     "contraction": "انقباض"
    },
    "factIds": [
-    "PY2-069"
+    "Phy-A260"
    ],
    "aliases": [
     "contractility"
@@ -217,7 +217,7 @@
    }
   },
   {
-   "id": "T-PY2-015",
+   "id": "Phy-T215",
    "en": "End-systolic volume",
    "fa": "حجم پایان سیستول",
    "type": "transparent",
@@ -234,7 +234,7 @@
     "ventricle": "بطن"
    },
    "factIds": [
-    "PY2-008"
+    "Phy-A199"
    ],
    "abbr": "ESV",
    "variants": [
@@ -259,7 +259,7 @@
    }
   },
   {
-   "id": "T-PY2-020",
+   "id": "Phy-T220",
    "en": "Ejection fraction",
    "fa": "کسر تخلیه",
    "type": "semi",
@@ -275,8 +275,8 @@
     "weakens": "ضعیف می‌شود"
    },
    "factIds": [
-    "PY2-008",
-    "PY2-071"
+    "Phy-A199",
+    "Phy-A262"
    ],
    "abbr": "EF",
    "audit": {
@@ -288,8 +288,8 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-014",
-     "T-PY2-015"
+     "Phy-T214",
+     "Phy-T215"
     ],
     "scores": {
      "syllabus": 3,
@@ -302,7 +302,7 @@
    }
   },
   {
-   "id": "T-PY2-024",
+   "id": "Phy-T224",
    "en": "Primer pump",
    "fa": "پمپ پرایمر",
    "type": "semi",
@@ -319,7 +319,7 @@
     "contraction": "انقباض"
    },
    "factIds": [
-    "PY2-054"
+    "Phy-A245"
    ],
    "aliases": [
     "atrial kick"
@@ -343,7 +343,7 @@
    }
   },
   {
-   "id": "T-PY2-025",
+   "id": "Phy-T225",
    "en": "Central venous pressure",
    "fa": "فشار ورید مرکزی",
    "type": "transparent",
@@ -360,7 +360,7 @@
     "failure": "نارسایی"
    },
    "factIds": [
-    "PY2-038"
+    "Phy-A229"
    ],
    "abbr": "CVP",
    "audit": {
@@ -382,7 +382,7 @@
    }
   },
   {
-   "id": "T-PY2-021",
+   "id": "Phy-T221",
    "en": "Isovolumetric contraction",
    "fa": "انقباض هم‌حجم",
    "type": "opaque",
@@ -397,7 +397,7 @@
     "contraction": "انقباض"
    },
    "factIds": [
-    "PY2-057"
+    "Phy-A248"
    ],
    "faAliases": [
     "انقباض ایزوولومتریک"
@@ -424,7 +424,7 @@
    }
   },
   {
-   "id": "T-PY2-023",
+   "id": "Phy-T223",
    "en": "Laplace's law",
    "fa": "قانون لاپلاس",
    "type": "opaque",
@@ -441,8 +441,8 @@
     "heart": "قلب"
    },
    "factIds": [
-    "PY2-047",
-    "PY2-112"
+    "Phy-A238",
+    "Phy-A303"
    ],
    "audit": {
     "rank": 78,
@@ -464,7 +464,7 @@
    }
   },
   {
-   "id": "T-PY2-022",
+   "id": "Phy-T222",
    "en": "Pressure–volume loop",
    "fa": "حلقه فشار-حجم",
    "type": "semi",
@@ -492,7 +492,7 @@
      "Guyton 13th Unit III (ch.9–13)"
     ],
     "prereq": [
-     "T-PY2-021"
+     "Phy-T221"
     ],
     "scores": {
      "syllabus": 2,
@@ -506,7 +506,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-113",
+   "id": "Phy-T313",
    "en": "Isovolumetric relaxation",
    "fa": "استراحت هم‌حجم",
    "type": "opaque",
@@ -544,7 +544,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-116",
+   "id": "Phy-T316",
    "en": "Cardiac index",
    "fa": "شاخص قلبی",
    "type": "semi",
@@ -563,8 +563,8 @@
     "dogs": "سگ‌ها"
    },
    "factIds": [
-    "PY2-006",
-    "PY2-036"
+    "Phy-A197",
+    "Phy-A227"
    ],
    "audit": {
     "rank": 138,
@@ -585,7 +585,7 @@
    }
   },
   {
-   "id": "T-PY2-119",
+   "id": "Phy-T319",
    "en": "Gallop rhythm",
    "fa": "ریتم گالوپ",
    "type": "semi",
@@ -601,7 +601,7 @@
     "disease": "بیماری"
    },
    "factIds": [
-    "PY2-039"
+    "Phy-A230"
    ],
    "audit": {
     "rank": 139,
@@ -622,7 +622,7 @@
    }
   },
   {
-   "id": "T-PY2-135",
+   "id": "Phy-T335",
    "en": "Cardiac reserve",
    "fa": "ذخیره قلبی",
    "type": "semi",
@@ -659,7 +659,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-121",
+   "id": "Phy-T321",
    "en": "Cardiac function curve",
    "fa": "منحنی عملکرد قلب",
    "type": "semi",
@@ -699,7 +699,7 @@
    "curriculumRole": "extended"
   },
   {
-   "id": "T-PY2-122",
+   "id": "Phy-T322",
    "en": "Mean circulatory filling pressure",
    "fa": "فشار متوسط پرشدگی گردش خون",
    "type": "opaque",
