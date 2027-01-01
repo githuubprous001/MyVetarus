@@ -87,21 +87,19 @@ for tag, mobile in (('mobile', True), ('desktop', False)):
 
         ok(not s.errors, f'{T}: (12) no page errors {s.errors}')
 
-    # چیپ اصطلاح ← پنجره‌ی اصطلاح در «لیست»؛ Back آن پنجره را می‌بندد و روی صفحه‌ی اصطلاحات می‌ماند
+    # تسک ۲: چیپ اصطلاح فقط پنجره‌ی اصطلاح را باز می‌کند؛ Back آن را می‌بندد و صفحه‌ی چکیده‌ها می‌ماند
     with Session(mobile=mobile) as s:
         s.ctx.add_init_script(f"localStorage.setItem('vet-theme','{theme}')")
         p = s.page
         p.goto(s.base + '/index.html#/'); p.wait_for_selector('main.content', timeout=8000)
         p.evaluate("()=>{location.hash='#/facts/physio1/list'}"); p.wait_for_selector('#factsRoot .fact-search', timeout=8000); p.wait_for_timeout(500)
+        list_hash = hash_of(p)
         p.fill('.fact-search', 'آدنیلیل سیکلاز'); p.wait_for_timeout(600)
         p.click('.fact-results .fact-row[data-id="PY1-015"]'); p.wait_for_selector('.sheet-overlay[data-sheet=full] .term-chip'); p.wait_for_timeout(300)
         p.click('.sheet-overlay[data-sheet=full] .term-chip >> nth=0'); p.wait_for_selector('[data-sheet=term-full]', timeout=6000); p.wait_for_timeout(700)
-        terms_hash = hash_of(p)
-        ok('study/' in terms_hash and p.query_selector('.sheet-overlay[data-sheet=full]') is None, f'{T}: (12) chip → terms page with the term window {terms_hash}')
+        ok(hash_of(p) == list_hash and p.query_selector('.sheet-overlay[data-sheet=full]') is not None, f'{T}: (12) chip → only the term window opens, the abstracts page stays ({hash_of(p)})')
         back(p)
-        ok(p.query_selector('.sheet-overlay') is None and hash_of(p) == terms_hash and p.query_selector('.term-row') is not None, f'{T}: (12) Back closes the TERM window and stays on the terms list {hash_of(p)}')
-        back(p, 1200)
-        ok('/facts/' in hash_of(p) and p.query_selector('.sheet-overlay') is None, f'{T}: (12) next Back returns to the abstracts list in ONE press {hash_of(p)}')
+        ok(p.query_selector('[data-sheet=term-full]') is None and hash_of(p) == list_hash and p.query_selector('.fact-search') is not None, f'{T}: (12) Back closes the TERM window and stays on the abstracts page {hash_of(p)}')
         ok(not s.errors, f'{T}: (12) chip flow no page errors {s.errors}')
 
     # ================= ۱۳: ۰٫۵ ثانیه، اول خط، بعد هایلایت =================

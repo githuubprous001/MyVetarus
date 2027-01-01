@@ -33,6 +33,7 @@ def pick(p, dd, i):
     p.click(f'[data-vdd="{dd}"] .vdd-opt >> nth={i}'); p.wait_for_timeout(600)
 def goto_quiz(s, mode):
     p = s.open('#/study/physio1/0'); p.wait_for_timeout(800)
+    p.evaluate("location.hash='#/'"); p.wait_for_timeout(500)   # تسک ۸: ورود مستقیم از مطالعه انتخاب‌ها را از قبل پر می‌کند؛ اینجا جریان دستی سنجیده می‌شود
     p.evaluate(f"location.hash='#/quiz/{mode}'"); p.wait_for_selector('#qzRoot', timeout=6000); p.wait_for_timeout(700)
     return p
 def sessions_rows(p): return p.evaluate("()=>JSON.parse(localStorage.getItem('dexieShim:VetLearningDB:sessions')||'{\"rows\":[]}').rows.map(r=>r[1])")
