@@ -55,7 +55,7 @@ for theme in ('dark', 'light'):
         p.once('dialog', lambda d: d.accept()); go(p, '#quizNext'); p.wait_for_timeout(700)
         r = rows(p, 'sessions')[-1]
         ok(r.get('completed') is True and r.get('totalQuestions') == n and r['correctCount'] + r['wrongCount'] == 1 and r['scorePct'] <= 100 / n + 0.1, f'{tag}: skipped questions stay in the denominator')
-        ok(f'{n - 1} سؤال بی‌پاسخ' in p.inner_text('.quiz-view').translate(FA), f'{tag}: summary shows unanswered')
+        ok(f'{n - 1}/{n}' in p.inner_text('.qr-row:has-text("بی‌پاسخ")').translate(FA), f'{tag}: summary shows unanswered')
         ok(not s.errors, f'{tag}: no console errors {s.errors[:2]}')
     with Session(mobile=mobile) as s:
         s.ctx.add_init_script(f"localStorage.setItem('vet-theme','{theme}')"); s.ctx.add_init_script(SEED)
