@@ -17,7 +17,8 @@ def start(s, gate):
     return p
 def rows(p, t): return p.evaluate("t=>(JSON.parse(localStorage.getItem('dexieShim:VetLearningDB:'+t)||'null')||{rows:[]}).rows.map(r=>r[1])", t)
 def go(p, sel): p.click(sel); p.wait_for_timeout(450)
-def bar(p): return p.inner_text('.quiz-progress-text')
+FA = str.maketrans('۰۱۲۳۴۵۶۷۸۹', '0123456789')
+def bar(p): return p.inner_text('.quiz-progress-text').translate(FA)
 def paused(p): return 'paused' in p.get_attribute('#timer', 'class')
 def box(p, sel): return p.evaluate(f"()=>{{const b=document.querySelector('{sel}').getBoundingClientRect();return [b.left,b.top,b.width,b.height,b.bottom]}}")
 
@@ -53,7 +54,7 @@ for theme in ('dark', 'light'):
         p.once('dialog', lambda d: d.accept()); go(p, '#quizNext'); p.wait_for_timeout(700)
         r = rows(p, 'sessions')[-1]
         ok(r.get('completed') is True and r.get('totalQuestions') == n and r['correctCount'] + r['wrongCount'] == 1 and r['scorePct'] <= 100 / n + 0.1, f'{tag}: skipped questions stay in the denominator')
-        ok(f'{n - 1} سؤال بی‌پاسخ' in p.inner_text('.quiz-view'), f'{tag}: summary shows unanswered')
+        ok(f'{n - 1} سؤال بی‌پاسخ' in p.inner_text('.quiz-view').translate(FA), f'{tag}: summary shows unanswered')
         ok(not s.errors, f'{tag}: no console errors {s.errors[:2]}')
     with Session(mobile=mobile) as s:
         s.ctx.add_init_script(f"localStorage.setItem('vet-theme','{theme}')"); s.ctx.add_init_script(SEED)
