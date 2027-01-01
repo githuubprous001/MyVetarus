@@ -328,8 +328,13 @@ function paintAnswerUi() {
       o.disabled = true;
       const isCorrect = o.dataset.answer === t.en;
       const isSelected = selected !== null && o.dataset.answer === selected;
-      if (isCorrect) o.classList.add('correct');
-      else if (isSelected) o.classList.add('wrong');
+      if (!isCorrect && !isSelected) { o.classList.add('dim'); return; }
+      o.classList.add(isCorrect ? 'correct' : 'wrong', isSelected ? 'picked' : 'reveal');
+      const tag = document.createElement('span');
+      tag.className = 'qz-tag';
+      tag.dir = 'rtl';
+      tag.innerHTML = `<span>${isSelected ? (isCorrect ? 'درست' : 'انتخاب تو') : 'پاسخ درست'}</span>${isCorrect ? QUIZ_TICK_SVG : QUIZ_CROSS_SVG}`;
+      o.appendChild(tag);
     });
   } else {
     const inp = $('#quizInput'); if (inp) { inp.value = isSkip ? '' : (userAnswer || ''); inp.disabled = true; }

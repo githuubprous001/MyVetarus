@@ -1,6 +1,6 @@
 /* ==========================================================================
    styles/features/quiz.css — دیالوگ شروع و صفحه‌ی آزمون (features/quiz.js)
-   فهرست بخش‌ها: ۱) دراپ‌داون دور  ۲) قفل جلسه‌ها  ۳) کادر قفل  ۴) ثانیه‌شمار متوقف  ۵) کادر بررسی و نتیجه  ۶) پایان و خروج
+   فهرست بخش‌ها: ۱) دراپ‌داون دور  ۲) قفل جلسه‌ها  ۳) کادر قفل  ۴) ثانیه‌شمار متوقف  ۵) کادر بررسی و نتیجه  ۶) پایان و خروج  ۷) متن انگلیسی  ۸) گزینه‌های پاسخ‌داده‌شده
    ========================================================================== */
 
 /* ───── ۱) دراپ‌داون دور (فاصله‌ی دو لبه = padding خود ردیف) ───── */
@@ -32,3 +32,18 @@
 .qz-end .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2); min-height: 44px; border-radius: 99px; font-size: var(--fs-md); font-weight: 850; }
 .qz-end .qz-finish { color: var(--success); background: var(--success-soft); border: 1px solid var(--success-border); }
 .qz-end .qz-leave { color: var(--danger); background: var(--danger-soft); border: 1px solid var(--danger-border); }
+
+/* ───── ۷) متن انگلیسی از چپ؛ راهنمای گیت ۲ هر کلمه یک ردیف ───── */
+.quiz-view .quiz-input.en, .quiz-view .quiz-question.en { text-align: left; }
+.qz-hint-row { display: block; overflow-wrap: anywhere; }
+
+/* ───── ۸) گزینه‌های پاسخ‌داده‌شده (گیت ۱) ───── */
+.quiz-view .quiz-option.picked, .quiz-view .quiz-option.reveal { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); opacity: 1; text-align: left; }
+.quiz-view .quiz-option.correct.picked { color: var(--on-solid); background: var(--quiz-good-fill); border: 2px solid var(--success); box-shadow: 0 8px 22px var(--success-border); animation: qcGood .55s cubic-bezier(.2,.9,.3,1.25); }
+.quiz-view .quiz-option.wrong.picked { color: var(--on-solid); background: var(--quiz-bad-fill); border: 2px solid var(--danger); box-shadow: 0 8px 22px var(--danger-border); animation: qcBad .5s cubic-bezier(.36,.07,.19,.97); }
+.quiz-view .quiz-option.correct.reveal { border: 2px dashed var(--success); animation: qcGood .55s .3s cubic-bezier(.2,.9,.3,1.25); }
+.quiz-view .quiz-option.dim { opacity: .4; }
+.qz-tag { display: inline-flex; flex: none; align-items: center; gap: var(--s-2); font-size: var(--fs-xs); font-weight: 850; }
+@media (prefers-reduced-motion: reduce) {
+  .quiz-view .quiz-option.correct.picked, .quiz-view .quiz-option.wrong.picked, .quiz-view .quiz-option.correct.reveal, .quiz-view .qz-tag .qc-svg, .quiz-view .qz-tag .qc-svg path { animation-duration: .01ms; animation-delay: 0s; }
+}

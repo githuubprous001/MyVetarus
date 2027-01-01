@@ -1,7 +1,7 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-tokens — متغیرهای CSS (custom properties)
-> 144 متغیر، 310 تعریف در 9 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css ← styles/features/quiz.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
+> 147 متغیر، 313 تعریف در 9 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css ← styles/features/quiz.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
 > «تعریف» = فایل:خطِ اولین تعریف (به ترتیب بارگذاری) و مقدار آن؛ «×n» = تعداد کل تعریف‌ها (تم تیره/روشن و @media هم شمرده می‌شود)؛ «استفاده» = تعداد `var(--x)` در CSS.
 
 ## جدول متغیرها (به تفکیک گروه)
@@ -75,8 +75,8 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--danger` | `#f43f5e` | styles/legacy/styles.css:56 ×3 | 34 |
-| `--danger-border` | `rgba(244, 63, 94, 0.4)` | styles/legacy/styles.css:56 ×3 | 22 |
+| `--danger` | `#f43f5e` | styles/legacy/styles.css:56 ×3 | 35 |
+| `--danger-border` | `rgba(244, 63, 94, 0.4)` | styles/legacy/styles.css:56 ×3 | 23 |
 | `--danger-soft` | `rgba(244, 63, 94, 0.15)` | styles/legacy/styles.css:56 ×3 | 22 |
 
 ### drawer (2)
@@ -113,7 +113,7 @@
 | `--fs-md` | `16px` | styles/legacy/styles.css:27 | 10 |
 | `--fs-sm` | `13.5px` | styles/legacy/styles.css:26 | 32 |
 | `--fs-xl` | `22px` | styles/legacy/styles.css:27 | 2 |
-| `--fs-xs` | `12px` | styles/legacy/styles.css:26 | 10 |
+| `--fs-xs` | `12px` | styles/legacy/styles.css:26 | 11 |
 
 ### gf (5)
 
@@ -191,6 +191,13 @@
 | `--prof-bar-max` | `4.8px` | styles/legacy/theme-v64.css:1335 | 1 |
 | `--prof-bright` | `#3fe6d4` | styles/legacy/theme-v64.css:1335 | 1 |
 
+### quiz (2)
+
+| متغیر | مقدار | تعریف | استفاده |
+|---|---|---|---|
+| `--quiz-bad-fill` | `linear-gradient(120deg, #7d0c16, #b3121f)` | styles/tokens.css:21 | 1 |
+| `--quiz-good-fill` | `linear-gradient(120deg, #139a58, #25c476)` | styles/tokens.css:20 | 1 |
+
 ### qz (2)
 
 | متغیر | مقدار | تعریف | استفاده |
@@ -217,8 +224,8 @@
 | `--s-10` | `40px` | styles/legacy/styles.css:18 | 1 |
 | `--s-12` | `48px` | styles/legacy/styles.css:19 | 0 |
 | `--s-16` | `64px` | styles/legacy/styles.css:19 | 1 |
-| `--s-2` | `8px` | styles/legacy/styles.css:17 | 40 |
-| `--s-3` | `12px` | styles/legacy/styles.css:17 | 54 |
+| `--s-2` | `8px` | styles/legacy/styles.css:17 | 41 |
+| `--s-3` | `12px` | styles/legacy/styles.css:17 | 55 |
 | `--s-4` | `16px` | styles/legacy/styles.css:17 | 32 |
 | `--s-5` | `20px` | styles/legacy/styles.css:18 | 27 |
 | `--s-6` | `24px` | styles/legacy/styles.css:18 | 6 |
@@ -237,8 +244,8 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--success` | `#10b981` | styles/legacy/styles.css:54 ×3 | 35 |
-| `--success-border` | `rgba(16, 185, 129, 0.4)` | styles/legacy/styles.css:54 ×3 | 14 |
+| `--success` | `#10b981` | styles/legacy/styles.css:54 ×3 | 37 |
+| `--success-border` | `rgba(16, 185, 129, 0.4)` | styles/legacy/styles.css:54 ×3 | 15 |
 | `--success-soft` | `rgba(16, 185, 129, 0.15)` | styles/legacy/styles.css:54 ×3 | 19 |
 
 ### term (3)
@@ -254,8 +261,8 @@
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
 | `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 112 |
-| `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 103 |
-| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 99 |
+| `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 102 |
+| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 98 |
 
 ### v64 (2)
 
@@ -280,7 +287,7 @@
 | `--wave-m` | `15px` | styles/legacy/theme-v64.css:8 | 2 |
 | `--wave-r` | `10px` | styles/legacy/theme-v64.css:8 | 4 |
 
-### سایر (گروه تک‌عضوی) (15)
+### سایر (گروه تک‌عضوی) (16)
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
@@ -294,6 +301,7 @@
 | `--liquid-grad` | `linear-gradient(to left, #9c1a22 0.00%, #9c1a22 2.50%, #9e1d1f 5.00%,…` | styles/legacy/theme-v64.css:7 ×2 | 1 |
 | `--mk` | `1` | styles/legacy/theme-v64.css:1019 ×2 | 11 |
 | `--nh` | `calc(48px * var(--k-grade) * var(--nav-h))` | styles/legacy/theme-v64.css:500 | 2 |
+| `--on-solid` | `#fff` | styles/tokens.css:19 | 2 |
 | `--rel-c` | `#ff9f5a` | styles/legacy/theme-v64.css:1069 ×10 | 4 |
 | `--review-w` | `105px` | styles/legacy/theme-v64.css:539 | 1 |
 | `--ring-track` | `rgba(140,130,200,.22)` | styles/legacy/theme-v64.css:11 ×3 | 1 |

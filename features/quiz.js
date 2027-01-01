@@ -283,6 +283,15 @@ async function populateRoundSelectors(sessionNum) {
   return rounds.length > 0;
 }
 
+// راهنمای گیت ۲: هر کلمه یک ردیف؛ کلمه‌ی ۴ حرفی و بلندتر دو حرف اولش پیداست، کوتاه‌تر بدون راهنما
+function hintRows(en) {
+  return String(en).trim().split(/\s+/).map(word => {
+    let shown = (word.match(/\p{L}/gu) || []).length >= 4 ? 2 : 0;
+    const chars = [...word].map(c => (/[\p{L}\p{N}]/u.test(c) ? (shown-- > 0 ? c : '_') : c));
+    return `<span class="qz-hint-row">${esc(chars.join(' '))}</span>`;
+  }).join('');
+}
+
 async function renderQuizQuestion(mode) {
   const session = appState.session;
   if (!session) return renderStartDialog(mode);
@@ -302,7 +311,6 @@ async function renderQuizQuestion(mode) {
       appState.currentOptions = null;
     }
   }
-  const modeLabels = { gate1: 'گام ۳ — بازشناسی با سرنخ قوی', gate2: 'گام ۳ — بازشناسی با سرنخ ضعیف', gate3: 'گام ۳ — یادآوری آزاد', bidirectional: 'گام ۴ — بازیابی دوطرفه' };
   const number = session.currentIndex + 1;
   const progress = Math.round((number / session.totalQuestions) * 100);
   const elapsed = quizElapsed(session);
@@ -326,30 +334,31 @@ async function renderQuizQuestion(mode) {
   const answerSlot = `
       <div class="qz-answer"><button type="button" class="btn quiz-check" id="quizCheck" data-state="idle" aria-live="polite"><span class="qc-ico" aria-hidden="true"></span><span class="qc-txt">بررسی پاسخ</span></button></div>`;
   let body = '';
+  let prompt = 'کدام گزینه، معادل انگلیسی صحیح است؟';   // پرسش کوتاه بالای سؤال (هم‌رنگ برچسب قبلی «گام …»)
   if (mode === 'gate1') {
     const options = appState.currentOptions || [];
     body = `
       <div class="quiz-question">${esc(t.fa)}</div>
-      <div class="quiz-sub">کدام گزینه معادل انگلیسی صحیح است؟</div>
       <div class="quiz-options">${options.map(o => `<button class="quiz-option en" data-answer="${esc(o.en)}">${esc(o.en)}</button>`).join('')}</div>
       ${quizNav}`;
   } else if (mode === 'gate2') {
-    const hint = t.en.split('').map((c, i) => i < 2 ? c : '_').join(' ');
-    body = `<div class="quiz-question">${esc(t.fa)}</div><div class="hint-text">${hint}</div>
-      <input class="quiz-input" id="quizInput" placeholder="معادل انگلیسی..." autocomplete="off">
+    prompt = 'معادل انگلیسی را با کمک حروف راهنما بنویس.';
+    body = `<div class="quiz-question">${esc(t.fa)}</div><div class="hint-text" dir="ltr">${hintRows(t.en)}</div>
+      <input class="quiz-input en" id="quizInput" dir="ltr" placeholder="معادل انگلیسی..." autocomplete="off">
       ${answerSlot}
       ${quizNav}`;
   } else if (mode === 'gate3') {
-    body = `<div class="quiz-question">${esc(t.fa)}</div><div class="quiz-sub">بدون کمک، معادل انگلیسی را بنویس.</div>
-      <input class="quiz-input" id="quizInput" placeholder="..." autocomplete="off">
+    prompt = 'معادل انگلیسی را از حفظ بنویس.';
+    body = `<div class="quiz-question">${esc(t.fa)}</div>
+      <input class="quiz-input en" id="quizInput" dir="ltr" placeholder="..." autocomplete="off">
       ${answerSlot}
       ${quizNav}`;
   } else {
     const dir = (session.currentIndex % 2 === 0) ? 'en2fa' : 'fa2en';
     const q = dir === 'en2fa' ? t.en : t.fa;
+    prompt = dir === 'en2fa' ? 'معنی فارسی را بنویس.' : 'معادل انگلیسی را بنویس.';
     body = `<div class="quiz-question ${dir === 'en2fa' ? 'en' : ''}">${esc(q)}</div>
-      <div class="quiz-sub">${dir === 'en2fa' ? 'معنی فارسی' : 'معادل انگلیسی'}</div>
-      <input class="quiz-input ${dir === 'en2fa' ? '' : 'en'}" id="quizInput" placeholder="..." autocomplete="off" data-dir="${dir}">
+      <input class="quiz-input ${dir === 'en2fa' ? '' : 'en'}" id="quizInput"${dir === 'en2fa' ? '' : ' dir="ltr"'} placeholder="..." autocomplete="off" data-dir="${dir}">
       ${answerSlot}
       ${quizNav}`;
   }
@@ -365,7 +374,7 @@ async function renderQuizQuestion(mode) {
           <div class="quiz-progress-bar"><div class="quiz-progress-fill" style="width:${progress}%"></div></div>
           <div class="quiz-progress-text">${number}/${session.totalQuestions}</div>
         </div>
-        <div class="quiz-step">${modeLabels[mode]}</div>
+        <div class="quiz-step">${prompt}</div>
         ${comboHtml}
         ${body}
       </div>

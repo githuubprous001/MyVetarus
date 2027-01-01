@@ -1,8 +1,8 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-index — فهرست CSS بر پایه‌ی ماژول و پیشوند کلاس
-> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1164 خط) ← styles/legacy/theme-v62.css (357 خط) ← styles/legacy/theme-v62-complete.css (539 خط) ← styles/legacy/theme-v64.css (1468 خط) ← styles/legacy/theme-v646-light.css (644 خط) ← styles/tokens.css (17 خط) ← styles/features/profile.css (19 خط) ← styles/features/quiz.css (34 خط).
-> 2201 قاعده و 651 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
+> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1163 خط) ← styles/legacy/theme-v62.css (357 خط) ← styles/legacy/theme-v62-complete.css (538 خط) ← styles/legacy/theme-v64.css (1468 خط) ← styles/legacy/theme-v646-light.css (644 خط) ← styles/tokens.css (22 خط) ← styles/features/profile.css (19 خط) ← styles/features/quiz.css (49 خط).
+> 2209 قاعده و 656 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
 > بخش ۱ = کلاسی که فقط یک ماژول `features/` آن را لفظی در رشته‌های JS دارد؛ بخش ۲ = همین برای فایل‌های دیگر (app.js، ui/…)؛ بخش ۳ = کلاسِ مشترک بین چند فایل یا بدون کاربرد لفظی در JS (مثلاً نام‌سازی پویا) به تفکیک پیشوند (بخش پیش از اولین «-»)؛ بخش ۴ = قاعده‌ی بی‌کلاس.
 > بازه‌ی `a-b` = از خط a تا b؛ بلوک‌های پیوسته (بدون قاعده‌ی دیگری در میان) ادغام شده‌اند؛ `[…]` = داخل @media/@supports. یک قاعده با چند کلاسِ موضوع در چند گروه می‌آید.
 
@@ -11,9 +11,9 @@
 ### features/ai-chat.js — 16 کلاس، 73 قاعده
 کلاس‌ها: bot, chat-empty, chat-empty-icon, chat-header, chat-header-btn, chat-input-area, chat-messages, chat-msg, chat-quick, chat-setup-body, chat-setup-desc, chat-setup-icon, chat-setup-title, chat-title, chat-toggle-row, connected
 پیشوندها: chat-(14)
-- styles/legacy/styles.css: 813, 838-839, 841-859, 862-881
+- styles/legacy/styles.css: 812, 837-838, 840-858, 861-880
 - styles/legacy/theme-v62.css: 287
-- styles/legacy/theme-v62-complete.css: 158-169, 281, 448-464
+- styles/legacy/theme-v62-complete.css: 158-169, 281, 447-463
 - styles/legacy/theme-v646-light.css: 225-236, 245-246, 561-568, 574-583
 
 ### features/all-courses.js — 13 کلاس، 39 قاعده
@@ -28,45 +28,45 @@
 پیشوندها: card-(9) term-(3) is-(2)
 - styles/legacy/styles.css: 402-415, 429, 438, 444-445, 447-451
 - styles/legacy/theme-v62.css: 237
-- styles/legacy/theme-v62-complete.css: 117-134, 220-224, 228-231, 233-235 ; [@media (max-width: 700px)] 498
+- styles/legacy/theme-v62-complete.css: 117-134, 220-224, 228-231, 233-235 ; [@media (max-width: 700px)] 497
 - styles/legacy/theme-v64.css: 961, 1088, 1090, 1286-1288, 1291-1292, 1314, 1389-1390, 1392-1393
 - styles/legacy/theme-v646-light.css: 129-176, 396-398, 400-403
 
 ### features/charts.js — 5 کلاس، 23 قاعده
 کلاس‌ها: chart-container, chart-empty, chart-title, chart-wrap, v62-chart-svg
-- styles/legacy/styles.css: 748-751
+- styles/legacy/styles.css: 747-750
 - styles/legacy/theme-v62.css: 141-159, 260, 339-341
-- styles/legacy/theme-v62-complete.css: 117-128, 418-422 ; [@media (max-width: 700px)] 514-515
+- styles/legacy/theme-v62-complete.css: 117-128, 417-421 ; [@media (max-width: 700px)] 513-514
 - styles/legacy/theme-v646-light.css: 129-170, 186-189, 490-491
 
 ### features/command-palette.js — 7 کلاس، 23 قاعده
 کلاس‌ها: palette, palette-empty, palette-footer, palette-input, palette-item, palette-overlay, palette-results
-- styles/legacy/styles.css: 766-771, 780, 782, 784-786
-- styles/legacy/theme-v62-complete.css: 384-390
+- styles/legacy/styles.css: 765-770, 779, 781, 783-785
+- styles/legacy/theme-v62-complete.css: 383-389
 - styles/legacy/theme-v646-light.css: 99-100, 555-560, 565-568, 570-573
 
 ### features/developer.js — 9 کلاس، 32 قاعده
 کلاس‌ها: dev-actions, dev-chip, dev-version, log-line, log-msg, log-time, log-type, log-viewer, warn
 پیشوندها: log-(5) dev-(3)
-- styles/legacy/styles.css: 718-731
-- styles/legacy/theme-v62-complete.css: 429, 434-439 ; [@media (max-width: 700px)] 518-519
+- styles/legacy/styles.css: 717-730
+- styles/legacy/theme-v62-complete.css: 428, 433-438 ; [@media (max-width: 700px)] 517-518
 - styles/legacy/theme-v646-light.css: 538-546
 
 ### features/facts-view.js — 65 کلاس، 219 قاعده
 کلاس‌ها: crumb, crumb-current, eye-ball, eye-iris, eye-lid, eye-pupil, eye-shine, eye-svg, eyes, fact-a, fact-anchor, fact-body, fact-cap, fact-card, fact-check, fact-dd, fact-filters, fact-foot, fact-grades, fact-head, fact-leech, fact-level, fact-list, fact-meta, fact-meta-tags, fact-mode, fact-pills, fact-q, fact-rel, fact-report-title, fact-results, fact-reveal, fact-row-hard, fact-row-sub, fact-row-sub-label, fact-row-sub-text, fact-search, fact-section, fact-sessions, fact-src, fact-src-warn, fact-terms, fc-report, fq-hit, fs-hit, has-sub, is-current, lesson-tab, lesson-tabs, no-pen, proposed, q-hit, q-pen, rel-body, rel-box-exception, rel-ico, rel-label, rel-txt, sheet-actions, sheet-crumbs, sheet-full-btn, sheet-full-txt, sheet-sec, term-chip, term-mn
 پیشوندها: fact-(33) eye-(6) rel-(5) sheet-(5) lesson-(2) q-(2) term-(2)
-- styles/legacy/styles.css: 1116-1119, 1121-1132, 1134, 1140, 1145, 1151-1152, 1159-1160 ; [@media (max-width: 480px)] 1146
+- styles/legacy/styles.css: 1115-1118, 1120-1131, 1133, 1139, 1144, 1150-1151, 1158-1159 ; [@media (max-width: 480px)] 1145
 - styles/legacy/theme-v62.css: 141-158, 209-211, 237-244, 248
-- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 196-210, 263, 278, 280-285, 287-302, 305, 313-314, 317-319 ; [@media (max-width: 700px)] 495, 498, 502 ; [@media (min-width: 900px)] 535
+- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 196-210, 263, 278, 280-285, 287-302, 305, 313-314, 317-319 ; [@media (max-width: 700px)] 494, 497, 501 ; [@media (min-width: 900px)] 534
 - styles/legacy/theme-v64.css: 93-95, 204, 266-271, 379-382, 440-441, 443-467, 480-483, 565, 920-923, 925-940, 955, 973-981, 983, 991, 996, 1005-1010, 1012-1013, 1048, 1052-1058, 1060-1063, 1072-1073, 1077-1086, 1117-1120, 1129-1133, 1135, 1309, 1318-1324, 1366-1367, 1378-1379, 1381, 1407-1413 ; [@media (prefers-reduced-motion: reduce)] 954, 1059, 1134
 - styles/legacy/theme-v646-light.css: 129-170, 180-181, 225-242, 245-246, 308-330, 365-368, 405-408, 410-421, 452-455, 484-486, 565-569, 612-615
 
 ### features/flashcard.js — 21 کلاس، 108 قاعده
 کلاس‌ها: fc-badge, fc-labels, fc-related, fc-speak, fc-tool-wrap, flashcard-container, flashcard-face, flashcard-front, flashcard-mnemonic, flipped, grade-again, grade-btn, grade-easy, grade-good, grade-group, grade-hard, review-start, study-mode-toggle, term-list, term-row-en, term-row-fa
 پیشوندها: grade-(6) fc-(5) flashcard-(4) term-(3)
-- styles/legacy/styles.css: 382-391, 454-456, 474, 476-496, 517-524, 1044-1058 ; [@media (max-width: 600px)] 995
+- styles/legacy/styles.css: 382-391, 454-456, 474, 476-496, 517-524, 1043-1057 ; [@media (max-width: 600px)] 994
 - styles/legacy/theme-v62.css: 212, 216, 221-230, 235 ; [@media (max-width: 600px)] 326-327
-- styles/legacy/theme-v62-complete.css: 196-206, 237, 246-253, 258, 263-268 ; [@media (max-width: 700px)] 500, 502 ; [@media (min-width: 900px)] 534
+- styles/legacy/theme-v62-complete.css: 196-206, 237, 246-253, 258, 263-268 ; [@media (max-width: 700px)] 499, 501 ; [@media (min-width: 900px)] 533
 - styles/legacy/theme-v64.css: 18-20, 22, 24, 88-89, 196, 203, 292, 303-304, 314-318, 338, 343-344, 379-382, 418-419, 432-435, 477-479, 483, 529-530, 539-543, 565, 878, 880, 886, 889, 966, 969, 1042, 1298-1299 ; [@media (prefers-reduced-motion: reduce)] 191 ; [@media (max-width: 760px)] 350-351 ; [@media (max-width: 700px)] 1303
 - styles/legacy/theme-v646-light.css: 308-323, 342-347, 356, 359-360, 363, 373-392, 395, 605-611, 615
 
@@ -85,15 +85,15 @@
 
 ### features/onboarding.js — 7 کلاس، 13 قاعده
 کلاس‌ها: onboarding-icon, onboarding-list, onboarding-modal, onboarding-step, onboarding-step-desc, onboarding-step-num, onboarding-step-title
-- styles/legacy/styles.css: 789-795
-- styles/legacy/theme-v62-complete.css: 475-477
+- styles/legacy/styles.css: 788-794
+- styles/legacy/theme-v62-complete.css: 474-476
 - styles/legacy/theme-v646-light.css: 129-170, 550, 594-598
 
 ### features/persian-calendar.js — 4 کلاس، 16 قاعده
 کلاس‌ها: calendar-day, calendar-dow, calendar-grid, today
 - styles/legacy/styles.css: 293-301
 - styles/legacy/theme-v62.css: 264-265
-- styles/legacy/theme-v62-complete.css: 403-405
+- styles/legacy/theme-v62-complete.css: 402-404
 - styles/legacy/theme-v646-light.css: 492-497
 
 ### features/profile.js — 9 کلاس، 11 قاعده
@@ -105,34 +105,36 @@
 ### features/progress.js — 26 کلاس، 87 قاعده
 کلاس‌ها: achievement, achievements-list, ai-summary-card, ai-summary-content, ai-summary-header, ai-summary-icon, ai-summary-title, calendar-header, calendar-widget, mastery-bar, mastery-dot, mastery-legend, mastery-legend-item, mastery-overview, mastery-segment, mastery-summary, mastery-summary-label, mastery-summary-value, progress-block, progress-explainer, progress-page-title, stat-card, stat-label, stat-value, stats-grid, unlocked
 پیشوندها: mastery-(9) ai-(5) progress-(3) stat-(3) calendar-(2)
-- styles/legacy/styles.css: 286-291, 303-334, 336-346, 1061-1099 ; [@media (min-width: 640px)] 335 ; [@media (max-width: 600px)] 996
+- styles/legacy/styles.css: 286-291, 303-334, 336-346, 1060-1098 ; [@media (min-width: 640px)] 335 ; [@media (max-width: 600px)] 995
 - styles/legacy/theme-v62.css: 139-161, 261-263 ; [@media (max-width: 600px)] 330
-- styles/legacy/theme-v62-complete.css: 56, 117-128, 393-396, 398-402, 406-417 ; [@media (max-width: 700px)] 511-513
+- styles/legacy/theme-v62-complete.css: 56, 117-128, 392-395, 397-401, 405-416 ; [@media (max-width: 700px)] 510-512
 - styles/legacy/theme-v646-light.css: 129-170, 183-189, 194-199, 498-505
 
-### features/quiz-logic.js — 6 کلاس، 10 قاعده
-کلاس‌ها: arrive, qc-cross, qc-svg, qc-tick, qx1, qx2
+### features/quiz-logic.js — 9 کلاس، 16 قاعده
+کلاس‌ها: arrive, dim, picked, qc-cross, qc-svg, qc-tick, qx1, qx2, qz-tag
+پیشوندها: qc-(3)
 - styles/legacy/theme-v64.css: 1174-1187, 1205 ; [@media (prefers-reduced-motion: reduce)] 1195
+- styles/features/quiz.css: 41-43, 45-46 ; [@media (prefers-reduced-motion: reduce)] 48
 
 ### features/quiz.js — 61 کلاس، 176 قاعده
-کلاس‌ها: combo-badge, hint-text, is-new, is-open, option-desc, option-label, option-radio, quiz-actions, quiz-check, quiz-input, quiz-nav, quiz-next, quiz-options, quiz-prev, quiz-progress, quiz-progress-bar, quiz-progress-fill, quiz-progress-text, quiz-question, quiz-review, quiz-review-title, quiz-step, quiz-sub, quiz-top, quiz-top-left, quiz-view, qz-actions, qz-answer, qz-bg, qz-end, qz-field, qz-fields, qz-finish, qz-ico, qz-leave, qz-lock, qz-lock-big, qz-locked, qz-modes-label, qz-rest, qz-slot, qz-title, qz-view, review-answers, review-body, review-item, review-num, review-term, round-info, session-locked, session-locked-icon, session-locked-text, session-locked-title, slider, slider-label, slider-wrap, summary-grid, summary-item, summary-item-label, summary-item-value, timer-badge
-پیشوندها: quiz-(19) qz-(17) review-(5) session-(4) summary-(4) option-(3) is-(2) slider-(2)
-- styles/legacy/styles.css: 587-616, 629-642, 644-660, 669-673, 679-686, 688-694 ; [@media (max-width: 600px)] 643, 990
+کلاس‌ها: combo-badge, hint-text, is-new, is-open, option-desc, option-label, option-radio, quiz-actions, quiz-check, quiz-input, quiz-nav, quiz-next, quiz-options, quiz-prev, quiz-progress, quiz-progress-bar, quiz-progress-fill, quiz-progress-text, quiz-question, quiz-review, quiz-review-title, quiz-step, quiz-top, quiz-top-left, quiz-view, qz-actions, qz-answer, qz-bg, qz-end, qz-field, qz-fields, qz-finish, qz-hint-row, qz-ico, qz-leave, qz-lock, qz-lock-big, qz-locked, qz-modes-label, qz-rest, qz-slot, qz-title, qz-view, review-answers, review-body, review-item, review-num, review-term, round-info, session-locked, session-locked-icon, session-locked-text, session-locked-title, slider, slider-label, slider-wrap, summary-grid, summary-item, summary-item-label, summary-item-value, timer-badge
+پیشوندها: quiz-(18) qz-(18) review-(5) session-(4) summary-(4) option-(3) is-(2) slider-(2)
+- styles/legacy/styles.css: 587-615, 628-641, 643-659, 668-672, 678-685, 687-693 ; [@media (max-width: 600px)] 642, 989
 - styles/legacy/theme-v62.css: 251-252, 256-257
-- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 323, 326-339, 345-359, 363-365, 367, 369-372 ; [@media (max-width: 700px)] 504-507 ; [@media (max-width: 380px)] 529 ; [@media (min-width: 900px)] 533
+- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 323, 326-338, 344-358, 362-364, 366, 368-371 ; [@media (max-width: 700px)] 503-506 ; [@media (max-width: 380px)] 528 ; [@media (min-width: 900px)] 532
 - styles/legacy/theme-v64.css: 1150-1152, 1160, 1163-1173, 1182-1187, 1208-1228, 1236, 1239, 1253-1256, 1261, 1279-1280 ; [@media (prefers-reduced-motion: reduce)] 1195, 1276-1277 ; [@media (max-width: 380px)] 1274
 - styles/legacy/theme-v646-light.css: 129-170, 182, 194-199, 225-242, 292-296, 442-443, 445-446, 452-455, 457-468, 477-486, 630-641
-- styles/features/quiz.css: 11-31, 33-34
+- styles/features/quiz.css: 11-31, 33-38
 
 ### features/renderer.js — 1 کلاس، 2 قاعده
 کلاس‌ها: focus-exit
-- styles/legacy/styles.css: 928-929
+- styles/legacy/styles.css: 927-928
 
 ### features/search.js — 4 کلاس، 21 قاعده
 کلاس‌ها: filter-input, gate-adv-label, gate-adv-wrap, semi
-- styles/legacy/styles.css: 436, 735-739
+- styles/legacy/styles.css: 436, 734-738
 - styles/legacy/theme-v62.css: 247
-- styles/legacy/theme-v62-complete.css: 117-128, 158-172, 176, 382-383
+- styles/legacy/theme-v62-complete.css: 117-128, 158-172, 176, 381-382
 - styles/legacy/theme-v646-light.css: 129-170, 177-178, 225-242, 258, 484-487
 
 ### features/session-bar.js — 4 کلاس، 10 قاعده
@@ -142,24 +144,24 @@
 
 ### features/settings.js — 2 کلاس، 7 قاعده
 کلاس‌ها: privacy-page, settings-actions
-- styles/legacy/styles.css: 706
-- styles/legacy/theme-v62-complete.css: 429, 440-442
+- styles/legacy/styles.css: 705
+- styles/legacy/theme-v62-complete.css: 428, 439-441
 - styles/legacy/theme-v646-light.css: 536-537, 594-598
 
 ### features/shell-nav.js — 18 کلاس، 80 قاعده
 کلاس‌ها: accordion-body, accordion-header, bottom-tabs, chev, collapsed, drawer-brand, drawer-collapse-btn, drawer-footer, drawer-header, drawer-logo, drawer-nav, drawer-overlay, drawer-title, offline-badge, topbar, topbar-btn, topbar-spacer, topbar-title
 پیشوندها: drawer-(8) topbar-(3) accordion-(2)
-- styles/legacy/styles.css: 137-163, 175-181, 197-210, 213-225, 236-238, 921-926, 1000-1008 ; [@media (min-width: 1024px)] 947, 950, 952-973, 979 ; [@media (max-width: 899px)] 1010
+- styles/legacy/styles.css: 137-163, 175-181, 197-210, 213-225, 236-238, 920-925, 999-1007 ; [@media (min-width: 1024px)] 946, 949, 951-972, 978 ; [@media (max-width: 899px)] 1009
 - styles/legacy/theme-v62.css: 103-125, 132-134, 297-307 ; [@media (max-width: 600px)] 320-321, 331
-- styles/legacy/theme-v62-complete.css: 65-81, 87-89, 91, 94, 99-107, 114 ; [@media (max-width: 700px)] 490-492, 524
+- styles/legacy/theme-v62-complete.css: 65-81, 87-89, 91, 94, 99-107, 114 ; [@media (max-width: 700px)] 489-491, 523
 - styles/legacy/theme-v64.css: 184-185
 - styles/legacy/theme-v646-light.css: 87-96, 99-104, 107-109, 116-120
 
 ### features/stories.js — 4 کلاس، 18 قاعده
 کلاس‌ها: story-content, story-sub, story-title, story-view
-- styles/legacy/styles.css: 742-745 ; [@media (max-width: 600px)] 992
+- styles/legacy/styles.css: 741-744 ; [@media (max-width: 600px)] 991
 - styles/legacy/theme-v62.css: 141-158
-- styles/legacy/theme-v62-complete.css: 117-128, 375-380 ; [@media (max-width: 700px)] 508-509
+- styles/legacy/theme-v62-complete.css: 117-128, 374-379 ; [@media (max-width: 700px)] 507-508
 - styles/legacy/theme-v646-light.css: 129-170, 393-394
 
 ماژول‌های بدون کلاس اختصاصی (کلاس‌هایشان مشترک است یا قاعده‌ای ندارند): features/events.js, features/export-import.js, features/hard-problem.js, features/term-full.js
@@ -169,9 +171,9 @@
 ### app.js — 19 کلاس، 79 قاعده
 کلاس‌ها: context, empty-state, empty-state-icon, fc-extras, fc-meaning, fc-meaning-def, fc-meaning-def-label, fc-meaning-main, fc-meaning-nomain, fc-meaning-rel, fc-sense, fc-sense-label, fc-x, literal, no-meaning, toast, tooltip-related, tooltip-section, word-active
 پیشوندها: fc-(10) empty-(2) tooltip-(2)
-- styles/legacy/styles.css: 754-755, 758-759, 761, 896-900, 905-907, 1164
+- styles/legacy/styles.css: 753-754, 757-758, 760, 895-899, 904-906, 1163
 - styles/legacy/theme-v62.css: 291
-- styles/legacy/theme-v62-complete.css: 117-134, 471-472, 478-480
+- styles/legacy/theme-v62-complete.css: 117-134, 470-471, 477-479
 - styles/legacy/theme-v64.css: 508-512, 723-725, 878, 897-913, 1019-1039, 1141-1145, 1293-1295, 1311-1313, 1398-1401
 - styles/legacy/theme-v646-light.css: 129-170, 177-179, 585-588
 
@@ -184,9 +186,9 @@
 ### index.html — 10 کلاس، 42 قاعده
 کلاس‌ها: boot-skeleton, chat-fab, chat-panel, modal-overlay, sk-card, sk-line, toast-wrap, update-banner, update-banner-dismiss, update-banner-text
 پیشوندها: update-(3) chat-(2) sk-(2)
-- styles/legacy/styles.css: 799-813, 819-837, 884-886, 895, 913-915, 917-926, 933-935 ; [@media (min-width: 900px)] 816 ; [@media (max-width: 600px)] 991
+- styles/legacy/styles.css: 798-812, 818-836, 883-885, 894, 912-914, 916-925, 932-934 ; [@media (min-width: 900px)] 815 ; [@media (max-width: 600px)] 990
 - styles/legacy/theme-v62.css: 286, 292-294
-- styles/legacy/theme-v62-complete.css: 445-447, 465, 470, 474 ; [@media (max-width: 700px)] 522-523
+- styles/legacy/theme-v62-complete.css: 444-446, 464, 469, 473 ; [@media (max-width: 700px)] 521-522
 - styles/legacy/theme-v646-light.css: 126, 448-449, 553-560, 590-591, 593
 
 ### ui/back-to-links.js — 5 کلاس، 19 قاعده
@@ -202,18 +204,18 @@
 کلاس‌ها: ac-arrow, ac-body, ac-box, ac-empty, ac-item, ac-sub, ac-title, ac-type, dk, dk-body, dk-card, dk-dot, dk-dots, dk-slide, dk-title, dk-track, dk-view, hero-avatar, hero-avatar-ic, hero-name, hero-profile, home-hero, home-hero-art, home-hero-shade, home-search, hs-box, hs-count, hs-ic, hs-input, rs-card, rs-chip, rs-chips, rs-count, rs-fa, rs-field, rs-list, rs-lv, rs-meta, rs-more, rs-title, rs-top, rs-type
 پیشوندها: rs-(13) ac-(8) dk-(8) hero-(4) home-(4) hs-(4)
 - styles/legacy/theme-v62.css: 165-196 ; [@media (min-width: 900px)] 316 ; [@media (max-width: 600px)] 322-324
-- styles/legacy/theme-v62-complete.css: 183-184 ; [@media (max-width: 380px)] 528
+- styles/legacy/theme-v62-complete.css: 183-184 ; [@media (max-width: 380px)] 527
 - styles/legacy/theme-v64.css: 114-143, 154-159, 195, 205, 211-212, 217, 609-631, 674-704, 707, 750, 1098-1100, 1106, 1108, 1336-1340, 1347 ; [@media (prefers-reduced-motion: reduce)] 190, 706, 1107, 1346
 - styles/legacy/theme-v646-light.css: 129-170, 266, 268-281, 525-531
 
 ### ui/markdown.js — 1 کلاس، 2 قاعده
 کلاس‌ها: md-pre
-- styles/legacy/styles.css: 860-861
+- styles/legacy/styles.css: 859-860
 
 ### ui/shared.js — 15 کلاس، 74 قاعده
 کلاس‌ها: crumb-arrow, crumb-back, crumb-head, crumb-title, ring-q, session-actions, session-ring, sk-bone, sk-card-box, sk-wrap, vdd-btn, vdd-chev, vdd-count, vdd-cur, vdd-list
 پیشوندها: vdd-(5) crumb-(4) sk-(3) session-(2)
-- styles/legacy/styles.css: 366-369, 921-926
+- styles/legacy/styles.css: 366-369, 920-925
 - styles/legacy/theme-v62-complete.css: 217-218
 - styles/legacy/theme-v64.css: 70, 100-103, 104-108, 179, 181, 194, 207, 240-242, 244-245, 745, 804-812, 815-821, 869-870, 986, 1229-1235, 1237-1238, 1240, 1243-1246, 1279-1280, 1329, 1359-1361 ; [@media (prefers-reduced-motion: reduce)] 189-190, 865-866, 1276-1277 ; [@media (max-width: 360px)] 863, 863
 - styles/legacy/theme-v646-light.css: 274-275, 335, 447, 520-521, 620-624, 642-644
@@ -228,9 +230,9 @@
 
 ### ui/svg-icons.js — 1 کلاس، 29 قاعده
 کلاس‌ها: icon
-- styles/legacy/styles.css: 131, 756-757, 781, 783, 1019-1020
+- styles/legacy/styles.css: 131, 755-756, 780, 782, 1018-1019
 - styles/legacy/theme-v62.css: 310-311
-- styles/legacy/theme-v62-complete.css: 60, 96, 111-112, 397, 427
+- styles/legacy/theme-v62-complete.css: 60, 96, 111-112, 396, 426
 - styles/legacy/theme-v64.css: 258, 299, 345, 421, 551, 577, 675, 884, 964
 - styles/legacy/theme-v646-light.css: 111-112, 114, 122, 124, 190-193
 
@@ -238,7 +240,7 @@
 
 ### admin- — 3 کلاس، 4 قاعده
 کلاس‌ها: admin-header, admin-panel, admin-shell
-- styles/legacy/theme-v62-complete.css: 483-485
+- styles/legacy/theme-v62-complete.css: 482-484
 - styles/legacy/theme-v646-light.css: 129-170
 
 ### card- — 2 کلاس، 7 قاعده
@@ -250,9 +252,9 @@
 
 ### content- — 5 کلاس، 12 قاعده
 کلاس‌ها: content, content-bidirectional, content-gate1, content-gate2, content-gate3
-- styles/legacy/styles.css: 166-171, 927 ; [@media (min-width: 1024px)] 948 ; [@media (max-width: 600px)] 989 ; [@media (max-width: 899px)] 1011
+- styles/legacy/styles.css: 166-171, 926 ; [@media (min-width: 1024px)] 947 ; [@media (max-width: 600px)] 988 ; [@media (max-width: 899px)] 1010
 - styles/legacy/theme-v62.css: 97-99 ; [@media (max-width: 600px)] 319
-- styles/legacy/theme-v62-complete.css: 49-53 ; [@media (max-width: 700px)] 489 ; [@media (min-width: 900px)] 532
+- styles/legacy/theme-v62-complete.css: 49-53 ; [@media (max-width: 700px)] 488 ; [@media (min-width: 900px)] 531
 - styles/legacy/theme-v64.css: [@media (max-width: 899px)] 1200-1202
 - styles/legacy/theme-v646-light.css: 83
 
@@ -260,7 +262,7 @@
 کلاس‌ها: course-card, course-card-progress, course-window
 - styles/legacy/styles.css: 271-280
 - styles/legacy/theme-v62.css: 141-158, 237
-- styles/legacy/theme-v62-complete.css: 117-128, 191-192 ; [@media (max-width: 700px)] 494
+- styles/legacy/theme-v62-complete.css: 117-128, 191-192 ; [@media (max-width: 700px)] 493
 - styles/legacy/theme-v64.css: 47, 56 ; [@media (max-width: 520px)] 222
 - styles/legacy/theme-v646-light.css: 129-176, 292-296
 
@@ -277,27 +279,27 @@
 
 ### dot- — 6 کلاس، 11 قاعده
 کلاس‌ها: dot, dot-consolidated, dot-learning, dot-mastered, dot-new, dot-relearning
-- styles/legacy/styles.css: 840, 1143-1144
+- styles/legacy/styles.css: 839, 1142-1143
 - styles/legacy/theme-v62-complete.css: 308-309
 - styles/legacy/theme-v646-light.css: 430
 
 ### drawer- — 3 کلاس، 27 قاعده
 کلاس‌ها: drawer, drawer-link, drawer-sub
-- styles/legacy/styles.css: 183-195, 211, 227-235, 921-926 ; [@media (min-width: 1024px)] 949, 954-962, 974-978
+- styles/legacy/styles.css: 183-195, 211, 227-235, 920-925 ; [@media (min-width: 1024px)] 948, 953-961, 973-977
 - styles/legacy/theme-v62.css: 128-131, 134-136
 - styles/legacy/theme-v62-complete.css: 82-86, 90, 95, 97-98
 - styles/legacy/theme-v646-light.css: 98, 105, 108-110, 113
 
 ### due- — 5 کلاس، 14 قاعده
 کلاس‌ها: due-queue-card, due-queue-icon, due-queue-info, due-queue-sub, due-queue-title
-- styles/legacy/styles.css: 1023-1041
+- styles/legacy/styles.css: 1022-1040
 - styles/legacy/theme-v62.css: 199-200, 353
 - styles/legacy/theme-v62-complete.css: 117-128
 - styles/legacy/theme-v646-light.css: 129-170, 300-301, 304
 
 ### fact- — 7 کلاس، 38 قاعده
 کلاس‌ها: fact, fact-count, fact-id, fact-pos, fact-row, fact-row-q, fact-rows
-- styles/legacy/styles.css: 1119, 1141-1142
+- styles/legacy/styles.css: 1118, 1140-1141
 - styles/legacy/theme-v62.css: 237, 245-246, 356
 - styles/legacy/theme-v62-complete.css: 286, 304, 306-307
 - styles/legacy/theme-v64.css: 81-87, 96, 442, 990, 992-993, 997, 1013, 1050-1052, 1378, 1380-1382
@@ -310,22 +312,22 @@
 
 ### filter- — 2 کلاس، 13 قاعده
 کلاس‌ها: filter-grid, filter-select
-- styles/legacy/styles.css: 734-736
+- styles/legacy/styles.css: 733-735
 - styles/legacy/theme-v62.css: 247
-- styles/legacy/theme-v62-complete.css: 158-172, 381 ; [@media (max-width: 700px)] 510
+- styles/legacy/theme-v62-complete.css: 158-172, 380 ; [@media (max-width: 700px)] 509
 - styles/legacy/theme-v646-light.css: 129-170, 180-181, 225-242
 
 ### flashcard- — 8 کلاس، 44 قاعده
 کلاس‌ها: flashcard, flashcard-actions, flashcard-back, flashcard-nav-row, flashcard-progress, flashcard-progress-bar, flashcard-progress-fill, flashcard-usage
 - styles/legacy/styles.css: 458-475, 497-502, 509-516, 527-535
 - styles/legacy/theme-v62.css: 217-220, 232, 234 ; [@media (max-width: 600px)] 326, 328
-- styles/legacy/theme-v62-complete.css: 238-245, 255, 257, 259-261 ; [@media (max-width: 700px)] 499, 501
+- styles/legacy/theme-v62-complete.css: 238-245, 255, 257, 259-261 ; [@media (max-width: 700px)] 498, 500
 - styles/legacy/theme-v64.css: 17, 21, 23, 337-338, 388-391, 468, 567, 878-879, 894
 - styles/legacy/theme-v646-light.css: 292-296, 348, 353-355
 
 ### grade- — 4 کلاس، 16 قاعده
 کلاس‌ها: grade-1, grade-2, grade-3, grade-4
-- styles/legacy/styles.css: 1136-1139
+- styles/legacy/styles.css: 1135-1138
 - styles/legacy/theme-v62-complete.css: 265-268
 - styles/legacy/theme-v646-light.css: 373-388
 
@@ -353,21 +355,21 @@
 
 ### mastery- — 5 کلاس، 10 قاعده
 کلاس‌ها: mastery-consolidated, mastery-learning, mastery-mastered, mastery-new, mastery-relearning
-- styles/legacy/styles.css: 1080-1084, 1092-1096
+- styles/legacy/styles.css: 1079-1083, 1091-1095
 
 ### modal- — 8 کلاس، 44 قاعده
 کلاس‌ها: modal, modal-actions, modal-input, modal-label, modal-select, modal-status, modal-sub, modal-title
-- styles/legacy/styles.css: 696-702, 711-715, 887-890, 1120, 1149, 1162
+- styles/legacy/styles.css: 695-701, 710-714, 886-889, 1119, 1148, 1161
 - styles/legacy/theme-v62.css: 247, 287-288
-- styles/legacy/theme-v62-complete.css: 158-173, 279, 324-325, 433, 466-469 ; [@media (max-width: 700px)] 496
+- styles/legacy/theme-v62-complete.css: 158-173, 279, 324-325, 432, 465-468 ; [@media (max-width: 700px)] 495
 - styles/legacy/theme-v64.css: 1220-1221 ; [@media (max-width: 380px)] 1274
 - styles/legacy/theme-v646-light.css: 225-243, 456-464, 547-549, 555-564, 594-598
 
 ### option- — 2 کلاس، 27 قاعده
 کلاس‌ها: option-detail, option-row
-- styles/legacy/styles.css: 663-668, 674-677
+- styles/legacy/styles.css: 662-667, 673-676
 - styles/legacy/theme-v62.css: 141-158, 253-255
-- styles/legacy/theme-v62-complete.css: 360-362, 365-366
+- styles/legacy/theme-v62-complete.css: 359-361, 364-365
 - styles/legacy/theme-v64.css: 1257-1259
 - styles/legacy/theme-v646-light.css: 129-170, 452-455, 457-464, 474-476
 - styles/features/quiz.css: 8
@@ -381,30 +383,37 @@
 کلاس‌ها: qc-ico, qc-txt
 - styles/legacy/theme-v64.css: 1161-1162, 1204
 
+### quiz- — 2 کلاس، 22 قاعده
+کلاس‌ها: quiz-option, quiz-sub
+- styles/legacy/styles.css: 616-626
+- styles/legacy/theme-v62-complete.css: 339-343
+- styles/legacy/theme-v646-light.css: 457-464, 469-473
+- styles/features/quiz.css: 41-45 ; [@media (prefers-reduced-motion: reduce)] 48
+
 ### rel- — 3 کلاس، 6 قاعده
 کلاس‌ها: rel-box-children, rel-box-contrast, rel-box-similar
 - styles/legacy/theme-v64.css: 1069-1071, 1074-1076
 
 ### session- — 8 کلاس، 49 قاعده
 کلاس‌ها: session-bar, session-circle, session-circles, session-complete-actions, session-complete-card, session-complete-icon, session-num, session-ready
-- styles/legacy/styles.css: 349-365, 370-379, 544-568, 683-687
+- styles/legacy/styles.css: 349-365, 370-379, 544-568, 682-686
 - styles/legacy/theme-v62.css: 214-215
-- styles/legacy/theme-v62-complete.css: 117-134, 211-216, 270-274, 367-368
+- styles/legacy/theme-v62-complete.css: 117-134, 211-216, 270-274, 366-367
 - styles/legacy/theme-v64.css: 78, 427-428, 436, 538, 598, 669, 982, 1147
 - styles/legacy/theme-v646-light.css: 129-170, 331-334, 440-444
 
 ### settings- — 3 کلاس، 13 قاعده
 کلاس‌ها: settings-desc, settings-group, settings-title
-- styles/legacy/styles.css: 704-705
+- styles/legacy/styles.css: 703-704
 - styles/legacy/theme-v62.css: 141-158
-- styles/legacy/theme-v62-complete.css: 117-128, 425-426, 428 ; [@media (max-width: 700px)] 516
+- styles/legacy/theme-v62-complete.css: 117-128, 424-425, 427 ; [@media (max-width: 700px)] 515
 - styles/legacy/theme-v646-light.css: 129-170, 186-189, 534-535, 594-598
 
 ### sheet- — 4 کلاس، 22 قاعده
 کلاس‌ها: sheet, sheet-body, sheet-overlay, sheet-title
-- styles/legacy/styles.css: 1153-1154, 1158 ; [@media (prefers-reduced-motion: reduce)] 1156 ; [@media (min-width: 700px)] 1157
+- styles/legacy/styles.css: 1152-1153, 1157 ; [@media (prefers-reduced-motion: reduce)] 1155 ; [@media (min-width: 700px)] 1156
 - styles/legacy/theme-v62.css: 289-290
-- styles/legacy/theme-v62-complete.css: 310-312, 315-316 ; [@media (max-width: 700px)] 520-521
+- styles/legacy/theme-v62-complete.css: 310-312, 315-316 ; [@media (max-width: 700px)] 519-520
 - styles/legacy/theme-v64.css: 970, 998-999 ; [@media (max-width: 480px)] 1000
 - styles/legacy/theme-v646-light.css: 553-564, 594-598
 
@@ -420,7 +429,7 @@
 
 ### term- — 6 کلاس، 51 قاعده
 کلاس‌ها: term-en, term-fa, term-pronounce, term-row, term-row-hard, term-row-tags
-- styles/legacy/styles.css: 417-427, 504-508, 1163 ; [@media (max-width: 600px)] 993
+- styles/legacy/styles.css: 417-427, 504-508, 1162 ; [@media (max-width: 600px)] 992
 - styles/legacy/theme-v62.css: 231, 233
 - styles/legacy/theme-v62-complete.css: 225-227, 254, 256
 - styles/legacy/theme-v64.css: 82-86, 90, 283-289, 345, 402, 416-417, 421, 525-527, 544, 590, 877, 893, 1112, 1289-1290, 1297, 1300, 1391 ; [@media (max-width: 760px)] 349 ; [@media (max-width: 700px)] 532, 1302
@@ -428,8 +437,8 @@
 
 ### tooltip- — 2 کلاس، 8 قاعده
 کلاس‌ها: tooltip, tooltip-target
-- styles/legacy/styles.css: 903-904, 908
-- styles/legacy/theme-v62-complete.css: 473
+- styles/legacy/styles.css: 902-903, 907
+- styles/legacy/theme-v62-complete.css: 472
 - styles/legacy/theme-v64.css: 505, 510, 664
 - styles/legacy/theme-v646-light.css: 589
 
@@ -447,63 +456,63 @@
 
 ### کلاس‌های تکیِ بدون پیشوند مشترک — 58 کلاس
 - accordion — styles/legacy/theme-v62-complete.css 92-93 | styles/legacy/theme-v646-light.css 106
-- achievements-widget — styles/legacy/styles.css 286-290 | styles/legacy/theme-v62.css 141-158 | styles/legacy/theme-v62-complete.css 117-128, 402 | styles/legacy/theme-v646-light.css 129-170
-- active — styles/legacy/styles.css 153, 234, 299, 301, 378, 392-396, 782, 812, 1018, 1118 | styles/legacy/theme-v62.css 119-124, 135, 211, 213, 215, 264, 309 | styles/legacy/theme-v62-complete.css 81, 97-98, 109-110, 207-210, 214, 389, 405 | styles/legacy/theme-v64.css 50 | styles/legacy/theme-v646-light.css 94-95, 113, 123, 324-330, 332, 494-495, 516, 570-571
-- api-key-row — styles/legacy/styles.css 707-710 | styles/legacy/theme-v62.css 287 | styles/legacy/theme-v62-complete.css 158-169, 431-432 | styles/legacy/theme-v646-light.css 225-236, 244
+- achievements-widget — styles/legacy/styles.css 286-290 | styles/legacy/theme-v62.css 141-158 | styles/legacy/theme-v62-complete.css 117-128, 401 | styles/legacy/theme-v646-light.css 129-170
+- active — styles/legacy/styles.css 153, 234, 299, 301, 378, 392-396, 781, 811, 1017, 1117 | styles/legacy/theme-v62.css 119-124, 135, 211, 213, 215, 264, 309 | styles/legacy/theme-v62-complete.css 81, 97-98, 109-110, 207-210, 214, 388, 404 | styles/legacy/theme-v64.css 50 | styles/legacy/theme-v646-light.css 94-95, 113, 123, 324-330, 332, 494-495, 516, 570-571
+- api-key-row — styles/legacy/styles.css 706-709 | styles/legacy/theme-v62.css 287 | styles/legacy/theme-v62-complete.css 158-169, 430-431 | styles/legacy/theme-v646-light.css 225-236, 244
 - badge — styles/legacy/styles.css 430-442 | styles/legacy/theme-v62-complete.css 174-179 | styles/legacy/theme-v64.css 339, 420, 528, 881, 1043-1044, 1089 | styles/legacy/theme-v646-light.css 256-262, 357
-- beta-note — styles/legacy/styles.css 1152
-- bottom-tabs__item — styles/legacy/styles.css 1013-1018 | styles/legacy/theme-v62.css 308-309 ; [@media (max-width: 600px)] 332 | styles/legacy/theme-v62-complete.css 108-110, 113 ; [@media (max-width: 700px)] 525 | styles/legacy/theme-v646-light.css 121, 123
-- btn — styles/legacy/styles.css 536-539, 571-584, 760, 1135, 1161 ; [@media (min-width: 1024px)] 955-962, 980-984 ; [@media (max-width: 600px)] 994 | styles/legacy/theme-v62.css 236, 268-285 ; [@media (max-width: 600px)] 329 | styles/legacy/theme-v62-complete.css 135-153, 202-209, 262, 264, 303, 320, 430 ; [@media (max-width: 700px)] 503, 517 | styles/legacy/theme-v64.css 216, 250-252, 257, 272-279, 383-384, 392, 432-435, 496, 500, 539, 566, 568, 596-597, 1153-1158, 1262-1265, 1279 ; [@media (max-width: 700px)] 254, 386, 498 ; [@media (max-width: 600px)] 260, 394, 570 ; [@media (max-width: 380px)] 1197 ; [@media (prefers-reduced-motion: reduce)] 1276 | styles/legacy/theme-v646-light.css 202-224, 253, 314-330, 605-607 | styles/features/quiz.css 32
+- beta-note — styles/legacy/styles.css 1151
+- bottom-tabs__item — styles/legacy/styles.css 1012-1017 | styles/legacy/theme-v62.css 308-309 ; [@media (max-width: 600px)] 332 | styles/legacy/theme-v62-complete.css 108-110, 113 ; [@media (max-width: 700px)] 524 | styles/legacy/theme-v646-light.css 121, 123
+- btn — styles/legacy/styles.css 536-539, 571-584, 759, 1134, 1160 ; [@media (min-width: 1024px)] 954-961, 979-983 ; [@media (max-width: 600px)] 993 | styles/legacy/theme-v62.css 236, 268-285 ; [@media (max-width: 600px)] 329 | styles/legacy/theme-v62-complete.css 135-153, 202-209, 262, 264, 303, 320, 429 ; [@media (max-width: 700px)] 502, 516 | styles/legacy/theme-v64.css 216, 250-252, 257, 272-279, 383-384, 392, 432-435, 496, 500, 539, 566, 568, 596-597, 1153-1158, 1262-1265, 1279 ; [@media (max-width: 700px)] 254, 386, 498 ; [@media (max-width: 600px)] 260, 394, 570 ; [@media (max-width: 380px)] 1197 ; [@media (prefers-reduced-motion: reduce)] 1276 | styles/legacy/theme-v646-light.css 202-224, 253, 314-330, 605-607 | styles/features/quiz.css 32
 - calendar-title — styles/legacy/styles.css 292 | styles/legacy/theme-v646-light.css 496-497
-- cards-grid — styles/legacy/styles.css 399 ; [@media (max-width: 600px)] 400 | styles/legacy/theme-v62-complete.css 219 ; [@media (max-width: 700px)] 497
+- cards-grid — styles/legacy/styles.css 399 ; [@media (max-width: 600px)] 400 | styles/legacy/theme-v62-complete.css 219 ; [@media (max-width: 700px)] 496
 - consolidated — styles/legacy/styles.css 440 | styles/legacy/theme-v62-complete.css 179 | styles/legacy/theme-v646-light.css 262
 - container — styles/legacy/styles.css 172 | styles/legacy/theme-v62.css 100 | styles/legacy/theme-v62-complete.css 54-55
 - continue-arrow — styles/legacy/theme-v64.css 201
-- correct — styles/legacy/styles.css 625, 652 | styles/legacy/theme-v62-complete.css 343, 351 | styles/legacy/theme-v646-light.css 472, 479
-- courses-grid — styles/legacy/styles.css 267 ; [@media (min-width: 640px)] 268 ; [@media (min-width: 900px)] 269 | styles/legacy/theme-v62-complete.css 190 ; [@media (max-width: 700px)] 493
+- correct — styles/legacy/styles.css 624, 651 | styles/legacy/theme-v62-complete.css 342, 350 | styles/legacy/theme-v646-light.css 472, 479 | styles/features/quiz.css 42, 44 ; [@media (prefers-reduced-motion: reduce)] 48
+- courses-grid — styles/legacy/styles.css 267 ; [@media (min-width: 640px)] 268 ; [@media (min-width: 900px)] 269 | styles/legacy/theme-v62-complete.css 190 ; [@media (max-width: 700px)] 492
 - crumb-sep — styles/legacy/theme-v64.css 243, 924, 1011
 - cw-tabs — styles/legacy/theme-v64.css 48
 - danger — styles/legacy/styles.css 579-580 | styles/legacy/theme-v62-complete.css 149 | styles/legacy/theme-v646-light.css 216, 218
-- disabled — styles/legacy/styles.css 235, 676-677
+- disabled — styles/legacy/styles.css 235, 675-676
 - empty — styles/legacy/theme-v64.css 43
-- en — styles/legacy/styles.css 130
-- err — styles/legacy/styles.css 714 | styles/legacy/theme-v646-light.css 548
-- error — styles/legacy/styles.css 850, 899 | styles/legacy/theme-v62-complete.css 456, 472 | styles/legacy/theme-v646-light.css 587
+- en — styles/legacy/styles.css 130 | styles/features/quiz.css 37
+- err — styles/legacy/styles.css 713 | styles/legacy/theme-v646-light.css 548
+- error — styles/legacy/styles.css 849, 898 | styles/legacy/theme-v62-complete.css 455, 471 | styles/legacy/theme-v646-light.css 587
 - flip — styles/legacy/theme-v64.css 208
-- fullscreen — styles/legacy/styles.css 837 | styles/legacy/theme-v62-complete.css [@media (max-width: 700px)] 523
+- fullscreen — styles/legacy/styles.css 836 | styles/legacy/theme-v62-complete.css [@media (max-width: 700px)] 522
 - gate — styles/legacy/styles.css 439 | styles/legacy/theme-v62-complete.css 117-134 | styles/legacy/theme-v646-light.css 129-170
 - ghost — styles/legacy/styles.css 583 | styles/legacy/theme-v62.css 283 | styles/legacy/theme-v62-complete.css 148 | styles/legacy/theme-v646-light.css 214-215
 - hard — styles/legacy/styles.css 441 | styles/legacy/theme-v62-complete.css 177 | styles/legacy/theme-v646-light.css 259-260
-- info — styles/legacy/styles.css 900 | styles/legacy/theme-v62-complete.css 472 | styles/legacy/theme-v646-light.css 588
+- info — styles/legacy/styles.css 899 | styles/legacy/theme-v62-complete.css 471 | styles/legacy/theme-v646-light.css 588
 - is-opened — styles/legacy/theme-v64.css 86 | styles/legacy/theme-v646-light.css 426-427
-- loading — styles/legacy/styles.css 715, 761, 851 | styles/legacy/theme-v646-light.css 549
-- ltr-run — styles/legacy/styles.css 1150
-- ok — styles/legacy/styles.css 713, 720 | styles/legacy/theme-v646-light.css 540, 547
+- loading — styles/legacy/styles.css 714, 760, 850 | styles/legacy/theme-v646-light.css 549
+- ltr-run — styles/legacy/styles.css 1149
+- ok — styles/legacy/styles.css 712, 719 | styles/legacy/theme-v646-light.css 540, 547
 - on — styles/legacy/theme-v64.css 130, 140, 170, 306, 1058, 1063, 1321-1324 | styles/legacy/theme-v646-light.css 277-278, 362
 - opaque — styles/legacy/styles.css 437 | styles/legacy/theme-v62-complete.css 177 | styles/legacy/theme-v646-light.css 259-260
-- open — styles/legacy/styles.css 195, 836 | styles/legacy/theme-v62-complete.css 93 | styles/legacy/theme-v64.css 462, 479, 482, 803 | styles/legacy/theme-v646-light.css 106, 367, 611, 614
+- open — styles/legacy/styles.css 195, 835 | styles/legacy/theme-v62-complete.css 93 | styles/legacy/theme-v64.css 462, 479, 482, 803 | styles/legacy/theme-v646-light.css 106, 367, 611, 614
 - page-title — styles/legacy/theme-v62-complete.css 56 | styles/legacy/theme-v64.css 164
-- palette-section-title — styles/legacy/styles.css 772-779
+- palette-section-title — styles/legacy/styles.css 771-778
 - paused — styles/features/quiz.css 20-21
-- plain-word — styles/legacy/styles.css 909-910 | styles/legacy/theme-v64.css 506, 508-512 ; [@media (hover: hover)] 507
+- plain-word — styles/legacy/styles.css 908-909 | styles/legacy/theme-v64.css 506, 508-512 ; [@media (hover: hover)] 507
 - primary — styles/legacy/styles.css 577-578 | styles/legacy/theme-v62.css 276-282 | styles/legacy/theme-v62-complete.css 146-147, 207-209 | styles/legacy/theme-v64.css 277-279 | styles/legacy/theme-v646-light.css 208-213, 220-224, 253, 324-330
 - problem — styles/legacy/styles.css 442 | styles/legacy/theme-v62-complete.css 178 | styles/legacy/theme-v646-light.css 261
 - question-card — styles/legacy/theme-v62.css 252 | styles/legacy/theme-v646-light.css 129-170
-- quiz-option — styles/legacy/styles.css 617-627 | styles/legacy/theme-v62-complete.css 340-344 | styles/legacy/theme-v646-light.css 469-473
 - recent-course-card — styles/legacy/theme-v62.css 141-158 | styles/legacy/theme-v62-complete.css 117-128 | styles/legacy/theme-v646-light.css 129-176
+- reveal — styles/features/quiz.css 41, 44 ; [@media (prefers-reduced-motion: reduce)] 48
 - section-title — styles/legacy/theme-v646-light.css 186-189
-- selected — styles/legacy/styles.css 668 | styles/legacy/theme-v62.css 255 | styles/legacy/theme-v62-complete.css 342, 361 | styles/legacy/theme-v64.css 1259 | styles/legacy/theme-v646-light.css 471, 476
-- show — styles/legacy/styles.css 163, 181, 712, 738, 767, 885, 897, 904, 914
+- selected — styles/legacy/styles.css 667 | styles/legacy/theme-v62.css 255 | styles/legacy/theme-v62-complete.css 341, 360 | styles/legacy/theme-v64.css 1259 | styles/legacy/theme-v646-light.css 471, 476
+- show — styles/legacy/styles.css 163, 181, 711, 737, 766, 884, 896, 903, 913
 - sm — styles/legacy/theme-v62-complete.css 151
 - sr-only — styles/legacy/theme-v64.css 14
-- success — styles/legacy/styles.css 898 | styles/legacy/theme-v62-complete.css 472 | styles/legacy/theme-v646-light.css 586
+- success — styles/legacy/styles.css 897 | styles/legacy/theme-v62-complete.css 471 | styles/legacy/theme-v646-light.css 586
 - transparent — styles/legacy/styles.css 435 | styles/legacy/theme-v62-complete.css 175 | styles/legacy/theme-v646-light.css 257
 - two — styles/legacy/theme-v62-complete.css 261 | styles/legacy/theme-v64.css 388-391, 567
-- update-banner-btn — styles/legacy/styles.css 916 | styles/legacy/theme-v646-light.css 592
-- user — styles/legacy/styles.css 848 | styles/legacy/theme-v62-complete.css 455 | styles/legacy/theme-v646-light.css 577
+- update-banner-btn — styles/legacy/styles.css 915 | styles/legacy/theme-v646-light.css 592
+- user — styles/legacy/styles.css 847 | styles/legacy/theme-v62-complete.css 454 | styles/legacy/theme-v646-light.css 577
 - v64 — styles/legacy/theme-v64.css 56, 114 ; [@media (max-width: 520px)] 222
 - warning — styles/legacy/styles.css 581-582 | styles/legacy/theme-v62.css 284 | styles/legacy/theme-v62-complete.css 149-150 | styles/legacy/theme-v646-light.css 217, 219
-- wrong — styles/legacy/styles.css 626, 653 | styles/legacy/theme-v62-complete.css 344, 352 | styles/legacy/theme-v646-light.css 473, 480
+- wrong — styles/legacy/styles.css 625, 652 | styles/legacy/theme-v62-complete.css 343, 351 | styles/legacy/theme-v646-light.css 473, 480 | styles/features/quiz.css 43 ; [@media (prefers-reduced-motion: reduce)] 48
 
 ## ۴) قاعده‌های عمومی (بدون کلاس: :root، عنصر، @keyframes، @font-face، ویژگی…)
 
@@ -513,15 +522,15 @@
 ### styles/legacy/styles.css
 - 15-129 — :root ; [data-theme="light"] ; * (+4)
 - 134 — #app
-- 763 — @keyframes spin
-- 892-893 — @keyframes modalIn ; @keyframes popIn
-- 932 — [hidden]
-- 936-942 — @keyframes pulse ; ::-webkit-scrollbar ; ::-webkit-scrollbar-track (+2)
-- 946[@media (min-width: 1024px)] — #app
-- 951[@media (min-width: 1024px)] — #hamburger
-- 1102-1112 — :focus-visible ; button:focus:not(:focus-visible)
-- 1133 — kbd
-- 1155 — @keyframes sheet-up
+- 762 — @keyframes spin
+- 891-892 — @keyframes modalIn ; @keyframes popIn
+- 931 — [hidden]
+- 935-941 — @keyframes pulse ; ::-webkit-scrollbar ; ::-webkit-scrollbar-track (+2)
+- 945[@media (min-width: 1024px)] — #app
+- 950[@media (min-width: 1024px)] — #hamburger
+- 1101-1111 — :focus-visible ; button:focus:not(:focus-visible)
+- 1132 — kbd
+- 1154 — @keyframes sheet-up
 
 ### styles/legacy/theme-v62.css
 - 6-96 — :root ; [data-theme="light"] ; html (+4)
@@ -534,7 +543,7 @@
 - 154-157 — button:focus-visible ; input
 - 269 — kbd
 - 277 — #factsRoot
-- 538[@media (prefers-reduced-motion: reduce)] — *
+- 537[@media (prefers-reduced-motion: reduce)] — *
 
 ### styles/legacy/theme-v64.css
 - 6-13 — :root ; [data-theme="light"]
@@ -578,3 +587,6 @@
 - 84 — :root[data-theme="light"] ::placeho…
 - 247-252 — :root[data-theme="light"] button:fo… ; :root[data-theme="light"] kbd
 - 282 — :root[data-theme="light"] mark
+
+### styles/tokens.css
+- 18-22 — :root

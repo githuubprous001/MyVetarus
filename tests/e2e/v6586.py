@@ -1,5 +1,6 @@
 """E2E تسک ۱۰ قدم ۱ — بخش مشترک صفحه‌ی آزمون (موبایل و دسکتاپ، شب و روز):
-نوار از ۱، ثانیه‌شمار چپ و ظاهر مکث، «قبلی/بعدی» و رد کردن سؤال، «پایان/خروج» زیر آن‌ها، کادر بررسی در جای جواب."""
+نوار از ۱، ثانیه‌شمار چپ و ظاهر مکث، «قبلی/بعدی» و رد کردن سؤال، «پایان/خروج» زیر آن‌ها، کادر بررسی در جای جواب.
+قدم ۲: پرسش کوتاه هر بخش، ظاهر گزینه‌ی درست/غلط/آشکارشده، ورودی انگلیسی از چپ، راهنمای حروف ردیف‌به‌ردیف."""
 import sys, os, json
 sys.path.insert(0, os.path.dirname(__file__))
 from harness import Session
@@ -69,5 +70,61 @@ for theme in ('dark', 'light'):
         p.once('dialog', lambda d: d.accept()); go(p, '#exitQuiz'); p.wait_for_timeout(500)
         ok(not rows(p, 'sessions') and not rows(p, 'answers'), f'{tag}: exit saves nothing')
         ok(not s.errors, f'{tag}: no console errors typed {s.errors[:2]}')
+# ---------------- قدم ۲ ----------------
+import glob
+TERMS = []
+for f in glob.glob(os.path.join(os.path.dirname(__file__), '..', '..', 'data/lessons/physio1/terms/*.json')):
+    d = json.load(open(f, encoding='utf-8')); TERMS += d if isinstance(d, list) else d.get('terms', [])
+EN_OF = {t['fa']: t['en'] for t in TERMS}
+def expected_rows(en):
+    out = []
+    for w in en.split():
+        shown = 2 if sum(c.isalpha() for c in w) >= 4 else 0
+        row = []
+        for c in w:
+            if c.isalnum(): row.append(c if shown > 0 else '_'); shown -= 1
+            else: row.append(c)
+        out.append(' '.join(row))
+    return out
+def left(p, sel): return p.evaluate(f"()=>{{const c=getComputedStyle(document.querySelector('{sel}'));return c.direction==='ltr' && c.textAlign==='left'}}")
+PROMPT = {'gate1': 'کدام گزینه، معادل انگلیسی صحیح است؟', 'gate2': 'معادل انگلیسی را با کمک حروف راهنما بنویس.', 'gate3': 'معادل انگلیسی را از حفظ بنویس.', 'bidirectional': None}
+
+for theme in ('dark', 'light'):
+  for mobile in (True, False):
+    tag = f"{'mobile' if mobile else 'desktop'}/{theme}"
+    with Session(mobile=mobile) as s:
+        s.ctx.add_init_script(f"localStorage.setItem('vet-theme','{theme}')"); s.ctx.add_init_script(SEED)
+        p = start(s, 'gate1')
+        ok(p.inner_text('.quiz-step').strip() == PROMPT['gate1'] and not p.query_selector('.quiz-sub'), f'{tag}: gate1 question text')
+        right = EN_OF[p.inner_text('.quiz-question').strip()]
+        wrong = [a for a in (o.get_attribute('data-answer') for o in p.query_selector_all('.quiz-option')) if a != right][0]
+        p.click(f'.quiz-option[data-answer="{wrong}"]'); p.wait_for_timeout(1100)
+        cls = lambda a: p.get_attribute(f'.quiz-option[data-answer="{a}"]', 'class')
+        ok('wrong' in cls(wrong) and 'picked' in cls(wrong) and 'correct' in cls(right) and 'reveal' in cls(right), f'{tag}: wrong pick and revealed answer are marked differently')
+        ok(p.locator('.quiz-option.dim').count() == 2 and p.locator('.qz-tag .qc-svg').count() == 2, f'{tag}: others dimmed, two icons')
+        st = p.evaluate("()=>['.quiz-option.picked','.quiz-option.reveal'].map(q=>{const c=getComputedStyle(document.querySelector(q));return c.borderTopStyle+'|'+c.backgroundImage})")
+        ok(st[0].startswith('solid|linear-gradient') and st[1].startswith('dashed|'), f'{tag}: solid red vs dashed green {st}')
+        go(p, '#quizNext')
+        right = EN_OF[p.inner_text('.quiz-question').strip()]
+        go(p, f'.quiz-option[data-answer="{right}"]'); p.wait_for_timeout(700)
+        ok('correct picked' in p.get_attribute(f'.quiz-option[data-answer="{right}"]', 'class') and not p.query_selector('.quiz-option.wrong'), f'{tag}: correct pick')
+        ok(not s.errors, f'{tag}: no console errors step2 {s.errors[:2]}')
+    for gate in ('gate2', 'gate3', 'bidirectional'):
+        with Session(mobile=mobile) as s:
+            s.ctx.add_init_script(f"localStorage.setItem('vet-theme','{theme}')"); s.ctx.add_init_script(SEED)
+            p = start(s, gate)
+            if gate == 'bidirectional':
+                ok(p.inner_text('.quiz-step').strip() == 'معنی فارسی را بنویس.' and left(p, '.quiz-question'), f'{tag}: en→fa prompt, English question from the left')
+                go(p, '#quizNext')
+                ok(p.inner_text('.quiz-step').strip() == 'معادل انگلیسی را بنویس.' and left(p, '#quizInput'), f'{tag}: fa→en prompt, English input from the left')
+            else:
+                ok(p.inner_text('.quiz-step').strip() == PROMPT[gate] and left(p, '#quizInput'), f'{tag} {gate}: prompt and LTR input')
+            if gate == 'gate2':
+                for i in range(5):
+                    en = EN_OF[p.inner_text('.quiz-question').strip()]
+                    got = [' '.join(x.split()) for x in p.locator('.qz-hint-row').all_text_contents()]
+                    ok(got == expected_rows(en) and left(p, '.hint-text'), f'{tag}: hint rows for «{en}» {got}')
+                    go(p, '#quizNext')
+            ok(not s.errors, f'{tag} {gate}: no console errors step2 {s.errors[:2]}')
 print('FAILS:', len(_fails))
 sys.exit(1 if _fails else 0)

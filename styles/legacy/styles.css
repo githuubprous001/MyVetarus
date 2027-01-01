@@ -602,7 +602,6 @@ input, select, textarea { color: inherit; }
 
 .quiz-step { color: var(--accent); letter-spacing: 1px; text-transform: uppercase; }
 .quiz-question { font-size: var(--fs-2xl); letter-spacing: -0.5px; }
-.quiz-sub { color: var(--text-2); }
 
 /* Combo badge */
 .combo-badge {
