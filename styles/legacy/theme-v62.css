@@ -253,8 +253,6 @@ button { touch-action: manipulation; }
 .option-row { background: rgba(22, 21, 58, .82); }
 .option-row:hover { background: rgba(52, 41, 113, .68); border-color: rgba(159, 126, 255, .5); }
 .option-row.selected { background: rgba(116, 71, 232, .2); border-color: #9b71ff; }
-.quiz-review, .review-item { border-color: var(--border); }
-.review-item { background: rgba(24, 23, 60, .72); }
 
 /* Reports and analytics */
 .chart-container { background: linear-gradient(145deg, rgba(21, 20, 60, .93), rgba(10, 11, 36, .94)); border-color: rgba(139, 116, 238, .19); }

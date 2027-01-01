@@ -10,7 +10,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--accent` | `#10b981` | styles/legacy/styles.css:46 ×5 | 199 |
+| `--accent` | `#10b981` | styles/legacy/styles.css:46 ×5 | 201 |
 | `--accent-2` | `#0ea5e9` | styles/legacy/styles.css:48 ×4 | 4 |
 | `--accent-border` | `rgba(16, 185, 129, 0.3)` | styles/legacy/styles.css:50 ×5 | 31 |
 | `--accent-glow` | `0 8px 24px rgba(16, 185, 129, 0.25)` | styles/legacy/styles.css:51 ×5 | 6 |
@@ -25,26 +25,26 @@
 | `--aurora-ease` | `cubic-bezier(.2,.75,.25,1)` | styles/legacy/theme-v62-complete.css:20 | 4 |
 | `--aurora-field` | `rgba(8, 10, 32, .84)` | styles/legacy/theme-v62-complete.css:11 ×3 | 1 |
 | `--aurora-glow` | `0 0 26px rgba(128,82,255,.17)` | styles/legacy/theme-v62-complete.css:22 ×3 | 3 |
-| `--aurora-line` | `rgba(150, 128, 255, .18)` | styles/legacy/theme-v62-complete.css:12 ×3 | 74 |
+| `--aurora-line` | `rgba(150, 128, 255, .18)` | styles/legacy/theme-v62-complete.css:12 ×3 | 69 |
 | `--aurora-line-strong` | `rgba(166, 139, 255, .35)` | styles/legacy/theme-v62-complete.css:13 ×3 | 34 |
 | `--aurora-mint` | `#45dfbd` | styles/legacy/theme-v62-complete.css:16 ×2 | 1 |
 | `--aurora-pink` | `#f184c7` | styles/legacy/theme-v62-complete.css:17 ×2 | 0 |
 | `--aurora-radius` | `22px` | styles/legacy/theme-v62-complete.css:18 | 1 |
 | `--aurora-radius-lg` | `28px` | styles/legacy/theme-v62-complete.css:19 | 0 |
 | `--aurora-shadow` | `0 16px 42px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.035)` | styles/legacy/theme-v62-complete.css:21 ×3 | 6 |
-| `--aurora-surface` | `rgba(17, 16, 48, .92)` | styles/legacy/theme-v62-complete.css:8 ×3 | 9 |
+| `--aurora-surface` | `rgba(17, 16, 48, .92)` | styles/legacy/theme-v62-complete.css:8 ×3 | 8 |
 | `--aurora-surface-2` | `rgba(12, 12, 37, .96)` | styles/legacy/theme-v62-complete.css:9 ×3 | 4 |
-| `--aurora-surface-3` | `rgba(29, 25, 75, .72)` | styles/legacy/theme-v62-complete.css:10 ×3 | 9 |
-| `--aurora-violet` | `#a889ff` | styles/legacy/theme-v62-complete.css:14 ×2 | 17 |
+| `--aurora-surface-3` | `rgba(29, 25, 75, .72)` | styles/legacy/theme-v62-complete.css:10 ×3 | 8 |
+| `--aurora-violet` | `#a889ff` | styles/legacy/theme-v62-complete.css:14 ×2 | 16 |
 
 ### bg (6)
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
 | `--bg` | `#070b14` | styles/legacy/styles.css:31 ×5 | 10 |
-| `--bg-2` | `#101827` | styles/legacy/styles.css:33 ×5 | 25 |
-| `--bg-3` | `#1a2536` | styles/legacy/styles.css:34 ×5 | 39 |
-| `--bg-4` | `#233247` | styles/legacy/styles.css:35 ×5 | 7 |
+| `--bg-2` | `#101827` | styles/legacy/styles.css:33 ×5 | 27 |
+| `--bg-3` | `#1a2536` | styles/legacy/styles.css:34 ×5 | 38 |
+| `--bg-4` | `#233247` | styles/legacy/styles.css:35 ×5 | 6 |
 | `--bg-elev` | `rgba(26, 37, 54, 0.75)` | styles/legacy/styles.css:36 ×5 | 20 |
 | `--bg-rgb` | `7, 11, 20` | styles/legacy/styles.css:32 ×5 | 1 |
 
@@ -60,7 +60,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--border` | `rgba(255, 255, 255, 0.08)` | styles/legacy/styles.css:37 ×5 | 77 |
+| `--border` | `rgba(255, 255, 255, 0.08)` | styles/legacy/styles.css:37 ×5 | 78 |
 | `--border-strong` | `rgba(255, 255, 255, 0.15)` | styles/legacy/styles.css:38 ×5 | 13 |
 
 ### crumb (3)
@@ -77,7 +77,7 @@
 |---|---|---|---|
 | `--danger` | `#f43f5e` | styles/legacy/styles.css:56 ×3 | 37 |
 | `--danger-border` | `rgba(244, 63, 94, 0.4)` | styles/legacy/styles.css:56 ×3 | 23 |
-| `--danger-soft` | `rgba(244, 63, 94, 0.15)` | styles/legacy/styles.css:56 ×3 | 22 |
+| `--danger-soft` | `rgba(244, 63, 94, 0.15)` | styles/legacy/styles.css:56 ×3 | 21 |
 
 ### drawer (2)
 
@@ -106,14 +106,14 @@
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
 | `--fs-2xl` | `26px` | styles/legacy/styles.css:27 | 5 |
-| `--fs-2xs` | `11px` | styles/legacy/styles.css:26 | 7 |
+| `--fs-2xs` | `11px` | styles/legacy/styles.css:26 | 6 |
 | `--fs-3xl` | `32px` | styles/legacy/styles.css:27 | 1 |
 | `--fs-base` | `15px` | styles/legacy/styles.css:26 | 2 |
 | `--fs-lg` | `18px` | styles/legacy/styles.css:27 | 4 |
-| `--fs-md` | `16px` | styles/legacy/styles.css:27 | 12 |
-| `--fs-sm` | `13.5px` | styles/legacy/styles.css:26 | 32 |
+| `--fs-md` | `16px` | styles/legacy/styles.css:27 | 11 |
+| `--fs-sm` | `13.5px` | styles/legacy/styles.css:26 | 31 |
 | `--fs-xl` | `22px` | styles/legacy/styles.css:27 | 2 |
-| `--fs-xs` | `12px` | styles/legacy/styles.css:26 | 14 |
+| `--fs-xs` | `12px` | styles/legacy/styles.css:26 | 15 |
 
 ### gf (5)
 
@@ -224,8 +224,8 @@
 | `--s-10` | `40px` | styles/legacy/styles.css:18 | 1 |
 | `--s-12` | `48px` | styles/legacy/styles.css:19 | 0 |
 | `--s-16` | `64px` | styles/legacy/styles.css:19 | 1 |
-| `--s-2` | `8px` | styles/legacy/styles.css:17 | 50 |
-| `--s-3` | `12px` | styles/legacy/styles.css:17 | 64 |
+| `--s-2` | `8px` | styles/legacy/styles.css:17 | 55 |
+| `--s-3` | `12px` | styles/legacy/styles.css:17 | 66 |
 | `--s-4` | `16px` | styles/legacy/styles.css:17 | 32 |
 | `--s-5` | `20px` | styles/legacy/styles.css:18 | 27 |
 | `--s-6` | `24px` | styles/legacy/styles.css:18 | 6 |
@@ -246,7 +246,7 @@
 |---|---|---|---|
 | `--success` | `#10b981` | styles/legacy/styles.css:54 ×3 | 40 |
 | `--success-border` | `rgba(16, 185, 129, 0.4)` | styles/legacy/styles.css:54 ×3 | 15 |
-| `--success-soft` | `rgba(16, 185, 129, 0.15)` | styles/legacy/styles.css:54 ×3 | 19 |
+| `--success-soft` | `rgba(16, 185, 129, 0.15)` | styles/legacy/styles.css:54 ×3 | 18 |
 
 ### term (3)
 
@@ -260,9 +260,9 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 112 |
-| `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 102 |
-| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 98 |
+| `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 110 |
+| `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 100 |
+| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 100 |
 
 ### v64 (2)
 

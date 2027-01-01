@@ -448,7 +448,6 @@
 
 /* ---------- ۸) آزمون ---------- */
 :root[data-theme="light"] .quiz-top,
-:root[data-theme="light"] .quiz-review,
 :root[data-theme="light"] .sheet-sec,
 :root[data-theme="light"] .option-detail { border-color: var(--aurora-line); }
 :root[data-theme="light"] .quiz-view > .modal-title { color: var(--text); }
@@ -458,8 +457,7 @@
 :root[data-theme="light"] .quiz-progress-text,
 :root[data-theme="light"] .quiz-sub,
 :root[data-theme="light"] .option-desc,
-:root[data-theme="light"] .option-detail,
-:root[data-theme="light"] .review-answers { color: var(--text-3); }
+:root[data-theme="light"] .option-detail { color: var(--text-3); }
 :root[data-theme="light"] .quiz-step { color: var(--accent); background: var(--accent-soft); }
 :root[data-theme="light"] .timer-badge { color: #0a5f8f; background: rgba(10, 108, 158, .08); border-color: rgba(10, 108, 158, .26); }
 :root[data-theme="light"] .hint-text { color: var(--aurora-cyan); }
@@ -473,12 +471,6 @@
 :root[data-theme="light"] .option-row:hover:not(.disabled) { background: var(--lt-hover); border-color: var(--accent-border); }
 :root[data-theme="light"] .option-row.selected { background: var(--accent-soft); border-color: var(--accent); box-shadow: none; }
 :root[data-theme="light"] .option-label { color: var(--text); }
-:root[data-theme="light"] .review-item { background: #fff; border-color: var(--aurora-line); }
-:root[data-theme="light"] .review-item.correct { background: var(--success-soft); border-color: var(--success-border); }
-:root[data-theme="light"] .review-item.wrong { background: var(--danger-soft); border-color: var(--danger-border); }
-:root[data-theme="light"] .review-num { background: var(--bg-3); border-color: var(--aurora-line); color: var(--text-2); }
-:root[data-theme="light"] .review-term { color: var(--text); }
-:root[data-theme="light"] .quiz-review-title,
 :root[data-theme="light"] .gate-adv-label,
 :root[data-theme="light"] .sheet-sec > b { color: var(--accent); }
 :root[data-theme="light"] .gate-adv-label { color: var(--text-3); }

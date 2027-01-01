@@ -1,6 +1,6 @@
 /* ==========================================================================
    styles/shared/quiz-result.css — صفحه‌ی نتیجه‌ی آزمون (ui/quiz-result.js)
-   فهرست بخش‌ها: ۱) عنوان و تب‌ها  ۲) دونات و مقایسه  ۳) ردیف‌ها  ۴) نمودار
+   فهرست بخش‌ها: ۱) عنوان و تب‌ها  ۲) دونات و مقایسه  ۳) ردیف‌ها  ۴) نمودار  ۵) پاسخ‌نامه
    ========================================================================== */
 
 /* ───── ۱) عنوان و تب‌ها ───── */
@@ -42,3 +42,23 @@
 .qr-chart line { stroke: var(--border); }
 .qr-chart polyline { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
 .qr-chart circle { fill: var(--accent); }
+
+/* ───── ۵) پاسخ‌نامه ───── */
+.qr-filter { display: flex; gap: var(--s-2); margin-bottom: var(--s-3); }
+.qr-filter button { flex: 1; min-height: 40px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg-2); color: var(--text-3); font: inherit; font-weight: 800; cursor: pointer; }
+.qr-filter button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.qr-ans { display: block; width: 100%; margin-bottom: var(--s-2); padding: var(--s-3); border: 1px solid var(--border); border-radius: 16px; background: var(--bg-2); color: var(--text); font: inherit; font-size: var(--fs-xs); text-align: start; cursor: pointer; }
+.qr-ans.good { display: flex; align-items: center; gap: var(--s-2); border-color: var(--success-border); background: var(--success-soft); }
+.qr-ans.bad { border-color: var(--danger-border); background: var(--danger-soft); }
+.qr-ans.blank { border-style: dashed; }
+.qr-answers.only-wrong .qr-ans.good { display: none; }
+.qr-num { display: inline-grid; place-items: center; flex: none; min-width: 28px; height: 28px; border-radius: 9px; background: var(--bg-3); font-weight: 800; }
+.qr-ans.good .qr-num { color: var(--success); }
+.qr-ans.bad .qr-num { color: var(--danger); }
+.qr-en { margin-inline-start: auto; font-weight: 800; overflow-wrap: anywhere; }
+.qr-head { display: flex; align-items: center; justify-content: space-between; color: var(--text-3); font-weight: 800; }
+.qr-line { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); padding-top: var(--s-2); }
+.qr-line + .qr-line { margin-top: var(--s-2); border-top: 1px solid var(--border); }
+.qr-line > span { flex: none; color: var(--text-3); }
+.qr-line b { min-width: 0; text-align: end; overflow-wrap: anywhere; }
+.qr-retry { width: 100%; margin-top: var(--s-2); }

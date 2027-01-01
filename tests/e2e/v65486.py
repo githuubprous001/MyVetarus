@@ -32,5 +32,33 @@ for theme in ('dark', 'light'):
         go(p, '[data-qr-tab=progress]'); ok(p.is_visible('#qrPane-progress'), f'{theme}: progress tab')
         ok(p.evaluate("()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth"), f'{theme}: no overflow')
         ok(not s.errors, f'{theme}: no console errors {s.errors[:2]}')
+# پاسخ‌نامه: یک درست و یک غلط، پنجره‌ی اصطلاح، فیلتر و «دوباره از غلط‌ها»
+for theme in ('dark', 'light'):
+    with Session(mobile=True) as s:
+        s.ctx.add_init_script(f"localStorage.setItem('vet-theme','{theme}')"); s.ctx.add_init_script(SEED)
+        p = start(s, 'gate1')
+        qs = rows(p, 'sessions')[-1]['questions']
+        p.click(f'.quiz-option[data-answer="{qs[0]}"]'); p.wait_for_timeout(450); go(p, '#quizNext')
+        other = [o for o in p.eval_on_selector_all('.quiz-option', 'els => els.map(e => e.dataset.answer)') if o != qs[1]][0]
+        p.click(f'.quiz-option[data-answer="{other}"]'); p.wait_for_timeout(450)
+        p.on('dialog', lambda d: d.accept()); go(p, '#endQuiz'); p.wait_for_selector('.qr'); go(p, '[data-qr-tab=answers]')
+        ok(p.locator('.qr-ans.good').count() == 1 and p.locator('.qr-ans.bad').count() == 1, f'{theme}: one correct and one wrong card')
+        ok(qs[0] in p.inner_text('.qr-ans.good'), f'{theme}: correct card shows the english term')
+        bad = p.inner_text('.qr-ans.bad')
+        ok(all(x in bad for x in ('صورت سؤال', 'پاسخ تو', 'پاسخ درست', other, qs[1])), f'{theme}: wrong card has three lines')
+        num, en = p.locator('.qr-ans.good .qr-num').bounding_box(), p.locator('.qr-ans.good .qr-en').bounding_box()
+        ok(en['x'] < num['x'], f'{theme}: english left, number right')
+        url = p.url
+        go(p, '.qr-ans.bad')
+        ok(p.is_visible('.sheet-overlay[data-sheet="term-full"]') and p.url == url, f'{theme}: term window opens on the same page')
+        p.keyboard.press('Escape'); p.wait_for_timeout(450)
+        ok(not p.query_selector('.sheet-overlay') and p.is_visible('#qrPane-answers'), f'{theme}: still on answers tab')
+        go(p, '[data-qr-filter=wrong]')
+        ok(not p.is_visible('.qr-ans.good') and p.is_visible('.qr-ans.bad'), f'{theme}: wrong-only filter')
+        ok(p.evaluate("()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth"), f'{theme}: answers no overflow')
+        go(p, '[data-qr-retry]'); p.wait_for_selector('#quizNext')
+        last = rows(p, 'sessions')[-1]
+        ok(last['questions'] == [qs[1]] and last['filterMode'] == 'wrong', f'{theme}: retry asks only the wrong term {last["questions"]}')
+        ok(not s.errors, f'{theme}: no console errors {s.errors[:2]}')
 print('FAILS:', len(_fails))
 sys.exit(1 if _fails else 0)

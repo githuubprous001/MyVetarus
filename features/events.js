@@ -232,6 +232,18 @@ function bindEvents() {
     appState.quizCustomPct = 30;
   }
   $('#startQuiz')?.addEventListener('click', startQuiz);
+  // صفحه‌ی نتیجه (تسک ۱۲): کارت پاسخ ← پنجره‌ی اصطلاح بدون ترک صفحه؛ «دوباره» = حالت «مرور اشتباهات» همین دور
+  $$('[data-qr-term]').forEach(b => b.addEventListener('click', () => {
+    const term = appState.lesson?.lookups?.termsById.get(b.dataset.qrTerm);
+    if (term) openTermFull(term);
+  }));
+  $('[data-qr-retry]')?.addEventListener('click', () => {
+    const done = appState.session; if (!done) return;
+    appState.quizStartMode = 'wrong';
+    appState.quizWrongRoundId = done.id;
+    appState.quizSessionValue = done.sessionNum;
+    startQuiz();
+  });
   $('#backToStudy')?.addEventListener('click', () => {
     clearSession();
     if (appState.currentSub) navigate('study', { subId: appState.currentSub, sessionNum: 0 });

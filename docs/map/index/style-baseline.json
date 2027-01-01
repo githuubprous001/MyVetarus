@@ -7,19 +7,19 @@
       "dupSelectors": 0
     },
     "styles/legacy/styles.css": {
-      "rawColors": 102,
+      "rawColors": 100,
       "important": 3,
-      "dupSelectors": 279
+      "dupSelectors": 271
     },
     "styles/legacy/theme-v62.css": {
-      "rawColors": 273,
+      "rawColors": 272,
       "important": 0,
-      "dupSelectors": 121
+      "dupSelectors": 119
     },
     "styles/legacy/theme-v62-complete.css": {
-      "rawColors": 237,
+      "rawColors": 233,
       "important": 17,
-      "dupSelectors": 293
+      "dupSelectors": 285
     },
     "styles/legacy/theme-v64.css": {
       "rawColors": 337,
@@ -27,14 +27,14 @@
       "dupSelectors": 34
     },
     "styles/legacy/theme-v646-light.css": {
-      "rawColors": 324,
+      "rawColors": 323,
       "important": 16,
       "dupSelectors": 1
     }
   },
   "total": {
-    "rawColors": 1273,
+    "rawColors": 1265,
     "important": 68,
-    "dupSelectors": 306
+    "dupSelectors": 298
   }
 }

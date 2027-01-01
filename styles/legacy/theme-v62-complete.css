@@ -344,14 +344,6 @@ kbd { border: 1px solid var(--aurora-line-strong); background: rgba(100,85,169,.
 .quiz-input { width: 100%; min-height: 55px; text-align: center; font-size: 18px; font-weight: 800; }
 .hint-text { text-align: left; direction: ltr; color: var(--aurora-cyan); font: 800 18px/1.6 Inter,monospace; letter-spacing: 3px; margin: 12px 0; }
 .quiz-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 9px; margin-top: 17px; }
-.quiz-review { margin-top: 22px; padding-top: 17px; border-top: 1px solid var(--aurora-line); }
-.quiz-review-title { margin-bottom: 12px; color: var(--aurora-violet); font-weight: 900; }
-.review-item { display: flex; gap: 10px; padding: 12px; margin-bottom: 8px; border: 1px solid var(--aurora-line); border-radius: 15px; background: var(--aurora-surface); }
-.review-item.correct { background: rgba(28,184,143,.08); border-color: rgba(49,216,176,.25); }
-.review-item.wrong { background: rgba(231,83,126,.08); border-color: rgba(255,102,143,.25); }
-.review-num { display: grid; place-items: center; flex: 0 0 28px; width: 28px; height: 28px; border: 1px solid var(--aurora-line); background: var(--aurora-surface-3); border-radius: 10px; }
-.review-term { font-weight: 850; }
-.review-answers { font-size: 11px; color: var(--text-3); }
 .option-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin: 9px 0; padding: 14px; border-radius: 17px; cursor: pointer; transition: border-color .18s,background .18s,transform .18s; }
 .option-row.selected { background: rgba(122,81,225,.16); border-color: var(--aurora-violet); box-shadow: inset 0 0 0 1px rgba(163,130,255,.12); }
 .option-row:hover:not(.disabled) { border-color: var(--aurora-line-strong); transform: translateY(-1px); }

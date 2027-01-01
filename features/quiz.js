@@ -15,7 +15,7 @@
 
 import { db } from '../core/db.js';
 import { pctFa } from '../core/fa-digits.js';
-import { comparableRounds, resultHtml } from '../ui/quiz-result.js';
+import { answersHtml, comparableRounds, resultHtml } from '../ui/quiz-result.js';
 import { dropdownHtml, onDropdownChange } from '../ui/shared.js';
 
 export function createQuiz(ctx) {
@@ -399,46 +399,17 @@ async function renderSummary() {
   const terms = currentTerms();
   const termMap = {}; terms.forEach(t => termMap[t.en] = t);
 
-  const reviewItems = answers.map((a, i) => {
-    const t = termMap[a.termEn];
-    return {
-      num: a.questionNumber || i + 1,
-      en: a.termEn,
-      fa: t?.fa || '',
-      correct: !!a.correct,
-      userAnswer: a.userAnswer,
-      expected: a.expectedAnswer || a.termEn,
-      skipped: a.userAnswer === '__SKIP__'
-    };
-  });
-
   const rounds = comparableRounds(await db.sessions.where('subId').equals(session.subId).toArray(), session);
   const roundIds = new Set(rounds.map(r => r.id));
   const misses = {};
   for (const a of await db.answers.where('subId').equals(session.subId).toArray()) if (!a.correct && roundIds.has(a.sessionId)) misses[a.termEn] = (misses[a.termEn] || 0) + 1;
   const missed = Object.entries(misses).filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1]).slice(0, 5);
 
-  const answersHtml = `
-        <div class="quiz-review">
-          ${reviewItems.map(r => `
-            <div class="review-item ${r.correct ? 'correct' : 'wrong'}">
-              <div class="review-num">${r.num}</div>
-              <div class="review-body">
-                <div class="review-term en">${esc(r.en)}<span style="color:var(--text-3);margin-right:var(--s-2);font-weight:400">${esc(r.fa)}</span></div>
-                <div class="review-answers">
-                  <span>پاسخ تو: <b>${r.skipped ? '— رد شد —' : esc(r.userAnswer || '—')}</b></span>
-                  ${!r.correct ? `<span style="color:var(--success)">درست: <b>${esc(r.expected)}</b></span>` : ''}
-                </div>
-              </div>
-            </div>
-          `).join('')}
-        </div>`;
-
   return `
     <div class="container">
       <div class="quiz-view">
         <div class="round-info">${sessionLabel} — دور ${session.round || 1}</div>
-        ${resultHtml({ session, rounds, missed, esc, pct, correct, wrong, blank, total, avgMs: avg, durationMs: fmtTime(session.durationMs || quizElapsed(session)) }, answersHtml)}
+        ${resultHtml({ session, rounds, missed, esc, pct, correct, wrong, blank, total, avgMs: avg, durationMs: fmtTime(session.durationMs || quizElapsed(session)) }, answersHtml({ answers, termMap, esc }))}
 
         <div class="quiz-actions" style="margin-top:var(--s-5)">
           <button class="btn" id="backToStudy">بازگشت به مطالعه</button>
