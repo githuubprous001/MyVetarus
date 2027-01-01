@@ -108,6 +108,7 @@ export function searchIndex(index, query, { types } = {}) {
   for (const d of index.docs) {
     if (want && !want.has(d.type)) continue;
     let score = 0; const hitFields = [];
+    if (d.idNorm === q) score = 120;   // کد دقیق (Phy-T001 / Phy-A001) اول می‌آید
     if (d.titleNorm === q) score = Math.max(score, 110);
     else if (d.titleNorm.startsWith(q)) score = Math.max(score, 90);
     else if (d.titleNorm.includes(q)) score = Math.max(score, 80);

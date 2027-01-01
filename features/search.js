@@ -127,7 +127,7 @@ async function runSearch() {
   const sessionIdxFrom = sessionF === '' ? -1 : parseInt(sessionF, 10);
 
   const list = allTerms.filter((t, idx) => {
-    if (text && !t.en.toLowerCase().includes(text) && !t.fa.includes(text)) return false;
+    if (text && !t.en.toLowerCase().includes(text) && !t.fa.includes(text) && !String(t.id || '').toLowerCase().includes(text)) return false;
     if (type && t.type !== type) return false;
     const s = map[tk(appState.currentSub, t.en)] || {};
     if (hardF === 'hard' && !s.isHard) return false;

@@ -570,7 +570,7 @@ await t('V6.4.7 بندهای ۸–۱۲: سه آیکون پایین-راست؛ ک
   // ۱۱: برچسب پشت کارت هم‌ردیف آیکون‌ها، سمت چپ؛ دیگر بالای کارت نیست
   const view = app.slice(app.indexOf('async function renderFlashcardView'), app.indexOf('function renderListView'));
   // V6.4.7.34 (بند ۱۲): گروه برچسب‌ها = «مشکل‌دار» (فقط اگر مشکل‌دار است، سمت چپ) + برچسب نوع؛ هنوز قبل از آیکون‌ها در همان ردیف
-  assert.ok(view.includes('<div class="fc-bottom-row"><span class="fc-labels" dir="ltr"><span class="badge ${term.type}"') && /<\/span>\$\{s\.isProblem \? `[^`]*` : ''\}\$\{term\.id \? `[^`]*` : ''\}<\/span>\$\{fcToolsHtml\(term, s\)\}<\/div>/.test(view), 'برچسب‌ها قبل از آیکون‌ها در یک ردیف');
+  assert.ok(view.includes('<div class="fc-bottom-row"><span class="fc-labels" dir="ltr"><span class="badge ${term.type}"') && /<\/span>\$\{s\.isProblem \? `[^`]*` : ''\}<\/span>\$\{fcToolsHtml\(term, s\)\}<\/div>/.test(view), 'برچسب‌ها قبل از آیکون‌ها در یک ردیف');
   assert.ok(!view.includes('fc-type-row') && (view.match(/class="badge/g) || []).length === 2, 'برچسب نوع + برچسب مشکل‌دار؛ بالای کارت نیست');
   assert.match(blk, /\.flashcard-back \.fc-bottom-row \{[^}]*margin-top: auto[^}]*direction: ltr/, 'ردیف ته کارت، ltr (برچسب = چپ)');
   // ۱۰
@@ -1949,4 +1949,8 @@ await t('تسک ۵: کارت اصطلاح کد خودش را در هر سه حا
   const { renderCard } = createCard({ buildTermMap: () => new Map(), esc: x => String(x ?? ''), fcToolsHtml: () => '', fmtDate: () => '-', ic: () => '', termMeaningHtml: () => '', wrapUsage: () => '' });
   for (const opts of [{}, { full: true }, { sheet: true }])
     assert.match(renderCard({ id: 'Phy-T001', en: 'Diffusion', fa: 'انتشار', type: 'semi' }, {}, opts), /<span class="fact-id">Phy-T001<\/span>/, JSON.stringify(opts));
+});
+await t('تسک ۵: جستجو با کد، خود اصطلاح و چکیده را پیدا می‌کند', async () => {
+  const idx = buildSearchIndex({ lessons: [{ subId: 'physio1', courseId: 'physiology', courseName: 'فیزیولوژی', terms: PHYSIO1.terms, facts: PHYSIO1_FACTS.facts }] });
+  for (const id of ['Phy-T001', 'phy-t001', 'Phy-A001']) assert.equal(searchIndex(idx, id)[0]?.d.id.toLowerCase(), id.toLowerCase(), id);
 });
