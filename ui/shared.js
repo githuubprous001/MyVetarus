@@ -97,3 +97,9 @@ export function crumbHtml({ backAttrs = '', backLabel = '', aria = '', title = '
 export const STUDY_COLOR = 'var(--accent)';
 export const termRingQuarters = (done, bests) => [{ color: STUDY_COLOR, filled: !!done }, ...['gate1', 'gate2', 'gate3'].map(g => ({ color: gateColor(bests?.[g]?.best), filled: bests?.[g]?.best !== null && bests?.[g]?.best !== undefined }))];
 export { GATE_NEUTRAL };
+
+// دکمه‌های تاس/کتابِ کنار دایره‌های جلسه (مشترک اصطلاحات و چکیده‌ها). attr(key) ویژگیِ data هر دکمه را می‌دهد تا هر بخش شنونده‌ی خودش را داشته باشد.
+export function sessionActionsHtml(current, ic, attr) {
+  const b = (key, icon, title) => `<button type="button" class="btn sm ${current === key ? 'primary' : ''}" ${attr(key)} aria-pressed="${current === key}" aria-label="${title}" title="${title}">${ic(icon, 14)}</button>`;
+  return `<div class="session-actions">${b('random', 'dice', 'تصادفی ۱۰تایی')}${b('all', 'bookOpen', 'همه‌ی موارد مبحث')}</div>`;
+}

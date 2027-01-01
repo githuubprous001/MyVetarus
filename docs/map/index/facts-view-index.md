@@ -1,9 +1,9 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # facts-view-index — بخش‌ها و توابع features/facts-view.js
-> features/facts-view.js: 818 خط؛ `createFactsView(ctx)` در خط 36-818. بنر داخلی = `// ---------- عنوان ----------`؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر).
+> features/facts-view.js: 831 خط؛ `createFactsView(ctx)` در خط 36-831. بنر داخلی = `// ---------- عنوان ----------`؛ بازه‌ی `a-b` = از خط a تا b (شماره‌خط ویرایشگر).
 > هر ردیف `نام a-b` یک تابع داخلیِ هم‌سطح است (function یا const با arrow)؛ «متغیر» = const/let هم‌سطحِ غیرتابع. تابع‌های تودرتو ثبت نمی‌شوند.
-> 8 بخش، 86 تابع داخلی.
+> 8 بخش، 87 تابع داخلی.
 
 ## سطح فایل (بیرون از createFactsView)
 
@@ -31,7 +31,7 @@
 - subSnippet 75-80
 - subLine 82-97
   متغیر: db, appState, esc, toast, render, renderEmptyState, appVersion, navigate, showTermInList, termCardHtml, backLinks, study, S, hayCache, SUB_FIELDS, SUB_LEN, SUB_LEAD
-### 99-174 داده
+### 99-176 داده
 - refresh 100-107
 - sectionSet 109
 - lvFilter 110
@@ -41,77 +41,78 @@
 - statusCounts 139-143
 - sessionList 144
 - buildQueue_ 145-156
-- ensureTab 157-167
-- urlFor 168-171
-- syncUrl 172
-- currentSession 173
-- sessionFor 174
-### 176-182 تب‌ها (برای سازگاری؛ رابط جدید از پنجره‌ی درس استفاده می‌کند)
-- tabs 177-181
-- renderTabsFor 182
-### 184-505 کارت
-- list 185
-- srcText 186
-- chips 189-194
-- factPills 197-202
-- cardHtml 204-233
-- head 235-247
-- filterActive 251
-- sessionMatchCount 252-257
-- sessionAria 258
-- sessionBar 259-267
-- syncSessionMarks 269-277
-- sessionHtml 279-309
-- doneHtml 310-317
-- listHtml 319-322
-- rowFlagHtml 324
-- fitRowText 328-352
-- resultsHtml 354-370
-- renderFacts 372-377
-- closeFull 381
-- onFullKey 382
-- clearHits 389
-- wrapRanges 390-395
-- wrapHits 396-409
-- penPath 411-426
-- reducedMotion 427
-- drawPen 429-446
-- armHits 447-462
-- openFull 464-475
-- showFactInList 482-488
-- showTerm 492-495
-- goTerm 498-505
+- ensureTab 157-168
+- urlFor 169-172
+- syncUrl 173
+- currentSession 174
+- pickIds 175
+- sessionFor 176
+### 178-184 تب‌ها (برای سازگاری؛ رابط جدید از پنجره‌ی درس استفاده می‌کند)
+- tabs 179-183
+- renderTabsFor 184
+### 186-512 کارت
+- list 187
+- srcText 188
+- chips 191-196
+- factPills 199-204
+- cardHtml 206-235
+- head 237-251
+- filterActive 255
+- sessionMatchCount 256-261
+- sessionAria 262
+- sessionBar 263-271
+- syncSessionMarks 273-281
+- sessionHtml 283-312
+- doneHtml 313-320
+- listHtml 322-325
+- rowFlagHtml 327
+- fitRowText 331-355
+- resultsHtml 357-377
+- renderFacts 379-384
+- closeFull 388
+- onFullKey 389
+- clearHits 396
+- wrapRanges 397-402
+- wrapHits 403-416
+- penPath 418-433
+- reducedMotion 434
+- drawPen 436-453
+- armHits 454-469
+- openFull 471-482
+- showFactInList 489-495
+- showTerm 499-502
+- goTerm 505-512
   متغیر: FIT_MIN, fullEl, fullRel, fullPrev, HIT_DELAY, HIT_MS, hitsCleanup, EYE_SVG
-### 508-543 V6.5.4.21 (بند ۷): «بازگشت به پیوندها»
-- q1 510
-- takeSnapshot 511-520
-- armBack 521
-- nextRender 522-525
-- goBackToLinks 526-543
-### 545-609 Related Sheet (۶.۵)
-- crumbLabel 547
-- closeSheets 548-553
-- onSheetKey 554
-- popSheet 555
-- openSheet 556-562
-- sheetBody 563-579
-- paintSheet 580-609
+### 515-550 V6.5.4.21 (بند ۷): «بازگشت به پیوندها»
+- q1 517
+- takeSnapshot 518-527
+- armBack 528
+- nextRender 529-532
+- goBackToLinks 533-550
+### 552-616 Related Sheet (۶.۵)
+- crumbLabel 554
+- closeSheets 555-560
+- onSheetKey 561
+- popSheet 562
+- openSheet 563-569
+- sheetBody 570-586
+- paintSheet 587-616
   متغیر: sheetEl, sheetRelease, sheetOpener
-### 611-638 گزارش خطا (۹.۸)
-- report 612-638
-### 640-674 کشوی آیکون‌های پایین کارت (V6.4.6 بند ۱۶) — همان رفتار فلش‌کارت اصطلاحات
-- closePills 643-645
-- onPill 646-650
-- toggleHardFor 651-674
-### 676-818 عمل‌ها
-- grade 677-690
-- reveal 692-698
-- setFilter 699
-- finishIfDone 701-706
-- markReadCurrent 708-712
-- nextQ 713
-- prevQ 714
-- bindRowFit 718-727
-- bind 730-790
-- applyRoute 793-800
+### 618-645 گزارش خطا (۹.۸)
+- report 619-645
+### 647-681 کشوی آیکون‌های پایین کارت (V6.4.6 بند ۱۶) — همان رفتار فلش‌کارت اصطلاحات
+- closePills 650-652
+- onPill 653-657
+- toggleHardFor 658-681
+### 683-831 عمل‌ها
+- grade 684-697
+- reveal 699-705
+- setFilter 706
+- finishIfDone 708-713
+- markReadCurrent 715-719
+- nextQ 720
+- prevQ 721
+- bindRowFit 725-734
+- bind 737-802
+- applyRoute 805-813
   متغیر: fitRO, fitFontsBound, keyBound

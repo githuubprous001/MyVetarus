@@ -17,7 +17,7 @@ import { sessKey } from '../core/study-store.js';
 import { gateBests } from '../core/progress.js';
 import { liquidColor, GATE_NEUTRAL } from '../core/liquid.js';
 import { pctFa } from '../core/fa-digits.js';
-import { ringSvg, termRingQuarters } from '../ui/shared.js';
+import { ringSvg, termRingQuarters, sessionActionsHtml } from '../ui/shared.js';
 import { navigate } from '../core/router.js';
 
 export function createSessionBar(ctx) {
@@ -53,10 +53,7 @@ async function renderSessionBar(subId) {
   return `
     <div class="session-bar">
       <div class="session-circles">${circles.join('')}</div>
-      <div class="session-actions">
-        <button class="btn sm ${appState.sessionNum === 'random' ? 'primary' : ''}" data-session="random" aria-pressed="${appState.sessionNum === 'random'}" title="تصادفی ۱۰تایی">${ic('dice', 14)}</button>
-        <button class="btn sm ${appState.sessionNum === 'all' ? 'primary' : ''}" data-session="all" aria-pressed="${appState.sessionNum === 'all'}" title="همه‌ی اصطلاحات مبحث">${ic('bookOpen', 14)}</button>
-      </div>
+      ${sessionActionsHtml(appState.sessionNum, ic, k => `data-session="${k}"`)}
       ${note}
     </div>
   `;

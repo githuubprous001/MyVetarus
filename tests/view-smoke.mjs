@@ -46,8 +46,10 @@ assert.equal((html.match(/data-act=\"session\"/g) || []).length, 2, 'سطح چا
 // فهرست: فقط ردیف‌های همان مبحث+سطح
 const sec1 = PHYSIO1_FACTS.facts.filter(f => f.sectionIndex === 1), nBasic = sec1.filter(f => f.level === 'basic').length, nChal = sec1.length - nBasic;
 v.reset(); v.applyRoute({ section: 1, level: 'challenge', mode: 'list' }); html = await v.renderFacts();
+assert.equal((html.match(/class=\"fact-row[ \"]/g) || []).length, 10, 'تسک ۷: فهرست فقط همان جلسه');
+v._S.pick = 'all'; html = await v.renderFacts();   // دکمه‌ی کتاب = کل مبحث
 assert.equal((html.match(/class=\"fact-row[ \"]/g) || []).length, nChal);
-v.applyRoute({ section: 1, level: 'basic', mode: 'list' }); html = await v.renderFacts();
+v.applyRoute({ section: 1, level: 'basic', mode: 'list' }); v._S.pick = 'all'; html = await v.renderFacts();
 assert.equal((html.match(/class=\"fact-row[ \"]/g) || []).length, nBasic); assert.equal(nBasic + nChal, 59);
 // بدون مبحث (مسیر قدیمی مرور): همه‌ی چکیده‌ها
 v.reset(); v.applyRoute({ section: null }); v.setMode('review'); html = await v.renderFacts();
@@ -82,7 +84,7 @@ assert.equal(orphan.length, 0, 'چیپ یتیم: ' + orphan);
     assert.equal(model.topics.length, 1); assert.equal(model.topics[0].factSessionsAll.length, model.topics[0].factSessions.basic.length + model.topics[0].factSessions.challenge.length);
     v.reset(); v.applyRoute({ section: 2, level: 'basic', mode: 'sessions' }); html = await v.renderFacts();
     assert.equal(v._S.section, 1, 'بخشِ عضو ← شناسه‌ی مبحث'); assert.equal((html.match(/data-act="session"/g) || []).length, model.topics[0].factSessions.basic.length);
-    v.reset(); v.applyRoute({ section: 1, level: 'basic', mode: 'list' }); html = await v.renderFacts();
+    v.reset(); v.applyRoute({ section: 1, level: 'basic', mode: 'list' }); v._S.pick = 'all'; html = await v.renderFacts();
     const nb = PHYSIO1_FACTS.facts.filter(f => f.level === 'basic').length; assert.equal((html.match(/class="fact-row[ "]/g) || []).length, nb, 'چکیده‌های پایه‌ی گروه');
     const g3 = PHYSIO1_FACTS.facts.find(f => f.sectionIndex === 3);
     v.reset(); v.openDetail(g3.id); html = await v.renderFacts(); assert.equal(v._S.section, 1); assert.equal(v._S.level, g3.level); assert.ok(html.includes('data-id="' + g3.id + '"'));

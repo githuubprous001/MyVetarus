@@ -980,7 +980,7 @@ mark { background: rgba(255,214,74,.38); color: inherit; border-radius: 4px; pad
    نازک‌تر (۳ از ۶) می‌شود تا لبه‌های زرد نوار هم دیده شود. .fact-sessions به‌جای اسکرول افقی می‌شکند (flex-wrap). */
 .fact-sessions { overflow: visible; --sm-yellow: #ffd60a; }
 .fact-sessions .session-circles { flex-wrap: wrap; gap: 14px; }
-.fact-sessions { padding-block: 10px 16px; }
+.fact-sessions { padding-block: 10px 16px; gap: 14px; }
 /* V6.5.4.13 (بند ۹): تغییر رنگ حلقه‌ی پس‌زمینه و نازک‌شدن قوس مطالعه (دو نواری که با انتخاب «وضعیت» می‌آمد) کامل برداشته شد.
    به‌جایش فقط یک نوار زرد خورشیدی دور حلقه‌ی جلسه‌های مطابق فیلتر می‌آید (.ring-match، ضخامت = ۳۰٪ ضخامت حلقه، در ringSvg). همین زرد در شب و روز. */
 .fact-sessions .session-ring { overflow: visible; }

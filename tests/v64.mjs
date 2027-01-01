@@ -1025,7 +1025,8 @@ await t('V6.4.7.17 بند ۲: کلیک دوباره روی تاس/کتاب فع�
     assert.equal(location.hash, '#study/physio1/0', 'بدون جلسه‌ی قبلی ← ۰');
   });
   const app = read('../app.js');
-  assert.ok(app.includes(`data-session="random" aria-pressed=`) && app.includes(`data-session="all" aria-pressed=`), 'aria-pressed روی هر دو دکمه');
+  const sh = read('../ui/shared.js');   // تسک ۷: دکمه‌ها مشترک اصطلاحات و چکیده‌هاست
+  assert.ok(sh.includes(`aria-pressed="${'$'}{current === key}"`) && sh.includes("b('random'") && sh.includes("b('all'") && app.includes('sessionActionsHtml(appState.sessionNum'), 'aria-pressed روی هر دو دکمه');
 });
 
 await t('V6.4.7.18: دو بخش دونات می‌چسبند؛ فاصله‌ی خط‌های کارت درس‌ها ۲۵٪ و ۳۰٪ کمتر', () => {

@@ -347,12 +347,9 @@ input, select, textarea { color: inherit; }
 
 /* ---------- Session Bar ---------- */
 .session-bar {
-  display: flex; align-items: center;
-  overflow-x: auto; 
-  scrollbar-width: none;
+  display: flex; align-items: center; flex-wrap: wrap;
 }
-.session-bar::-webkit-scrollbar { display: none; }
-.session-circles { display: flex; flex: 1; }
+.session-circles { display: contents; }
 
 .session-circle {
   position: relative;

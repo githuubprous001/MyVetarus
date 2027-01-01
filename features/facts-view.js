@@ -6,7 +6,7 @@
 import { reviewFact, toggleHard, loadFactMaps, counters, wasRevised, GRADE_LABELS, isFactDue, countDueFactsToday } from '../core/fact-srs.js';
 import { masteryLevel, MASTERY_LABELS } from '../core/srs.js';
 import { createFocusTrap } from '../ui/a11y.js';
-import { dropdownHtml, onDropdownChange, bindDropdowns, ringSvg, STUDY_COLOR, crumbHtml } from '../ui/shared.js';
+import { dropdownHtml, onDropdownChange, bindDropdowns, ringSvg, STUDY_COLOR, crumbHtml, sessionActionsHtml } from '../ui/shared.js';
 import { normFa, collectStrings, matchRanges, highlightHtml, isolateLatinHtml } from '../content/search.js';
 import { icon as ic } from '../ui/svg-icons.js';
 import { createBackToLinks } from '../ui/back-to-links.js';
@@ -37,7 +37,7 @@ export function createFactsView(ctx) {
   const { db, appState, esc, toast, render, renderEmptyState, appVersion = '', navigate = () => {}, showTermInList = null, termCardHtml = null } = ctx;
   const backLinks = typeof document !== 'undefined' ? createBackToLinks() : null;   // V6.5.4.21 (بند ۷): دکمه‌ی «بازگشت به پیوندها»
   const study = ctx.study || {};          // { getState(), reveal(session, factId), open(session, factId), sessionOfFact(subId, factId), topic(subId, section) }
-  const S = { tab: null, flipped: false, queue: [], qi: 0, level: 'basic', section: null, sessionN: null, status: 'all', hasTerms: false, q: '', pendingOpen: null, cache: null, busy: false, sheets: [], info: null, sState: null };
+  const S = { tab: null, flipped: false, queue: [], qi: 0, level: 'basic', section: null, sessionN: null, status: 'all', hasTerms: false, q: '', pick: null, rand: [], pendingOpen: null, cache: null, busy: false, sheets: [], info: null, sState: null };
 
   const subId = () => appState.currentSub;
   const facts = () => appState.facts?.facts || [];
@@ -145,7 +145,7 @@ export function createFactsView(ctx) {
   function buildQueue_() {
     const now = Date.now();
     if (S.tab === 'sessions') {
-      const sess = sessionList()[S.sessionN ?? 0];
+      const sess = S.pick ? { ids: pickIds() } : sessionList()[S.sessionN ?? 0];
       // V6.4.7.23 (بند ۱۰): «دارای اصطلاح مرتبط» و فیلتر «وضعیت» در تب جلسه‌ها هم اعمال می‌شوند (قبلاً فقط لیست/مرور فیلتر می‌شدند)
       S.queue = sess ? sess.ids.filter(id => { const f = factById(id); return f && (!S.hasTerms || (f.terms || []).length) && (S.status === 'all' || matches(f, S.status, now)); }) : [];
     } else if (S.tab === 'review') {
@@ -158,7 +158,8 @@ export function createFactsView(ctx) {
     if (!S.tab) S.tab = S.section != null ? 'sessions' : 'review';
     if (S.tab === 'sessions' && S.section == null) S.tab = 'review';
     if (!S.cache) await refresh(false);
-    if (S.tab === 'sessions' && S.sessionN == null) {
+    if (S.pendingOpen) { const k = sessionList().findIndex(s => s.ids.includes(S.pendingOpen)); if (k >= 0) { S.sessionN = k; S.pick = null; } }
+    if (S.tab !== 'review' && S.sessionN == null) {
       const list = sessionList(); const st = S.sState;
       const firstUndone = list.findIndex(s => !(st?.sessions.has(`fact::${s.subId}::${s.key}`)));
       S.sessionN = firstUndone >= 0 ? firstUndone : 0;
@@ -170,8 +171,9 @@ export function createFactsView(ctx) {
     return `#/facts/${subId()}/s${S.section}/${S.level}/${S.tab || 'sessions'}${S.tab === 'sessions' && S.sessionN != null ? '/' + S.sessionN : ''}`;
   };
   const syncUrl = () => { try { history.replaceState(null, '', urlFor()); } catch {} };
-  const currentSession = () => (S.tab === 'sessions' ? sessionList()[S.sessionN ?? 0] : null);
-  const sessionFor = fid => S.tab === 'sessions' ? currentSession() : (study.sessionOfFact ? study.sessionOfFact(subId(), fid) : null);
+  const currentSession = () => (S.tab === 'sessions' && !S.pick ? sessionList()[S.sessionN ?? 0] : null);
+  const pickIds = () => S.pick === 'random' ? S.rand : sessionList().flatMap(s => s.ids);
+  const sessionFor = fid => S.tab === 'sessions' ? (S.pick ? sessionList().find(s => s.ids.includes(fid)) : currentSession()) : (study.sessionOfFact ? study.sessionOfFact(subId(), fid) : null);
 
   // ---------- تب‌ها (برای سازگاری؛ رابط جدید از پنجره‌ی درس استفاده می‌کند) ----------
   function tabs(active) {
@@ -239,7 +241,9 @@ export function createFactsView(ctx) {
     const modes = (S.section != null ? [['sessions', 'جلسه‌ها']] : []).concat([['review', 'مرور'], ['list', 'لیست']]);
     const counts = statusCounts();
     const dd = dropdownHtml({ id: 'factStatus', value: S.status, label: 'وضعیت', options: STATUS_ORDER.map(k => ({ value: k, label: STATUS_LABEL[k], count: counts[k] })) });
+    const bar = (S.section != null && S.tab !== 'review') ? sessionBar() : '';
     return `${back}
+      ${bar}
       ${levelTabs}
       <div class="fact-mode" role="tablist" aria-label="حالت مطالعه">${modes.map(([k, l]) => `<button class="btn sm ${S.tab === k ? 'primary' : ''}" role="tab" aria-selected="${S.tab === k}" data-act="tab" data-tab="${k}">${l}</button>`).join('')}</div>
       <div class="fact-filters"><div class="fact-dd">${dd}</div>
@@ -262,8 +266,8 @@ export function createFactsView(ctx) {
     return `<div class="session-bar fact-sessions"><div class="session-circles" role="group" aria-label="جلسه‌های چکیده">${list.map((s, i) => {
       const done = !!S.sState?.sessions.has(`fact::${s.subId}::${s.key}`);
       const mc = sessionMatchCount(s, now);
-      return `<button type="button" class="session-circle ${S.sessionN === i ? 'active' : ''}${mc ? ' has-match' : ''}" data-act="session" data-n="${i}" data-match="${mc}" aria-label="${sessionAria(i, done, mc)}" aria-pressed="${S.sessionN === i}">${ringSvg([{ color: STUDY_COLOR, filled: done }], {})}<span class="session-num">${i + 1}</span></button>`;
-    }).join('')}</div></div>`;
+      return `<button type="button" class="session-circle ${!S.pick && S.sessionN === i ? 'active' : ''}${mc ? ' has-match' : ''}" data-act="session" data-n="${i}" data-match="${mc}" aria-label="${sessionAria(i, done, mc)}" aria-pressed="${!S.pick && S.sessionN === i}">${ringSvg([{ color: STUDY_COLOR, filled: done }], {})}<span class="session-num">${i + 1}</span></button>`;
+    }).join('')}</div>${sessionActionsHtml(S.pick, ic, k => `data-act="pick" data-pick="${k}"`)}</div>`;
   }
   // به‌روزرسانی جا‌به‌جا (بدون ساخت دوباره‌ی صفحه): مثلاً بعد از علامت «سخت» وقتی فیلتر «دشوار» فعال است
   function syncSessionMarks() {
@@ -278,19 +282,18 @@ export function createFactsView(ctx) {
 
   function sessionHtml() {
     const c = S.cache.counters;
-    const bar = S.tab === 'sessions' ? sessionBar() : '';
     if (!S.queue.length) {
       if (S.tab === 'review') {
         const nextDue = Math.min(...[...S.cache.mastery.values()].map(m => m.nextReview).filter(n => n > Date.now()), Infinity);
         const when = Number.isFinite(nextDue) ? `مرور بعدی: ${new Date(nextDue).toLocaleString('fa-IR', { dateStyle: 'short', timeStyle: 'short' })}` : '';
         return renderEmptyState({ icon: 'check', title: 'هیچ کارتی سررسید نیست 🎉', description: when });
       }
-      if (S.tab === 'sessions' && (S.hasTerms || S.status !== 'all')) return bar + renderEmptyState({ icon: 'inbox', title: 'در این جلسه چکیده‌ای با این فیلتر نیست', description: 'وضعیت یا تیک «دارای اصطلاح مرتبط» را تغییر بده یا جلسه‌ی دیگری را انتخاب کن.' });
-      return bar + renderEmptyState({ icon: 'check', title: 'چکیده‌ای برای نمایش نیست', description: 'سطح یا مبحث دیگری را امتحان کن.' });
+      if (S.tab === 'sessions' && (S.hasTerms || S.status !== 'all')) return renderEmptyState({ icon: 'inbox', title: 'در این جلسه چکیده‌ای با این فیلتر نیست', description: 'وضعیت یا تیک «دارای اصطلاح مرتبط» را تغییر بده یا جلسه‌ی دیگری را انتخاب کن.' });
+      return renderEmptyState({ icon: 'check', title: 'چکیده‌ای برای نمایش نیست', description: 'سطح یا مبحث دیگری را امتحان کن.' });
     }
-    if (S.qi >= S.queue.length) return bar + doneHtml();
+    if (S.qi >= S.queue.length) return doneHtml();
     const f = factById(S.queue[S.qi]); const st = S.cache.states.get(f.id);
-    return `${bar}<div class="flashcard-progress" aria-live="polite">
+    return `<div class="flashcard-progress" aria-live="polite">
         <span>${S.qi + 1} از ${S.queue.length}</span>
         <div class="flashcard-progress-bar">
           <div class="flashcard-progress-fill" style="width:${((S.qi + 1) / S.queue.length * 100)}%"></div>
@@ -309,10 +312,10 @@ export function createFactsView(ctx) {
   }
   function doneHtml() {
     const sess = currentSession(); const done = sess && S.sState?.sessions.has(`fact::${sess.subId}::${sess.key}`);
-    const hasNext = S.tab === 'sessions' && S.sessionN + 1 < sessionList().length;
+    const hasNext = S.tab === 'sessions' && !S.pick && S.sessionN + 1 < sessionList().length;
     return `<div class="session-complete-card"><div class="session-complete-icon">✔</div>
       <h3>${done ? 'این جلسه مطالعه‌شده ثبت شد' : 'مرور این صف تمام شد'}</h3>
-      <p>${S.tab === 'sessions' && !done ? ((S.hasTerms || S.status !== 'all') ? 'فقط چکیده‌های مطابق فیلتر نمایش داده شد؛ فیلتر را بردار تا کل جلسه ثبت شود.' : 'این جلسه هنوز ثبت نشده است؛ دوباره امتحان کن.') : 'نمره‌هایی که دادی مرور بعدی را تنظیم کردند.'}</p>
+      <p>${S.tab === 'sessions' && !S.pick && !done ? ((S.hasTerms || S.status !== 'all') ? 'فقط چکیده‌های مطابق فیلتر نمایش داده شد؛ فیلتر را بردار تا کل جلسه ثبت شود.' : 'این جلسه هنوز ثبت نشده است؛ دوباره امتحان کن.') : 'نمره‌هایی که دادی مرور بعدی را تنظیم کردند.'}</p>
       <div class="session-complete-actions">${hasNext ? `<button class="btn primary lg" data-act="session" data-n="${S.sessionN + 1}">جلسه‌ی بعد</button>` : ''}<button class="btn ghost" data-act="restart">شروع دوباره</button></div></div>`;
   }
 
@@ -354,13 +357,17 @@ export function createFactsView(ctx) {
   function resultsHtml() {
     const q = normFa(S.q); const inScope = new Map(scope().filter(f => factMatches(f, q)).map(f => [f.id, f]));
     const opened = S.sState?.opened;
-    const groups = S.info ? sessionList() : [{ key: null, ids: [...inScope.keys()], n: 0 }];
+    // فهرست فقط جلسه‌ی انتخاب‌شده است؛ کتاب = همه‌ی جلسه‌ها، تاس = ۱۰ تصادفی؛ جستجو همیشه کل مبحث را می‌گردد
+    const groups = !S.info ? [{ key: null, ids: [...inScope.keys()], n: 0 }]
+      : (q || S.pick === 'all') ? sessionList()
+      : S.pick === 'random' ? [{ key: null, ids: S.rand, n: 0, title: 'تصادفی ۱۰تایی' }]
+      : sessionList().slice(S.sessionN ?? 0, (S.sessionN ?? 0) + 1);
     let total = 0;
     const html = groups.map(g => {
       const rows = g.ids.filter(id => inScope.has(id)); if (!rows.length) return ''; total += rows.length;
       const op = g.ids.filter(id => opened?.has(`fact::${subId()}::${id}`)).length;
       const done = g.key && S.sState?.sessions.has(`fact::${g.subId}::${g.key}`);
-      return `${g.key ? `<h2 class="list-group">جلسه ${g.n + 1} <small class="lg-count">${op} از ${g.ids.length} باز شده</small>${done ? '<small class="lg-done"><span class="lg-tick" aria-hidden="true">✔</span>مطالعه‌شده</small>' : ''}</h2>` : ''}
+      return `${g.key ? `<h2 class="list-group">جلسه ${g.n + 1} <small class="lg-count">${op} از ${g.ids.length} باز شده</small>${done ? '<small class="lg-done"><span class="lg-tick" aria-hidden="true">✔</span>مطالعه‌شده</small>' : ''}</h2>` : g.title ? `<h2 class="list-group">${g.title}</h2>` : ''}
         <ul class="fact-rows">${rows.map(id => { const f = inScope.get(id); const lv = masteryLevel(S.cache.mastery.get(f.id)); const isOp = opened?.has(`fact::${subId()}::${f.id}`); const isHard = !!S.cache.states.get(f.id)?.isHard;
           const sub = S.q ? subLine(f, S.q) : '';   // V6.4.7.34: خط دوم (فقط وقتی انطباق بیرون از سؤال است)
           return `<li><button class="fact-row${isOp ? ' is-opened' : ''}${sub ? ' has-sub' : ''}" data-act="open" data-id="${esc(f.id)}" aria-label="${esc(f.q)}${isOp ? ' — باز شده' : ''}${isHard ? ' — سخت' : ''}">
@@ -696,7 +703,7 @@ export function createFactsView(ctx) {
     try { if (sess && study.reveal) { const r = await study.reveal(sess, fid); S.sState = await study.getState(); if (r?.newlyCompleted) toast('این جلسه مطالعه‌شده ثبت شد ✔', 'success'); } } catch (e) { console.error(e); }
     await render({ keepScroll: true }); document.querySelector('.fact-grades .btn')?.focus({ preventScroll: true });
   }
-  async function setFilter(k, v) { S[k] = v; if (k === 'level') { S.sessionN = null; } await refresh(true); if (k === 'level' && S.tab === 'sessions') { await ensureTab(); buildQueue_(); } syncUrl(); await render(); }
+  async function setFilter(k, v) { S[k] = v; if (k === 'level') { S.sessionN = null; S.pick = null; } await refresh(true); if (k === 'level' && S.tab === 'sessions') { await ensureTab(); buildQueue_(); } syncUrl(); await render(); }
   // V6.4.7.6: تمام کردن چکیده‌های یک جلسه (رسیدن به صفحه‌ی پایان) در تب «جلسه‌ها» جلسه را مطالعه‌شده ثبت می‌کند، چه جواب‌ها باز شده باشند چه نه
   async function finishIfDone() {
     if (S.tab !== 'sessions' || !S.queue.length || S.qi < S.queue.length) return;
@@ -740,9 +747,14 @@ export function createFactsView(ctx) {
       else if (a === 'pill') onPill(el);
       else if (a === 'restart') { S.qi = 0; S.flipped = false; await render(); }
       else if (a === 'hardtoggle') { const f = factById(S.queue[S.qi]); await toggleHard(db, subId(), f); await refresh(false); await render({ keepScroll: true }); }
-      else if (a === 'tab') { S.tab = el.dataset.tab; if (S.tab === 'sessions') S.sessionN = null; await refresh(true); await ensureTab(); buildQueue_(); syncUrl(); await render(); }
+      else if (a === 'tab') { S.tab = el.dataset.tab; await refresh(true); await ensureTab(); buildQueue_(); syncUrl(); await render(); }
       else if (a === 'level') await setFilter('level', el.dataset.level);
-      else if (a === 'session') { S.sessionN = +el.dataset.n; await refresh(true); syncUrl(); await render(); }
+      else if (a === 'session') { S.sessionN = +el.dataset.n; S.pick = null; await refresh(true); syncUrl(); await render({ keepScroll: true }); }
+      else if (a === 'pick') {   // کلیک دوباره روی دکمه‌ی فعال ← برگشت به همان جلسه
+        S.pick = S.pick === el.dataset.pick ? null : el.dataset.pick;
+        if (S.pick === 'random') S.rand = sessionList().flatMap(s => s.ids).map(id => [Math.random(), id]).sort((a, b) => a[0] - b[0]).slice(0, SESSION_SIZE).map(x => x[1]);
+        await refresh(true); syncUrl(); await render({ keepScroll: true });
+      }
       else if (a === 'open') {
         const id = el.dataset.id, f = factById(id); if (!f) return;
         const sess = S.info ? sessionList().find(s => s.ids.includes(id)) : (study.sessionOfFact ? study.sessionOfFact(subId(), id) : null);
@@ -794,6 +806,7 @@ export function createFactsView(ctx) {
     const lv = section == null ? 'all' : (level === 'challenge' ? 'challenge' : 'basic');   // سطحِ نامعتبر (مثل «any» در پیوندهای V6.5.x) ← پایه
     const changed = section !== S.section || (level && lv !== S.level);
     S.section = section; S.level = lv;
+    if (changed) S.pick = null;
     if (mode && ['sessions', 'review', 'list'].includes(mode)) S.tab = mode;
     S.sessionN = Number.isFinite(sessionN) ? sessionN : (changed ? null : S.sessionN);
     S.queue = []; S.cache = null; S.flipped = false;
@@ -801,7 +814,7 @@ export function createFactsView(ctx) {
 
   return {
     renderFacts, bind, renderTabsFor, openSheet, closeSheets, report,
-    reset() { closeSheets(); closeFull(); S.cache = null; S.queue = []; S.qi = 0; S.flipped = false; S.pendingOpen = null; S.q = ''; S.tab = null; S.level = 'basic'; S.section = null; S.sessionN = null; S.status = 'all'; S.hasTerms = false; S.info = null; },
+    reset() { closeSheets(); closeFull(); S.cache = null; S.queue = []; S.qi = 0; S.flipped = false; S.pendingOpen = null; S.q = ''; S.tab = null; S.level = 'basic'; S.section = null; S.sessionN = null; S.status = 'all'; S.hasTerms = false; S.info = null; S.pick = null; },
     applyRoute,
     clearFilters() { S.status = 'all'; S.hasTerms = false; S.q = ''; S.queue = []; },   // «مرور چکیده‌ها»ی خانه باید همان کارت‌هایی را باز کند که خانه شمرده
     // نشانی قدیمیِ «#/facts/<sub>/<factId>»: صفحه‌ی جدا برای چکیده حذف شد؛ مثل «مشاهده کامل چکیده» به لیست‌ِ مبحث و بازشدن همان چکیده می‌رود

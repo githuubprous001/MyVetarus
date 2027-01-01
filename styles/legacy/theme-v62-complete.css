@@ -215,7 +215,7 @@ input, select, textarea { color: var(--text); }
 .session-circle .session-num { color: var(--text-2); font-size: 12px; }
 .session-circle.active .session-num { color: #e6d8ff; }
 .session-ring { opacity: .86; }
-.session-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.session-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-inline-start: auto; }
 .cards-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,320px),1fr)); gap: 14px; }
 .term-card { padding: 18px; border-radius: 22px; gap: 0; transition: transform .18s var(--aurora-ease),border-color .18s,box-shadow .18s; }
 .term-card:hover { transform: translateY(-2px); border-color: var(--aurora-line-strong); }
