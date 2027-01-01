@@ -93,8 +93,10 @@ for mobile, theme, tag in ((True, 'dark', 'mobile/dark'), (True, 'light', 'mobil
         ok(not any(g['match'] for g in base) and all(YELLOW not in g['strokes'] for g in base), f'{T}: no yellow without a filter ({len(base)} circles)')
         base_w = base[0]['widths']
         # یک چکیده «سخت» ← فقط یک جلسه مطابق
+        # از تسک ۷ فهرست فقط همان جلسه را نشان می‌دهد: همان چکیده‌ی ۳۵ام = ردیف ۵ام جلسه‌ی ۴
+        p.goto(s.base + '/index.html#/facts/physio1/s1/basic/sessions/3'); p.wait_for_selector('.fact-sessions .session-circle'); p.wait_for_timeout(500)
         p.goto(s.base + '/index.html#/facts/physio1/s1/basic/list'); p.wait_for_selector('.fact-results .fact-row'); p.wait_for_timeout(500)
-        p.click('.fact-results .fact-row >> nth=34'); p.wait_for_selector('[data-sheet=full]'); p.wait_for_timeout(400)
+        p.click('.fact-results .fact-row >> nth=4'); p.wait_for_selector('[data-sheet=full]'); p.wait_for_timeout(400)
         p.click('.sheet .fc-hard'); p.wait_for_timeout(250); p.click('.sheet .fc-hard'); p.wait_for_timeout(700)
         p.keyboard.press('Escape'); p.wait_for_timeout(300)
         p.goto(s.base + '/index.html#/facts/physio1/s1/basic/sessions/0'); p.wait_for_selector('.fact-sessions .session-circle'); p.wait_for_timeout(700)
