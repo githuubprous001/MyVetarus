@@ -44,6 +44,7 @@ function renderCard(t, s, opts = {}) {   // opts.sheet (V6.5.4.15): کارت د�
   } else {
     badgesHtml = `<div class="card-badges">${typeBadge}${phraseBadge}${gateBadge}${hardBadge}${problemBadge}</div>`;
   }
+  const codeHtml = t.id ? `<span class="fact-id">${esc(t.id)}</span>` : '';   // کد اصطلاح (تسک ۵)، هم‌شکل کد چکیده
   const mnemonic = t.mnemonic ? `<div class="card-section"><div class="card-section-label">لنگر</div><div class="mnemonic">${esc(t.mnemonic)}</div></div>` : '';
   return `
     <div class="term-card ${s.isHard ? 'is-hard' : ''} ${s.isProblem ? 'is-problem' : ''}" data-term="${safeEn}">
@@ -69,10 +70,11 @@ function renderCard(t, s, opts = {}) {   // opts.sheet (V6.5.4.15): کارت د�
         ${t.usage ? termMeaningHtml(t, termMap, opts.full ? { skipMainWhenDef: true } : {}) : ''}
       </div>
       ${mnemonic}
-      ${opts.sheet ? '' : `<div class="card-section" style="font-size:var(--fs-2xs);color:var(--text-3);display:flex;gap:var(--s-3);flex-wrap:wrap">
+      <div class="card-section" style="font-size:var(--fs-2xs);color:var(--text-3);display:flex;gap:var(--s-3);flex-wrap:wrap">${opts.sheet ? '' : `
         <span>مرور: ${s.reviewCount || 0}</span>
-        <span>آخرین: ${fmtDate(s.lastReview)}</span>
-      </div>`}
+        <span>آخرین: ${fmtDate(s.lastReview)}</span>`}
+        ${codeHtml}
+      </div>
       ${opts.sheet ? '' : opts.full
         ? `<div class="fc-bottom-row term-full-tools">${fcToolsHtml(t, s).replace('data-pronounce-btn=', 'data-tf-speak=')}</div>`
         : `<div class="card-actions">

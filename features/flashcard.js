@@ -144,7 +144,7 @@ async function renderFlashcardView(terms, stateMap) {
           <div class="term-fa">${esc(term.fa)}</div>
           ${usageWrapped ? `<div class="flashcard-usage">${usageWrapped}</div>${termMeaningHtml(term, termMap, { skipMainWhenDef: true })}` : ''}
           ${term.mnemonic ? `<div class="flashcard-mnemonic">${esc(term.mnemonic)}</div>` : ''}
-          <div class="fc-bottom-row"><span class="fc-labels" dir="ltr"><span class="badge ${term.type}" title="${esc(tooltips[term.type] || '')}">${labels[term.type] || term.type}</span>${s.isProblem ? `<span class="badge problem" title="این اصطلاح مشکل‌دار است (چند بار غلط جواب داده شده)">${ic('alertTriangle', 10)} مشکل‌دار</span>` : ''}</span>${fcToolsHtml(term, s)}</div>
+          <div class="fc-bottom-row"><span class="fc-labels" dir="ltr"><span class="badge ${term.type}" title="${esc(tooltips[term.type] || '')}">${labels[term.type] || term.type}</span>${s.isProblem ? `<span class="badge problem" title="این اصطلاح مشکل‌دار است (چند بار غلط جواب داده شده)">${ic('alertTriangle', 10)} مشکل‌دار</span>` : ''}${term.id ? `<span class="fact-id">${esc(term.id)}</span>` : ''}</span>${fcToolsHtml(term, s)}</div>
         </div>
       </div>
       <div class="flashcard-actions">
@@ -183,7 +183,7 @@ function renderListView(terms, stateMap, sst) {
       const isOp = sst.opened.has(`term::${appState.currentSub}::${t.id}`);
       const st = stateMap[tk(appState.currentSub, t.en)];
       return `<li><button type="button" class="term-row${isOp ? ' is-opened' : ''}" data-term-open="${esc(t.id)}" aria-label="${esc(t.en)} — ${esc(t.fa)}${isOp ? ' — باز شده' : ''}">
-        <span class="term-row-tags" dir="rtl">${st?.isHard ? `<span class="term-row-hard" title="سخت">${ic('flag', 13)}</span>` : ''}<span class="badge ${t.type}">${labels[t.type] || t.type}</span></span>
+        <span class="term-row-tags" dir="rtl">${st?.isHard ? `<span class="term-row-hard" title="سخت">${ic('flag', 13)}</span>` : ''}<span class="badge ${t.type}">${labels[t.type] || t.type}</span><span class="fact-id">${esc(t.id)}</span></span>
         <span class="term-row-en" dir="ltr">${esc(t.en)}</span>
         <span class="term-row-fa">${esc(t.fa)}</span></button></li>`;
     }).join('')}</ul>`;

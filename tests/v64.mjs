@@ -570,7 +570,7 @@ await t('V6.4.7 بندهای ۸–۱۲: سه آیکون پایین-راست؛ ک
   // ۱۱: برچسب پشت کارت هم‌ردیف آیکون‌ها، سمت چپ؛ دیگر بالای کارت نیست
   const view = app.slice(app.indexOf('async function renderFlashcardView'), app.indexOf('function renderListView'));
   // V6.4.7.34 (بند ۱۲): گروه برچسب‌ها = «مشکل‌دار» (فقط اگر مشکل‌دار است، سمت چپ) + برچسب نوع؛ هنوز قبل از آیکون‌ها در همان ردیف
-  assert.ok(view.includes('<div class="fc-bottom-row"><span class="fc-labels" dir="ltr"><span class="badge ${term.type}"') && /<\/span>\$\{s\.isProblem \? `[^`]*` : ''\}<\/span>\$\{fcToolsHtml\(term, s\)\}<\/div>/.test(view), 'برچسب‌ها قبل از آیکون‌ها در یک ردیف');
+  assert.ok(view.includes('<div class="fc-bottom-row"><span class="fc-labels" dir="ltr"><span class="badge ${term.type}"') && /<\/span>\$\{s\.isProblem \? `[^`]*` : ''\}\$\{term\.id \? `[^`]*` : ''\}<\/span>\$\{fcToolsHtml\(term, s\)\}<\/div>/.test(view), 'برچسب‌ها قبل از آیکون‌ها در یک ردیف');
   assert.ok(!view.includes('fc-type-row') && (view.match(/class="badge/g) || []).length === 2, 'برچسب نوع + برچسب مشکل‌دار؛ بالای کارت نیست');
   assert.match(blk, /\.flashcard-back \.fc-bottom-row \{[^}]*margin-top: auto[^}]*direction: ltr/, 'ردیف ته کارت، ltr (برچسب = چپ)');
   // ۱۰
@@ -1797,7 +1797,7 @@ await t('V6.5.4.15: مردمک چشم ×۳ سریع‌تر (۳s ← ۱s) و فق
 });
 await t('V6.5.4.15: چیپ اصطلاح در پنجره‌ی چکیده ← کارت اصطلاح (opts.sheet) با «مشاهده کامل اصطلاح»', () => {
   const app = read('../app.js'), fv = read('../features/facts-view.js'), css = read('../styles/legacy/theme-v64.css');
-  assert.ok(app.includes("if (opts.sheet) opts = { ...opts, full: true };") && app.includes('${opts.sheet ? \'\' : `<div class="card-section" style="font-size:var(--fs-2xs)'), 'کادر مرور/آخرین در پنجره‌ی چکیده نیست');
+  assert.ok(app.includes("if (opts.sheet) opts = { ...opts, full: true };") && app.includes('flex-wrap:wrap">${opts.sheet ? \'\' : `\n        <span>مرور:'), 'کادر مرور/آخرین در پنجره‌ی چکیده نیست');
   assert.ok(app.includes("${opts.sheet ? '' : opts.full"), 'سه دکمه‌ی پایین در پنجره‌ی چکیده نیست');
   assert.ok(app.includes('termCardHtml: async id =>') && app.includes('{ sheet: true }'), 'ctx.termCardHtml');
   assert.ok(fv.includes("openSheet('termcard', ch.dataset.term)") && fv.includes("else if (e2.kind === 'termcard') { armBack(snap,") && fv.includes('goTerm(e2.id); }'), 'کلیک چیپ و دکمه‌ی کامل');
@@ -1943,4 +1943,10 @@ await t('V6.5.4.22: هیچ focus() بدون preventScroll در کد رابط ن�
 await t('V6.5.4.22: قانون دائمی مستند است و تست e2e در make e2e', () => {
   assert.ok(read('../docs/RULES-NO-SCROLL-JUMP.md').includes('preventScroll'));
   assert.ok(read('../Makefile').includes('tests/e2e/v654522.py'));
+});
+await t('تسک ۵: کارت اصطلاح کد خودش را در هر سه حالت (عادی، کامل، پنجره‌ی چکیده) نشان می‌دهد', async () => {
+  const { createCard } = await import('../features/card.js');
+  const { renderCard } = createCard({ buildTermMap: () => new Map(), esc: x => String(x ?? ''), fcToolsHtml: () => '', fmtDate: () => '-', ic: () => '', termMeaningHtml: () => '', wrapUsage: () => '' });
+  for (const opts of [{}, { full: true }, { sheet: true }])
+    assert.match(renderCard({ id: 'Phy-T001', en: 'Diffusion', fa: 'انتشار', type: 'semi' }, {}, opts), /<span class="fact-id">Phy-T001<\/span>/, JSON.stringify(opts));
 });
