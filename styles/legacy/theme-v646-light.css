@@ -334,6 +334,7 @@
 :root[data-theme="light"] .session-circle.active .session-num { color: var(--accent); }
 :root[data-theme="light"] .session-ring { opacity: 1; }
 :root[data-theme="light"] .gate-chip { background: color-mix(in srgb, var(--gc, #888) 10%, #fff); color: var(--text); }
+:root[data-theme="light"] .gate-chip[data-scored] { background: color-mix(in srgb, var(--gc) 30%, white); }
 :root[data-theme="light"] .gate-chip .gc-name { color: var(--text); }
 :root[data-theme="light"] .gate-chip .gc-pct { color: var(--text-2); }
 

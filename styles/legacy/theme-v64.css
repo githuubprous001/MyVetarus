@@ -72,6 +72,7 @@ button.liquid:focus-visible { outline: 2px solid var(--accent); outline-offset: 
 .gate-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 99px; font-size: 11px; border: 1px solid var(--gc, var(--border)); background: color-mix(in srgb, var(--gc, #888) 14%, transparent); color: var(--text); }
 .gate-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--gc, #888); }
 /* V6.4.3: «گیت n | ٪درصد» بدون هیچ متنی بعد از درصد؛ فاصله‌ی «گیت n» تا درصد بیشتر از فاصله‌ی معمول (۶px + ۱۰px) */
+.gate-chip[data-scored] { background: color-mix(in srgb, var(--gc) 45%, transparent); }
 .gate-chip .gc-name { font-weight: 800; }
 .gate-chip .gc-pct { margin-inline-start: 10px; font-weight: 700; }
 .session-bar { flex-wrap: wrap; }

@@ -12,6 +12,7 @@
 // ============================================================
 
 
+import { passedGateCount } from '../core/progress.js';
 export function createCard(ctx) {
   const { buildTermMap, esc, fcToolsHtml, fmtDate, ic, termMeaningHtml, wrapUsage } = ctx;
 function renderCard(t, s, opts = {}) {   // opts.sheet (V6.5.4.15): کارت داخل پنجره‌ی چکیده‌ی مرتبط — مثل opts.full ولی بدون کادر «مرور/آخرین» و بدون سه دکمه‌ی پایین؛ opts.full (V6.4.7.25): نسخه‌ی پنجره‌ی لیست اصطلاحات — بدون بلندگو/سخت بالا؛ ردیف ابزار فلش‌کارت پایین کارت
@@ -26,12 +27,10 @@ function renderCard(t, s, opts = {}) {   // opts.sheet (V6.5.4.15): کارت د�
   };
   const termMap = buildTermMap();
   const usageWrapped = wrapUsage(t.usage || '', t.dict || {}, termMap, t.en, t.fa, t.contextMeaning);
-  const gateCount = (s.gate || []).length;
-  const gateBadge = gateCount >= 3
-    ? `<span class="badge consolidated">${ic('checkCircle', 10)} تثبیت</span>`
-    : gateCount >= 1
-      ? `<span class="badge gate">گیت ${gateCount}/۳</span>`
-      : '';
+  const gateCount = passedGateCount(s);
+  const gateBadge = gateCount >= 1
+    ? `<span class="badge ${gateCount >= 3 ? 'consolidated' : 'gate'}">${gateCount >= 3 ? ic('checkCircle', 10) + ' ' : ''}گیت ${'۱۲۳'[gateCount - 1]}/۳</span>`
+    : '';
   const hardBadge = s.isHard ? `<span class="badge hard">${ic('flag', 10)} سخت</span>` : '';
   const problemBadge = s.isProblem ? `<span class="badge problem">${ic('alertTriangle', 10)} مشکل‌دار</span>` : '';
   const phraseBadge = t.isPhrase ? `<span class="badge phrase">فعل مرکب</span>` : '';

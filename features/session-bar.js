@@ -15,7 +15,7 @@
 import { db } from '../core/db.js';
 import { sessKey } from '../core/study-store.js';
 import { gateBests } from '../core/progress.js';
-import { gateColor } from '../core/liquid.js';
+import { liquidColor, GATE_NEUTRAL } from '../core/liquid.js';
 import { pctFa } from '../core/fa-digits.js';
 import { ringSvg, termRingQuarters } from '../ui/shared.js';
 import { navigate } from '../core/router.js';
@@ -46,9 +46,9 @@ async function renderSessionBar(subId) {
   });
   const act = rows.find(r => r.sObj.sessionNum === appState.sessionNum);
   const note = act ? `<div class="gate-note" role="status">${['gate1', 'gate2', 'gate3'].map(k => {
-    const b = act.bests[k].best; const col = gateColor(b);
+    const b = act.bests[k].best; const col = b === null ? GATE_NEUTRAL : liquidColor(b / 100);   // همان طیف نوار مبحث‌ها
     // V6.4.3: بعد از درصد هیچ متنی نیست؛ فاصله‌ی «گیت n» تا درصد بیشتر (.gc-pct در theme-v64.css)
-    return `<span class="gate-chip" style="--gc:${col}"><i></i><b class="gc-name">${GN[k]}</b>${b === null ? ' اجرا نشده' : `<span class="gc-pct">${pctFa(Math.round(b))}</span>`}</span>`;
+    return `<span class="gate-chip" ${b === null ? '' : 'data-scored '}style="--gc:${col}"><i></i><b class="gc-name">${GN[k]}</b>${b === null ? ' اجرا نشده' : `<span class="gc-pct">${pctFa(Math.round(b))}</span>`}</span>`;
   }).join('')}</div>` : '';
   return `
     <div class="session-bar">

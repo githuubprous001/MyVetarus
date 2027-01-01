@@ -6,6 +6,7 @@
 - **SHA آخرین commit قدم:** `0aaa6d8`
 - **تسک و قدم جاری:** تسک ۱۱
 - **نقشه‌ی تسک ۱۱:** قدم ۱: `features/quiz-logic.js` تا «پایان» چیزی در SRS/فعالیت ننویسد (اعمال SRS در `finalizeSession`)؛ دور تمام‌نشده با پرچم `draft` و در خروج یا اجرای بعدی برنامه پاک شود؛ خروج با تغییر مسیر (`features/renderer.js`) هم بدون ذخیره. قدم ۲: کج‌شدن آیکون دراپ‌داون آزمون فقط وقتی باز است (`.qz-ico`). تست: `tests/e2e/v65483.py`
+- **نقشه‌ی تسک ۴:** فیلد افزودنی `gatesPassed` در `states`؛ برچسب «گیت n/۳»؛ کل کادر درصد با `liquidColor`
 - **فایل‌های تغییرکرده:** `features/renderer.js`، `features/quiz.js`، `tests/e2e/smoke.py`
 - **تست‌های اجراشده:** `make build`، `make index`، `make test`؛ `smoke,v64` روی Actions
 - **آخرین Actions:** `53059340229` سبز (`0aaa6d8`)

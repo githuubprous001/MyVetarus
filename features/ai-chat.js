@@ -33,6 +33,7 @@ import { loadLessonContent } from '../content/loader.js';
 import { masteryLevel } from '../core/srs.js';
 import { renderMarkdown } from '../ui/markdown.js';
 import { db } from '../core/db.js';
+import { passedGateCount } from '../core/progress.js';
 
 export function createAIChat(ctx) {
   const { $, $$, aiAddChat, aiClearChat, aiGet, aiGetAllChat, aiSet, API_URL, appState, closeModal, computeAchievements, computeLessonProgress, computeStreak, contentDeps, countDueToday, currentTerms, DEV_MODE, esc, findSub, getAllMastery, getAllStates, getDueTerms, ic, logActivity, MODEL_FALLBACK, openModalWithFocus, shownCourses, showStatus, tk, updateState } = ctx;
@@ -88,7 +89,7 @@ async function buildAIContext(question) {
   }
   if (info) {
     const subStates = (await getAllStates()).filter(s => s.subId === appState.currentSub);
-    const consolidated = subStates.filter(s => (s.gate || []).length >= 3).length;
+    const consolidated = subStates.filter(s => passedGateCount(s) >= 3).length;
     return `درس: ${info.sub.name}\nکل: ${terms.length}\nتثبیت‌شده: ${consolidated}`;
   }
   return `هنوز درسی انتخاب نشده.`;

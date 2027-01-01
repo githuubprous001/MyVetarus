@@ -144,4 +144,7 @@ export function gateBests(quizSessions, subId, sessionNum) {
   return out;
 }
 
+// گیت‌هایی (از ۳) که اصطلاح دست‌کم یک بار در آن‌ها درست پاسخ داده شده؛ s.gate تاریخ روزهاست، نه شماره‌ی گیت
+export const passedGateCount = s => (s?.gatesPassed ? s.gatesPassed.length : Math.min((s?.gate || []).length, 1));
+
 export { liquidColor, pct };

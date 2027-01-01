@@ -19,6 +19,8 @@
 //   روی دکمه‌های چکیده‌ی نتیجه؛ هیچ listener سطح ماژول/سراسری ندارد.
 // ============================================================
 
+import { passedGateCount } from '../core/progress.js';
+
 export function createSearch(ctx) {
   const { $, $$, appState, bindCardActions, currentTerms, db, esc, factsView, getAllStates, getNumSessions, renderCard, renderEmptyState, searchFacts, sessLbl, termSessionNum, tk } = ctx;
 async function renderSearch() {
@@ -135,7 +137,7 @@ async function runSearch() {
     if (sessionIdxFrom >= 0) {
       if (termSessionNum(appState.currentSub, t.id) !== sessionIdxFrom) return false;
     }
-    const g = s.gate?.length || 0;
+    const g = passedGateCount(s);
     if (gateF === '0' && g !== 0) return false;
     if (gateF === '1' && (g < 1 || g >= 3)) return false;
     if (gateF === '3' && g < 3) return false;

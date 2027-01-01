@@ -175,6 +175,10 @@ async function finalizeSession() {
       for (const d of info.dates) gate.add(d);
       const patch = { gate: [...gate], lastReview: Math.max(st.lastReview || 0, info.lastTs), reviewCount: (st.reviewCount || 0) + info.correct + info.wrong };
       const allSubAnswers = await db.answers.where('subId').equals(appState.currentSub).toArray();
+      // افزودنی: شماره‌ی گیت‌های قبول‌شده (از همه‌ی پاسخ‌های ثبت‌شده‌ی این اصطلاح) برای برچسب «گیت n/۳»
+      const passed = new Set(st.gatesPassed || []);
+      for (const x of allSubAnswers) if (x.termEn === termEn && x.correct && /^gate[123]$/.test(x.mode)) passed.add(x.mode);
+      if (passed.size) patch.gatesPassed = [...passed].sort();
       const allWrong = allSubAnswers.filter(x => x.termEn === termEn && !x.correct).length;
       if (allWrong >= 2) patch.isProblem = true;
       await updateState(appState.currentSub, termEn, patch);
