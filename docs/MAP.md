@@ -57,7 +57,7 @@
 | `stories.js` | `createStories` ← `{ renderStories }` | صفحه‌ی داستان‌ها | 3b (۳٫۴) |
 | `term-full.js` | `createTermFull` ← `{ openTermFull, closeTermFull, isTermFullFor }` | پنجره‌ی کارت کامل اصطلاح (شش `let` خصوصی) | 12b (۱۲٫۳ گام ۲) |
 | `quiz-logic.js` | `createQuizLogic` ← `{ clearSession, cancelCurrentQuiz, startQuiz, endCurrentQuiz, exitCurrentQuiz, paintAnswerUi, finalizeSession, quizElapsed }` | منطق آزمون (ساعت، ثبت پاسخ، پایان/خروج/لغو؛ `timerHandle`/`answerInFlight` خصوصی؛ دو listener `document`) | 12b (۱۲٫۳ گام ۳) |
-| `quiz.js` | `createQuiz` ← `{ renderQuiz, updateQuizSessionStatus }` | صفحه‌ی آزمون: دیالوگ شروع (سه Dropdown زنجیره‌ای)، وضعیت جلسه، رندر سؤال و خلاصه؛ سه `onDropdownChange` در لحظه‌ی ساخت | 12b (۱۲٫۳ گام ۴) |
+| `quiz.js` | `createQuiz` ← `{ renderQuiz, updateQuizSessionStatus }` | صفحه‌ی آزمون: دیالوگ شروع (سه Dropdown زنجیره‌ای)، وضعیت جلسه، رندر سؤال و خلاصه؛ پنج `onDropdownChange` در لحظه‌ی ساخت؛ ظاهر: `styles/features/quiz.css` | 12b (۱۲٫۳ گام ۴) |
 
 فهرست صریح ماژول‌ها برای تست‌ها: `tests/lib/source.mjs` ← `APP_MODULES`. `build-precache` پوشه‌ی `features/` را بازگشتی می‌بیند.
 

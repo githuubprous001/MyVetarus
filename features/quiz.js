@@ -34,7 +34,15 @@ const quizTopicsOf = courseId => quizCourses().find(x => x.m.courseId === course
 const quizTopicOf = (courseId, topicId) => quizTopicsOf(courseId).find(t => t.id === topicId) || null;
 const quizCourseOptions = () => quizCourses().map(({ m }) => ({ value: m.courseId, label: m.course.name }));
 const quizTopicOptions = courseId => quizTopicsOf(courseId).map(t => ({ value: t.id, label: t.name }));
-const quizSessionOptions = topic => (topic?.termSessions || []).map((_, i) => ({ value: String(i), label: `جلسه ${i + 1}` }));
+// جلسه‌ی مطالعه‌شده قفل باز دارد و جلسه‌ی مطالعه‌نشده قفل بسته و متن کم‌رنگ
+async function quizSessionOptions(topic) {
+  return Promise.all((topic?.termSessions || []).map(async (s, i) => {
+    const open = !!(await getSessionProgress(topic.subId, s.sessionNum)).viewed;
+    return { value: String(i), label: `جلسه ${i + 1}`, cls: open ? 'qz-open' : 'qz-locked', icon: `<span class="qz-lock" role="img" aria-label="${open ? 'باز' : 'قفل'}">${ic(open ? 'unlock' : 'lock', 18)}</span>` };
+  }));
+}
+const NO_ROUND = 'هیچ دوری ثبت نشده';
+const roundLabel = s => `دور ${s.round || 1} — ${s.correctCount || 0} درست / ${s.wrongCount || 0} غلط`;
 function quizFieldHtml(kind, icon, id, options, value, fresh) {
   return `<div class="qz-field${fresh ? ' is-new' : ''}" data-qz-field="${kind}"><span class="qz-ico" aria-hidden="true">${ic(icon, 20)}</span>${dropdownHtml({ id, value: value ?? '', label: QZ_PH[kind], placeholder: QZ_PH[kind], options })}</div>`;
 }
@@ -58,7 +66,7 @@ async function renderStartDialog(mode) {
   const topic = pick.topicId ? quizTopicOf(pick.courseId, pick.topicId) : null;
   const stage = topic ? 3 : (pick.courseId ? 2 : 1);   // ۱: فقط درس · ۲: مبحث هم آمده · ۳: جلسه هم آمده
   const f2 = pick.courseId ? quizFieldHtml('topic', 'layers', 'qzTopic', quizTopicOptions(pick.courseId), topic?.id, false) : '';
-  const f3 = topic ? quizFieldHtml('session', 'list', 'qzSession', quizSessionOptions(topic), pick.local !== null ? String(pick.local) : '', false) : '';
+  const f3 = topic ? quizFieldHtml('session', 'list', 'qzSession', await quizSessionOptions(topic), pick.local !== null ? String(pick.local) : '', false) : '';
   const restOpen = pick.local !== null && !!topic;
 
   return `
@@ -92,9 +100,9 @@ async function renderStartDialog(mode) {
               <div style="flex:1">
                 <div class="option-label">مرور اشتباهات</div>
                 <div class="option-desc">فقط سؤالاتی که در یک دور مشخص غلط زدی</div>
-                <div class="option-detail">
-                  <select class="modal-select" id="wrongRoundSelect"></select>
-                </div>
+              </div>
+              <div class="option-detail">
+                <div id="wrongRoundBox"></div>
               </div>
             </div>
 
@@ -103,12 +111,12 @@ async function renderStartDialog(mode) {
               <div style="flex:1">
                 <div class="option-label">حالت سفارشی</div>
                 <div class="option-desc">انتخاب دور + افزودن درصدی از سؤالات درست همان دور</div>
-                <div class="option-detail">
-                  <select class="modal-select" id="customRoundSelect"></select>
-                  <div class="slider-wrap">
-                    <div class="slider-label"><span>سؤالات درست اضافه‌شده</span><span id="customCorrectPct">${pctFa('۳۰')}</span></div>
-                    <input type="range" class="slider" id="customCorrectSlider" min="0" max="100" value="30">
-                  </div>
+              </div>
+              <div class="option-detail">
+                <div id="customRoundBox"></div>
+                <div class="slider-wrap">
+                  <div class="slider-label"><span>سؤالات درست اضافه‌شده</span><span id="customCorrectPct">${pctFa('۳۰')}</span></div>
+                  <input type="range" class="slider" id="customCorrectSlider" min="0" max="100" value="30">
                 </div>
               </div>
             </div>
@@ -165,7 +173,7 @@ async function quizPickTopic(topicId) {
   qzSetDdLabel('qzTopic', topic.name);
   document.querySelectorAll('[data-vdd="qzTopic"] .vdd-opt').forEach(o => o.setAttribute('aria-selected', String(o.dataset.value === topicId)));
   qzHideRest();
-  qzSetSlot('qzSlotSession', quizFieldHtml('session', 'list', 'qzSession', quizSessionOptions(topic), '', true));
+  qzSetSlot('qzSlotSession', quizFieldHtml('session', 'list', 'qzSession', await quizSessionOptions(topic), '', true));
   qzSetStage(3);
 }
 async function quizPickSession(value) {
@@ -182,6 +190,16 @@ async function quizPickSession(value) {
 onDropdownChange('qzCourse', v => quizPickCourse(v));
 onDropdownChange('qzTopic', v => quizPickTopic(v));
 onDropdownChange('qzSession', v => quizPickSession(v));
+onDropdownChange('wrongRoundSelect', v => pickRound('wrongRoundSelect', 'quizWrongRoundId', v));
+onDropdownChange('customRoundSelect', v => pickRound('customRoundSelect', 'quizCustomRoundId', v));
+function pickRound(id, key, v) {
+  appState[key] = v ? parseInt(v, 10) : null;
+  const d = document.querySelector(`[data-vdd="${id}"]`); if (!d) return;
+  d.querySelectorAll('.vdd-opt').forEach(o => {
+    o.setAttribute('aria-selected', String(o.dataset.value === v));
+    if (o.dataset.value === v) d.querySelector('.vdd-label').textContent = o.textContent;
+  });
+}
 
 async function updateQuizSessionStatus() {
   const box = $('#quizSessionStatusBox');
@@ -205,17 +223,17 @@ async function updateQuizSessionStatus() {
     return;
   }
   if (!sp.viewed) {
-    box.innerHTML = `<div class="session-locked"><div class="session-locked-icon">${ic('lock', 26)}</div><div class="session-locked-title">اول کارت‌های این جلسه رو ببین</div><div class="session-locked-text">برای فعال‌شدن آزمون این جلسه، اول باید کارت‌های مطالعه‌اش رو کامل ببینی. به بخش «مطالعه کارتی» برو، جلسهٔ <b>${pick.local + 1}</b> رو انتخاب کن و همهٔ کارت‌ها رو مرور کن.</div></div>`;
+    box.innerHTML = `<div class="session-locked"><div class="qz-lock-big" aria-hidden="true">${ic('lock', 52)}</div><div class="session-locked-title">اول فلش کارت این جلسه رو کامل ببین</div><div class="session-locked-text">برای فعال شدن آزمون این جلسه، ابتدا باید کل آن را مطالعه کنید.</div></div>`;
     startBtn.disabled = true;
     if (optionsBox) optionsBox.style.display = 'none';
     return;
   }
-  box.innerHTML = `<div class="session-ready">✓ این جلسه آماده آزمونه — ${singleTerms.length} اصطلاح</div>`;
+  box.innerHTML = '';
   startBtn.disabled = false;
   if (optionsBox) optionsBox.style.display = 'block';
   appState.sessionNum = n;
-  setCustomDisabled(optionsBox, true);
-  await populateRoundSelectors(n);
+  const hasRounds = await populateRoundSelectors(n);
+  setCustomDisabled(optionsBox, !hasRounds);
   const desc = $('#allTermsDesc');
   if (desc) desc.textContent = `تمام ${singleTerms.length} اصطلاح این جلسه`;
 }
@@ -251,15 +269,10 @@ async function populateRoundSelectors(sessionNum) {
     return sa - sb || (a.round || 1) - (b.round || 1);
   });
 
-  const opts = rounds.length
-    ? rounds.map(s => {
-        const sess = (s.sessionNum === 'all-viewed' || s.sessionNum == null) ? 'همه جلسات' : sessLbl(s.sessionNum ?? 0, true);
-        return `<option value="${s.id}">${sess} — دور ${s.round || 1} — ${s.correctCount || 0} درست / ${s.wrongCount || 0} غلط</option>`;
-      }).join('')
-    : '<option value="">هیچ دوری ثبت نشده</option>';
-
-  const wr = $('#wrongRoundSelect'); if (wr) wr.innerHTML = opts;
-  const cr = $('#customRoundSelect'); if (cr) cr.innerHTML = opts;
+  const opts = rounds.length ? rounds.map(s => ({ value: s.id, label: roundLabel(s) })) : [{ value: '', label: NO_ROUND }];
+  for (const [box, id] of [['#wrongRoundBox', 'wrongRoundSelect'], ['#customRoundBox', 'customRoundSelect']]) {
+    const el = $(box); if (el) el.innerHTML = dropdownHtml({ id, value: opts[0].value, label: 'انتخاب دور', options: opts });
+  }
   if (rounds.length) {
     appState.quizWrongRoundId = rounds[0].id;
     appState.quizCustomRoundId = rounds[0].id;
@@ -267,6 +280,7 @@ async function populateRoundSelectors(sessionNum) {
     appState.quizWrongRoundId = null;
     appState.quizCustomRoundId = null;
   }
+  return rounds.length > 0;
 }
 
 async function renderQuizQuestion(mode) {

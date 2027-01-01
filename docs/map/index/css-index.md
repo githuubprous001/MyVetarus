@@ -1,8 +1,8 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-index — فهرست CSS بر پایه‌ی ماژول و پیشوند کلاس
-> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1168 خط) ← styles/legacy/theme-v62.css (357 خط) ← styles/legacy/theme-v62-complete.css (541 خط) ← styles/legacy/theme-v64.css (1477 خط) ← styles/legacy/theme-v646-light.css (649 خط) ← styles/tokens.css (17 خط) ← styles/features/profile.css (19 خط).
-> 2198 قاعده و 645 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
+> ترتیب بارگذاری (index.html؛ بعدی روی قبلی غلبه می‌کند): fonts/fonts.css (2 خط) ← styles/legacy/styles.css (1168 خط) ← styles/legacy/theme-v62.css (357 خط) ← styles/legacy/theme-v62-complete.css (541 خط) ← styles/legacy/theme-v64.css (1477 خط) ← styles/legacy/theme-v646-light.css (649 خط) ← styles/tokens.css (17 خط) ← styles/features/profile.css (19 خط) ← styles/features/quiz.css (16 خط).
+> 2204 قاعده و 648 کلاسِ «موضوع» (کلاسِ آخرین بخشِ انتخاب‌گر که کلاس دارد؛ مثلاً در `.a .b svg` کلاس b). محل دقیق یک کلاس: `make css-find CLASS=نام`؛ متغیرها: css-tokens.md.
 > بخش ۱ = کلاسی که فقط یک ماژول `features/` آن را لفظی در رشته‌های JS دارد؛ بخش ۲ = همین برای فایل‌های دیگر (app.js، ui/…)؛ بخش ۳ = کلاسِ مشترک بین چند فایل یا بدون کاربرد لفظی در JS (مثلاً نام‌سازی پویا) به تفکیک پیشوند (بخش پیش از اولین «-»)؛ بخش ۴ = قاعده‌ی بی‌کلاس.
 > بازه‌ی `a-b` = از خط a تا b؛ بلوک‌های پیوسته (بدون قاعده‌ی دیگری در میان) ادغام شده‌اند؛ `[…]` = داخل @media/@supports. یک قاعده با چند کلاسِ موضوع در چند گروه می‌آید.
 
@@ -114,14 +114,15 @@
 کلاس‌ها: arrive, nudge, qc-cross, qc-svg, qc-tick, qx1, qx2
 - styles/legacy/theme-v64.css: 1181-1187, 1191-1196, 1214 ; [@media (prefers-reduced-motion: reduce)] 1204
 
-### features/quiz.js — 56 کلاس، 170 قاعده
-کلاس‌ها: combo-badge, hint-text, is-new, is-open, option-desc, option-label, option-radio, qc-txt, quiz-actions, quiz-check, quiz-input, quiz-nav, quiz-next, quiz-options, quiz-progress, quiz-progress-bar, quiz-progress-fill, quiz-progress-text, quiz-question, quiz-review, quiz-review-title, quiz-step, quiz-sub, quiz-top, quiz-top-left, quiz-top-right, quiz-view, qz-actions, qz-bg, qz-field, qz-fields, qz-ico, qz-modes-label, qz-rest, qz-slot, qz-title, qz-view, review-answers, review-body, review-item, review-num, review-term, round-info, session-locked, session-locked-icon, session-locked-text, session-locked-title, session-ready, slider, slider-label, slider-wrap, summary-grid, summary-item, summary-item-label, summary-item-value, timer-badge
-پیشوندها: quiz-(19) qz-(10) review-(5) session-(5) summary-(4) option-(3) is-(2) slider-(2)
-- styles/legacy/styles.css: 587-616, 629-637, 646, 648-664, 673-677, 683-698 ; [@media (max-width: 600px)] 647, 994
+### features/quiz.js — 58 کلاس، 171 قاعده
+کلاس‌ها: combo-badge, hint-text, is-new, is-open, option-desc, option-label, option-radio, qc-txt, quiz-actions, quiz-check, quiz-input, quiz-nav, quiz-next, quiz-options, quiz-progress, quiz-progress-bar, quiz-progress-fill, quiz-progress-text, quiz-question, quiz-review, quiz-review-title, quiz-step, quiz-sub, quiz-top, quiz-top-left, quiz-top-right, quiz-view, qz-actions, qz-bg, qz-field, qz-fields, qz-ico, qz-lock, qz-lock-big, qz-locked, qz-modes-label, qz-rest, qz-slot, qz-title, qz-view, review-answers, review-body, review-item, review-num, review-term, round-info, session-locked, session-locked-icon, session-locked-text, session-locked-title, slider, slider-label, slider-wrap, summary-grid, summary-item, summary-item-label, summary-item-value, timer-badge
+پیشوندها: quiz-(19) qz-(13) review-(5) session-(4) summary-(4) option-(3) is-(2) slider-(2)
+- styles/legacy/styles.css: 587-616, 629-637, 646, 648-664, 673-677, 683-690, 692-698 ; [@media (max-width: 600px)] 647, 994
 - styles/legacy/theme-v62.css: 251-252, 256-257
-- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 323, 326-339, 345-346, 348-360, 364-366, 368-373 ; [@media (max-width: 700px)] 505-508 ; [@media (max-width: 380px)] 531 ; [@media (min-width: 900px)] 535
+- styles/legacy/theme-v62-complete.css: 117-134, 158-172, 323, 326-339, 345-346, 348-360, 364-366, 368, 370-373 ; [@media (max-width: 700px)] 505-508 ; [@media (max-width: 380px)] 531 ; [@media (min-width: 900px)] 535
 - styles/legacy/theme-v64.css: 1150-1152, 1167, 1170-1180, 1187-1196, 1213, 1217-1237, 1245, 1248, 1262-1265, 1270, 1288-1289 ; [@media (prefers-reduced-motion: reduce)] 1204, 1285-1286 ; [@media (max-width: 380px)] 1283
-- styles/legacy/theme-v646-light.css: 129-170, 182, 194-199, 225-242, 292-296, 442-446, 452-455, 457-468, 481-490, 634-646
+- styles/legacy/theme-v646-light.css: 129-170, 182, 194-199, 225-242, 292-296, 442-443, 445-446, 452-455, 457-468, 481-490, 634-646
+- styles/features/quiz.css: 11-16
 
 ### features/renderer.js — 1 کلاس، 2 قاعده
 کلاس‌ها: focus-exit
@@ -362,13 +363,14 @@
 - styles/legacy/theme-v64.css: 1229-1230 ; [@media (max-width: 380px)] 1283
 - styles/legacy/theme-v646-light.css: 225-243, 456-464, 551-553, 559-568, 598-602
 
-### option- — 2 کلاس، 26 قاعده
+### option- — 2 کلاس، 27 قاعده
 کلاس‌ها: option-detail, option-row
 - styles/legacy/styles.css: 667-672, 678-681
 - styles/legacy/theme-v62.css: 141-158, 253-255
 - styles/legacy/theme-v62-complete.css: 361-363, 366-367
 - styles/legacy/theme-v64.css: 1266-1268
 - styles/legacy/theme-v646-light.css: 129-170, 452-455, 457-464, 478-480
+- styles/features/quiz.css: 8
 
 ### profile- — 3 کلاس، 5 قاعده
 کلاس‌ها: profile-card, profile-name, profile-user
@@ -386,13 +388,13 @@
 کلاس‌ها: rel-box-children, rel-box-contrast, rel-box-similar
 - styles/legacy/theme-v64.css: 1069-1071, 1074-1076
 
-### session- — 7 کلاس، 44 قاعده
-کلاس‌ها: session-bar, session-circle, session-circles, session-complete-actions, session-complete-card, session-complete-icon, session-num
-- styles/legacy/styles.css: 349-365, 370-379, 544-568
+### session- — 8 کلاس، 49 قاعده
+کلاس‌ها: session-bar, session-circle, session-circles, session-complete-actions, session-complete-card, session-complete-icon, session-num, session-ready
+- styles/legacy/styles.css: 349-365, 370-379, 544-568, 687-691
 - styles/legacy/theme-v62.css: 214-215
-- styles/legacy/theme-v62-complete.css: 117-134, 211-216, 270-274
+- styles/legacy/theme-v62-complete.css: 117-134, 211-216, 270-274, 368-369
 - styles/legacy/theme-v64.css: 78, 427-428, 436, 538, 598, 669, 982, 1147
-- styles/legacy/theme-v646-light.css: 129-170, 331-334, 440-443
+- styles/legacy/theme-v646-light.css: 129-170, 331-334, 440-444
 
 ### settings- — 3 کلاس، 13 قاعده
 کلاس‌ها: settings-desc, settings-group, settings-title
@@ -434,10 +436,11 @@
 - styles/legacy/theme-v64.css: 505, 510, 664
 - styles/legacy/theme-v646-light.css: 593
 
-### vdd- — 3 کلاس، 34 قاعده
+### vdd- — 3 کلاس، 35 قاعده
 کلاس‌ها: vdd, vdd-label, vdd-opt
 - styles/legacy/theme-v64.css: 99, 103, 109-111, 803, 813-814, 822-825, 869, 1250-1251, 1256-1260, 1288, 1371 ; [@media (max-width: 360px)] 863 ; [@media (prefers-reduced-motion: reduce)] 865, 1285 ; [@media (max-width: 380px)] 1283
 - styles/legacy/theme-v646-light.css: 526-528, 629
+- styles/features/quiz.css: 7
 
 ### widget- — 3 کلاس، 9 قاعده
 کلاس‌ها: widget, widget-label, widget-value

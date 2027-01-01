@@ -219,13 +219,6 @@ function bindEvents() {
         if (r.querySelector('.option-detail') && ev.target.closest('.option-detail')) return;
         $$('.option-row', startOptionsBox).forEach(x => x.classList.toggle('selected', x === r));
         appState.quizStartMode = r.dataset.opt;
-        if (r.dataset.opt === 'wrong') {
-          const v = $('#wrongRoundSelect')?.value;
-          appState.quizWrongRoundId = v ? parseInt(v, 10) : null;
-        } else if (r.dataset.opt === 'custom') {
-          const v = $('#customRoundSelect')?.value;
-          appState.quizCustomRoundId = v ? parseInt(v, 10) : null;
-        }
       });
     });
   }
@@ -238,13 +231,6 @@ function bindEvents() {
     });
     appState.quizCustomPct = 30;
   }
-  $('#wrongRoundSelect')?.addEventListener('change', e => {
-    appState.quizWrongRoundId = e.target.value ? parseInt(e.target.value, 10) : null;
-  });
-  $('#customRoundSelect')?.addEventListener('change', e => {
-    appState.quizCustomRoundId = e.target.value ? parseInt(e.target.value, 10) : null;
-  });
-
   $('#startQuiz')?.addEventListener('click', startQuiz);
   $('#backToStudy')?.addEventListener('click', () => {
     clearSession();

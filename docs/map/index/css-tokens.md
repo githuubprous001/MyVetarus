@@ -1,7 +1,7 @@
 ساخته‌شده با make index؛ دستی ویرایش نشود
 
 # css-tokens — متغیرهای CSS (custom properties)
-> 144 متغیر، 310 تعریف در 8 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
+> 144 متغیر، 310 تعریف در 9 فایل (ترتیب بارگذاری: fonts/fonts.css ← styles/legacy/styles.css ← styles/legacy/theme-v62.css ← styles/legacy/theme-v62-complete.css ← styles/legacy/theme-v64.css ← styles/legacy/theme-v646-light.css ← styles/tokens.css ← styles/features/profile.css ← styles/features/quiz.css). گروه = بخش اول نام پس از «--». محل همه‌ی تعریف‌های یک متغیر: `make css-find CLASS=--نام`.
 > «تعریف» = فایل:خطِ اولین تعریف (به ترتیب بارگذاری) و مقدار آن؛ «×n» = تعداد کل تعریف‌ها (تم تیره/روشن و @media هم شمرده می‌شود)؛ «استفاده» = تعداد `var(--x)` در CSS.
 
 ## جدول متغیرها (به تفکیک گروه)
@@ -218,7 +218,7 @@
 | `--s-12` | `48px` | styles/legacy/styles.css:19 | 0 |
 | `--s-16` | `64px` | styles/legacy/styles.css:19 | 1 |
 | `--s-2` | `8px` | styles/legacy/styles.css:17 | 36 |
-| `--s-3` | `12px` | styles/legacy/styles.css:17 | 49 |
+| `--s-3` | `12px` | styles/legacy/styles.css:17 | 51 |
 | `--s-4` | `16px` | styles/legacy/styles.css:17 | 30 |
 | `--s-5` | `20px` | styles/legacy/styles.css:18 | 27 |
 | `--s-6` | `24px` | styles/legacy/styles.css:18 | 6 |
@@ -237,7 +237,7 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--success` | `#10b981` | styles/legacy/styles.css:54 ×3 | 35 |
+| `--success` | `#10b981` | styles/legacy/styles.css:54 ×3 | 36 |
 | `--success-border` | `rgba(16, 185, 129, 0.4)` | styles/legacy/styles.css:54 ×3 | 14 |
 | `--success-soft` | `rgba(16, 185, 129, 0.15)` | styles/legacy/styles.css:54 ×3 | 20 |
 
@@ -255,7 +255,7 @@
 |---|---|---|---|
 | `--text` | `#f1f5f9` | styles/legacy/styles.css:41 ×5 | 112 |
 | `--text-2` | `#cbd5e1` | styles/legacy/styles.css:42 ×5 | 103 |
-| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 98 |
+| `--text-3` | `#94a3b8` | styles/legacy/styles.css:43 ×5 | 99 |
 
 ### v64 (2)
 
@@ -268,9 +268,9 @@
 
 | متغیر | مقدار | تعریف | استفاده |
 |---|---|---|---|
-| `--warning` | `#f59e0b` | styles/legacy/styles.css:55 ×3 | 31 |
-| `--warning-border` | `rgba(245, 158, 11, 0.4)` | styles/legacy/styles.css:55 ×3 | 25 |
-| `--warning-soft` | `rgba(245, 158, 11, 0.15)` | styles/legacy/styles.css:55 ×3 | 22 |
+| `--warning` | `#f59e0b` | styles/legacy/styles.css:55 ×3 | 33 |
+| `--warning-border` | `rgba(245, 158, 11, 0.4)` | styles/legacy/styles.css:55 ×3 | 26 |
+| `--warning-soft` | `rgba(245, 158, 11, 0.15)` | styles/legacy/styles.css:55 ×3 | 23 |
 
 ### wave (3)
 

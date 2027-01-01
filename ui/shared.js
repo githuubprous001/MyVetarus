@@ -22,7 +22,7 @@ const SK_FOR = { 'all-courses': 'courses', course: 'course', progress: 'stats', 
 export const skeletonFor = view => (SK_FOR[view] ? SKELETONS[SK_FOR[view]]() : '');
 
 // ---------- Dropdown اختصاصی (راست‌چین، لمس‌پسند، صفحه‌کلید) ----------
-// options: [{ value, label, count }]
+// options: [{ value, label, count, icon (HTML آماده), cls }]
 export function dropdownHtml({ id, value, options, label = '', placeholder = '' }) {
   // V6.4.7.22: با placeholder و بدون مقدار، دکمه متن راهنما را نشان می‌دهد و هیچ گزینه‌ای انتخاب‌شده نیست
   const hasPh = !!placeholder && (value === null || value === undefined || value === '');
@@ -33,7 +33,7 @@ export function dropdownHtml({ id, value, options, label = '', placeholder = '' 
       <svg class="vdd-chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
     </button>
     <ul class="vdd-list" role="listbox" tabindex="-1" aria-label="${escH(label)}" hidden>
-      ${options.map(o => `<li role="option" tabindex="-1" class="vdd-opt" data-value="${escH(o.value)}" aria-selected="${!hasPh && String(o.value) === String(cur.value)}"><span>${escH(o.label)}</span>${o.count !== undefined ? `<b class="vdd-count">${o.count}</b>` : ''}</li>`).join('')}
+      ${options.map(o => `<li role="option" tabindex="-1" class="vdd-opt${o.cls ? ` ${o.cls}` : ''}" data-value="${escH(o.value)}" aria-selected="${!hasPh && String(o.value) === String(cur.value)}"><span>${escH(o.label)}</span>${o.count !== undefined ? `<b class="vdd-count">${o.count}</b>` : ''}${o.icon || ''}</li>`).join('')}
     </ul></div>`;
 }
 let ddBound = false; const ddHandlers = new Map();

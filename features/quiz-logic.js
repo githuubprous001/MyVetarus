@@ -99,7 +99,7 @@ async function startQuiz() {
     currentIndex: 0, questions: questions.map(q => q.en),
     filterMode: selectedMode,
     draft: true,                       // تا «پایان» زده نشود دور ثبت‌شده حساب نمی‌شود (خروج = حذف؛ purgeDraftRounds)
-    sourceRoundId: appState.quizWrongRoundId || appState.quizCustomRoundId || null
+    sourceRoundId: selectedMode === 'wrong' ? appState.quizWrongRoundId : selectedMode === 'custom' ? appState.quizCustomRoundId : null
   });
   holdRound(id);
   appState.session = await db.sessions.get(id);

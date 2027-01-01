@@ -1,0 +1,16 @@
+/* ==========================================================================
+   styles/features/quiz.css — دیالوگ شروع آزمون (features/quiz.js)
+   فهرست بخش‌ها: ۱) دراپ‌داون دور  ۲) قفل جلسه‌ها  ۳) کادر قفل
+   ========================================================================== */
+
+/* ───── ۱) دراپ‌داون دور (فاصله‌ی دو لبه = padding خود ردیف) ───── */
+.option-detail > .vdd { margin-top: var(--s-3); }
+.option-row:has(.vdd.open) { position: relative; z-index: 40; }
+
+/* ───── ۲) قفل جلسه‌ها (order: چپ‌ترین جزء ردیف) ───── */
+.qz-lock { order: 2; display: inline-flex; flex: none; color: var(--success); }
+.qz-locked { color: var(--text-3); }
+.qz-locked .qz-lock { color: var(--warning); }
+
+/* ───── ۳) کادر قفل ───── */
+.qz-lock-big { display: grid; place-items: center; width: 96px; height: 96px; margin: 0 auto var(--s-3); border-radius: 50%; color: var(--warning); background: var(--warning-soft); border: 2px solid var(--warning-border); }
